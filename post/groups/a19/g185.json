@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 185,
+  "title": "小猫找路",
+  "letters": "乱闯要找",
+  "backdrop": "land19",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4a9ff5",
+    "secondary": "#f59d56",
+    "accent": "#ffd147",
+    "ground": "#6b7d94",
+    "sky": "#dff1ff"
+  },
+  "summary": "止住路边乱跑小猫、拉下红灯护栏、抱猫去宠物助人屋并划亮脚印找到主人。",
+  "stage": {
+    "nodes": [
+      {"id": "street_road", "shape": "box", "pos": [640, 514, -14], "size": [636, 40, 140], "bevel": 10, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "sidewalk_deck", "shape": "box", "pos": [434, 496, -4], "size": [356, 36, 118], "bevel": 9, "mat": "wood", "color": "#e6c394", "shadow": true},
+      {"id": "zebra_1", "shape": "box", "pos": [690, 491, 14], "size": [56, 12, 54], "bevel": 4, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "zebra_2", "shape": "box", "pos": [774, 491, 14], "size": [56, 12, 54], "bevel": 4, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "zebra_3", "shape": "box", "pos": [858, 491, 14], "size": [56, 12, 54], "bevel": 4, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "bush_l_1", "shape": "oval", "pos": [292, 464, -36], "size": [34, 24, 24], "mat": "leaf", "color": "#58bd72"},
+      {"id": "bush_l_2", "shape": "oval", "pos": [280, 444, -40], "size": [22, 18, 20], "mat": "leaf", "color": "#77d484"},
+      {"id": "help_booth", "shape": "group", "pos": [362, 398, -22], "shadow": true},
+      {"id": "booth_body", "shape": "box", "parent": "help_booth", "pos": [0, 26, 0], "size": [140, 112, 66], "bevel": 12, "mat": "biscuit", "color": "#fff3dd"},
+      {"id": "booth_eave", "shape": "box", "parent": "help_booth", "pos": [0, -34, 4], "size": [160, 16, 76], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "booth_roof", "shape": "cone", "parent": "help_booth", "pos": [0, -68, 2], "size": [88, 56], "mat": "gummy", "color": "#f27d5c"},
+      {"id": "booth_door", "shape": "capsule", "parent": "help_booth", "pos": [-26, 52, 16], "size": [22, 64], "mat": "wood", "color": "#c9834b"},
+      {"id": "booth_window", "shape": "box", "parent": "help_booth", "pos": [30, 26, 32], "size": [50, 50, 12], "bevel": 4, "mat": "frost", "color": "#c8eeff"},
+      {"id": "booth_sign", "shape": "box", "parent": "help_booth", "pos": [0, -16, 36], "size": [92, 22, 10], "bevel": 4, "mat": "wood", "color": "#d49154"},
+      {"id": "helper_slot", "shape": "box", "pos": [362, 473, 24], "size": [92, 12, 46], "bevel": 5, "mat": "biscuit", "color": "#ffe39c", "visible": false},
+      {"id": "kitten_rig", "shape": "group", "pos": [522, 444, 22], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "kitten_rig", "pos": [-6, 10, 0], "size": [34, 24, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "kitten_rig", "pos": [22, -16, 8], "size": [27, 24, 24], "mat": "gummy", "color": "#ffb976"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "kitten_rig", "pos": [8, -41, 6], "size": [11, 20], "rot": [0, 0, -18], "mat": "gummy", "color": "#ee8c42"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "kitten_rig", "pos": [35, -41, 6], "size": [11, 20], "rot": [0, 0, 18], "mat": "gummy", "color": "#ee8c42"},
+      {"id": "cat_collar", "shape": "cyl", "parent": "kitten_rig", "pos": [15, 2, 8], "size": [21, 22, 8], "rot": [12, 0, -18], "mat": "gummy", "color": "#f2665e"},
+      {"id": "cat_bell", "shape": "oval", "parent": "kitten_rig", "pos": [21, 9, 32], "size": [7, 7, 7], "mat": "gold", "color": "$accent"},
+      {"id": "cat_paw_l", "shape": "oval", "parent": "kitten_rig", "pos": [-22, 30, 12], "size": [10, 7, 12], "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "cat_paw_r", "shape": "oval", "parent": "kitten_rig", "pos": [12, 30, 14], "size": [10, 7, 12], "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "kitten_rig", "pos": [-40, -6, -4], "size": [8, 40], "rot": [0, 0, -28], "mat": "gummy", "color": "$secondary"},
+      {"id": "gate_post", "shape": "cyl", "pos": [604, 376, 18], "size": [10, 13, 212], "mat": "wood", "color": "#5d7b9c"},
+      {"id": "safety_gate", "shape": "group", "pos": [604, 286, 26]},
+      {"id": "gate_hub", "shape": "cyl", "parent": "safety_gate", "pos": [0, 0, -6], "size": [18, 18, 36], "mat": "gold", "color": "#e6b856"},
+      {"id": "gate_bar", "shape": "box", "parent": "safety_gate", "pos": [74, 0, 4], "size": [148, 22, 16], "bevel": 6, "mat": "gummy", "color": "#f26859"},
+      {"id": "signal_base", "shape": "cyl", "pos": [712, 482, -26], "size": [18, 26, 26], "mat": "wood", "color": "#5f7591"},
+      {"id": "signal_pole", "shape": "cyl", "pos": [712, 374, -26], "size": [9, 11, 198], "mat": "wood", "color": "#6b829e", "shadow": true},
+      {"id": "signal_head", "shape": "box", "pos": [712, 224, -20], "size": [66, 116, 40], "bevel": 14, "mat": "gummy", "color": "#435c7a"},
+      {"id": "signal_visor", "shape": "box", "pos": [712, 166, -4], "size": [70, 12, 36], "bevel": 4, "mat": "gummy", "color": "#334863"},
+      {"id": "red_light", "shape": "oval", "pos": [712, 198, 4], "size": [18, 18, 10], "mat": "glow", "color": "#ff6d63"},
+      {"id": "green_light", "shape": "oval", "pos": [712, 248, 4], "size": [18, 18, 10], "mat": "gummy", "color": "#5e917a"},
+      {"id": "paw_1", "shape": "star", "pos": [706, 468, 46], "size": [22, 22, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "paw_2", "shape": "star", "pos": [830, 462, 46], "size": [24, 24, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "owner_basket", "shape": "cyl", "pos": [896, 478, 12], "size": [44, 38, 34], "mat": "wood", "color": "#d89358", "visible": false, "shadow": true},
+      {"id": "reunion_pic", "shape": "card", "pos": [868, 286, 36], "size": [128, 96], "tex": "illus", "card": 743, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 740,
+      "char": "乱",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点住乱跑的小猫",
+      "verb": "tap",
+      "goal": {
+        "targets": ["kitten_rig"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "burst", "target": "kitten_rig", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "kitten_rig", "to": [496, 444, 22], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "safety_gate", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "red_light", "color": "#ff6961", "glow": 1.25, "dur": 0.35},
+        {"op": "burst", "target": "kitten_rig", "style": "star"}
+      ]
+    },
+    {
+      "card": 741,
+      "char": "闯",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉下红灯护栏",
+      "verb": "slide",
+      "goal": {
+        "node": "safety_gate",
+        "axis": "down",
+        "dist": 152,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "red_light", "prop": "glow", "to": 1.35}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "safety_gate", "to": [604, 438, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "helper_slot", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "booth_sign", "color": "#ffe27a", "glow": 0.65, "dur": 0.32},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 742,
+      "char": "要",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "抱小猫去请人帮忙",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "kitten_rig", "to": "helper_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "kitten_rig", "to": [362, 442, 22], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "helper_slot", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "safety_gate", "to": [604, 286, 26], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "red_light", "color": "#a86868", "glow": 0.1, "dur": 0.3},
+        {"op": "tint", "target": "green_light", "color": "#5ae095", "glow": 1.2, "dur": 0.35},
+        {"op": "show", "target": "paw_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "paw_2", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "burst", "target": "help_booth", "style": "heart"}
+      ]
+    },
+    {
+      "card": 743,
+      "char": "找",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮脚印找家",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["paw_1", "paw_2"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffd147"
+      },
+      "effects": [
+        {"op": "hide", "target": "paw_1", "pop": true, "dur": 0.24},
+        {"op": "hide", "target": "paw_2", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "owner_basket", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "reunion_pic", "pop": true, "dur": 0.36, "delay": 0.08},
+        {"op": "move", "target": "kitten_rig", "to": [896, 440, 22], "arc": 85, "dur": 0.55, "ease": "bounce"},
+        {"op": "burst", "target": "owner_basket", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "kitten_rig", "loop": "bob", "amp": 5.0, "speed": 3.0},
+      {"op": "anim", "target": "cat_bell", "loop": "pulse", "amp": 0.14, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "reunion_pic", "style": "star"}
+    ]
+  }
+}

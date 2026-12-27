@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 32,
+  "title": "玩具排队",
+  "letters": "个只双条",
+  "backdrop": "land04",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff6f7d",
+    "secondary": "#c68652",
+    "accent": "#ffd15c",
+    "ground": "#e6b98a",
+    "sky": "#6bc5d2"
+  },
+  "summary": "暖木展台推飞一个大气球，叫小熊抱稳气球线，戴上一双手套并绕暖一条彩围巾。",
+  "stage": {
+    "nodes": [
+      {"id": "balcony_deck", "shape": "box", "pos": [640, 516, -16], "size": [634, 42, 134], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "balcony_rail", "shape": "capsule", "pos": [640, 392, -32], "size": [10, 624], "rot": [0, 0, 90], "mat": "wood", "color": "#f0c99e"},
+      {"id": "post_l", "shape": "cyl", "pos": [355, 444, -32], "size": [11, 11, 108], "mat": "wood", "color": "#c98a55"},
+      {"id": "post_r", "shape": "cyl", "pos": [925, 444, -32], "size": [11, 11, 108], "mat": "wood", "color": "#c98a55"},
+      {"id": "launch_pad", "shape": "cyl", "pos": [432, 480, 14], "size": [40, 46, 30], "mat": "wood", "color": "#d6945c", "shadow": true},
+      {"id": "bal_string", "shape": "capsule", "pos": [432, 434, 34], "size": [3, 66], "mat": "biscuit", "color": "#fff1d4"},
+      {"id": "balloon_grp", "shape": "group", "pos": [432, 354, 42]},
+      {"id": "bal_body", "shape": "oval", "parent": "balloon_grp", "pos": [0, -4, 0], "size": [46, 52, 42], "mat": "gummy", "color": "$primary"},
+      {"id": "bal_shine", "shape": "oval", "parent": "balloon_grp", "pos": [-15, -20, 36], "size": [10, 13, 6], "mat": "glow", "color": "#fff4e6"},
+      {"id": "bal_knot", "shape": "cone", "parent": "balloon_grp", "pos": [0, 50, 0], "size": [9, 12], "mat": "gummy", "color": "#e85a6a"},
+      {"id": "bear_grp", "shape": "group", "pos": [640, 412, 34], "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "bear_grp", "pos": [0, 22, 0], "size": [40, 44, 34], "mat": "gummy", "color": "$secondary"},
+      {"id": "bear_belly", "shape": "oval", "parent": "bear_grp", "pos": [0, 25, 26], "size": [23, 27, 12], "mat": "biscuit", "color": "#ffebd2"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "bear_grp", "pos": [0, -34, 4], "size": [36, 33, 32], "mat": "gummy", "color": "$secondary"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_grp", "pos": [-25, -58, 2], "size": [12, 12, 9], "mat": "gummy", "color": "#b06e3e"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_grp", "pos": [25, -58, 2], "size": [12, 12, 9], "mat": "gummy", "color": "#b06e3e"},
+      {"id": "bear_paw_l", "shape": "capsule", "parent": "bear_grp", "pos": [-39, 6, 12], "size": [12, 42], "rot": [0, 0, -52], "mat": "gummy", "color": "#b57342"},
+      {"id": "bear_paw_r", "shape": "capsule", "parent": "bear_grp", "pos": [39, 18, 12], "size": [12, 42], "rot": [0, 0, 56], "mat": "gummy", "color": "#b57342"},
+      {"id": "bear_leg_l", "shape": "oval", "parent": "bear_grp", "pos": [-20, 66, 10], "size": [17, 18, 22], "mat": "gummy", "color": "#b06e3e"},
+      {"id": "bear_leg_r", "shape": "oval", "parent": "bear_grp", "pos": [20, 66, 10], "size": [17, 18, 22], "mat": "gummy", "color": "#b06e3e"},
+      {"id": "bear_foot_l", "shape": "oval", "parent": "bear_grp", "pos": [-20, 68, 28], "size": [10, 11, 6], "mat": "biscuit", "color": "#ffebd2"},
+      {"id": "bear_foot_r", "shape": "oval", "parent": "bear_grp", "pos": [20, 68, 28], "size": [10, 11, 6], "mat": "biscuit", "color": "#ffebd2"},
+      {"id": "bear_bow", "shape": "heart", "parent": "bear_grp", "pos": [0, -4, 32], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "mitten_tray", "shape": "box", "pos": [832, 486, 16], "size": [224, 18, 66], "bevel": 7, "mat": "wood", "color": "#f0c896", "shadow": true},
+      {"id": "mitten_l", "shape": "group", "pos": [758, 456, 52], "visible": false},
+      {"id": "mit_l_pad", "shape": "oval", "parent": "mitten_l", "pos": [0, 0, 0], "size": [22, 26, 16], "mat": "gummy", "color": "$sky"},
+      {"id": "mit_l_thumb", "shape": "oval", "parent": "mitten_l", "pos": [20, 2, 4], "size": [10, 12, 10], "rot": [0, 0, 28], "mat": "gummy", "color": "#55b6c4"},
+      {"id": "mit_l_cuff", "shape": "torus", "parent": "mitten_l", "pos": [0, 22, 2], "size": [14, 22], "rot": [78, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "mitten_r", "shape": "group", "pos": [904, 456, 52], "visible": false},
+      {"id": "mit_r_pad", "shape": "oval", "parent": "mitten_r", "pos": [0, 0, 0], "size": [22, 26, 16], "mat": "gummy", "color": "$sky"},
+      {"id": "mit_r_thumb", "shape": "oval", "parent": "mitten_r", "pos": [-20, 2, 4], "size": [10, 12, 10], "rot": [0, 0, -28], "mat": "gummy", "color": "#55b6c4"},
+      {"id": "mit_r_cuff", "shape": "torus", "parent": "mitten_r", "pos": [0, 22, 2], "size": [14, 22], "rot": [78, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "scarf_grp", "shape": "group", "pos": [492, 408, 72], "visible": false},
+      {"id": "sc_1", "shape": "capsule", "parent": "scarf_grp", "pos": [-82, -2, 2], "size": [12, 52], "rot": [0, 0, 62], "mat": "gummy", "color": "$primary"},
+      {"id": "sc_mid_1", "shape": "capsule", "parent": "scarf_grp", "pos": [-42, -6, 4], "size": [12, 52], "rot": [0, 0, 82], "mat": "gummy", "color": "$accent"},
+      {"id": "sc_2", "shape": "capsule", "parent": "scarf_grp", "pos": [0, -4, 4], "size": [12, 54], "rot": [0, 0, 90], "mat": "gummy", "color": "$sky"},
+      {"id": "sc_mid_2", "shape": "capsule", "parent": "scarf_grp", "pos": [42, 4, 2], "size": [12, 52], "rot": [0, 0, 104], "mat": "gummy", "color": "$primary"},
+      {"id": "sc_3", "shape": "capsule", "parent": "scarf_grp", "pos": [82, 18, 0], "size": [12, 52], "rot": [0, 0, 118], "mat": "gummy", "color": "#a070e0"},
+      {"id": "story_pic", "shape": "card", "pos": [818, 224, 18], "size": [136, 102], "tex": "illus", "card": 131, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 128,
+      "char": "个",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "推着一个气球飞起来",
+      "verb": "slide",
+      "goal": {
+        "node": "balloon_grp",
+        "axis": "up",
+        "dist": 158,
+        "threshold": 0.5,
+        "hit_r": 90,
+        "follow": [
+          {"target": "bal_body", "prop": "scale", "to": [1.08, 1.08, 1.08]},
+          {"target": "bal_string", "prop": "move", "to": [432, 318, 34]},
+          {"target": "bal_string", "prop": "scale", "to": [1.0, 2.2, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "balloon_grp", "to": [432, 196, 42], "dur": 0.36, "ease": "bounce"},
+        {"op": "move", "target": "bal_string", "to": [432, 318, 34], "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "bal_string", "to": [1.0, 2.2, 1.0], "dur": 0.36, "ease": "out"},
+        {"op": "anim", "target": "balloon_grp", "loop": "bob", "amp": 6.0, "speed": 2.1},
+        {"op": "anim", "target": "bal_string", "loop": "bob", "amp": 6.0, "speed": 2.1},
+        {"op": "scale", "target": "bear_grp", "to": [1.05, 1.05, 1.05], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "launch_pad", "style": "heart"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 129,
+      "char": "只",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "叫小熊抱气球",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bear_grp"],
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "move", "target": "bear_grp", "to": [492, 412, 34], "arc": 64, "dur": 0.45, "ease": "bounce"},
+        {"op": "move", "target": "balloon_grp", "to": [442, 196, 42], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "bal_string", "to": [442, 318, 34], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "bear_grp", "to": [1.0, 1.0, 1.0], "dur": 0.28},
+        {"op": "show", "target": "mitten_l", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "show", "target": "mitten_r", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "bear_grp", "style": "star"}
+      ]
+    },
+    {
+      "card": 130,
+      "char": "双",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "帮小熊戴手套",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "mitten_l", "to": "bear_paw_l", "snap_r": 106, "drop_offset": [-8, -6, 14]},
+          {"node": "mitten_r", "to": "bear_paw_r", "snap_r": 106, "drop_offset": [8, -6, 14]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "scale", "target": "mitten_l", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "mitten_r", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "scarf_grp", "pop": true, "dur": 0.42, "delay": 0.1},
+        {"op": "burst", "target": "bear_grp", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 131,
+      "char": "条",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "围上一条暖暖的围巾",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sc_1", "sc_2", "sc_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "tint", "target": "sc_mid_1", "color": "#ffcb45", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "sc_mid_2", "color": "#ff6f7d", "glow": 0.55, "dur": 0.35},
+        {"op": "scale", "target": "scarf_grp", "to": [1.06, 1.08, 1.06], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "scarf_grp", "loop": "flutter", "amp": 5.0, "speed": 2.6},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.42},
+        {"op": "burst", "target": "sc_2", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bear_grp", "loop": "sway", "amp": 4.5, "speed": 2.2},
+      {"op": "anim", "target": "bear_bow", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 109,
+  "title": "花环做好啦",
+  "letters": "编环戴插",
+  "backdrop": "land11",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f06884",
+    "secondary": "#56b868",
+    "accent": "#ffd04d",
+    "ground": "#dfa36b",
+    "sky": "#fff0d6"
+  },
+  "summary": "在花市编织木工坊台上连划嫩叶绿藤编辫、转成花环戴上草帽并插上五瓣大花。",
+  "stage": {
+    "nodes": [
+      {"id": "craft_table", "shape": "box", "pos": [640, 502, -14], "size": [604, 62, 124], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "craft_tray", "shape": "cyl", "pos": [490, 464, 16], "size": [136, 142, 16], "scale": [1.0, 1.0, 0.42], "mat": "wood", "color": "#f2ca8f", "shadow": true},
+      {"id": "finale_card", "shape": "card", "pos": [490, 286, 20], "size": [124, 93], "tex": "illus", "card": 439, "visible": false},
+      {"id": "vine_1", "shape": "group", "parent": "craft_table", "pos": [-265, -62, 52]},
+      {"id": "v1_stem", "shape": "capsule", "parent": "vine_1", "pos": [0, 0, 0], "size": [11, 78], "rot": [0, 0, 52], "mat": "leaf", "color": "$secondary"},
+      {"id": "v1_leaf", "shape": "oval", "parent": "vine_1", "pos": [-14, -14, 8], "size": [15, 9, 7], "rot": [0, 0, -28], "mat": "leaf", "color": "#7be088"},
+      {"id": "vine_2", "shape": "group", "parent": "craft_table", "pos": [-190, -104, 52]},
+      {"id": "v2_stem", "shape": "capsule", "parent": "vine_2", "pos": [0, 0, 0], "size": [11, 82], "rot": [0, 0, 78], "mat": "leaf", "color": "#69c97a"},
+      {"id": "v2_leaf", "shape": "oval", "parent": "vine_2", "pos": [-10, -14, 8], "size": [15, 9, 7], "rot": [0, 0, 22], "mat": "leaf", "color": "#85e690"},
+      {"id": "vine_3", "shape": "group", "parent": "craft_table", "pos": [-100, -104, 52]},
+      {"id": "v3_stem", "shape": "capsule", "parent": "vine_3", "pos": [0, 0, 0], "size": [11, 82], "rot": [0, 0, -78], "mat": "leaf", "color": "$secondary"},
+      {"id": "v3_leaf", "shape": "oval", "parent": "vine_3", "pos": [10, -14, 8], "size": [15, 9, 7], "rot": [0, 0, -22], "mat": "leaf", "color": "#85e690"},
+      {"id": "vine_4", "shape": "group", "parent": "craft_table", "pos": [-25, -62, 52]},
+      {"id": "v4_stem", "shape": "capsule", "parent": "vine_4", "pos": [0, 0, 0], "size": [11, 78], "rot": [0, 0, -52], "mat": "leaf", "color": "#69c97a"},
+      {"id": "v4_leaf", "shape": "oval", "parent": "vine_4", "pos": [14, -14, 8], "size": [15, 9, 7], "rot": [0, 0, 28], "mat": "leaf", "color": "#7be088"},
+      {"id": "wreath", "shape": "group", "pos": [495, 382, 66], "rot": [0, 0, -90], "visible": false},
+      {"id": "wreath_ring", "shape": "torus", "parent": "wreath", "pos": [0, 0, 0], "size": [46, 62], "rot": [90, 0, 0], "mat": "leaf", "color": "$secondary"},
+      {"id": "wreath_bud_a", "shape": "oval", "parent": "wreath", "pos": [-48, -22, 10], "size": [16, 16, 12], "mat": "gummy", "color": "#ff9ab4"},
+      {"id": "wreath_bud_b", "shape": "oval", "parent": "wreath", "pos": [48, -22, 10], "size": [16, 16, 12], "mat": "gummy", "color": "#ffc86b"},
+      {"id": "wreath_bud_c", "shape": "oval", "parent": "wreath", "pos": [0, 52, 10], "size": [16, 16, 12], "mat": "gummy", "color": "#c598f5"},
+      {"id": "wreath_clasp", "shape": "oval", "parent": "wreath", "pos": [0, -54, 12], "size": [15, 15, 12], "mat": "gold", "color": "$accent"},
+      {"id": "hat_stand", "shape": "cyl", "pos": [820, 434, 16], "size": [18, 28, 76], "mat": "wood", "color": "#bd7744", "shadow": true},
+      {"id": "straw_hat", "shape": "group", "pos": [820, 374, 16], "shadow": true},
+      {"id": "hat_brim", "shape": "oval", "parent": "straw_hat", "pos": [0, 14, 0], "size": [90, 16, 38], "mat": "gummy", "color": "#f5d482"},
+      {"id": "hat_crown", "shape": "oval", "parent": "straw_hat", "pos": [0, -14, 0], "size": [50, 36, 32], "mat": "gummy", "color": "#f7de9a"},
+      {"id": "hat_ribbon", "shape": "cyl", "parent": "straw_hat", "pos": [0, 4, 0], "size": [51, 52, 14], "scale": [1.0, 1.0, 0.65], "mat": "gummy", "color": "$primary"},
+      {"id": "hat_bow", "shape": "heart", "parent": "straw_hat", "pos": [0, 4, 36], "size": [13], "mat": "glow", "color": "#ffe47a"},
+      {"id": "hat_slot", "shape": "torus", "pos": [820, 362, 56], "size": [34, 46], "rot": [90, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "clasp_btn", "shape": "group", "pos": [820, 312, 84], "visible": false},
+      {"id": "clasp_ring", "shape": "torus", "parent": "clasp_btn", "pos": [0, 0, 0], "size": [16, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "clasp_gem", "shape": "oval", "parent": "clasp_btn", "pos": [0, 0, 6], "size": [12, 12, 10], "mat": "glow", "color": "#fff09c"},
+      {"id": "hero_flower", "shape": "group", "pos": [820, 312, 90], "visible": false},
+      {"id": "hf_petal_1", "shape": "oval", "parent": "hero_flower", "pos": [0, -24, 2], "size": [18, 24, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "hf_petal_2", "shape": "oval", "parent": "hero_flower", "pos": [23, -7, 2], "size": [18, 24, 12], "rot": [0, 0, 72], "mat": "gummy", "color": "#ff8c9e"},
+      {"id": "hf_petal_3", "shape": "oval", "parent": "hero_flower", "pos": [14, 20, 2], "size": [18, 24, 12], "rot": [0, 0, 144], "mat": "gummy", "color": "$primary"},
+      {"id": "hf_petal_4", "shape": "oval", "parent": "hero_flower", "pos": [-14, 20, 2], "size": [18, 24, 12], "rot": [0, 0, -144], "mat": "gummy", "color": "#ff8c9e"},
+      {"id": "hf_petal_5", "shape": "oval", "parent": "hero_flower", "pos": [-23, -7, 2], "size": [18, 24, 12], "rot": [0, 0, -72], "mat": "gummy", "color": "$primary"},
+      {"id": "hf_core", "shape": "star", "parent": "hero_flower", "pos": [0, 0, 10], "size": [18, 18, 12], "mat": "glow", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 436,
+      "char": "编",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过绿藤编辫子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["vine_1", "vine_2", "vine_3", "vine_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "wreath", "pop": true, "dur": 0.4},
+        {"op": "scale", "target": "hat_bow", "to": [1.24, 1.24, 1.24], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "wreath", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 437,
+      "char": "环",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一转变成大圆环",
+      "verb": "dial",
+      "goal": {
+        "node": "wreath",
+        "axis": "z",
+        "from_deg": -90,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "wreath_ring", "prop": "scale", "to": [1.1, 1.1, 1.1]},
+          {"target": "wreath_clasp", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wreath", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hat_slot", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "tint", "target": "wreath_clasp", "color": "#ffe875", "glow": 1.15, "dur": 0.3},
+        {"op": "burst", "target": "wreath", "style": "flower"}
+      ]
+    },
+    {
+      "card": 438,
+      "char": "戴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把花环戴到帽子上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "wreath", "to": "hat_slot", "snap_r": 108}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "wreath", "to": [820, 362, 62], "arc": 68, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "wreath", "to": [0.92, 0.92, 0.92], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "hat_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "clasp_btn", "pop": true, "dur": 0.34, "delay": 0.12},
+        {"op": "burst", "target": "straw_hat", "style": "spark"}
+      ]
+    },
+    {
+      "card": 439,
+      "char": "插",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "插上漂亮的大花朵",
+      "verb": "tap",
+      "goal": {
+        "targets": ["clasp_btn"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "hide", "target": "clasp_btn", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "hero_flower", "pop": true, "dur": 0.4, "delay": 0.06},
+        {"op": "anim", "target": "hero_flower", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "show", "target": "finale_card", "pop": true, "dur": 0.42, "delay": 0.14},
+        {"op": "burst", "target": "hero_flower", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "hat_bow", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "anim", "target": "straw_hat", "loop": "sway", "amp": 4.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "finale_card", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 20,
+  "group": 192,
+  "title": "过河啦",
+  "letters": "登陆码岸",
+  "backdrop": "stream",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#4cb9dc",
+    "secondary": "#f07c58",
+    "accent": "#ffd056",
+    "ground": "#84c974",
+    "sky": "#fff4dd"
+  },
+  "summary": "溪流木桩渡口扶小伙伴排队登船、推渡船驶向灯塔陆地、摇绞盘舵轮拴稳并走踏板上岸。",
+  "stage": {
+    "nodes": [
+      {"id": "water_river", "shape": "box", "pos": [640, 502, -26], "size": [604, 46, 112], "bevel": 16, "mat": "frost", "color": "$primary"},
+      {"id": "left_pier_deck", "shape": "box", "pos": [324, 468, -4], "size": [192, 22, 88], "bevel": 8, "mat": "wood", "color": "#d2945e", "shadow": true},
+      {"id": "lp_pile_l", "shape": "cyl", "pos": [258, 498, 20], "size": [11, 13, 54], "mat": "wood", "color": "#9a5e36"},
+      {"id": "lp_pile_r", "shape": "cyl", "pos": [394, 498, 20], "size": [11, 13, 54], "mat": "wood", "color": "#9a5e36"},
+      {"id": "far_land", "shape": "oval", "pos": [962, 466, -48], "size": [118, 56, 36], "mat": "leaf", "color": "$ground"},
+      {"id": "right_pier_deck", "shape": "box", "pos": [924, 468, 4], "size": [192, 22, 74], "bevel": 8, "mat": "wood", "color": "#d2945e", "shadow": true},
+      {"id": "rp_pile_l", "shape": "cyl", "pos": [856, 498, 22], "size": [11, 13, 54], "mat": "wood", "color": "#9a5e36"},
+      {"id": "rp_pile_r", "shape": "cyl", "pos": [992, 498, 22], "size": [11, 13, 54], "mat": "wood", "color": "#9a5e36"},
+      {"id": "shore_tower", "shape": "cyl", "pos": [1024, 412, -38], "size": [15, 20, 74], "mat": "biscuit", "color": "$sky"},
+      {"id": "shore_roof", "shape": "cone", "pos": [1024, 362, -38], "size": [24, 28], "mat": "gummy", "color": "$secondary"},
+      {"id": "buddy_a", "shape": "group", "pos": [274, 432, 22], "shadow": true},
+      {"id": "ba_body", "shape": "capsule", "parent": "buddy_a", "pos": [0, 8, 0], "size": [14, 40], "mat": "gummy", "color": "$secondary"},
+      {"id": "ba_head", "shape": "oval", "face": "smile", "parent": "buddy_a", "pos": [0, -18, 0], "size": [15, 15, 15], "mat": "biscuit", "color": "#fde2c4"},
+      {"id": "buddy_b", "shape": "group", "pos": [364, 432, 22], "shadow": true},
+      {"id": "bb_body", "shape": "capsule", "parent": "buddy_b", "pos": [0, 8, 0], "size": [14, 40], "mat": "gummy", "color": "#58b89a"},
+      {"id": "bb_head", "shape": "oval", "face": "smile", "parent": "buddy_b", "pos": [0, -18, 0], "size": [15, 15, 15], "mat": "biscuit", "color": "#fde2c4"},
+      {"id": "board_slot", "shape": "torus", "pos": [552, 448, 28], "size": [12, 30], "rot": [74, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "ferry_boat", "shape": "group", "pos": [516, 456, 20], "shadow": true},
+      {"id": "hull_main", "shape": "box", "parent": "ferry_boat", "pos": [0, 16, 0], "size": [158, 32, 60], "bevel": 12, "mat": "biscuit", "color": "$sky"},
+      {"id": "cabin_box", "shape": "box", "parent": "ferry_boat", "pos": [-26, -16, -4], "size": [64, 36, 44], "bevel": 8, "mat": "gummy", "color": "$secondary"},
+      {"id": "cabin_win", "shape": "box", "parent": "ferry_boat", "pos": [-26, -16, 18], "size": [34, 18, 6], "bevel": 2, "mat": "frost", "color": "#a8e8ff"},
+      {"id": "cabin_pipe", "shape": "cyl", "parent": "ferry_boat", "pos": [-30, -44, -4], "size": [8, 10, 24], "mat": "gold", "color": "$accent"},
+      {"id": "life_ring", "shape": "torus", "parent": "ferry_boat", "pos": [48, 12, 32], "size": [7, 15], "rot": [90, 0, 0], "mat": "gummy", "color": "#f26659"},
+      {"id": "crew_a", "shape": "capsule", "parent": "ferry_boat", "pos": [22, -16, 8], "size": [12, 34], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "ca_head", "shape": "oval", "face": "smile", "parent": "crew_a", "pos": [0, -21, 0], "size": [13, 13, 13], "mat": "biscuit", "color": "#fde2c4"},
+      {"id": "crew_b", "shape": "capsule", "parent": "ferry_boat", "pos": [52, -16, 8], "size": [12, 34], "mat": "gummy", "color": "#58b89a", "visible": false},
+      {"id": "cb_head", "shape": "oval", "face": "smile", "parent": "crew_b", "pos": [0, -21, 0], "size": [13, 13, 13], "mat": "biscuit", "color": "#fde2c4"},
+      {"id": "dock_post", "shape": "box", "pos": [978, 424, 14], "size": [46, 66, 40], "bevel": 10, "mat": "wood", "color": "#9e6238"},
+      {"id": "moor_wheel", "shape": "group", "pos": [978, 406, 40], "rot": [0, 0, -45]},
+      {"id": "mw_ring", "shape": "torus", "parent": "moor_wheel", "pos": [0, 0, 0], "size": [18, 28], "rot": [90, 0, 0], "mat": "wood", "color": "#b66c3c"},
+      {"id": "mw_hub", "shape": "cyl", "parent": "moor_wheel", "pos": [0, 0, 4], "size": [12, 12, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "mw_spoke1", "shape": "capsule", "parent": "moor_wheel", "pos": [0, 0, 1], "size": [5, 68], "mat": "gold", "color": "#f0be4a"},
+      {"id": "mw_spoke2", "shape": "capsule", "parent": "moor_wheel", "pos": [0, 0, 1], "size": [5, 68], "rot": [0, 0, 90], "mat": "gold", "color": "#f0be4a"},
+      {"id": "moor_rope", "shape": "capsule", "pos": [880, 431, 34], "size": [5, 172], "rot": [0, 0, 77], "mat": "gold", "color": "#e6b85c", "visible": false},
+      {"id": "shore_pad", "shape": "box", "pos": [814, 458, 22], "size": [92, 16, 44], "bevel": 5, "mat": "wood", "color": "#f2c47e", "visible": false},
+      {"id": "shore_crew", "shape": "group", "pos": [876, 434, 14], "visible": false},
+      {"id": "sc_a", "shape": "capsule", "parent": "shore_crew", "pos": [-20, 6, 0], "size": [13, 36], "mat": "gummy", "color": "$secondary"},
+      {"id": "sc_ha", "shape": "oval", "face": "smile", "parent": "shore_crew", "pos": [-20, -18, 0], "size": [14, 14, 14], "mat": "biscuit", "color": "#fde2c4"},
+      {"id": "sc_b", "shape": "capsule", "parent": "shore_crew", "pos": [20, 6, 0], "size": [13, 36], "mat": "gummy", "color": "#58b89a"},
+      {"id": "sc_hb", "shape": "oval", "face": "smile", "parent": "shore_crew", "pos": [20, -18, 0], "size": [14, 14, 14], "mat": "biscuit", "color": "#fde2c4"},
+      {"id": "river_card", "shape": "card", "pos": [470, 232, -10], "size": [124, 93], "tex": "illus", "card": 771, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 768,
+      "char": "登",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "扶小伙伴排队登船",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "buddy_a", "to": "board_slot", "snap_r": 110, "hide_on_drop": true},
+          {"node": "buddy_b", "to": "board_slot", "snap_r": 110, "hide_on_drop": true}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "board_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "crew_a", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "crew_b", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "burst", "target": "ferry_boat", "style": "star"}
+      ]
+    },
+    {
+      "card": 769,
+      "char": "陆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推船驶向陆地",
+      "verb": "slide",
+      "goal": {
+        "node": "ferry_boat",
+        "axis": "right",
+        "dist": 204,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "mw_hub", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "ferry_boat", "to": [720, 456, 20], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "far_land", "color": "#9ad984", "glow": 0.25, "dur": 0.4},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "ferry_boat", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 770,
+      "char": "码",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动摇轮把船拴在码头",
+      "verb": "dial",
+      "goal": {
+        "node": "moor_wheel",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 75,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "ferry_boat", "prop": "move", "to": [730, 456, 20]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "moor_wheel", "to": [0, 0, 75], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "ferry_boat", "to": [730, 456, 20], "dur": 0.25, "ease": "out"},
+        {"op": "show", "target": "moor_rope", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "shore_pad", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "shore_pad", "style": "spark"}
+      ]
+    },
+    {
+      "card": 771,
+      "char": "岸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点踏板上岸",
+      "verb": "tap",
+      "goal": {
+        "targets": ["shore_pad"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "hide", "target": "crew_a", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "crew_b", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "shore_crew", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "river_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "shore_crew", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "ferry_boat", "loop": "bob", "amp": 4.5, "speed": 2.0},
+      {"op": "anim", "target": "shore_crew", "loop": "bob", "amp": 6.0, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "river_card", "style": "flower"}
+    ]
+  }
+}

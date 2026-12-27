@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 233,
+  "title": "早晚洗漱",
+  "letters": "梳澡镜浴",
+  "backdrop": "room",
+  "mood": "cool",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#5ac8d8",
+    "secondary": "#f78fa7",
+    "accent": "#ffd554",
+    "ground": "#e8d2b8",
+    "sky": "#dff5f7"
+  },
+  "summary": "梳顺小猫蓬松发簇、拧开弯颈龙头放满温水、点亮圆润台镜再放好沐浴露起泡。",
+  "stage": {
+    "nodes": [
+      {"id": "vanity_leg_l", "shape": "cyl", "pos": [332, 494, 2], "size": [10, 10, 24], "mat": "wood", "color": "#b07446", "shadow": true},
+      {"id": "vanity_leg_r", "shape": "cyl", "pos": [492, 494, 2], "size": [10, 10, 24], "mat": "wood", "color": "#b07446", "shadow": true},
+      {"id": "vanity_cabinet", "shape": "box", "pos": [412, 446, -4], "size": [228, 74, 88], "bevel": 10, "mat": "wood", "color": "#dfa979", "shadow": true},
+      {"id": "mirror_stem", "shape": "cyl", "pos": [412, 346, -18], "size": [12, 18, 130], "mat": "gold", "color": "$accent"},
+      {"id": "mirror_frame", "shape": "cyl", "pos": [412, 211, -18], "size": [76, 76, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "mirror_glass", "shape": "cyl", "pos": [412, 211, -9], "size": [66, 66, 8], "rot": [90, 0, 0], "mat": "frost", "color": "#dcf8ff"},
+      {"id": "mirror_pic", "shape": "card", "pos": [412, 211, 2], "size": [92, 69], "tex": "illus", "card": 934, "visible": false},
+      {"id": "mirror_mist", "shape": "oval", "pos": [412, 211, 16], "size": [56, 44, 10], "mat": "frost", "color": "#f2fbff", "visible": false},
+      {"id": "kitty_bust", "shape": "group", "pos": [412, 374, 24]},
+      {"id": "kitty_head", "shape": "oval", "face": "muzzle", "parent": "kitty_bust", "pos": [0, -14, 0], "size": [54, 44, 34], "mat": "gummy", "color": "#fff6e8"},
+      {"id": "kitty_ear_l", "shape": "cone", "parent": "kitty_bust", "pos": [-36, -49, -6], "size": [16, 26], "rot": [0, 0, -24], "mat": "gummy", "color": "$secondary"},
+      {"id": "kitty_ear_r", "shape": "cone", "parent": "kitty_bust", "pos": [36, -49, -6], "size": [16, 26], "rot": [0, 0, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "kitty_body", "shape": "cyl", "parent": "kitty_bust", "pos": [0, 18, -4], "size": [26, 34, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "curl_1", "shape": "oval", "parent": "kitty_bust", "pos": [-66, -16, 10], "size": [28, 22, 16], "mat": "gummy", "color": "#f2b679"},
+      {"id": "curl_2", "shape": "oval", "parent": "kitty_bust", "pos": [0, -64, 8], "size": [30, 20, 16], "mat": "gummy", "color": "#f2b679"},
+      {"id": "curl_3", "shape": "oval", "parent": "kitty_bust", "pos": [66, -16, 10], "size": [28, 22, 16], "mat": "gummy", "color": "#f2b679"},
+      {"id": "hair_bow", "shape": "heart", "pos": [412, 314, 48], "size": [17], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "toy_comb", "shape": "group", "pos": [324, 393, 34]},
+      {"id": "comb_spine", "shape": "capsule", "parent": "toy_comb", "pos": [-4, -4, 0], "size": [7, 74], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "comb_t1", "shape": "capsule", "parent": "toy_comb", "pos": [6, 7, 0], "size": [3.2, 18], "mat": "gummy", "color": "#fff5df"},
+      {"id": "comb_t2", "shape": "capsule", "parent": "toy_comb", "pos": [16, 7, 0], "size": [3.2, 18], "mat": "gummy", "color": "#fff5df"},
+      {"id": "comb_t3", "shape": "capsule", "parent": "toy_comb", "pos": [26, 7, 0], "size": [3.2, 18], "mat": "gummy", "color": "#fff5df"},
+      {"id": "tub_foot_l", "shape": "oval", "pos": [726, 492, 12], "size": [18, 14, 16], "mat": "gold", "color": "$accent", "shadow": true},
+      {"id": "tub_foot_r", "shape": "oval", "pos": [882, 492, 12], "size": [18, 14, 16], "mat": "gold", "color": "$accent", "shadow": true},
+      {"id": "tub_body", "shape": "box", "pos": [804, 442, 6], "size": [236, 92, 106], "bevel": 22, "mat": "gummy", "color": "#fffcf6", "shadow": true},
+      {"id": "tub_rim", "shape": "box", "pos": [804, 396, 10], "size": [252, 18, 114], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "tub_water", "shape": "box", "pos": [804, 394, 12], "size": [212, 28, 80], "bevel": 9, "mat": "frost", "color": "#7be3f2", "scale": [1.0, 0.2, 1.0]},
+      {"id": "faucet_pipe", "shape": "capsule", "pos": [916, 352, 24], "size": [8.5, 76], "mat": "gold", "color": "$accent"},
+      {"id": "faucet_spout", "shape": "capsule", "pos": [892, 320, 24], "size": [8, 48], "rot": [0, 0, 82], "mat": "gold", "color": "$accent"},
+      {"id": "faucet_knob", "shape": "group", "pos": [916, 356, 36], "rot": [0, 0, -60]},
+      {"id": "knob_hub", "shape": "cyl", "parent": "faucet_knob", "pos": [0, 0, 0], "size": [15, 15, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "knob_arm", "shape": "capsule", "parent": "faucet_knob", "pos": [0, -16, 7], "size": [5.5, 32], "mat": "gummy", "color": "$secondary"},
+      {"id": "bath_duck", "shape": "group", "pos": [780, 362, 38], "visible": false},
+      {"id": "duck_body", "shape": "oval", "parent": "bath_duck", "pos": [0, 8, 0], "size": [24, 17, 18], "mat": "gummy", "color": "$accent"},
+      {"id": "duck_head", "shape": "oval", "face": "eyes", "parent": "bath_duck", "pos": [-14, -10, 4], "size": [15, 14, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "duck_beak", "shape": "cone", "parent": "bath_duck", "pos": [-28, -8, 6], "size": [6, 13], "rot": [0, 0, -90], "mat": "gummy", "color": "#f58549"},
+      {"id": "body_wash", "shape": "group", "pos": [596, 470, 40], "shadow": true},
+      {"id": "wash_bottle", "shape": "cyl", "parent": "body_wash", "pos": [0, 10, 0], "size": [19, 26, 52], "mat": "gummy", "color": "#4fd6c4"},
+      {"id": "wash_pump", "shape": "capsule", "parent": "body_wash", "pos": [4, -22, 2], "size": [5.5, 24], "rot": [0, 0, 68], "mat": "gummy", "color": "#fff8eb"},
+      {"id": "tub_slot", "shape": "torus", "pos": [696, 386, 40], "size": [14, 44], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "bubble_cloud", "shape": "oval", "pos": [792, 352, 62], "size": [48, 28, 22], "mat": "frost", "color": "#eefaff", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 932,
+      "char": "梳",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "滑过头发梳整齐",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["curl_1", "curl_2", "curl_3"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "pop",
+        "mark_color": "#ffd554"
+      },
+      "effects": [
+        {"op": "move", "target": "toy_comb", "to": [496, 393, 34], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "hair_bow", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "curl_1", "to": [0.8, 0.78, 0.88], "dur": 0.3},
+        {"op": "scale", "target": "curl_2", "to": [0.82, 0.8, 0.88], "dur": 0.3},
+        {"op": "scale", "target": "curl_3", "to": [0.8, 0.78, 0.88], "dur": 0.3},
+        {"op": "tint", "target": "knob_hub", "color": "#ffe275", "glow": 0.7, "dur": 0.35},
+        {"op": "burst", "target": "hair_bow", "style": "spark"}
+      ]
+    },
+    {
+      "card": 933,
+      "char": "澡",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧开水龙头放温水",
+      "verb": "dial",
+      "goal": {
+        "node": "faucet_knob",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "tub_water", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "tub_water", "prop": "move", "to": [804, 380, 12]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "faucet_knob", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "tub_water", "to": [804, 380, 12], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "tub_water", "to": [1.0, 1.0, 1.0], "dur": 0.35},
+        {"op": "show", "target": "bath_duck", "pop": true, "dur": 0.38},
+        {"op": "show", "target": "mirror_mist", "pop": true, "dur": 0.38, "delay": 0.12},
+        {"op": "burst", "target": "bath_duck", "style": "drop"}
+      ]
+    },
+    {
+      "card": 934,
+      "char": "镜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮小镜子照一照",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mirror_mist"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "hide", "target": "mirror_mist", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "mirror_pic", "pop": true, "dur": 0.38},
+        {"op": "show", "target": "tub_slot", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "mirror_frame", "color": "#ffe275", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "mirror_pic", "style": "star"}
+      ]
+    },
+    {
+      "card": 935,
+      "char": "浴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把沐浴露放浴缸边",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "body_wash", "to": "tub_slot", "snap_r": 105, "drop_offset": [0, -34, 0]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "body_wash", "to": [696, 352, 40], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "rotate", "target": "body_wash", "to": [0, 0, 22], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "tub_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "bubble_cloud", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "bubble_cloud", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bath_duck", "loop": "bob", "amp": 6.5, "speed": 2.4},
+      {"op": "anim", "target": "bubble_cloud", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tub_water", "style": "bubble"}
+    ]
+  }
+}

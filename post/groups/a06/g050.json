@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 50,
+  "title": "小路进山",
+  "letters": "山石土林",
+  "backdrop": "land06",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#58b878",
+    "secondary": "#e39b56",
+    "accent": "#ffcb47",
+    "ground": "#c98b55",
+    "sky": "#8fd4f2"
+  },
+  "summary": "推开山腰晨雾显扎根大山，搬开路边石露泥路，抹平软土并点醒林间小树林。",
+  "stage": {
+    "nodes": [
+      {"id": "trail_base", "shape": "box", "pos": [640, 496, -34], "size": [640, 40, 88], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "meadow_l", "shape": "oval", "pos": [326, 480, -10], "size": [88, 26, 30], "mat": "leaf", "color": "$primary"},
+      {"id": "meadow_r", "shape": "oval", "pos": [856, 476, -14], "size": [148, 38, 42], "mat": "leaf", "color": "#4da86b"},
+      {"id": "mud_path", "shape": "box", "pos": [556, 482, 4], "size": [368, 18, 50], "bevel": 7, "mat": "wood", "color": "#bf824e"},
+      {"id": "mountain_group", "shape": "group", "pos": [468, 456, -42]},
+      {"id": "mt_foothill", "shape": "oval", "parent": "mountain_group", "pos": [0, 22, 6], "size": [168, 36, 34], "mat": "leaf", "color": "#5ab574"},
+      {"id": "peak_left", "shape": "cone", "parent": "mountain_group", "pos": [-88, -48, -6], "size": [74, 134], "mat": "gummy", "color": "#69b88e"},
+      {"id": "peak_right", "shape": "cone", "parent": "mountain_group", "pos": [90, -38, -10], "size": [70, 120], "mat": "gummy", "color": "#4a9976"},
+      {"id": "peak_main", "shape": "cone", "parent": "mountain_group", "pos": [0, -88, 0], "size": [100, 198], "mat": "gummy", "color": "#54a883"},
+      {"id": "peak_cap", "shape": "cone", "parent": "mountain_group", "pos": [0, -158, 3], "size": [32, 58], "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "peak_shoulder", "shape": "oval", "parent": "mountain_group", "pos": [0, 4, 10], "size": [116, 40, 28], "mat": "leaf", "color": "#64bd7c"},
+      {"id": "mist_cloud", "shape": "group", "pos": [468, 316, 42]},
+      {"id": "mist_cloud_m", "shape": "oval", "parent": "mist_cloud", "pos": [0, 0, 2], "size": [74, 36, 22], "mat": "frost", "color": "#f6f9fc"},
+      {"id": "mist_cloud_l", "shape": "oval", "parent": "mist_cloud", "pos": [-58, 10, -2], "size": [50, 28, 18], "mat": "frost", "color": "#edf4fb"},
+      {"id": "mist_cloud_r", "shape": "oval", "parent": "mist_cloud", "pos": [60, 10, -2], "size": [52, 28, 18], "mat": "frost", "color": "#edf4fb"},
+      {"id": "rock_spot", "shape": "torus", "pos": [316, 474, 22], "size": [32, 46], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "road_rock", "shape": "group", "pos": [486, 452, 36], "shadow": true},
+      {"id": "rock_main", "shape": "oval", "parent": "road_rock", "pos": [0, 4, 0], "size": [44, 30, 26], "mat": "biscuit", "color": "#a89d94"},
+      {"id": "rock_bump", "shape": "oval", "parent": "road_rock", "pos": [24, 14, 8], "size": [22, 18, 18], "mat": "biscuit", "color": "#91867d"},
+      {"id": "rock_moss", "shape": "oval", "parent": "road_rock", "pos": [-10, -18, 10], "size": [20, 9, 12], "mat": "leaf", "color": "#6ec775"},
+      {"id": "mud_1", "shape": "oval", "pos": [466, 466, 28], "size": [34, 13, 16], "mat": "wood", "color": "#945f3b", "visible": false},
+      {"id": "mud_2", "shape": "oval", "pos": [566, 466, 28], "size": [36, 14, 16], "mat": "wood", "color": "#945f3b", "visible": false},
+      {"id": "mud_3", "shape": "oval", "pos": [666, 466, 28], "size": [34, 13, 16], "mat": "wood", "color": "#945f3b", "visible": false},
+      {"id": "tree_1", "shape": "group", "pos": [766, 446, 26], "scale": [0.86, 0.86, 0.86], "shadow": true},
+      {"id": "t1_trunk", "shape": "capsule", "parent": "tree_1", "pos": [0, 14, 0], "size": [10, 56], "mat": "wood", "color": "#a6643a"},
+      {"id": "t1_crown_b", "shape": "oval", "parent": "tree_1", "pos": [-4, -22, 2], "size": [38, 32, 28], "mat": "leaf", "color": "#4eb872"},
+      {"id": "t1_crown_t", "shape": "oval", "parent": "tree_1", "pos": [10, -44, 6], "size": [28, 24, 24], "mat": "leaf", "color": "#74d484"},
+      {"id": "tree_2", "shape": "group", "pos": [866, 386, 8], "scale": [0.88, 0.88, 0.88], "shadow": true},
+      {"id": "t2_trunk", "shape": "capsule", "parent": "tree_2", "pos": [0, 50, 0], "size": [13, 98], "mat": "wood", "color": "#9c5c34"},
+      {"id": "t2_tier_b", "shape": "cone", "parent": "tree_2", "pos": [0, -10, 2], "size": [52, 74], "mat": "leaf", "color": "#389c60"},
+      {"id": "t2_tier_t", "shape": "cone", "parent": "tree_2", "pos": [0, -52, 4], "size": [38, 64], "mat": "leaf", "color": "#55bf76"},
+      {"id": "tree_3", "shape": "group", "pos": [966, 446, 22], "scale": [0.86, 0.86, 0.86], "shadow": true},
+      {"id": "t3_trunk", "shape": "capsule", "parent": "tree_3", "pos": [0, 20, 0], "size": [11, 64], "mat": "wood", "color": "#a6643a"},
+      {"id": "t3_tier_b", "shape": "cone", "parent": "tree_3", "pos": [0, -20, 2], "size": [44, 62], "mat": "leaf", "color": "#43ab69"},
+      {"id": "t3_tier_t", "shape": "cone", "parent": "tree_3", "pos": [0, -54, 4], "size": [32, 52], "mat": "leaf", "color": "#64cf7e"},
+      {"id": "story_pic", "shape": "card", "pos": [346, 244, 52], "size": [120, 90], "tex": "illus", "card": 203, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 200,
+      "char": "山",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开晨雾看大山",
+      "verb": "slide",
+      "goal": {
+        "node": "mist_cloud",
+        "axis": "right",
+        "dist": 205,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "mountain_group", "prop": "scale", "to": [1.05, 1.07, 1.05]},
+          {"target": "peak_cap", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "mist_cloud", "to": [696, 226, -24], "dur": 0.42, "ease": "out"},
+        {"op": "scale", "target": "mist_cloud", "to": [0.46, 0.46, 0.46], "dur": 0.42},
+        {"op": "scale", "target": "mountain_group", "to": [1.05, 1.07, 1.05], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "rock_spot", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "peak_cap", "style": "spark"}
+      ]
+    },
+    {
+      "card": 201,
+      "char": "石",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "搬开路边大石头",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "road_rock", "to": "rock_spot", "snap_r": 105}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "road_rock", "to": [316, 454, 34], "arc": 54, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "rock_spot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "mud_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "mud_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "mud_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "road_rock", "style": "star"}
+      ]
+    },
+    {
+      "card": 202,
+      "char": "土",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "抹平软软的小泥路",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mud_1", "mud_2", "mud_3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "pop",
+        "mark_color": "#e5b578"
+      },
+      "effects": [
+        {"op": "scale", "target": "mud_1", "to": [1.14, 0.40, 1.12], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "mud_2", "to": [1.14, 0.40, 1.12], "dur": 0.3, "delay": 0.06, "ease": "out"},
+        {"op": "scale", "target": "mud_3", "to": [1.14, 0.40, 1.12], "dur": 0.3, "delay": 0.12, "ease": "out"},
+        {"op": "tint", "target": "mud_path", "color": "#dfa66c", "glow": 0.2, "dur": 0.35},
+        {"op": "scale", "target": "tree_1", "to": [0.94, 0.94, 0.94], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "mud_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 203,
+      "char": "林",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点一点前面的小树林",
+      "verb": "tap",
+      "goal": {
+        "targets": ["tree_1", "tree_2", "tree_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 72
+      },
+      "effects": [
+        {"op": "scale", "target": "tree_1", "to": [1.08, 1.12, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "tree_2", "to": [1.08, 1.12, 1.08], "dur": 0.35, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "tree_3", "to": [1.06, 1.10, 1.06], "dur": 0.35, "delay": 0.16, "ease": "bounce"},
+        {"op": "anim", "target": "tree_2", "loop": "sway", "amp": 4.5, "speed": 2.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "tree_2", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "mist_cloud", "loop": "bob", "amp": 5.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

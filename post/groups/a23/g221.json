@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 221,
+  "title": "冰块旅行",
+  "letters": "融液变化",
+  "backdrop": "land23",
+  "mood": "cool",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#64c2f2",
+    "secondary": "#ffb84d",
+    "accent": "#52d4be",
+    "ground": "#dda068",
+    "sky": "#f4faff"
+  },
+  "summary": "落地水循环实验台：转动复古暖灯融化冰块、划水珠入冰格、盖雪罩再结冰并转动三态循环盘。",
+  "stage": {
+    "nodes": [
+      {"id": "ice_bench", "shape": "box", "pos": [640, 482, -16], "size": [632, 52, 124], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "frame_col_l", "shape": "box", "pos": [452, 314, -40], "size": [26, 296, 34], "bevel": 7, "mat": "wood", "color": "#c7844c"},
+      {"id": "frame_col_r", "shape": "box", "pos": [904, 314, -40], "size": [26, 296, 34], "bevel": 7, "mat": "wood", "color": "#c7844c"},
+      {"id": "frame_top", "shape": "box", "pos": [678, 168, -40], "size": [484, 22, 42], "bevel": 7, "mat": "wood", "color": "#d9965c"},
+      {"id": "frame_sill", "shape": "box", "pos": [678, 346, -34], "size": [478, 20, 56], "bevel": 6, "mat": "wood", "color": "#d48f55"},
+      {"id": "cycle_wall", "shape": "box", "pos": [678, 257, -48], "size": [428, 166, 16], "bevel": 5, "mat": "gummy", "color": "$sky"},
+      {"id": "water_gutter", "shape": "box", "pos": [624, 450, 8], "size": [280, 14, 46], "bevel": 5, "mat": "gummy", "color": "#c8ecfa"},
+      {"id": "melt_dish", "shape": "cyl", "pos": [456, 448, 14], "size": [54, 46, 16], "mat": "biscuit", "color": "#fff7e8", "shadow": true},
+      {"id": "lamp_base", "shape": "cyl", "pos": [358, 444, 18], "size": [28, 36, 24], "mat": "gummy", "color": "#f28c4b", "shadow": true},
+      {"id": "lamp_stand", "shape": "cyl", "pos": [358, 354, 18], "size": [9, 12, 164], "mat": "gold", "color": "#e6b458"},
+      {"id": "sun_lamp", "shape": "group", "pos": [358, 266, 18], "rot": [0, 0, 48]},
+      {"id": "lamp_hinge", "shape": "oval", "parent": "sun_lamp", "pos": [0, 0, 0], "size": [14, 14, 14], "mat": "gold", "color": "#e6b458"},
+      {"id": "lamp_shade", "shape": "cone", "parent": "sun_lamp", "pos": [0, 22, 0], "size": [40, 46], "mat": "gummy", "color": "#ff9b42"},
+      {"id": "sun_bulb", "shape": "oval", "parent": "sun_lamp", "pos": [0, 42, 2], "size": [19, 15, 18], "mat": "glow", "color": "#ffe478"},
+      {"id": "sun_beam", "shape": "cone", "pos": [418, 357, 20], "size": [56, 134], "rot": [0, 0, -34], "mat": "glow", "color": "#ffe885", "visible": false},
+      {"id": "ice_cube", "shape": "group", "pos": [456, 442, 20], "shadow": true},
+      {"id": "ice_block", "shape": "box", "parent": "ice_cube", "pos": [0, -30, 0], "size": [64, 64, 52], "bevel": 14, "mat": "frost", "color": "#9ae4ff"},
+      {"id": "ice_glint", "shape": "star", "parent": "ice_cube", "pos": [-13, -42, 24], "size": [11, 11, 8], "mat": "glow", "color": "#fffef5"},
+      {"id": "drop_1", "shape": "oval", "pos": [506, 424, 28], "size": [19, 17, 15], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "drop_2", "shape": "oval", "pos": [588, 424, 28], "size": [19, 17, 15], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "drop_3", "shape": "oval", "pos": [670, 424, 28], "size": [19, 17, 15], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "drop_4", "shape": "oval", "pos": [752, 424, 28], "size": [19, 17, 15], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "mold_tray", "shape": "box", "pos": [796, 442, 12], "size": [104, 30, 68], "bevel": 10, "mat": "gummy", "color": "#5aa4e6", "shadow": true},
+      {"id": "mold_water", "shape": "oval", "pos": [796, 426, 18], "size": [42, 12, 26], "mat": "gummy", "color": "#6ad8ff", "visible": false},
+      {"id": "mold_slot", "shape": "torus", "pos": [796, 404, 22], "size": [18, 40], "rot": [-72, 0, 0], "mat": "gold", "color": "$secondary", "visible": false},
+      {"id": "new_ice", "shape": "box", "pos": [796, 398, 22], "size": [62, 62, 50], "bevel": 14, "mat": "frost", "color": "#a8ecff", "visible": false, "shadow": true},
+      {"id": "snow_cover", "shape": "group", "pos": [844, 306, -20], "shadow": true},
+      {"id": "snow_dome", "shape": "oval", "parent": "snow_cover", "pos": [0, 2, 0], "size": [42, 26, 30], "mat": "frost", "color": "#d4f4ff"},
+      {"id": "snow_rim", "shape": "cyl", "parent": "snow_cover", "pos": [0, 24, 0], "size": [44, 46, 12], "mat": "gummy", "color": "#ffffff"},
+      {"id": "snow_star", "shape": "star", "parent": "snow_cover", "pos": [0, -28, 6], "size": [17, 17, 10], "mat": "glow", "color": "#fffef5"},
+      {"id": "cycle_mount", "shape": "cyl", "pos": [566, 254, -36], "size": [62, 64, 14], "rot": [90, 0, 0], "mat": "wood", "color": "#e6b375"},
+      {"id": "cycle_wheel", "shape": "group", "pos": [566, 254, -20]},
+      {"id": "wheel_disc", "shape": "cyl", "parent": "cycle_wheel", "pos": [0, 0, -4], "size": [52, 52, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "wheel_hub", "shape": "cyl", "parent": "cycle_wheel", "pos": [0, 0, 6], "size": [16, 18, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$secondary"},
+      {"id": "wheel_bead_ice", "shape": "box", "parent": "cycle_wheel", "pos": [0, -32, 7], "size": [20, 20, 14], "bevel": 5, "mat": "frost", "color": "#8ce0ff"},
+      {"id": "wheel_bead_liq", "shape": "oval", "parent": "cycle_wheel", "pos": [28, 17, 7], "size": [13, 16, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "wheel_bead_sun", "shape": "star", "parent": "cycle_wheel", "pos": [-28, 17, 7], "size": [15, 15, 10], "mat": "glow", "color": "#ffd84d"},
+      {"id": "cycle_pic", "shape": "card", "pos": [742, 250, -20], "size": [120, 90], "tex": "illus", "card": 887, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 884,
+      "char": "融",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动暖灯融化冰块",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_lamp",
+        "axis": "z",
+        "from_deg": 48,
+        "to_deg": -32,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "ice_cube", "prop": "scale", "to": [1.22, 0.24, 1.12]},
+          {"target": "sun_bulb", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_lamp", "to": [0, 0, -32], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "sun_beam", "pop": true, "dur": 0.3},
+        {"op": "scale", "target": "ice_cube", "to": [1.22, 0.24, 1.12], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "drop_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "drop_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "drop_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "drop_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "ice_cube", "style": "drop"}
+      ]
+    },
+    {
+      "card": 885,
+      "char": "液",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把水划进冰格里",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["drop_1", "drop_2", "drop_3", "drop_4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "pop",
+        "mark_color": "#7be3ff"
+      },
+      "effects": [
+        {"op": "hide", "target": "drop_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "drop_2", "pop": true, "dur": 0.2, "delay": 0.06},
+        {"op": "hide", "target": "drop_3", "pop": true, "dur": 0.2, "delay": 0.12},
+        {"op": "hide", "target": "drop_4", "pop": true, "dur": 0.2, "delay": 0.18},
+        {"op": "show", "target": "mold_water", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "mold_slot", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "hide", "target": "sun_beam", "dur": 0.25},
+        {"op": "tint", "target": "sun_bulb", "color": "#ffe29e", "glow": 0.35, "dur": 0.3},
+        {"op": "burst", "target": "mold_tray", "style": "drop"}
+      ]
+    },
+    {
+      "card": 886,
+      "char": "变",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "盖上雪罩结成冰",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "snow_cover", "to": "mold_slot", "snap_r": 115}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "snow_cover", "to": [900, 426, 12], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "mold_slot", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "mold_water", "dur": 0.2},
+        {"op": "show", "target": "new_ice", "pop": true, "dur": 0.4},
+        {"op": "scale", "target": "cycle_wheel", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "new_ice", "style": "snow"}
+      ]
+    },
+    {
+      "card": 887,
+      "char": "化",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一下让循环盘转起来",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cycle_wheel"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "rotate", "target": "cycle_wheel", "by": [0, 0, 180], "dur": 0.65, "ease": "in_out"},
+        {"op": "anim", "target": "cycle_wheel", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "show", "target": "cycle_pic", "pop": true, "dur": 0.4},
+        {"op": "scale", "target": "new_ice", "to": [1.12, 1.12, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "cycle_wheel", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "new_ice", "loop": "bob", "amp": 6.0, "speed": 2.2},
+      {"op": "burst", "target": "cycle_pic", "style": "snow"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "area": 1,
+  "group": 4,
+  "title": "门前合影",
+  "letters": "人家男女",
+  "backdrop": "land19",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f06854",
+    "secondary": "#486bb8",
+    "accent": "#ffbe3c",
+    "ground": "#cf8348",
+    "sky": "#ffd3a1"
+  },
+  "summary": "夕阳暖巷屋檐门廊点亮吊灯喊家人、转正复古三脚架相机、男孩抱起小狗女孩举花出相合影。",
+  "stage": {
+    "nodes": [
+      {"id": "porch_arch", "shape": "group", "pos": [490, 356, -24], "shadow": false},
+      {"id": "porch_step", "shape": "box", "parent": "porch_arch", "pos": [0, 134, 4], "size": [368, 36, 118], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "arch_post_l", "shape": "cyl", "parent": "porch_arch", "pos": [-152, -12, -8], "size": [13, 16, 260], "mat": "wood", "color": "#b56e3c"},
+      {"id": "arch_post_r", "shape": "cyl", "parent": "porch_arch", "pos": [152, -12, -8], "size": [13, 16, 260], "mat": "wood", "color": "#b56e3c"},
+      {"id": "arch_beam", "shape": "box", "parent": "porch_arch", "pos": [0, -142, -4], "size": [348, 24, 38], "bevel": 8, "mat": "wood", "color": "#d99256"},
+      {"id": "arch_eave_l", "shape": "box", "parent": "porch_arch", "pos": [-94, -172, -4], "size": [198, 18, 48], "bevel": 6, "rot": [0, 0, -14], "mat": "gummy", "color": "#df7052"},
+      {"id": "arch_eave_r", "shape": "box", "parent": "porch_arch", "pos": [94, -172, -4], "size": [198, 18, 48], "bevel": 6, "rot": [0, 0, 14], "mat": "gummy", "color": "#df7052"},
+      {"id": "arch_sign", "shape": "heart", "parent": "porch_arch", "pos": [0, -168, 20], "size": [15], "mat": "gold", "color": "$accent"},
+      {"id": "porch_lamp", "shape": "group", "parent": "porch_arch", "pos": [0, -104, 10]},
+      {"id": "lamp_bracket", "shape": "cyl", "parent": "porch_lamp", "pos": [0, -28, 0], "size": [4, 4, 24], "mat": "gold", "color": "#d99b43"},
+      {"id": "lamp_hood", "shape": "cone", "parent": "porch_lamp", "pos": [0, -10, 0], "size": [28, 18], "mat": "gold", "color": "#f2a83b"},
+      {"id": "lamp_bulb", "shape": "oval", "parent": "porch_lamp", "pos": [0, 12, 0], "size": [19, 21, 19], "mat": "glow", "color": "#c9a86a"},
+      {"id": "boy_doll", "shape": "group", "pos": [414, 420, 18], "visible": false, "shadow": true},
+      {"id": "boy_body", "shape": "cyl", "parent": "boy_doll", "pos": [0, 24, 0], "size": [18, 26, 56], "mat": "gummy", "color": "#469de8"},
+      {"id": "boy_head", "shape": "oval", "parent": "boy_doll", "pos": [0, -20, 0], "size": [25, 25, 25], "face": "smile", "mat": "biscuit", "color": "#ffe1c2"},
+      {"id": "boy_cap", "shape": "oval", "parent": "boy_doll", "pos": [0, -37, 2], "size": [26, 13, 26], "mat": "gummy", "color": "#387cc4"},
+      {"id": "girl_doll", "shape": "group", "pos": [566, 420, 18], "visible": false, "shadow": true},
+      {"id": "girl_body", "shape": "cone", "parent": "girl_doll", "pos": [0, 22, 0], "size": [30, 60], "mat": "gummy", "color": "#ff7a9e"},
+      {"id": "girl_head", "shape": "oval", "parent": "girl_doll", "pos": [0, -20, 0], "size": [25, 25, 25], "face": "smile", "mat": "biscuit", "color": "#ffe1c2"},
+      {"id": "girl_bow", "shape": "heart", "parent": "girl_doll", "pos": [17, -40, 10], "size": [13], "mat": "gummy", "color": "#ff567e"},
+      {"id": "cam_stand", "shape": "group", "pos": [850, 452, 16], "shadow": true},
+      {"id": "cam_leg_l", "shape": "capsule", "parent": "cam_stand", "pos": [-24, 16, 0], "size": [6.5, 86], "rot": [0, 0, 20], "mat": "wood", "color": "#b56e3c"},
+      {"id": "cam_leg_r", "shape": "capsule", "parent": "cam_stand", "pos": [24, 16, 0], "size": [6.5, 86], "rot": [0, 0, -20], "mat": "wood", "color": "#b56e3c"},
+      {"id": "cam_leg_m", "shape": "capsule", "parent": "cam_stand", "pos": [0, 15, -14], "size": [6, 82], "mat": "wood", "color": "#9e5d30"},
+      {"id": "tripod_head", "shape": "cyl", "parent": "cam_stand", "pos": [0, -28, 0], "size": [14, 16, 16], "mat": "gold", "color": "$accent"},
+      {"id": "cam_head", "shape": "group", "parent": "cam_stand", "pos": [0, -56, 8], "rot": [0, 0, 34]},
+      {"id": "cam_box", "shape": "box", "parent": "cam_head", "pos": [0, 0, 0], "size": [84, 54, 48], "bevel": 13, "mat": "gummy", "color": "$secondary"},
+      {"id": "cam_top_deck", "shape": "box", "parent": "cam_head", "pos": [4, -30, 0], "size": [54, 14, 40], "bevel": 5, "mat": "biscuit", "color": "#fff3d8"},
+      {"id": "cam_shutter", "shape": "cyl", "parent": "cam_head", "pos": [24, -40, 4], "size": [7, 7, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "cam_lens", "shape": "cyl", "parent": "cam_head", "pos": [-46, 2, 4], "size": [19, 23, 24], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "cam_glass", "shape": "oval", "parent": "cam_head", "pos": [-58, 2, 4], "size": [6, 17, 17], "mat": "frost", "color": "#9ee2ff"},
+      {"id": "cam_flash", "shape": "star", "parent": "cam_head", "pos": [-40, -34, 22], "size": [18, 18, 9], "mat": "glow", "color": "#ffe066", "visible": false},
+      {"id": "cute_puppy", "shape": "group", "pos": [724, 480, 34], "visible": false, "shadow": true},
+      {"id": "pup_body", "shape": "oval", "parent": "cute_puppy", "pos": [4, 8, 0], "size": [25, 19, 19], "mat": "gummy", "color": "#e69c4c"},
+      {"id": "pup_head", "shape": "oval", "parent": "cute_puppy", "pos": [-14, -8, 6], "size": [19, 18, 18], "face": "muzzle", "mat": "gummy", "color": "#f5ba72"},
+      {"id": "pup_ear_l", "shape": "oval", "parent": "cute_puppy", "pos": [-30, -4, 4], "size": [7, 13, 7], "rot": [0, 0, 18], "mat": "wood", "color": "#9c562c"},
+      {"id": "pup_ear_r", "shape": "oval", "parent": "cute_puppy", "pos": [2, -4, 4], "size": [7, 13, 7], "rot": [0, 0, -18], "mat": "wood", "color": "#9c562c"},
+      {"id": "pup_tail", "shape": "capsule", "parent": "cute_puppy", "pos": [27, 0, 0], "size": [4.5, 18], "rot": [0, 0, 32], "mat": "gummy", "color": "#e69c4c"},
+      {"id": "flower_bouquet", "shape": "group", "pos": [604, 444, 36], "visible": false, "shadow": false},
+      {"id": "stem_stalk", "shape": "capsule", "parent": "flower_bouquet", "pos": [0, 14, 0], "size": [5, 44], "mat": "leaf", "color": "#4ab868"},
+      {"id": "blossom_top", "shape": "star", "parent": "flower_bouquet", "pos": [0, -14, 6], "size": [24, 24, 12], "mat": "gummy", "color": "#ff6288"},
+      {"id": "family_photo", "shape": "card", "pos": [850, 380, 14], "size": [108, 80], "tex": "illus", "card": 17, "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 16,
+      "char": "人",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点亮门灯喊家人",
+      "verb": "tap",
+      "goal": {
+        "targets": ["porch_lamp"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "tint", "target": "lamp_bulb", "color": "#fff09c", "glow": 1.35, "dur": 0.35},
+        {"op": "anim", "target": "porch_lamp", "loop": "sway", "amp": 5.5, "speed": 2.4},
+        {"op": "show", "target": "boy_doll", "pop": true, "dur": 0.34, "delay": 0.08},
+        {"op": "show", "target": "girl_doll", "pop": true, "dur": 0.34, "delay": 0.16},
+        {"op": "burst", "target": "porch_lamp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 17,
+      "char": "家",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转正镜头拍全家",
+      "verb": "dial",
+      "goal": {
+        "node": "cam_head",
+        "axis": "z",
+        "from_deg": 34,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [{"target": "cam_glass", "prop": "glow", "to": 0.9}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cam_head", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "cam_flash", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "show", "target": "cute_puppy", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "snap"},
+        {"op": "burst", "target": "cam_flash", "style": "star", "delay": 0.08}
+      ]
+    },
+    {
+      "card": 18,
+      "char": "男",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "帮男孩抱起小狗",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "cute_puppy", "to": [414, 434, 38], "snap_r": 102}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "cute_puppy", "to": [414, 434, 38], "arc": 64, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "boy_doll", "to": [1.06, 1.06, 1.06], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "flower_bouquet", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "cute_puppy", "style": "heart"}
+      ]
+    },
+    {
+      "card": 19,
+      "char": "女",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "帮女孩举高小花",
+      "verb": "slide",
+      "goal": {
+        "node": "flower_bouquet",
+        "axis": "up",
+        "dist": 94,
+        "threshold": 0.52,
+        "hit_r": 86,
+        "follow": [{"target": "cam_flash", "prop": "glow", "to": 1.4}]
+      },
+      "effects": [
+        {"op": "move", "target": "flower_bouquet", "to": [604, 350, 36], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "flower_bouquet", "loop": "sway", "amp": 5.0, "speed": 2.8, "delay": 0.3},
+        {"op": "scale", "target": "cam_flash", "to": [1.48, 1.48, 1.48], "dur": 0.28, "ease": "bounce"},
+        {"op": "tint", "target": "cam_flash", "color": "#fff29c", "glow": 1.45, "dur": 0.3},
+        {"op": "show", "target": "family_photo", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "move", "target": "family_photo", "to": [850, 314, 14], "dur": 0.38, "delay": 0.16, "ease": "bounce"},
+        {"op": "burst", "target": "family_photo", "style": "flower", "delay": 0.22}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "boy_doll", "loop": "bob", "amp": 5.0, "speed": 2.5},
+      {"op": "anim", "target": "girl_doll", "loop": "bob", "amp": 5.0, "speed": 2.7},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "family_photo", "style": "star"}
+    ]
+  }
+}

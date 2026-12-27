@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 207,
+  "title": "古诗小院",
+  "letters": "诗古文义",
+  "backdrop": "land21",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#d95348",
+    "secondary": "#5ea165",
+    "accent": "#f2bd52",
+    "ground": "#c9854c",
+    "sky": "#fff8e8"
+  },
+  "summary": "落地诗屏案几上拉开竹简读古诗、拂雾现古城、翻开古籍并点亮双花灯。",
+  "stage": {
+    "nodes": [
+      {"id": "poem_desk", "shape": "box", "pos": [640, 514, -10], "size": [636, 52, 114], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "screen_col_l", "shape": "box", "pos": [370, 326, -42], "size": [26, 336, 28], "bevel": 6, "mat": "wood", "color": "#b36e3b"},
+      {"id": "screen_col_r", "shape": "box", "pos": [910, 326, -42], "size": [26, 336, 28], "bevel": 6, "mat": "wood", "color": "#b36e3b"},
+      {"id": "screen_beam_top", "shape": "box", "pos": [640, 158, -42], "size": [576, 24, 32], "bevel": 7, "mat": "wood", "color": "#c98249"},
+      {"id": "screen_frame_bot", "shape": "box", "pos": [640, 372, -38], "size": [552, 22, 34], "bevel": 6, "mat": "wood", "color": "#c98249"},
+      {"id": "screen_panel", "shape": "box", "pos": [640, 268, -48], "size": [518, 200, 12], "bevel": 4, "mat": "gummy", "color": "$sky"},
+      {"id": "screen_moon", "shape": "oval", "pos": [798, 214, -38], "size": [26, 26, 8], "mat": "glow", "color": "#ffe594"},
+      {"id": "sand_base", "shape": "box", "pos": [640, 354, -22], "size": [360, 26, 78], "bevel": 8, "mat": "wood", "color": "#dba066"},
+      {"id": "old_city", "shape": "group", "pos": [640, 304, -14], "visible": false},
+      {"id": "city_wall", "shape": "box", "parent": "old_city", "pos": [0, 18, 0], "size": [200, 38, 48], "bevel": 5, "mat": "gummy", "color": "#ebe0c9"},
+      {"id": "city_gate", "shape": "box", "parent": "old_city", "pos": [0, 24, 18], "size": [38, 28, 16], "bevel": 4, "mat": "slot", "color": "#4a3228"},
+      {"id": "pavilion_col_l", "shape": "cyl", "parent": "old_city", "pos": [-38, -12, 6], "size": [7, 7, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "pavilion_col_r", "shape": "cyl", "parent": "old_city", "pos": [38, -12, 6], "size": [7, 7, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "pavilion_roof", "shape": "cone", "parent": "old_city", "pos": [0, -48, 6], "size": [74, 46], "mat": "gummy", "color": "$primary"},
+      {"id": "pavilion_finial", "shape": "oval", "parent": "old_city", "pos": [0, -73, 6], "size": [11, 11, 11], "mat": "gold", "color": "$accent"},
+      {"id": "mist_1", "shape": "oval", "pos": [518, 276, 8], "size": [48, 30, 22], "mat": "frost", "color": "#fff4e0", "visible": false},
+      {"id": "mist_2", "shape": "oval", "pos": [640, 248, 10], "size": [54, 34, 24], "mat": "frost", "color": "#ffefd4", "visible": false},
+      {"id": "mist_3", "shape": "oval", "pos": [762, 276, 8], "size": [48, 30, 22], "mat": "frost", "color": "#fff4e0", "visible": false},
+      {"id": "scroll_stand", "shape": "box", "pos": [452, 478, 22], "size": [244, 18, 56], "bevel": 5, "mat": "wood", "color": "#b06d3c"},
+      {"id": "scroll_roller_l", "shape": "cyl", "pos": [344, 424, 34], "size": [14, 14, 108], "mat": "leaf", "color": "$secondary", "shadow": true},
+      {"id": "roller_l_cap_t", "shape": "oval", "pos": [344, 368, 34], "size": [15, 9, 15], "mat": "gold", "color": "$accent"},
+      {"id": "scroll_roller_r", "shape": "group", "pos": [392, 424, 42], "shadow": true},
+      {"id": "roller_r_stick", "shape": "cyl", "parent": "scroll_roller_r", "pos": [0, 0, 2], "size": [13, 13, 114], "mat": "leaf", "color": "$secondary"},
+      {"id": "roller_r_wrap", "shape": "cyl", "parent": "scroll_roller_r", "pos": [-6, 0, -2], "size": [25, 25, 92], "mat": "gummy", "color": "#e8d5a8"},
+      {"id": "roller_r_cap_t", "shape": "oval", "parent": "scroll_roller_r", "pos": [0, -58, 2], "size": [15, 9, 15], "mat": "gold", "color": "$accent"},
+      {"id": "roller_r_tie", "shape": "cyl", "parent": "scroll_roller_r", "pos": [-6, 0, 0], "size": [27, 27, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "scroll_paper", "shape": "box", "pos": [453, 424, 28], "size": [204, 88, 10], "bevel": 4, "mat": "gummy", "color": "#fff7e2", "visible": false},
+      {"id": "scroll_ribbon", "shape": "box", "pos": [453, 424, 34], "size": [176, 12, 6], "bevel": 2, "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "book_base", "shape": "box", "pos": [778, 474, 24], "size": [168, 28, 86], "bevel": 7, "mat": "gummy", "color": "#3d6b8f", "shadow": true},
+      {"id": "book_pages_r", "shape": "box", "pos": [814, 456, 26], "size": [78, 16, 76], "bevel": 4, "mat": "gummy", "color": "$sky"},
+      {"id": "book_cover_leaf", "shape": "group", "pos": [778, 444, 38], "rot": [0, 0, -6]},
+      {"id": "leaf_board", "shape": "box", "parent": "book_cover_leaf", "pos": [40, -4, 0], "size": [84, 14, 78], "bevel": 4, "mat": "gummy", "color": "#4e83ab"},
+      {"id": "leaf_badge", "shape": "box", "parent": "book_cover_leaf", "pos": [44, -12, 4], "size": [26, 6, 44], "bevel": 2, "mat": "gold", "color": "#f5c85b"},
+      {"id": "lantern_city", "shape": "group", "pos": [452, 266, 30], "visible": false},
+      {"id": "lan_c_body", "shape": "oval", "parent": "lantern_city", "pos": [0, 0, 0], "size": [25, 30, 25], "mat": "glow", "color": "$primary"},
+      {"id": "lan_c_cap", "shape": "cyl", "parent": "lantern_city", "pos": [0, -28, 0], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_book", "shape": "group", "pos": [884, 368, 36], "visible": false},
+      {"id": "lan_b_body", "shape": "oval", "parent": "lantern_book", "pos": [0, 0, 0], "size": [25, 30, 25], "mat": "glow", "color": "$primary"},
+      {"id": "lan_b_cap", "shape": "cyl", "parent": "lantern_book", "pos": [0, -28, 0], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "meaning_illus", "shape": "card", "pos": [806, 232, -8], "size": [128, 96], "tex": "illus", "card": 831, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 828,
+      "char": "诗",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开竹简看古诗",
+      "verb": "slide",
+      "goal": {
+        "node": "scroll_roller_r",
+        "axis": "right",
+        "dist": 170,
+        "threshold": 0.55,
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "scroll_roller_r", "to": [562, 424, 42], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "roller_r_wrap", "dur": 0.2},
+        {"op": "hide", "target": "roller_r_tie", "dur": 0.2},
+        {"op": "show", "target": "scroll_paper", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "scroll_ribbon", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "show", "target": "mist_1", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "mist_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "mist_3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "scroll_paper", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 829,
+      "char": "古",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划开薄雾露出古城",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mist_1", "mist_2", "mist_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "old_city", "pop": true, "dur": 0.45},
+        {"op": "tint", "target": "pavilion_finial", "color": "#ffe275", "glow": 1.0, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "old_city", "style": "spark"}
+      ]
+    },
+    {
+      "card": 830,
+      "char": "文",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "翻开桌上的古书",
+      "verb": "dial",
+      "goal": {
+        "node": "book_cover_leaf",
+        "axis": "z",
+        "from_deg": -6,
+        "to_deg": -166,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "pavilion_finial", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "book_cover_leaf", "to": [0, 0, -166], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "lantern_city", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "lantern_book", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "book_cover_leaf", "style": "star"}
+      ]
+    },
+    {
+      "card": 831,
+      "char": "义",
+      "voice": {"intro": "word_line", "hint": "line", "done": "complete"},
+      "cue": "点亮两盏小花灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lantern_city", "lantern_book"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "tint", "target": "lan_c_body", "color": "#ff9e5c", "glow": 1.2, "dur": 0.35},
+        {"op": "tint", "target": "lan_b_body", "color": "#ff9e5c", "glow": 1.2, "dur": 0.35},
+        {"op": "anim", "target": "lantern_city", "loop": "sway", "amp": 7.0, "speed": 2.2},
+        {"op": "anim", "target": "lantern_book", "loop": "sway", "amp": 7.0, "speed": 2.4},
+        {"op": "show", "target": "meaning_illus", "pop": true, "dur": 0.42},
+        {"op": "burst", "target": "meaning_illus", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "pavilion_finial", "loop": "pulse", "amp": 0.14, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "old_city", "style": "star"}
+    ]
+  }
+}

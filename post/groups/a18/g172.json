@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 172,
+  "title": "学会自己做",
+  "letters": "喜也自己",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff7354",
+    "secondary": "#49b8d8",
+    "accent": "#ffd045",
+    "ground": "#7ec96c",
+    "sky": "#9fe0ff"
+  },
+  "summary": "陪小猫拍彩色皮球、邀小熊来试试、自己推球过门并转起彩虹加油风车。",
+  "stage": {
+    "nodes": [
+      {"id": "grass_base", "shape": "box", "pos": [640, 488, -6], "size": [634, 36, 152], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "play_lane", "shape": "box", "pos": [566, 468, 48], "size": [448, 10, 54], "bevel": 4, "mat": "biscuit", "color": "#f6e5c3"},
+      {"id": "play_ball", "shape": "group", "pos": [432, 434, 66], "shadow": true},
+      {"id": "ball_core", "shape": "oval", "parent": "play_ball", "pos": [0, 0, 0], "size": [30, 30, 30], "mat": "gummy", "color": "$primary"},
+      {"id": "ball_stripe_v", "shape": "oval", "parent": "play_ball", "pos": [0, 0, 0], "size": [14, 31, 31], "mat": "gummy", "color": "$accent"},
+      {"id": "ball_stripe_h", "shape": "oval", "parent": "play_ball", "pos": [0, 0, 0], "size": [31, 13, 31], "mat": "gummy", "color": "$secondary"},
+      {"id": "ball_dot", "shape": "oval", "parent": "play_ball", "pos": [0, 0, 26], "size": [11, 11, 8], "mat": "biscuit", "color": "#fffdf6"},
+      {"id": "cat_toy", "shape": "group", "pos": [332, 412, 22], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "cat_toy", "pos": [0, 22, 0], "size": [24, 28, 22], "mat": "gummy", "color": "#ffbd59"},
+      {"id": "cat_scarf", "shape": "cyl", "parent": "cat_toy", "pos": [0, -2, 2], "size": [19, 21, 9], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_arms", "shape": "capsule", "parent": "cat_toy", "pos": [0, 14, 14], "size": [7, 76], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffd17a"},
+      {"id": "cat_feet", "shape": "capsule", "parent": "cat_toy", "pos": [0, 44, 14], "size": [9, 44], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffd98c"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "cat_toy", "pos": [-24, 24, -6], "size": [6, 36], "rot": [0, 0, -40], "mat": "gummy", "color": "#ff9d47"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "cat_toy", "pos": [0, -20, 2], "size": [25, 22, 22], "mat": "gummy", "color": "#ffd98c"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "cat_toy", "pos": [-15, -44, 2], "size": [10, 20], "rot": [0, 0, -14], "mat": "gummy", "color": "#ff9a59"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "cat_toy", "pos": [15, -44, 2], "size": [10, 20], "rot": [0, 0, 14], "mat": "gummy", "color": "#ff9a59"},
+      {"id": "bear_toy", "shape": "group", "pos": [818, 410, -2], "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "bear_toy", "pos": [0, 24, 0], "size": [27, 30, 24], "mat": "gummy", "color": "#ba784c"},
+      {"id": "bear_shirt", "shape": "cyl", "parent": "bear_toy", "pos": [0, 18, 0], "size": [26, 28, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "bear_arms", "shape": "capsule", "parent": "bear_toy", "pos": [0, 14, 14], "size": [8, 80], "rot": [0, 0, 90], "mat": "gummy", "color": "#cf8e5f"},
+      {"id": "bear_feet", "shape": "capsule", "parent": "bear_toy", "pos": [0, 46, 14], "size": [9, 48], "rot": [0, 0, 90], "mat": "gummy", "color": "#a6653d"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "bear_toy", "pos": [0, -18, 2], "size": [25, 23, 22], "mat": "gummy", "color": "#cf8e5f"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_toy", "pos": [-18, -38, 0], "size": [10, 10, 8], "mat": "gummy", "color": "#a6653d"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_toy", "pos": [18, -38, 0], "size": [10, 10, 8], "mat": "gummy", "color": "#a6653d"},
+      {"id": "bear_spot", "shape": "cyl", "pos": [562, 464, -2], "size": [34, 36, 8], "mat": "biscuit", "color": "#fff5d4", "visible": false},
+      {"id": "goal_arch", "shape": "group", "pos": [728, 392, 62]},
+      {"id": "arch_leg_l", "shape": "cyl", "parent": "goal_arch", "pos": [-54, 12, 0], "size": [10, 12, 134], "mat": "wood", "color": "#cf864a"},
+      {"id": "arch_leg_r", "shape": "cyl", "parent": "goal_arch", "pos": [54, 12, 0], "size": [10, 12, 134], "mat": "wood", "color": "#cf864a"},
+      {"id": "arch_top", "shape": "box", "parent": "goal_arch", "pos": [0, -56, 0], "size": [134, 24, 26], "bevel": 9, "mat": "gummy", "color": "$primary"},
+      {"id": "medal_star", "shape": "star", "parent": "goal_arch", "pos": [0, -74, 6], "size": [20, 20, 12], "mat": "glow", "color": "$accent"},
+      {"id": "wheel_unit", "shape": "group", "pos": [892, 356, -8]},
+      {"id": "wheel_base", "shape": "cyl", "parent": "wheel_unit", "pos": [0, 108, 0], "size": [24, 28, 16], "mat": "wood", "color": "#c47c42"},
+      {"id": "wheel_pole", "shape": "cyl", "parent": "wheel_unit", "pos": [0, 6, 0], "size": [9, 12, 210], "mat": "wood", "color": "#d48c4e"},
+      {"id": "cheer_wheel", "shape": "group", "parent": "wheel_unit", "pos": [0, -98, 22], "rot": [0, 0, -45]},
+      {"id": "wheel_hub", "shape": "oval", "parent": "cheer_wheel", "pos": [0, 0, 10], "size": [16, 16, 14], "mat": "gold", "color": "$accent"},
+      {"id": "blade_1", "shape": "capsule", "parent": "cheer_wheel", "pos": [0, -34, 2], "size": [12, 62], "mat": "gummy", "color": "$primary"},
+      {"id": "blade_2", "shape": "capsule", "parent": "cheer_wheel", "pos": [34, 0, 2], "size": [12, 62], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "blade_3", "shape": "capsule", "parent": "cheer_wheel", "pos": [0, 34, 2], "size": [12, 62], "mat": "gummy", "color": "#ffd045"},
+      {"id": "blade_4", "shape": "capsule", "parent": "cheer_wheel", "pos": [-34, 0, 2], "size": [12, 62], "rot": [0, 0, 90], "mat": "gummy", "color": "#9d7ef2"},
+      {"id": "story_pic", "shape": "card", "pos": [370, 224, 30], "size": [132, 99], "tex": "illus", "card": 691, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 688,
+      "char": "喜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拍拍彩色皮球",
+      "verb": "tap",
+      "goal": {
+        "targets": ["play_ball"],
+        "taps_each": 2,
+        "hit_r": 90
+      },
+      "each_effects": [
+        {"op": "burst", "target": "play_ball", "style": "star"},
+        {"op": "scale", "target": "play_ball", "to": [1.14, 0.88, 1.06], "dur": 0.16, "ease": "bounce"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "play_ball", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "move", "target": "play_ball", "to": [468, 434, 66], "arc": 62, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "cat_toy", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "show", "target": "bear_spot", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "cat_toy", "style": "heart"}
+      ]
+    },
+    {
+      "card": 689,
+      "char": "也",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "带小熊来试试",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bear_toy", "to": "bear_spot", "snap_r": 112, "drop_offset": [0, -54, 0]}
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "bear_toy", "to": [562, 410, -2], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "bear_spot", "pop": true, "dur": 0.25},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "bear_toy", "style": "spark"}
+      ]
+    },
+    {
+      "card": 690,
+      "char": "自",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "自己推球过门",
+      "verb": "slide",
+      "goal": {
+        "node": "play_ball",
+        "axis": "right",
+        "dist": 260,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "ball_stripe_v", "prop": "rotate", "to": [0, 0, 180]},
+          {"target": "medal_star", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "play_ball", "to": [728, 434, 66], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "medal_star", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "bear_toy", "loop": "bob", "amp": 7.0, "speed": 3.0},
+        {"op": "burst", "target": "goal_arch", "style": "star"}
+      ]
+    },
+    {
+      "card": 691,
+      "char": "己",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动加油大风车",
+      "verb": "dial",
+      "goal": {
+        "node": "cheer_wheel",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 105,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "wheel_hub", "prop": "glow", "to": 1.25}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cheer_wheel", "to": [0, 0, 105], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "cheer_wheel", "loop": "spin", "amp": 16.0, "speed": 2.4},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "cheer_wheel", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "medal_star", "loop": "pulse", "amp": 0.18, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

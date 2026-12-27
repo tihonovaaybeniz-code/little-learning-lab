@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 54,
+  "title": "脚印是谁",
+  "letters": "鹿狐狼鼠",
+  "backdrop": "land06",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#e88b4a",
+    "secondary": "#5bb885",
+    "accent": "#ffd059",
+    "ground": "#b87c4b",
+    "sky": "#ffbe85"
+  },
+  "summary": "夕阳林间清溪两岸：带小鹿跃小溪，转狐狸回头看，划亮灰狼脚印并推小老鼠藏草里。",
+  "stage": {
+    "nodes": [
+      {"id": "bank_l", "shape": "box", "pos": [354, 476, -28], "size": [232, 64, 88], "bevel": 16, "mat": "leaf", "color": "#69b864", "shadow": true},
+      {"id": "fox_hill", "shape": "oval", "pos": [438, 398, -34], "size": [80, 54, 42], "mat": "leaf", "color": "#57a85c"},
+      {"id": "bank_r", "shape": "box", "pos": [812, 472, -28], "size": [384, 72, 88], "bevel": 16, "mat": "leaf", "color": "#5fae5d", "shadow": true},
+      {"id": "creek_water", "shape": "box", "pos": [545, 488, -10], "size": [176, 24, 78], "bevel": 8, "mat": "frost", "color": "#5fd0e8"},
+      {"id": "creek_stone", "shape": "oval", "pos": [542, 488, 26], "size": [22, 11, 16], "mat": "biscuit", "color": "#e8dfd2"},
+      {"id": "wolf_stump", "shape": "cyl", "pos": [942, 422, -14], "size": [36, 44, 32], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "deer_slot", "shape": "torus", "pos": [654, 430, 22], "size": [32, 44], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "deer_toy", "shape": "group", "pos": [318, 412, 38], "shadow": true},
+      {"id": "deer_body", "shape": "oval", "parent": "deer_toy", "pos": [0, 4, 0], "size": [28, 18, 18], "mat": "gummy", "color": "#de9554"},
+      {"id": "deer_legs_f", "shape": "capsule", "parent": "deer_toy", "pos": [14, 20, 4], "size": [5.5, 24], "mat": "wood", "color": "#b8703b"},
+      {"id": "deer_legs_b", "shape": "capsule", "parent": "deer_toy", "pos": [-14, 20, 4], "size": [5.5, 24], "mat": "wood", "color": "#b8703b"},
+      {"id": "deer_neck", "shape": "capsule", "parent": "deer_toy", "pos": [18, -14, 2], "size": [7.5, 30], "rot": [0, 0, -14], "mat": "gummy", "color": "#de9554"},
+      {"id": "deer_head", "shape": "oval", "face": "muzzle", "parent": "deer_toy", "pos": [24, -32, 8], "size": [16, 14, 15], "mat": "gummy", "color": "#eba667"},
+      {"id": "deer_antler_l", "shape": "capsule", "parent": "deer_toy", "pos": [16, -48, 4], "size": [3.5, 20], "rot": [0, 0, -26], "mat": "wood", "color": "#f2d6ab"},
+      {"id": "deer_antler_r", "shape": "capsule", "parent": "deer_toy", "pos": [32, -48, 4], "size": [3.5, 20], "rot": [0, 0, 26], "mat": "wood", "color": "#f2d6ab"},
+      {"id": "deer_spot", "shape": "oval", "parent": "deer_toy", "pos": [-6, -2, 16], "size": [7, 5, 4], "mat": "biscuit", "color": "#fff4de"},
+      {"id": "fox_toy", "shape": "group", "pos": [438, 326, 24], "rot": [0, -135, 0], "shadow": true},
+      {"id": "fox_body", "shape": "oval", "parent": "fox_toy", "pos": [0, 10, 0], "size": [22, 18, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "fox_head", "shape": "oval", "face": "muzzle", "parent": "fox_toy", "pos": [0, -14, 6], "size": [20, 16, 17], "mat": "gummy", "color": "#f59247"},
+      {"id": "fox_ear_l", "shape": "cone", "parent": "fox_toy", "pos": [-13, -32, 6], "size": [8, 20], "rot": [0, 0, -18], "mat": "gummy", "color": "#d9652b"},
+      {"id": "fox_ear_r", "shape": "cone", "parent": "fox_toy", "pos": [13, -32, 6], "size": [8, 20], "rot": [0, 0, 18], "mat": "gummy", "color": "#d9652b"},
+      {"id": "fox_tail", "shape": "oval", "parent": "fox_toy", "pos": [-26, 8, -8], "size": [24, 13, 13], "rot": [0, 0, -28], "mat": "gummy", "color": "#ffbe73"},
+      {"id": "fox_hint", "shape": "star", "pos": [438, 246, 36], "size": [16, 16, 8], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "paw_1", "shape": "oval", "pos": [716, 446, 32], "size": [20, 14, 8], "rot": [0, 0, -12], "mat": "wood", "color": "#8f6a52", "visible": false},
+      {"id": "paw_2", "shape": "oval", "pos": [800, 446, 32], "size": [20, 14, 8], "rot": [0, 0, -8], "mat": "wood", "color": "#8f6a52", "visible": false},
+      {"id": "paw_3", "shape": "oval", "pos": [884, 444, 32], "size": [20, 14, 8], "rot": [0, 0, -12], "mat": "wood", "color": "#8f6a52", "visible": false},
+      {"id": "wolf_pup", "shape": "group", "pos": [942, 378, 12], "visible": false, "shadow": true},
+      {"id": "wolf_body", "shape": "oval", "parent": "wolf_pup", "pos": [0, 10, 0], "size": [24, 18, 20], "mat": "gummy", "color": "#8e99ad"},
+      {"id": "wolf_head", "shape": "oval", "face": "muzzle", "parent": "wolf_pup", "pos": [0, -14, 6], "size": [19, 17, 17], "mat": "gummy", "color": "#a7b1c4"},
+      {"id": "wolf_ear_l", "shape": "cone", "parent": "wolf_pup", "pos": [-13, -32, 6], "size": [7.5, 18], "rot": [0, 0, -14], "mat": "gummy", "color": "#778399"},
+      {"id": "wolf_ear_r", "shape": "cone", "parent": "wolf_pup", "pos": [13, -32, 6], "size": [7.5, 18], "rot": [0, 0, 14], "mat": "gummy", "color": "#778399"},
+      {"id": "wolf_tail", "shape": "capsule", "parent": "wolf_pup", "pos": [24, 12, -6], "size": [7, 26], "rot": [0, 0, 34], "mat": "gummy", "color": "#8590a3"},
+      {"id": "mouse_toy", "shape": "group", "pos": [734, 486, 48], "visible": false, "shadow": true},
+      {"id": "mouse_body", "shape": "oval", "face": "muzzle", "parent": "mouse_toy", "pos": [0, 2, 0], "size": [20, 15, 16], "mat": "gummy", "color": "#c2bccf"},
+      {"id": "mouse_ear_l", "shape": "oval", "parent": "mouse_toy", "pos": [-11, -13, 4], "size": [9, 9, 5], "mat": "gummy", "color": "#f7a6ba"},
+      {"id": "mouse_ear_r", "shape": "oval", "parent": "mouse_toy", "pos": [11, -13, 4], "size": [9, 9, 5], "mat": "gummy", "color": "#f7a6ba"},
+      {"id": "mouse_tail", "shape": "capsule", "parent": "mouse_toy", "pos": [-26, 6, -2], "size": [3.2, 26], "rot": [0, 0, 76], "mat": "gummy", "color": "#f2a0b4"},
+      {"id": "grass_bush", "shape": "group", "pos": [936, 482, 72], "shadow": true},
+      {"id": "bush_main", "shape": "oval", "parent": "grass_bush", "pos": [0, 8, 0], "size": [52, 24, 18], "mat": "leaf", "color": "#4ca66b"},
+      {"id": "bush_top", "shape": "oval", "parent": "grass_bush", "pos": [-16, -6, 6], "size": [32, 18, 14], "mat": "leaf", "color": "#6bc278"},
+      {"id": "trail_card", "shape": "card", "pos": [338, 252, 52], "size": [120, 90], "tex": "illus", "card": 218, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 216,
+      "char": "鹿",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "带小鹿跳过小溪",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "deer_toy", "to": "deer_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "deer_toy", "to": [654, 404, 32], "arc": 95, "dur": 0.45, "ease": "bounce"},
+        {"op": "hide", "target": "deer_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "fox_hint", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "scale", "target": "fox_toy", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "creek_water", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 217,
+      "char": "狐",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "转转狐狸让它回头看",
+      "verb": "dial",
+      "goal": {
+        "node": "fox_toy",
+        "axis": "y",
+        "from_deg": -135,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "fox_hint", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "fox_toy", "to": [0, 0, 0], "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "fox_hint", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "paw_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "paw_2", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "show", "target": "paw_3", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "burst", "target": "fox_toy", "style": "spark"}
+      ]
+    },
+    {
+      "card": 218,
+      "char": "狼",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "划亮灰狼的小脚印",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["paw_1", "paw_2", "paw_3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffcf66"
+      },
+      "effects": [
+        {"op": "show", "target": "wolf_pup", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "wolf_pup", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "show", "target": "mouse_toy", "pop": true, "dur": 0.32, "delay": 0.14},
+        {"op": "burst", "target": "wolf_pup", "style": "star"}
+      ]
+    },
+    {
+      "card": 219,
+      "char": "鼠",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推小老鼠藏草里",
+      "verb": "slide",
+      "goal": {
+        "node": "mouse_toy",
+        "axis": "right",
+        "dist": 185,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "grass_bush", "prop": "scale", "to": [1.08, 1.05, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "mouse_toy", "to": [919, 486, 48], "dur": 0.32, "ease": "out"},
+        {"op": "scale", "target": "grass_bush", "to": [1.10, 1.06, 1.10], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "grass_bush", "loop": "sway", "amp": 5.0, "speed": 2.8},
+        {"op": "show", "target": "trail_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "grass_bush", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "deer_toy", "loop": "bob", "amp": 6.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "trail_card", "style": "flower"}
+    ]
+  }
+}

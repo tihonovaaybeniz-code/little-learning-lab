@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 203,
+  "title": "井边客人",
+  "letters": "故乌它井",
+  "backdrop": "meadow",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#4e4b66",
+    "secondary": "#7fa6b8",
+    "accent": "#ffcb47",
+    "ground": "#92b56e",
+    "sky": "#f7c58c"
+  },
+  "summary": "拨响风铃开讲故事，点树枝唤小乌鸦，展亮羽毛并飞去古井边喝水。",
+  "stage": {
+    "nodes": [
+      {"id": "yard_base", "shape": "group", "pos": [640, 478, -18], "shadow": true},
+      {"id": "meadow_l", "shape": "oval", "parent": "yard_base", "pos": [-190, 6, -4], "size": [148, 22, 58], "mat": "leaf", "color": "#80bd66"},
+      {"id": "meadow_m", "shape": "oval", "parent": "yard_base", "pos": [0, 6, -10], "size": [176, 22, 62], "mat": "leaf", "color": "#92c972"},
+      {"id": "meadow_r", "shape": "oval", "parent": "yard_base", "pos": [194, 6, -4], "size": [142, 22, 58], "mat": "leaf", "color": "#78b560"},
+      {"id": "stone_step_a", "shape": "cyl", "parent": "yard_base", "pos": [-16, 8, 22], "size": [44, 48, 12], "mat": "gummy", "color": "#e6dbc8"},
+      {"id": "old_tree", "shape": "group", "pos": [378, 368, -12], "shadow": true},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "old_tree", "pos": [0, 40, 0], "size": [26, 40, 168], "mat": "wood", "color": "#a4683c"},
+      {"id": "tree_root", "shape": "oval", "parent": "old_tree", "pos": [0, 118, 8], "size": [54, 18, 34], "mat": "wood", "color": "#965c34"},
+      {"id": "tree_branch", "shape": "capsule", "parent": "old_tree", "pos": [74, -22, 8], "size": [14, 152], "rot": [0, 0, 76], "mat": "wood", "color": "#ad7042"},
+      {"id": "chime_bough", "shape": "capsule", "parent": "old_tree", "pos": [98, -152, 10], "size": [10, 196], "rot": [0, 0, 84], "mat": "wood", "color": "#ad7042"},
+      {"id": "canopy_main", "shape": "oval", "parent": "old_tree", "pos": [-18, -110, -4], "size": [86, 72, 52], "mat": "leaf", "color": "#68a656"},
+      {"id": "canopy_top", "shape": "oval", "parent": "old_tree", "pos": [26, -152, 4], "size": [74, 58, 48], "mat": "leaf", "color": "#7ec065"},
+      {"id": "canopy_r", "shape": "oval", "parent": "old_tree", "pos": [72, -104, -6], "size": [58, 48, 42], "mat": "leaf", "color": "#8ed070"},
+      {"id": "story_chime", "shape": "group", "parent": "old_tree", "pos": [174, -160, 22], "rot": [0, 0, 24]},
+      {"id": "chime_cord", "shape": "capsule", "parent": "story_chime", "pos": [0, 38, -2], "size": [3, 76], "mat": "gold", "color": "#e8b85c"},
+      {"id": "chime_dome", "shape": "cyl", "parent": "story_chime", "pos": [0, 28, 0], "size": [12, 34, 20], "mat": "gold", "color": "$accent"},
+      {"id": "chime_tube_l", "shape": "cyl", "parent": "story_chime", "pos": [-15, 58, 0], "size": [5, 5, 42], "mat": "gummy", "color": "#f28c68"},
+      {"id": "chime_tube_r", "shape": "cyl", "parent": "story_chime", "pos": [15, 56, 0], "size": [5, 5, 38], "mat": "gummy", "color": "#6ec4db"},
+      {"id": "chime_heart", "shape": "heart", "parent": "story_chime", "pos": [0, 78, 4], "size": [13], "mat": "glow", "color": "#ffe275"},
+      {"id": "branch_perch", "shape": "oval", "pos": [476, 338, 18], "size": [30, 15, 16], "mat": "leaf", "color": "#9fd164"},
+      {"id": "crow", "shape": "group", "pos": [476, 306, 36], "visible": false, "shadow": true},
+      {"id": "crow_body", "shape": "oval", "parent": "crow", "pos": [-4, 10, 0], "size": [32, 24, 24], "mat": "gummy", "color": "#4b486e"},
+      {"id": "crow_head", "shape": "oval", "face": "beak", "parent": "crow", "pos": [16, -14, 6], "size": [22, 21, 21], "mat": "gummy", "color": "#585580"},
+      {"id": "crow_wing", "shape": "oval", "parent": "crow", "pos": [-12, 8, 16], "size": [26, 15, 10], "rot": [0, 0, -16], "mat": "gummy", "color": "#686694"},
+      {"id": "crow_tail", "shape": "box", "parent": "crow", "pos": [-38, 18, -4], "size": [24, 10, 12], "rot": [0, 0, -24], "bevel": 4, "mat": "gummy", "color": "#434063"},
+      {"id": "crow_feet", "shape": "cyl", "parent": "crow", "pos": [0, 30, 2], "size": [12, 14, 8], "mat": "gold", "color": "#f0a448"},
+      {"id": "wing_p1", "shape": "star", "pos": [386, 294, 48], "size": [18, 18, 8], "mat": "glow", "color": "#c8c2f0", "visible": false},
+      {"id": "wing_p2", "shape": "star", "pos": [468, 246, 48], "size": [20, 20, 8], "mat": "glow", "color": "#d4cef5", "visible": false},
+      {"id": "wing_p3", "shape": "star", "pos": [552, 292, 48], "size": [18, 18, 8], "mat": "glow", "color": "#c8c2f0", "visible": false},
+      {"id": "stone_well", "shape": "group", "pos": [834, 434, -14], "shadow": true},
+      {"id": "well_wall", "shape": "cyl", "parent": "stone_well", "pos": [0, 14, 0], "size": [66, 78, 96], "mat": "gummy", "color": "#88a8b8"},
+      {"id": "well_rim", "shape": "cyl", "parent": "stone_well", "pos": [0, -38, 0], "size": [76, 74, 16], "mat": "gummy", "color": "#cbd9e0"},
+      {"id": "well_water", "shape": "cyl", "parent": "stone_well", "pos": [0, -45, 2], "size": [58, 58, 8], "mat": "frost", "color": "#76d4f7"},
+      {"id": "well_post_l", "shape": "cyl", "parent": "stone_well", "pos": [-60, -86, -4], "size": [9, 10, 96], "mat": "wood", "color": "#b57444"},
+      {"id": "well_post_r", "shape": "cyl", "parent": "stone_well", "pos": [60, -86, -4], "size": [9, 10, 96], "mat": "wood", "color": "#b57444"},
+      {"id": "well_beam", "shape": "capsule", "parent": "stone_well", "pos": [0, -130, -4], "size": [8, 138], "rot": [0, 0, 90], "mat": "wood", "color": "#cc864f"},
+      {"id": "well_roof_l", "shape": "box", "parent": "stone_well", "pos": [-44, -152, -4], "size": [104, 18, 86], "rot": [0, 0, -26], "bevel": 6, "mat": "gummy", "color": "#e07652"},
+      {"id": "well_roof_r", "shape": "box", "parent": "stone_well", "pos": [44, -152, -4], "size": [104, 18, 86], "rot": [0, 0, 26], "bevel": 6, "mat": "gummy", "color": "#e07652"},
+      {"id": "well_slot", "shape": "torus", "pos": [834, 378, 50], "size": [14, 38], "rot": [-72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "splash_drop", "shape": "oval", "pos": [834, 354, 60], "size": [14, 20, 14], "mat": "frost", "color": "#9ee6ff", "visible": false},
+      {"id": "well_card", "shape": "card", "pos": [692, 226, 36], "size": [132, 99], "tex": "illus", "card": 815, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 812,
+      "char": "故",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转风铃开始讲故事",
+      "verb": "dial",
+      "goal": {
+        "node": "story_chime",
+        "axis": "z",
+        "from_deg": 24,
+        "to_deg": -26,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [{"target": "chime_heart", "prop": "glow", "to": 1.35}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "story_chime", "to": [0, 0, -26], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "story_chime", "loop": "sway", "amp": 10.0, "speed": 2.2},
+        {"op": "scale", "target": "branch_perch", "to": [1.22, 1.22, 1.22], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "branch_perch", "color": "#c8e86b", "glow": 0.5, "dur": 0.35},
+        {"op": "burst", "target": "story_chime", "style": "star"}
+      ]
+    },
+    {
+      "card": 813,
+      "char": "乌",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点树枝唤醒乌鸦",
+      "verb": "tap",
+      "goal": {
+        "targets": ["branch_perch"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "show", "target": "crow", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "wing_p1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "wing_p2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "wing_p3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "burst", "target": "crow", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "look"}
+      ]
+    },
+    {
+      "card": 814,
+      "char": "它",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻轻划亮乌鸦的翅膀",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wing_p1", "wing_p2", "wing_p3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffdc6b"
+      },
+      "effects": [
+        {"op": "scale", "target": "crow_wing", "to": [1.45, 1.35, 1.15], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "crow_wing", "to": [0, 0, 24], "dur": 0.3},
+        {"op": "anim", "target": "crow_wing", "loop": "flutter", "amp": 10.0, "speed": 4.5},
+        {"op": "hide", "target": "wing_p1", "dur": 0.2},
+        {"op": "hide", "target": "wing_p2", "dur": 0.2},
+        {"op": "hide", "target": "wing_p3", "dur": 0.2},
+        {"op": "show", "target": "well_slot", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "crow", "style": "spark"}
+      ]
+    },
+    {
+      "card": 815,
+      "char": "井",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "带乌鸦飞去水井边",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "crow", "to": "well_slot", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "crow", "to": [796, 356, 54], "arc": 36, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "well_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "splash_drop", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "splash_drop", "loop": "bob", "amp": 10.0, "speed": 3.4},
+        {"op": "show", "target": "well_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "well_water", "style": "drop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "crow", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "well_card", "style": "flower"}
+    ]
+  }
+}

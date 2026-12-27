@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "area": 20,
+  "group": 197,
+  "title": "收拾箱子",
+  "letters": "件置妥当",
+  "backdrop": "land20",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f07c7a",
+    "secondary": "#5eaad4",
+    "accent": "#ffd166",
+    "ground": "#cf9966",
+    "sky": "#f7ede2"
+  },
+  "summary": "车站暖木打包台上装入小T恤、放稳水壶、划检束带并合上合页行李箱。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_top", "shape": "box", "pos": [640, 470, -48], "size": [640, 88, 36], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "left_shelf", "shape": "box", "pos": [378, 446, -12], "size": [116, 104, 48], "bevel": 12, "mat": "wood", "color": "#dfb07e", "shadow": true},
+      {"id": "case_shell", "shape": "box", "pos": [720, 420, -16], "size": [340, 156, 44], "bevel": 14, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "case_inner", "shape": "box", "pos": [720, 420, 10], "size": [308, 128, 14], "bevel": 6, "mat": "biscuit", "color": "#fff6e8"},
+      {"id": "case_div", "shape": "box", "pos": [720, 420, 22], "size": [12, 120, 10], "bevel": 4, "mat": "wood", "color": "#dfb07e"},
+      {"id": "hinge_l", "shape": "box", "pos": [635, 342, 24], "size": [26, 16, 14], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "hinge_r", "shape": "box", "pos": [805, 342, 24], "size": [26, 16, 14], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "case_handle", "shape": "group", "pos": [720, 504, 0]},
+      {"id": "handle_bar", "shape": "capsule", "parent": "case_handle", "pos": [0, 4, 0], "size": [7, 74], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "handle_lug_l", "shape": "box", "parent": "case_handle", "pos": [-30, -4, 0], "size": [10, 14, 12], "bevel": 2, "mat": "gold", "color": "$accent"},
+      {"id": "handle_lug_r", "shape": "box", "parent": "case_handle", "pos": [30, -4, 0], "size": [10, 14, 12], "bevel": 2, "mat": "gold", "color": "$accent"},
+      {"id": "cloth_slot", "shape": "torus", "pos": [640, 420, 27], "size": [12, 46], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bottle_slot", "shape": "torus", "pos": [800, 420, 27], "size": [12, 42], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "folded_shirt", "shape": "group", "pos": [378, 354, 0], "shadow": true},
+      {"id": "shirt_body", "shape": "box", "parent": "folded_shirt", "pos": [0, 4, 0], "size": [60, 72, 18], "bevel": 7, "mat": "biscuit", "color": "$secondary"},
+      {"id": "shirt_sleeve_l", "shape": "box", "parent": "folded_shirt", "pos": [-38, -14, -1], "size": [26, 24, 16], "rot": [0, 0, -28], "bevel": 6, "mat": "biscuit", "color": "$secondary"},
+      {"id": "shirt_sleeve_r", "shape": "box", "parent": "folded_shirt", "pos": [38, -14, -1], "size": [26, 24, 16], "rot": [0, 0, 28], "bevel": 6, "mat": "biscuit", "color": "$secondary"},
+      {"id": "shirt_collar", "shape": "oval", "parent": "folded_shirt", "pos": [0, -29, 6], "size": [17, 8, 8], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "shirt_star", "shape": "star", "parent": "folded_shirt", "pos": [0, 5, 11], "size": [14, 14, 6], "mat": "gold", "color": "$accent"},
+      {"id": "water_bottle", "shape": "group", "pos": [490, 456, -16], "scale": [1.0, 1.0, 0.72], "shadow": true},
+      {"id": "bottle_body", "shape": "cyl", "parent": "water_bottle", "pos": [0, 6, 0], "size": [22, 24, 68], "mat": "gummy", "color": "$accent"},
+      {"id": "bottle_band", "shape": "cyl", "parent": "water_bottle", "pos": [0, 8, 0], "size": [24.5, 24.5, 22], "mat": "frost", "color": "#a8e0ff"},
+      {"id": "bottle_neck", "shape": "cyl", "parent": "water_bottle", "pos": [0, -30, 0], "size": [14, 18, 12], "mat": "biscuit", "color": "#fff7ea"},
+      {"id": "bottle_cap", "shape": "cyl", "parent": "water_bottle", "pos": [0, -40, 0], "size": [15, 16, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "tidy_c1", "shape": "star", "pos": [605, 418, 66], "size": [20, 20, 6], "mat": "glow", "color": "#ffe169", "visible": false},
+      {"id": "tidy_c2", "shape": "star", "pos": [720, 418, 66], "size": [20, 20, 6], "mat": "glow", "color": "#ffe169", "visible": false},
+      {"id": "tidy_c3", "shape": "star", "pos": [835, 418, 66], "size": [20, 20, 6], "mat": "glow", "color": "#ffe169", "visible": false},
+      {"id": "pack_strap", "shape": "capsule", "pos": [720, 418, 56], "size": [6, 290], "rot": [0, 0, 90], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "case_lid", "shape": "group", "pos": [720, 266, 70]},
+      {"id": "lid_panel", "shape": "box", "parent": "case_lid", "pos": [0, 0, 0], "size": [340, 148, 16], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "lid_stripe", "shape": "box", "parent": "case_lid", "pos": [0, 0, 10], "size": [324, 24, 6], "bevel": 2, "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "clasp_l", "shape": "box", "parent": "case_lid", "pos": [-98, 62, 11], "size": [28, 20, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "clasp_r", "shape": "box", "parent": "case_lid", "pos": [98, 62, 11], "size": [28, 20, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "helper_badge", "shape": "heart", "pos": [720, 420, 92], "size": [30], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "pack_pic", "shape": "card", "pos": [388, 232, 30], "size": [132, 99], "tex": "illus", "card": 791, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 788,
+      "char": "件",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把衣服放进箱子里",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "folded_shirt", "to": "cloth_slot", "snap_r": 106}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "folded_shirt", "to": [640, 420, 34], "arc": 56, "dur": 0.36, "ease": "bounce"},
+        {"op": "hide", "target": "cloth_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "bottle_slot", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "folded_shirt", "style": "star"}
+      ]
+    },
+    {
+      "card": 789,
+      "char": "置",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点放稳水壶",
+      "verb": "tap",
+      "goal": {
+        "targets": ["water_bottle", "bottle_slot"],
+        "order": "seq",
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "actor", "target": "right", "pose": "look", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "water_bottle", "to": [800, 420, 34], "arc": 72, "dur": 0.42, "ease": "bounce"},
+        {"op": "hide", "target": "bottle_slot", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "tidy_c1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "tidy_c2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "tidy_c3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 790,
+      "char": "妥",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划检查好行李",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["tidy_c1", "tidy_c2", "tidy_c3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "show", "target": "pack_strap", "pop": true, "dur": 0.35},
+        {"op": "hide", "target": "tidy_c1", "pop": true, "dur": 0.22, "delay": 0.1},
+        {"op": "hide", "target": "tidy_c2", "pop": true, "dur": 0.22, "delay": 0.14},
+        {"op": "hide", "target": "tidy_c3", "pop": true, "dur": 0.22, "delay": 0.18},
+        {"op": "tint", "target": "clasp_l", "color": "#fff08a", "glow": 0.9, "dur": 0.3},
+        {"op": "tint", "target": "clasp_r", "color": "#fff08a", "glow": 0.9, "dur": 0.3},
+        {"op": "burst", "target": "pack_strap", "style": "spark"}
+      ]
+    },
+    {
+      "card": 791,
+      "char": "当",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "合上箱盖，提好箱子",
+      "verb": "slide",
+      "goal": {
+        "node": "case_lid",
+        "axis": "down",
+        "dist": 154,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "case_handle", "prop": "scale", "to": [1.14, 1.14, 1.14]},
+          {"target": "clasp_l", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "case_lid", "to": [720, 420, 70], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "helper_badge", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "helper_badge", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "show", "target": "pack_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "helper_badge", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "case_handle", "loop": "bob", "amp": 4.0, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "pack_pic", "style": "star"}
+    ]
+  }
+}

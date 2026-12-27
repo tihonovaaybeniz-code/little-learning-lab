@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 232,
+  "title": "瞌睡虫",
+  "letters": "觉睁懒困",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f49370",
+    "secondary": "#a9b3f0",
+    "accent": "#ffe082",
+    "ground": "#d6955e",
+    "sky": "#7dc2f7"
+  },
+  "summary": "给安睡小兔盖蓬松星纹小棉被、轻点唤醒睁眼、伸懒腰后调暗夜灯又安心入睡。",
+  "stage": {
+    "nodes": [
+      {"id": "bed_post_l", "shape": "cyl", "pos": [454, 382, -34], "size": [14, 14, 228], "mat": "wood", "color": "#c9844e", "shadow": true},
+      {"id": "bed_post_r", "shape": "cyl", "pos": [716, 382, -34], "size": [14, 14, 228], "mat": "wood", "color": "#c9844e", "shadow": true},
+      {"id": "bed_headboard", "shape": "box", "pos": [585, 348, -38], "size": [256, 128, 22], "bevel": 8, "mat": "wood", "color": "#dfa06c", "shadow": true},
+      {"id": "bed_frame", "shape": "box", "pos": [585, 472, -18], "size": [272, 48, 96], "bevel": 12, "mat": "wood", "color": "#c9844e", "shadow": true},
+      {"id": "bed_mattress", "shape": "box", "pos": [585, 428, -14], "size": [254, 52, 90], "bevel": 18, "mat": "gummy", "color": "#fff6e3"},
+      {"id": "bed_pillow", "shape": "oval", "pos": [585, 360, -4], "size": [92, 32, 24], "mat": "biscuit", "color": "#fff1cf"},
+      {"id": "bunny_body", "shape": "oval", "pos": [585, 412, 34], "size": [46, 34, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "bunny_head", "shape": "group", "pos": [585, 346, 44]},
+      {"id": "cotton_head", "shape": "oval", "parent": "bunny_head", "pos": [0, 0, 0], "size": [48, 42, 30], "mat": "gummy", "color": "#fffaf0"},
+      {"id": "ear_l", "shape": "oval", "parent": "bunny_head", "pos": [-24, -58, -4], "size": [15, 38, 10], "rot": [0, 0, -16], "mat": "gummy", "color": "#fff7eb"},
+      {"id": "pink_ear_l", "shape": "oval", "parent": "ear_l", "pos": [0, 2, 7], "size": [8, 25, 5], "mat": "gummy", "color": "#ffa3b8"},
+      {"id": "ear_r", "shape": "oval", "parent": "bunny_head", "pos": [24, -58, -4], "size": [15, 38, 10], "rot": [0, 0, 16], "mat": "gummy", "color": "#fff7eb"},
+      {"id": "pink_ear_r", "shape": "oval", "parent": "ear_r", "pos": [0, 2, 7], "size": [8, 25, 5], "mat": "gummy", "color": "#ffa3b8"},
+      {"id": "cheek_l", "shape": "oval", "parent": "bunny_head", "pos": [-27, 11, 24], "size": [10, 6.5, 5], "mat": "gummy", "color": "#ff9eb2"},
+      {"id": "cheek_r", "shape": "oval", "parent": "bunny_head", "pos": [27, 11, 24], "size": [10, 6.5, 5], "mat": "gummy", "color": "#ff9eb2"},
+      {"id": "bunny_nose", "shape": "oval", "parent": "bunny_head", "pos": [0, 8, 30], "size": [6.5, 4.8, 5], "mat": "gummy", "color": "#f47b93"},
+      {"id": "eyes_closed", "shape": "group", "parent": "bunny_head", "pos": [0, -2, 28]},
+      {"id": "lid_l", "shape": "capsule", "parent": "eyes_closed", "pos": [-18, 0, 0], "size": [4.2, 20], "rot": [0, 0, 82], "mat": "slot", "color": "#4a2c24"},
+      {"id": "lid_r", "shape": "capsule", "parent": "eyes_closed", "pos": [18, 0, 0], "size": [4.2, 20], "rot": [0, 0, -82], "mat": "slot", "color": "#4a2c24"},
+      {"id": "eyes_open", "shape": "group", "parent": "bunny_head", "pos": [0, -4, 28], "visible": false},
+      {"id": "eye_l", "shape": "oval", "parent": "eyes_open", "pos": [-18, 0, 0], "size": [9.5, 11.5, 6], "mat": "gummy", "color": "#3f241d"},
+      {"id": "eye_r", "shape": "oval", "parent": "eyes_open", "pos": [18, 0, 0], "size": [9.5, 11.5, 6], "mat": "gummy", "color": "#3f241d"},
+      {"id": "bunny_arms", "shape": "group", "pos": [585, 404, 84]},
+      {"id": "cotton_arm_l", "shape": "capsule", "parent": "bunny_arms", "pos": [-42, 2, 0], "size": [11, 40], "rot": [0, 0, 24], "mat": "gummy", "color": "#fff8ee"},
+      {"id": "cotton_arm_r", "shape": "capsule", "parent": "bunny_arms", "pos": [42, 2, 0], "size": [11, 40], "rot": [0, 0, -24], "mat": "gummy", "color": "#fff8ee"},
+      {"id": "quilt_piece", "shape": "group", "pos": [348, 464, 62], "shadow": true},
+      {"id": "quilt_body", "shape": "box", "parent": "quilt_piece", "pos": [0, 2, 0], "size": [152, 62, 24], "bevel": 10, "mat": "gummy", "color": "$sky"},
+      {"id": "quilt_fold", "shape": "box", "parent": "quilt_piece", "pos": [0, -24, 6], "size": [156, 22, 20], "bevel": 8, "mat": "gummy", "color": "#fff8ea"},
+      {"id": "quilt_star_m", "shape": "star", "parent": "quilt_piece", "pos": [0, 8, 14], "size": [15, 15, 6], "mat": "gold", "color": "$accent"},
+      {"id": "quilt_dot_l", "shape": "heart", "parent": "quilt_piece", "pos": [-44, 10, 14], "size": [9], "mat": "gummy", "color": "#ffadc0"},
+      {"id": "quilt_dot_r", "shape": "heart", "parent": "quilt_piece", "pos": [44, 10, 14], "size": [9], "mat": "gummy", "color": "#ffadc0"},
+      {"id": "sleep_cloud", "shape": "oval", "pos": [688, 250, 58], "size": [26, 20, 14], "mat": "gummy", "color": "#eef6ff", "visible": false},
+      {"id": "drowsy_star", "shape": "star", "pos": [746, 204, 58], "size": [22, 22, 11], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "nightstand", "shape": "box", "pos": [874, 450, 0], "size": [132, 92, 80], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "drawer_knob", "shape": "oval", "pos": [874, 434, 44], "size": [8.5, 8.5, 6], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_base", "shape": "cyl", "pos": [874, 386, 4], "size": [13, 26, 38], "mat": "gummy", "color": "$primary"},
+      {"id": "lamp_bulb", "shape": "oval", "pos": [874, 358, 10], "size": [18, 15, 16], "mat": "glow", "color": "#ffe680"},
+      {"id": "lamp_shade", "shape": "cyl", "pos": [874, 334, 6], "size": [29, 50, 48], "mat": "gummy", "color": "#ffe29e"},
+      {"id": "lamp_dial", "shape": "group", "pos": [874, 468, 48], "rot": [0, 0, -70], "visible": false},
+      {"id": "dial_knob", "shape": "cyl", "parent": "lamp_dial", "pos": [0, 0, 0], "size": [24, 26, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_pointer", "shape": "capsule", "parent": "lamp_dial", "pos": [0, -13, 9], "size": [4.2, 20], "mat": "gummy", "color": "$secondary"},
+      {"id": "story_pic", "shape": "card", "pos": [340, 228, 26], "size": [120, 90], "tex": "illus", "card": 928, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 928,
+      "char": "觉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给小兔盖好小被子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "quilt_piece", "to": "bunny_body", "snap_r": 110, "drop_offset": [0, 22, 28]}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "quilt_piece", "to": [585, 434, 62], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "show", "target": "sleep_cloud", "pop": true, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "soft"},
+        {"op": "burst", "target": "quilt_piece", "style": "heart"}
+      ]
+    },
+    {
+      "card": 929,
+      "char": "睁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点小兔睁开眼",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bunny_head"],
+        "taps_each": 2,
+        "hit_r": 92
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "hide", "target": "eyes_closed", "dur": 0.16},
+        {"op": "show", "target": "eyes_open", "pop": true, "dur": 0.28},
+        {"op": "hide", "target": "sleep_cloud", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "bunny_arms", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "bunny_head", "style": "spark"}
+      ]
+    },
+    {
+      "card": 930,
+      "char": "懒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向上滑，帮它伸懒腰",
+      "verb": "slide",
+      "goal": {
+        "node": "bunny_arms",
+        "axis": "up",
+        "dist": 100,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "ear_l", "prop": "rotate", "to": [0, 0, -34]},
+          {"target": "ear_r", "prop": "rotate", "to": [0, 0, 34]},
+          {"target": "bunny_head", "prop": "rotate", "to": [0, 0, 8]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bunny_arms", "to": [585, 304, 84], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "drowsy_star", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "lamp_dial", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "lamp_bulb", "color": "#ffdd66", "glow": 1.0, "dur": 0.35},
+        {"op": "burst", "target": "bunny_arms", "style": "spark"}
+      ]
+    },
+    {
+      "card": 931,
+      "char": "困",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "调暗台灯安心睡",
+      "verb": "dial",
+      "goal": {
+        "node": "lamp_dial",
+        "axis": "z",
+        "from_deg": -70,
+        "to_deg": 70,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "lamp_bulb", "prop": "glow", "to": 0.15},
+          {"target": "bunny_arms", "prop": "move", "to": [585, 404, 84]},
+          {"target": "bunny_head", "prop": "rotate", "to": [0, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "lamp_dial", "to": [0, 0, 70], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "bunny_arms", "to": [585, 404, 84], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "ear_l", "to": [0, 0, -16], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "ear_r", "to": [0, 0, 16], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "eyes_open", "dur": 0.18},
+        {"op": "show", "target": "eyes_closed", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "sleep_cloud", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "drowsy_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sleep_cloud", "loop": "bob", "amp": 7.0, "speed": 1.8},
+      {"op": "anim", "target": "drowsy_star", "loop": "pulse", "amp": 0.16, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "nod"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

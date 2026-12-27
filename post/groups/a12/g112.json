@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 112,
+  "title": "沙里宝藏",
+  "letters": "壳贝珠螺",
+  "backdrop": "land12",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#ff7e94",
+    "secondary": "#52cbb6",
+    "accent": "#ffe06e",
+    "ground": "#fae2b0",
+    "sky": "#b5e8f7"
+  },
+  "summary": "沙滩玩具沙盘拨开小沙堆找彩贝、打开放射纹扇贝、装入光泽珍珠并转响螺旋大海螺。",
+  "stage": {
+    "nodes": [
+      {"id": "sand_box_frame", "shape": "box", "pos": [640, 488, -34], "size": [630, 36, 110], "bevel": 12, "mat": "wood", "color": "#d69454", "shadow": true},
+      {"id": "sand_bed_l", "shape": "oval", "pos": [435, 458, -24], "size": [158, 36, 48], "mat": "gummy", "color": "$ground"},
+      {"id": "sand_bed_mid", "shape": "oval", "pos": [635, 466, -26], "size": [148, 30, 46], "mat": "gummy", "color": "#f5d79c"},
+      {"id": "sand_bed_r", "shape": "oval", "pos": [825, 462, -24], "size": [156, 34, 48], "mat": "gummy", "color": "#f8dfa8"},
+      {"id": "seastar_dec", "shape": "star", "pos": [305, 456, 36], "size": [18, 18, 7], "rot": [22, 0, -18], "mat": "gummy", "color": "#ff8d5c"},
+      {"id": "buried_shell", "shape": "group", "pos": [422, 412, 24], "visible": false, "shadow": true},
+      {"id": "shell_base", "shape": "oval", "parent": "buried_shell", "pos": [0, 8, 0], "size": [42, 28, 22], "mat": "gummy", "color": "#ff96aa"},
+      {"id": "shell_ridge1", "shape": "capsule", "parent": "buried_shell", "pos": [-18, -4, 14], "size": [6.5, 34], "rot": [0, 0, -24], "mat": "gummy", "color": "#fff5e8"},
+      {"id": "shell_ridge2", "shape": "capsule", "parent": "buried_shell", "pos": [0, -8, 16], "size": [6.5, 38], "mat": "gummy", "color": "#fff5e8"},
+      {"id": "shell_ridge3", "shape": "capsule", "parent": "buried_shell", "pos": [18, -4, 14], "size": [6.5, 34], "rot": [0, 0, 24], "mat": "gummy", "color": "#fff5e8"},
+      {"id": "sand_mound1", "shape": "cone", "pos": [332, 412, 34], "size": [34, 34], "mat": "wood", "color": "#d89c52"},
+      {"id": "sand_mound2", "shape": "cone", "pos": [422, 404, 36], "size": [38, 38], "mat": "wood", "color": "#cf9146"},
+      {"id": "peek_shell", "shape": "oval", "parent": "sand_mound2", "pos": [16, 10, 20], "size": [15, 10, 8], "rot": [0, 0, -24], "mat": "gummy", "color": "#ff8da3"},
+      {"id": "sand_mound3", "shape": "cone", "pos": [510, 414, 34], "size": [34, 34], "mat": "wood", "color": "#d89c52"},
+      {"id": "scallop_box", "shape": "group", "pos": [625, 424, 24], "shadow": true},
+      {"id": "scallop_bot", "shape": "oval", "parent": "scallop_box", "pos": [0, 16, 0], "size": [56, 18, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "scallop_hinge", "shape": "box", "parent": "scallop_box", "pos": [0, 16, -24], "size": [30, 14, 14], "bevel": 5, "mat": "gummy", "color": "#f2647e"},
+      {"id": "scallop_pad", "shape": "oval", "parent": "scallop_box", "pos": [0, -2, 4], "size": [44, 8, 34], "mat": "biscuit", "color": "#fff0f4"},
+      {"id": "scallop_lid", "shape": "group", "parent": "scallop_box", "pos": [0, -2, -16]},
+      {"id": "lid_shell", "shape": "oval", "parent": "scallop_lid", "pos": [0, -8, 16], "size": [56, 18, 44], "mat": "gummy", "color": "#ff8da3"},
+      {"id": "lid_rib_l", "shape": "capsule", "parent": "scallop_lid", "pos": [-22, -21.5, 29], "size": [4.5, 30], "rot": [-80, 0, 24], "mat": "gummy", "color": "#ffd6df"},
+      {"id": "lid_rib_c", "shape": "capsule", "parent": "scallop_lid", "pos": [0, -23.5, 31], "size": [5, 32], "rot": [-81, 0, 0], "mat": "gummy", "color": "#ffd6df"},
+      {"id": "lid_rib_r", "shape": "capsule", "parent": "scallop_lid", "pos": [22, -21.5, 29], "size": [4.5, 30], "rot": [-80, 0, -24], "mat": "gummy", "color": "#ffd6df"},
+      {"id": "pearl_slot", "shape": "torus", "pos": [625, 418, 32], "size": [22, 30], "rot": [80, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "reef_dish", "shape": "oval", "pos": [754, 444, 16], "size": [42, 16, 36], "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "pearl_orb", "shape": "group", "pos": [754, 412, 34], "shadow": true},
+      {"id": "pearl_body", "shape": "oval", "parent": "pearl_orb", "pos": [0, 0, 0], "size": [24, 24, 24], "mat": "gummy", "color": "#fff8f2"},
+      {"id": "pearl_sheen", "shape": "oval", "parent": "pearl_orb", "pos": [-8, -8, 18], "size": [7, 5, 5], "mat": "glow", "color": "#fffdf5"},
+      {"id": "conch_rock", "shape": "oval", "pos": [905, 446, -4], "size": [68, 28, 48], "mat": "wood", "color": "#a88b76", "shadow": true},
+      {"id": "conch_rig", "shape": "group", "pos": [905, 386, 22], "rot": [0, 0, -35], "shadow": true},
+      {"id": "conch_lip", "shape": "oval", "parent": "conch_rig", "pos": [-24, 6, 8], "size": [24, 30, 20], "rot": [0, 0, -12], "mat": "gummy", "color": "#ffd6dc"},
+      {"id": "conch_whorl1", "shape": "oval", "parent": "conch_rig", "pos": [-4, 0, 2], "size": [30, 32, 26], "mat": "gummy", "color": "#ffa66b"},
+      {"id": "conch_whorl2", "shape": "oval", "parent": "conch_rig", "pos": [22, -4, 0], "size": [22, 25, 22], "mat": "gummy", "color": "#ffbe82"},
+      {"id": "conch_whorl3", "shape": "oval", "parent": "conch_rig", "pos": [42, -7, -2], "size": [15, 18, 16], "mat": "gummy", "color": "#ff9b5e"},
+      {"id": "conch_tip", "shape": "cone", "parent": "conch_rig", "pos": [58, -9, -2], "size": [12, 24], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffd8a8"},
+      {"id": "conch_bub1", "shape": "oval", "pos": [820, 294, 34], "size": [17, 17, 17], "mat": "frost", "color": "#b8f4ff", "visible": false},
+      {"id": "conch_bub2", "shape": "oval", "pos": [765, 252, 36], "size": [21, 21, 21], "mat": "frost", "color": "#ffd6f0", "visible": false},
+      {"id": "conch_bub3", "shape": "oval", "pos": [848, 226, 38], "size": [14, 14, 14], "mat": "frost", "color": "#fff0b3", "visible": false},
+      {"id": "treasure_card", "shape": "card", "pos": [472, 218, -18], "size": [120, 90], "tex": "illus", "card": 451, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 448,
+      "char": "壳",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "拨开沙子找贝壳",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sand_mound1", "sand_mound2", "sand_mound3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "buried_shell", "pop": true, "dur": 0.4},
+        {"op": "scale", "target": "scallop_box", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "buried_shell", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 449,
+      "char": "贝",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "轻点打开小扇贝",
+      "verb": "tap",
+      "goal": {
+        "targets": ["scallop_box"],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "rotate", "target": "scallop_lid", "to": [-62, 0, 0], "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "scallop_lid", "to": [0, -28, -18], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "pearl_slot", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "scallop_box", "style": "star"}
+      ]
+    },
+    {
+      "card": 450,
+      "char": "珠",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把珍珠放进贝壳",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "pearl_orb", "to": "pearl_slot", "snap_r": 102}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "pearl_orb", "to": [625, 412, 38], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "pearl_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "pearl_body", "color": "#fffbe8", "glow": 0.95, "dur": 0.4},
+        {"op": "scale", "target": "conch_rig", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "pearl_orb", "style": "spark"}
+      ]
+    },
+    {
+      "card": 451,
+      "char": "螺",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转转海螺吹泡泡",
+      "verb": "dial",
+      "goal": {
+        "node": "conch_rig",
+        "axis": "z",
+        "from_deg": -35,
+        "to_deg": 55,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "conch_lip", "prop": "glow", "to": 0.85},
+          {"target": "buried_shell", "prop": "rotate", "to": [0, 0, 14]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "conch_rig", "to": [0, 0, 55], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "conch_bub1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "conch_bub2", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "conch_bub3", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "treasure_card", "pop": true, "dur": 0.4, "delay": 0.25},
+        {"op": "burst", "target": "conch_rig", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "conch_bub2", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "pearl_orb", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "treasure_card", "style": "flower"}
+    ]
+  }
+}

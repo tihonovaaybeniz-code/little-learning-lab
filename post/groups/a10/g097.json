@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 97,
+  "title": "等一等",
+  "letters": "先再停等",
+  "backdrop": "land10",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#61b5e8",
+    "secondary": "#f59f45",
+    "accent": "#ffd04d",
+    "ground": "#d8ae7e",
+    "sky": "#85c98a"
+  },
+  "summary": "候车台点亮道闸护栏先等，拨转落地发车钟再等一会，小巴停稳后沿脚印排队。",
+  "stage": {
+    "nodes": [
+      {"id": "plaza_base", "shape": "box", "pos": [640, 512, -10], "size": [640, 56, 118], "bevel": 12, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "bus_lane", "shape": "box", "pos": [640, 454, -44], "size": [626, 72, 74], "bevel": 8, "mat": "biscuit", "color": "#9ca8bd"},
+      {"id": "lane_stripe_l", "shape": "box", "pos": [475, 454, -6], "size": [74, 14, 8], "bevel": 3, "mat": "biscuit", "color": "#fff6e0"},
+      {"id": "stop_marker", "shape": "box", "pos": [640, 454, -6], "size": [86, 16, 10], "bevel": 4, "mat": "glow", "color": "$secondary"},
+
+      {"id": "wait_post", "shape": "group", "pos": [352, 422, 28], "shadow": true},
+      {"id": "post_base", "shape": "box", "parent": "wait_post", "pos": [0, 58, 0], "size": [56, 22, 46], "bevel": 6, "mat": "wood", "color": "#a86a3e"},
+      {"id": "post_col", "shape": "box", "parent": "wait_post", "pos": [0, 8, 0], "size": [36, 90, 34], "bevel": 8, "mat": "gummy", "color": "$secondary"},
+      {"id": "post_lamp", "shape": "oval", "parent": "wait_post", "pos": [0, -48, 4], "size": [22, 20, 18], "mat": "glow", "color": "#ffd372"},
+      {"id": "bar_hinge", "shape": "group", "parent": "wait_post", "pos": [14, -6, 14], "rot": [0, 0, -42]},
+      {"id": "bar_joint", "shape": "cyl", "parent": "bar_hinge", "pos": [0, 0, 4], "size": [10, 10, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wait_bar", "shape": "box", "parent": "bar_hinge", "pos": [68, 0, 0], "size": [134, 16, 14], "bevel": 5, "mat": "biscuit", "color": "#fff6e0"},
+      {"id": "wait_bar_red", "shape": "box", "parent": "bar_hinge", "pos": [74, 0, 1], "size": [44, 18, 16], "bevel": 5, "mat": "gummy", "color": "#f06553"},
+
+      {"id": "clock_base", "shape": "box", "pos": [554, 474, -4], "size": [64, 24, 42], "bevel": 7, "mat": "wood", "color": "#a6683c", "shadow": true},
+      {"id": "clock_stand", "shape": "cyl", "pos": [554, 384, -4], "size": [11, 14, 164], "mat": "wood", "color": "#b87644"},
+      {"id": "clock_face", "shape": "cyl", "pos": [554, 248, 10], "size": [58, 58, 18], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff8e8"},
+      {"id": "clock_rim", "shape": "torus", "pos": [554, 248, 16], "size": [56, 68], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "clock_cap", "shape": "cyl", "pos": [554, 174, 14], "size": [14, 16, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "clock_hand", "shape": "group", "pos": [554, 248, 30], "rot": [0, 0, -90]},
+      {"id": "hand_pin", "shape": "oval", "parent": "clock_hand", "pos": [0, 0, 4], "size": [11, 11, 10], "mat": "gummy", "color": "#f06c5b"},
+      {"id": "hand_arm", "shape": "capsule", "parent": "clock_hand", "pos": [0, -20, 0], "size": [6, 44], "mat": "gummy", "color": "#f06c5b"},
+
+      {"id": "stop_kiosk", "shape": "group", "pos": [895, 342, -12], "shadow": true},
+      {"id": "kiosk_base", "shape": "cyl", "parent": "stop_kiosk", "pos": [0, 140, 0], "size": [22, 26, 20], "mat": "wood", "color": "#a6683c"},
+      {"id": "kiosk_pole", "shape": "cyl", "parent": "stop_kiosk", "pos": [0, 52, 0], "size": [8, 10, 166], "mat": "wood", "color": "#bc7b48"},
+      {"id": "kiosk_board", "shape": "box", "parent": "stop_kiosk", "pos": [0, -56, 4], "size": [76, 86, 18], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "kiosk_face", "shape": "box", "parent": "stop_kiosk", "pos": [0, -56, 14], "size": [56, 56, 8], "bevel": 3, "mat": "biscuit", "color": "#fff8e6"},
+      {"id": "sun_orb", "shape": "oval", "parent": "stop_kiosk", "pos": [0, -108, 4], "size": [16, 16, 12], "mat": "glow", "color": "$accent"},
+
+      {"id": "shuttle_bus", "shape": "group", "pos": [905, 396, 36], "visible": false, "shadow": true},
+      {"id": "bus_shell", "shape": "box", "parent": "shuttle_bus", "pos": [0, 0, 0], "size": [168, 78, 54], "bevel": 16, "mat": "gummy", "color": "$primary"},
+      {"id": "bus_roof", "shape": "box", "parent": "shuttle_bus", "pos": [4, -44, 0], "size": [124, 22, 44], "bevel": 8, "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "bus_glass", "shape": "box", "parent": "shuttle_bus", "pos": [-6, -10, 25], "size": [122, 28, 10], "bevel": 4, "mat": "frost", "color": "#c8f0ff"},
+      {"id": "bus_door", "shape": "box", "parent": "shuttle_bus", "pos": [-44, 10, 26], "size": [34, 52, 12], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "bus_tire_l", "shape": "cyl", "parent": "shuttle_bus", "pos": [-48, 38, 20], "size": [16, 16, 16], "rot": [90, 0, 0], "mat": "wood", "color": "#6c5852"},
+      {"id": "bus_tire_r", "shape": "cyl", "parent": "shuttle_bus", "pos": [48, 38, 20], "size": [16, 16, 16], "rot": [90, 0, 0], "mat": "wood", "color": "#6c5852"},
+
+      {"id": "q_spot_1", "shape": "cyl", "pos": [420, 496, 44], "size": [24, 24, 10], "rot": [75, 0, 0], "mat": "gummy", "color": "#a8d4f0", "visible": false},
+      {"id": "q_spot_2", "shape": "cyl", "pos": [520, 496, 44], "size": [24, 24, 10], "rot": [75, 0, 0], "mat": "gummy", "color": "#a8d4f0", "visible": false},
+      {"id": "q_spot_3", "shape": "cyl", "pos": [620, 496, 44], "size": [24, 24, 10], "rot": [75, 0, 0], "mat": "gummy", "color": "#a8d4f0", "visible": false},
+      {"id": "q_spot_4", "shape": "cyl", "pos": [720, 496, 44], "size": [24, 24, 10], "rot": [75, 0, 0], "mat": "gummy", "color": "#a8d4f0", "visible": false},
+      {"id": "queue_star", "shape": "star", "pos": [820, 490, 48], "size": [22, 22, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "queue_pic", "shape": "card", "pos": [748, 224, 24], "size": [124, 93], "tex": "illus", "card": 391, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 388,
+      "char": "先",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮护栏先等一等",
+      "verb": "tap",
+      "goal": {
+        "targets": ["post_lamp"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "rotate", "target": "bar_hinge", "to": [0, 0, 0], "dur": 0.4, "ease": "bounce"},
+        {"op": "tint", "target": "post_lamp", "color": "#ffe170", "glow": 1.35, "dur": 0.3},
+        {"op": "scale", "target": "clock_rim", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "out"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "post_lamp", "style": "star"}
+      ]
+    },
+    {
+      "card": 389,
+      "char": "再",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动表盘再等一会",
+      "verb": "dial",
+      "goal": {
+        "node": "clock_hand",
+        "axis": "z",
+        "from_deg": -90,
+        "to_deg": 90,
+        "steps": 3,
+        "hit_r": 92,
+        "follow": [
+          {"target": "clock_face", "prop": "glow", "to": 0.9},
+          {"target": "sun_orb", "prop": "scale", "to": [1.24, 1.24, 1.24]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "clock_hand", "to": [0, 0, 90], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "clock_cap", "by": [0, 6, 0], "dur": 0.2, "ease": "bounce"},
+        {"op": "show", "target": "shuttle_bus", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "clock_cap", "style": "spark"}
+      ]
+    },
+    {
+      "card": 390,
+      "char": "停",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推小巴平稳停好",
+      "verb": "slide",
+      "goal": {
+        "node": "shuttle_bus",
+        "axis": "left",
+        "dist": 220,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "stop_marker", "prop": "glow", "to": 1.3},
+          {"target": "bar_hinge", "prop": "rotate", "to": [0, 0, -45]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "shuttle_bus", "to": [685, 396, 36], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "bar_hinge", "to": [0, 0, -45], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "bus_door", "by": [22, 0, 4], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "q_spot_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "q_spot_2", "pop": true, "dur": 0.25, "delay": 0.06},
+        {"op": "show", "target": "q_spot_3", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "q_spot_4", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "burst", "target": "shuttle_bus", "style": "spark"}
+      ]
+    },
+    {
+      "card": 391,
+      "char": "等",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "顺着脚印排队等候",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["q_spot_1", "q_spot_2", "q_spot_3", "q_spot_4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffcf4d"
+      },
+      "effects": [
+        {"op": "show", "target": "queue_star", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "queue_star", "loop": "pulse", "amp": 0.18, "speed": 3.2},
+        {"op": "show", "target": "queue_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "anim", "target": "shuttle_bus", "loop": "bob", "amp": 3.5, "speed": 2.4},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "snap"},
+        {"op": "burst", "target": "q_spot_4", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_orb", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "queue_pic", "style": "flower"}
+    ]
+  }
+}

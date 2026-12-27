@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 71,
+  "title": "水果拼盘",
+  "letters": "西瓜枣莓",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f0545a",
+    "secondary": "#97dc6e",
+    "accent": "#ffcb4c",
+    "ground": "#b97743",
+    "sky": "#fff3dc"
+  },
+  "summary": "暖木圆桌上滑放西瓜、转盘落位甜瓜、中间放红枣并顶放草莓。",
+  "stage": {
+    "nodes": [
+      {"id": "wood_table", "shape": "box", "pos": [640, 512, -30], "size": [640, 88, 128], "bevel": 18, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_runner", "shape": "box", "pos": [640, 464, -18], "size": [572, 12, 114], "bevel": 4, "mat": "biscuit", "color": "#fff1d4"},
+      {"id": "cut_board_l", "shape": "box", "pos": [345, 456, 22], "size": [148, 22, 84], "bevel": 7, "mat": "wood", "color": "#dfaa6e", "shadow": true},
+      {"id": "saucer_r", "shape": "cyl", "pos": [925, 458, 20], "size": [56, 42, 18], "rot": [16, 0, 0], "mat": "biscuit", "color": "#fff7e6", "shadow": true},
+      {"id": "platter_stand", "shape": "cyl", "pos": [640, 444, -10], "size": [52, 76, 44], "mat": "wood", "color": "#c98348", "shadow": true},
+      {"id": "platter_tilt", "shape": "group", "pos": [640, 408, -10], "rot": [22, 0, 0]},
+      {"id": "platter_turntable", "shape": "group", "parent": "platter_tilt", "pos": [0, 0, 0], "rot": [0, 0, 0]},
+      {"id": "platter_dish", "shape": "cyl", "parent": "platter_turntable", "pos": [0, 2, 0], "size": [128, 98, 22], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "platter_well", "shape": "cyl", "parent": "platter_turntable", "pos": [0, -8, 0], "size": [106, 102, 6], "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "platter_rim", "shape": "torus", "parent": "platter_turntable", "pos": [0, -9, 0], "size": [118, 132], "rot": [-90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "platter_knob", "shape": "oval", "parent": "platter_turntable", "pos": [134, -8, 10], "size": [14, 12, 14], "mat": "gold", "color": "#ffbe3d"},
+      {"id": "hd_rind", "shape": "capsule", "parent": "platter_turntable", "pos": [74, -24, -30], "size": [11, 68], "rot": [0, 0, 24], "mat": "leaf", "color": "#5cb34d", "visible": false},
+      {"id": "hd_flesh", "shape": "oval", "parent": "platter_turntable", "pos": [58, -26, -24], "size": [24, 34, 20], "rot": [0, 0, 24], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "hd_dew", "shape": "oval", "parent": "platter_turntable", "pos": [50, -34, -8], "size": [6, 6, 5], "mat": "frost", "color": "#e8ffcf", "visible": false},
+      {"id": "center_slot", "shape": "torus", "pos": [640, 396, 12], "size": [22, 32], "rot": [-68, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "melon_wm", "shape": "group", "pos": [345, 408, 34], "shadow": true},
+      {"id": "wm_rind", "shape": "capsule", "parent": "melon_wm", "pos": [0, 26, 0], "size": [14, 112], "rot": [0, 0, 90], "scale": [1.0, 1.0, 1.9], "mat": "leaf", "color": "#3f9c42"},
+      {"id": "wm_pith", "shape": "box", "parent": "melon_wm", "pos": [0, 14, 0], "size": [98, 12, 52], "bevel": 5, "mat": "biscuit", "color": "#f2fae0"},
+      {"id": "wm_flesh", "shape": "cone", "parent": "melon_wm", "pos": [0, -14, 0], "size": [48, 66], "scale": [1.0, 1.0, 0.54], "mat": "gummy", "color": "$primary"},
+      {"id": "wm_seed_l", "shape": "oval", "parent": "melon_wm", "pos": [-15, 2, 18], "size": [4, 6, 3.5], "mat": "slot", "color": "#4a2a20"},
+      {"id": "wm_seed_m", "shape": "oval", "parent": "melon_wm", "pos": [0, -16, 13], "size": [4, 6, 3.5], "mat": "slot", "color": "#4a2a20"},
+      {"id": "wm_seed_r", "shape": "oval", "parent": "melon_wm", "pos": [15, 2, 18], "size": [4, 6, 3.5], "mat": "slot", "color": "#4a2a20"},
+      {"id": "jujube_group", "shape": "group", "pos": [925, 426, 28], "shadow": true},
+      {"id": "jujube_body", "shape": "oval", "parent": "jujube_group", "pos": [0, 0, 0], "size": [26, 32, 26], "rot": [0, 0, 14], "mat": "gummy", "color": "#c42b38"},
+      {"id": "jujube_shine", "shape": "oval", "parent": "jujube_group", "pos": [-8, -10, 24], "size": [5, 9, 4], "rot": [0, 0, 16], "mat": "glow", "color": "#ff9da6"},
+      {"id": "jujube_stem", "shape": "capsule", "parent": "jujube_group", "pos": [4, -32, 2], "size": [3.5, 14], "rot": [0, 0, 18], "mat": "wood", "color": "#7c4b2d"},
+      {"id": "berry_group", "shape": "group", "pos": [640, 232, 48], "visible": false},
+      {"id": "berry_cone", "shape": "cone", "parent": "berry_group", "pos": [0, 10, 0], "size": [29, 48], "rot": [0, 0, 180], "scale": [1.0, 1.0, 0.85], "mat": "gummy", "color": "#f03c52"},
+      {"id": "berry_top", "shape": "oval", "parent": "berry_group", "pos": [0, -12, 0], "size": [29, 20, 26], "mat": "gummy", "color": "#f03c52"},
+      {"id": "berry_cap", "shape": "star", "parent": "berry_group", "pos": [0, -28, 6], "size": [26, 14, 14], "rot": [20, 0, 0], "mat": "leaf", "color": "#4eb846"},
+      {"id": "berry_stem", "shape": "capsule", "parent": "berry_group", "pos": [0, -37, 4], "size": [3.5, 14], "rot": [0, 0, -12], "mat": "leaf", "color": "#3f9e38"},
+      {"id": "berry_seed_l", "shape": "oval", "parent": "berry_group", "pos": [-11, 2, 23], "size": [4, 5, 3], "mat": "gold", "color": "#ffe169"},
+      {"id": "berry_seed_r", "shape": "oval", "parent": "berry_group", "pos": [11, 6, 23], "size": [4, 5, 3], "mat": "gold", "color": "#ffe169"},
+      {"id": "plate_star_l", "shape": "star", "pos": [468, 224, 44], "size": [22, 22, 10], "mat": "glow", "color": "#ffd84d", "visible": false},
+      {"id": "plate_star_r", "shape": "star", "pos": [812, 224, 44], "size": [22, 22, 10], "mat": "glow", "color": "#ffd84d", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [324, 224, 38], "size": [124, 93], "tex": "illus", "card": 284, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 284,
+      "char": "西",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推上大西瓜",
+      "verb": "slide",
+      "goal": {
+        "node": "melon_wm",
+        "axis": "right",
+        "dist": 210,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "platter_knob", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "melon_wm", "to": [556, 366, 36], "arc": 36, "dur": 0.34, "ease": "bounce"},
+        {"op": "scale", "target": "melon_wm", "to": [0.92, 0.92, 0.92], "dur": 0.28},
+        {"op": "show", "target": "hd_rind", "pop": true, "dur": 0.32, "delay": 0.1},
+        {"op": "show", "target": "hd_flesh", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "show", "target": "hd_dew", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "melon_wm", "style": "spark"}
+      ]
+    },
+    {
+      "card": 285,
+      "char": "瓜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动盘子摆甜瓜",
+      "verb": "dial",
+      "goal": {
+        "node": "platter_turntable",
+        "axis": "y",
+        "from_deg": 0,
+        "to_deg": -70,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "hd_flesh", "prop": "scale", "to": [1.1, 1.1, 1.1]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "platter_turntable", "to": [0, -70, 0], "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "hd_flesh", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "center_slot", "color": "$accent", "glow": 0.85, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "platter_turntable", "style": "star"}
+      ]
+    },
+    {
+      "card": 286,
+      "char": "枣",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "中间放红枣",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "jujube_group", "to": "center_slot", "snap_r": 108, "drop_offset": [0, -28, 12]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "center_slot", "pop": true, "dur": 0.22},
+        {"op": "move", "target": "jujube_group", "to": [640, 368, 42], "arc": 48, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "jujube_group", "to": [1.08, 1.08, 1.08], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "berry_group", "pop": true, "dur": 0.38, "delay": 0.14},
+        {"op": "burst", "target": "jujube_group", "style": "spark"}
+      ]
+    },
+    {
+      "card": 287,
+      "char": "莓",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "顶上放草莓",
+      "verb": "tap",
+      "goal": {
+        "targets": ["berry_group"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "berry_group", "to": [640, 304, 48], "arc": 24, "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "berry_group", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "plate_star_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "plate_star_r", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.38, "delay": 0.16},
+        {"op": "burst", "target": "berry_group", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "great",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "berry_group", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "plate_star_l", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "plate_star_r", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "platter_turntable", "style": "star"}
+    ]
+  }
+}

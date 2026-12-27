@@ -1,0 +1,7 @@
+# 仅语音合成、音频检查、模型和标题生成时需要。普通打包不依赖这些 Python 扩展。
+numpy==2.4.6
+scipy==1.17.1
+soundfile==0.14.0
+onnxruntime==1.32.0
+sherpa-onnx==2.0.4
+fonttools==4.69.1

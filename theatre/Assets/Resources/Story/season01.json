@@ -1,0 +1,3456 @@
+{
+  "season": 1,
+  "title": "花园和海岸",
+  "chapters": [
+    {
+      "id": "garden01",
+      "episode": 1,
+      "title": "露珠叫早",
+      "guest": "团团",
+      "gift": "露珠叫早纪念章",
+      "giftMesh": "drop",
+      "emblem": "drop",
+      "props": [
+        "bell",
+        "leaf",
+        "drop"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "第一颗露珠醒了，草地还在打呵欠。",
+          "guide": "line004",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "bell",
+            "leaf"
+          ],
+          "options": [
+            "摇醒小铃",
+            "翻开叶子"
+          ],
+          "steps": [
+            "line006",
+            "line007"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "twins",
+          "line": "丁零，远处的瓢虫伸了个懒腰。",
+          "guide": "line011",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "bell",
+            "leaf",
+            "drop"
+          ],
+          "options": [
+            "铃铛",
+            "叶子",
+            "水滴"
+          ],
+          "route": 1,
+          "order": "112020",
+          "targets": "",
+          "reprise": "丁零，远处的瓢虫伸了个懒腰。"
+        },
+        {
+          "id": "route2",
+          "play": "deliver",
+          "line": "叶背的小蜗牛探出了触角。",
+          "guide": "line013",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "bell",
+            "leaf",
+            "drop"
+          ],
+          "options": [
+            "铃铛",
+            "叶子",
+            "水滴"
+          ],
+          "route": 2,
+          "order": "201",
+          "targets": "",
+          "reprise": "叶背的小蜗牛探出了触角。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "bell",
+            "leaf",
+            "drop"
+          ],
+          "options": [
+            "铃铛",
+            "叶子",
+            "水滴"
+          ],
+          "order": "201",
+          "assist": "团团"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "慢慢按住，帮它暖一暖。",
+          "guide": "line015",
+          "caption": "慢慢按住，帮它暖一暖。",
+          "hint": "line015",
+          "items": [
+            "bell"
+          ],
+          "options": [
+            "铃铛"
+          ],
+          "skill": "warm",
+          "order": "",
+          "outcome": "drop"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "等太阳爬上树梢，大家都到齐了。",
+          "guide": "line009",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "drop"
+          ],
+          "options": [
+            "水滴"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden02",
+      "episode": 2,
+      "title": "留一块面包",
+      "guest": "果果",
+      "gift": "留一块面包纪念章",
+      "giftMesh": "shoe",
+      "emblem": "shoe",
+      "props": [
+        "bread",
+        "cup",
+        "shoe"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "野餐垫上多了一双没穿过的小鞋。",
+          "guide": "line016",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "bread",
+            "cup"
+          ],
+          "options": [
+            "分面包",
+            "倒一杯水"
+          ],
+          "steps": [
+            "line017",
+            "line018"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bloom",
+          "line": "面包掰成小块，正好够新朋友尝尝。",
+          "guide": "line021",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "bread",
+            "cup",
+            "shoe"
+          ],
+          "options": [
+            "面包",
+            "水杯",
+            "鞋子"
+          ],
+          "route": 1,
+          "order": "",
+          "targets": "",
+          "reprise": "面包掰成小块，正好够新朋友尝尝。"
+        },
+        {
+          "id": "route2",
+          "play": "mosaic",
+          "line": "鞋尖朝着小水杯挪了一小步。",
+          "guide": "line023",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "面包",
+            "水杯",
+            "鞋子"
+          ],
+          "route": 2,
+          "order": "120",
+          "targets": "",
+          "reprise": "鞋尖朝着小水杯挪了一小步。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "bread",
+            "cup",
+            "shoe"
+          ],
+          "options": [
+            "面包",
+            "水杯",
+            "鞋子"
+          ],
+          "order": "201",
+          "assist": "果果"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "把一样的两件物品连起来。",
+          "guide": "line025",
+          "caption": "把一样的两件物品连起来。",
+          "hint": "line025",
+          "items": [
+            "bread",
+            "cup",
+            "cup",
+            "bread"
+          ],
+          "options": [
+            "面包",
+            "水杯",
+            "水杯",
+            "面包"
+          ],
+          "skill": "pair",
+          "order": "10",
+          "outcome": "shoe"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "一只害羞的田鼠坐到了大家中间。",
+          "guide": "line020",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "shoe"
+          ],
+          "options": [
+            "鞋子"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden03",
+      "episode": 3,
+      "title": "背风的小旗",
+      "guest": "卷卷",
+      "gift": "背风的小旗纪念章",
+      "giftMesh": "ball",
+      "emblem": "ball",
+      "props": [
+        "flag",
+        "ribbon",
+        "ball"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "赛跑快开始了，起点的旗子却倒下了。",
+          "guide": "line026",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "flag",
+            "ribbon"
+          ],
+          "options": [
+            "扶起旗子",
+            "系上彩带"
+          ],
+          "steps": [
+            "line027",
+            "line028"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "seek",
+          "line": "我们找到了绑旗杆的细线。",
+          "guide": "line031",
+          "caption": "看看上面的样品，找到一样的。",
+          "hint": "line032",
+          "items": [
+            "flag",
+            "ribbon",
+            "ball"
+          ],
+          "options": [
+            "小旗",
+            "彩带",
+            "皮球"
+          ],
+          "route": 1,
+          "order": "011202",
+          "targets": "102",
+          "reprise": "我们找到了绑旗杆的细线。"
+        },
+        {
+          "id": "route2",
+          "play": "score",
+          "line": "风从彩带飘起的方向跑来了。",
+          "guide": "line033",
+          "caption": "从左到右，照着小图点一遍。",
+          "hint": "line034",
+          "items": [
+            "flag",
+            "ribbon",
+            "ball"
+          ],
+          "options": [
+            "小旗",
+            "彩带",
+            "皮球"
+          ],
+          "route": 2,
+          "order": "0120",
+          "targets": "",
+          "reprise": "风从彩带飘起的方向跑来了。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "flag"
+          ],
+          "options": [
+            "小旗"
+          ],
+          "order": "201",
+          "assist": "卷卷"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "沿着小路，一个接一个找下去。",
+          "guide": "line035",
+          "caption": "沿着小路，一个接一个找下去。",
+          "hint": "line035",
+          "items": [
+            "flag",
+            "ball",
+            "ribbon",
+            "badge"
+          ],
+          "options": [
+            "小旗",
+            "皮球",
+            "彩带",
+            "徽章"
+          ],
+          "skill": "track",
+          "order": "0213",
+          "outcome": "ball"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "最后一名也笑着穿过了彩带。",
+          "guide": "line030",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "ball"
+          ],
+          "options": [
+            "皮球"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden04",
+      "episode": 4,
+      "title": "花园借书证",
+      "guest": "小穗",
+      "gift": "花园借书证纪念章",
+      "giftMesh": "pencil",
+      "emblem": "pencil",
+      "props": [
+        "book",
+        "stamp",
+        "pencil"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "树下的借书屋今天第一次开门。",
+          "guide": "line036",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "book",
+            "stamp"
+          ],
+          "options": [
+            "借图画书",
+            "盖个章"
+          ],
+          "steps": [
+            "line037",
+            "line038"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "deliver",
+          "line": "第一页画着一条长长的路。",
+          "guide": "line040",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "book",
+            "stamp",
+            "pencil"
+          ],
+          "options": [
+            "图书",
+            "印章",
+            "铅笔"
+          ],
+          "route": 1,
+          "order": "120",
+          "targets": "",
+          "reprise": "第一页画着一条长长的路。"
+        },
+        {
+          "id": "route2",
+          "play": "scales",
+          "line": "红印子干了，借书证做好了。",
+          "guide": "line041",
+          "caption": "点多的那一边，分到两边一样多。",
+          "hint": "line042",
+          "items": [
+            "book",
+            "stamp"
+          ],
+          "options": [
+            "图书",
+            "印章"
+          ],
+          "route": 2,
+          "order": "1531",
+          "targets": "",
+          "reprise": "红印子干了，借书证做好了。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "book",
+            "stamp",
+            "pencil"
+          ],
+          "options": [
+            "图书",
+            "印章",
+            "铅笔"
+          ],
+          "order": "120",
+          "assist": "小穗"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "把上面的小物放进下面的托盘。",
+          "guide": "line043",
+          "caption": "把上面的小物放进下面的托盘。",
+          "hint": "line043",
+          "items": [
+            "pencil",
+            "tray"
+          ],
+          "options": [
+            "铅笔",
+            "托盘"
+          ],
+          "skill": "catch",
+          "order": "",
+          "outcome": "pencil"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "看完的书回到了干燥的木头架子上。",
+          "guide": "line039",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "pencil"
+          ],
+          "options": [
+            "铅笔"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden05",
+      "episode": 5,
+      "title": "闻一闻春天",
+      "guest": "阿沐",
+      "gift": "闻一闻春天纪念章",
+      "giftMesh": "butterfly",
+      "emblem": "butterfly",
+      "props": [
+        "flower",
+        "berry",
+        "butterfly"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "有一阵甜甜的香味越过了矮篱笆。",
+          "guide": "line044",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "flower",
+            "berry"
+          ],
+          "options": [
+            "找小花",
+            "找小果子"
+          ],
+          "steps": [
+            "line045",
+            "line046"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "mosaic",
+          "line": "花瓣上躲着忙碌的客人。",
+          "guide": "line048",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "花朵",
+            "浆果",
+            "蝴蝶"
+          ],
+          "route": 1,
+          "order": "201",
+          "targets": "",
+          "reprise": "花瓣上躲着忙碌的客人。"
+        },
+        {
+          "id": "route2",
+          "play": "bridge",
+          "line": "一颗红果子从叶子下面露了出来。",
+          "guide": "line049",
+          "caption": "跟着光点，点亮六块踏脚石。",
+          "hint": "line050",
+          "items": [
+            "flower",
+            "berry",
+            "butterfly"
+          ],
+          "options": [
+            "花朵",
+            "浆果",
+            "蝴蝶"
+          ],
+          "route": 2,
+          "order": "031425",
+          "targets": "",
+          "reprise": "一颗红果子从叶子下面露了出来。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "flower",
+            "berry",
+            "butterfly"
+          ],
+          "options": [
+            "花朵",
+            "浆果",
+            "蝴蝶"
+          ],
+          "order": "120",
+          "assist": "阿沐"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "三件东西里，找找浆果。",
+          "guide": "line051",
+          "caption": "三件东西里，找找浆果。",
+          "hint": "line051",
+          "items": [
+            "flower",
+            "berry",
+            "butterfly"
+          ],
+          "options": [
+            "花朵",
+            "浆果",
+            "蝴蝶"
+          ],
+          "skill": "pick",
+          "order": "1",
+          "outcome": "butterfly"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "春天的香味原来有这么多种。",
+          "guide": "line047",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "butterfly"
+          ],
+          "options": [
+            "蝴蝶"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden06",
+      "episode": 6,
+      "title": "云朵的影子",
+      "guest": "蓝蓝",
+      "gift": "云朵的影子纪念章",
+      "giftMesh": "leaf",
+      "emblem": "leaf",
+      "props": [
+        "cloud",
+        "sun",
+        "leaf"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "地上的凉斑怎么自己跑起来了？",
+          "guide": "line052",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "cloud",
+            "sun"
+          ],
+          "options": [
+            "抬头看云",
+            "看看太阳"
+          ],
+          "steps": [
+            "line053",
+            "line054"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "score",
+          "line": "白云换了个姿势，凉斑也变了。",
+          "guide": "line056",
+          "caption": "从左到右，照着小图点一遍。",
+          "hint": "line034",
+          "items": [
+            "cloud",
+            "sun",
+            "leaf"
+          ],
+          "options": [
+            "云朵",
+            "太阳",
+            "叶子"
+          ],
+          "route": 1,
+          "order": "10212",
+          "targets": "",
+          "reprise": "白云换了个姿势，凉斑也变了。"
+        },
+        {
+          "id": "route2",
+          "play": "twins",
+          "line": "阳光从云边钻出来了。",
+          "guide": "line057",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "cloud",
+            "sun",
+            "leaf"
+          ],
+          "options": [
+            "云朵",
+            "太阳",
+            "叶子"
+          ],
+          "route": 2,
+          "order": "012201",
+          "targets": "",
+          "reprise": "阳光从云边钻出来了。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "cloud"
+          ],
+          "options": [
+            "云朵"
+          ],
+          "order": "120",
+          "assist": "蓝蓝"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "选一件你想带走的礼物。",
+          "guide": "line058",
+          "caption": "选一件你想带走的礼物。",
+          "hint": "line058",
+          "items": [
+            "cloud",
+            "sun",
+            "leaf"
+          ],
+          "options": [
+            "云朵",
+            "太阳",
+            "叶子"
+          ],
+          "skill": "choose",
+          "order": "",
+          "outcome": "leaf"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "小伙伴们跟着影子玩起了捉迷藏。",
+          "guide": "line055",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "leaf"
+          ],
+          "options": [
+            "叶子"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden07",
+      "episode": 7,
+      "title": "寄到隔壁",
+      "guest": "栗栗",
+      "gift": "寄到隔壁纪念章",
+      "giftMesh": "stamp",
+      "emblem": "stamp",
+      "props": [
+        "letter",
+        "paw",
+        "stamp"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "一封没写门牌的信落在信箱旁。",
+          "guide": "line059",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "letter",
+            "paw"
+          ],
+          "options": [
+            "读读信封",
+            "找找脚印"
+          ],
+          "steps": [
+            "line060",
+            "line061"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "scales",
+          "line": "信封上画着一只圆圆的爪子。",
+          "guide": "line063",
+          "caption": "点多的那一边，分到两边一样多。",
+          "hint": "line042",
+          "items": [
+            "letter",
+            "paw"
+          ],
+          "options": [
+            "信封",
+            "爪印"
+          ],
+          "route": 1,
+          "order": "5135",
+          "targets": "",
+          "reprise": "信封上画着一只圆圆的爪子。"
+        },
+        {
+          "id": "route2",
+          "play": "bloom",
+          "line": "小小的脚印一路通向隔壁。",
+          "guide": "line064",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "letter",
+            "paw",
+            "stamp"
+          ],
+          "options": [
+            "信封",
+            "爪印",
+            "印章"
+          ],
+          "route": 2,
+          "order": "",
+          "targets": "",
+          "reprise": "小小的脚印一路通向隔壁。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "letter",
+            "paw",
+            "stamp"
+          ],
+          "options": [
+            "信封",
+            "爪印",
+            "印章"
+          ],
+          "order": "012",
+          "assist": "栗栗"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "转一转，让两件小物都朝上。",
+          "guide": "line065",
+          "caption": "转一转，让两件小物都朝上。",
+          "hint": "line065",
+          "items": [
+            "letter",
+            "paw"
+          ],
+          "options": [
+            "信封",
+            "爪印"
+          ],
+          "skill": "align",
+          "order": "12",
+          "outcome": "stamp"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "隔壁的小猫给邮差画了一张笑脸。",
+          "guide": "line062",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "stamp"
+          ],
+          "options": [
+            "印章"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden08",
+      "episode": 8,
+      "title": "风吹泡泡",
+      "guest": "铃铃",
+      "gift": "风吹泡泡纪念章",
+      "giftMesh": "ball",
+      "emblem": "ball",
+      "props": [
+        "bubble",
+        "leaf",
+        "ball"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "一排泡泡卡在草地的细枝中间。",
+          "guide": "line066",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "bubble",
+            "leaf"
+          ],
+          "options": [
+            "轻轻吹气",
+            "拿开树枝"
+          ],
+          "steps": [
+            "line067",
+            "line068"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bridge",
+          "line": "泡泡离开了树枝，没有破。",
+          "guide": "line070",
+          "caption": "跟着光点，点亮六块踏脚石。",
+          "hint": "line050",
+          "items": [
+            "bubble",
+            "leaf",
+            "ball"
+          ],
+          "options": [
+            "泡泡",
+            "叶子",
+            "皮球"
+          ],
+          "route": 1,
+          "order": "013452",
+          "targets": "",
+          "reprise": "泡泡离开了树枝，没有破。"
+        },
+        {
+          "id": "route2",
+          "play": "seek",
+          "line": "抬高一点点，给泡泡留条路。",
+          "guide": "line071",
+          "caption": "看看上面的样品，找到一样的。",
+          "hint": "line032",
+          "items": [
+            "bubble",
+            "leaf",
+            "ball"
+          ],
+          "options": [
+            "泡泡",
+            "叶子",
+            "皮球"
+          ],
+          "route": 2,
+          "order": "210021",
+          "targets": "102",
+          "reprise": "抬高一点点，给泡泡留条路。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "bubble",
+            "leaf",
+            "ball"
+          ],
+          "options": [
+            "泡泡",
+            "叶子",
+            "皮球"
+          ],
+          "order": "012",
+          "assist": "铃铃"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "跟着亮光，把礼物传一圈。",
+          "guide": "line072",
+          "caption": "跟着亮光，把礼物传一圈。",
+          "hint": "line072",
+          "items": [
+            "bubble",
+            "leaf",
+            "ball"
+          ],
+          "options": [
+            "泡泡",
+            "叶子",
+            "皮球"
+          ],
+          "skill": "pass",
+          "order": "210",
+          "outcome": "ball"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "一大一小两个泡泡飞向了池塘。",
+          "guide": "line069",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "ball"
+          ],
+          "options": [
+            "皮球"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden09",
+      "episode": 9,
+      "title": "午睡的门铃",
+      "guest": "团团",
+      "gift": "午睡的门铃纪念章",
+      "giftMesh": "satchel",
+      "emblem": "satchel",
+      "props": [
+        "bell",
+        "ribbon",
+        "satchel"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "新来的邻居在休息，门铃却响个不停。",
+          "guide": "line073",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "bell",
+            "ribbon"
+          ],
+          "options": [
+            "收好小铃",
+            "系个蝴蝶结"
+          ],
+          "steps": [
+            "line074",
+            "line075"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "twins",
+          "line": "把铃放进软软的布袋里。",
+          "guide": "line077",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "bell",
+            "ribbon",
+            "satchel"
+          ],
+          "options": [
+            "铃铛",
+            "彩带",
+            "背包"
+          ],
+          "route": 1,
+          "order": "012201",
+          "targets": "",
+          "reprise": "把铃放进软软的布袋里。"
+        },
+        {
+          "id": "route2",
+          "play": "deliver",
+          "line": "两条彩带轻轻抱住了铃铛。",
+          "guide": "line078",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "bell",
+            "ribbon",
+            "satchel"
+          ],
+          "options": [
+            "铃铛",
+            "彩带",
+            "背包"
+          ],
+          "route": 2,
+          "order": "120",
+          "targets": "",
+          "reprise": "两条彩带轻轻抱住了铃铛。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "bell"
+          ],
+          "options": [
+            "铃铛"
+          ],
+          "order": "012",
+          "assist": "团团"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "从亮点开始，绕一圈再回到原点。",
+          "guide": "line079",
+          "caption": "从亮点开始，绕一圈再回到原点。",
+          "hint": "line079",
+          "items": [
+            "bell",
+            "ribbon",
+            "satchel"
+          ],
+          "options": [
+            "铃铛",
+            "彩带",
+            "背包"
+          ],
+          "skill": "weave",
+          "order": "0120",
+          "outcome": "satchel"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "邻居睡醒后，拉着大家一起去散步。",
+          "guide": "line076",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "satchel"
+          ],
+          "options": [
+            "背包"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden10",
+      "episode": 10,
+      "title": "会合的小路",
+      "guest": "小穗",
+      "gift": "会合的小路纪念章",
+      "giftMesh": "paw",
+      "emblem": "paw",
+      "props": [
+        "pencil",
+        "flag",
+        "paw"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "岔路上少了一块路牌，朋友还在等。",
+          "guide": "line080",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "pencil",
+            "flag"
+          ],
+          "options": [
+            "画个箭头",
+            "留下小旗"
+          ],
+          "steps": [
+            "line081",
+            "line082"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bloom",
+          "line": "粗粗的箭头指向前方。",
+          "guide": "line084",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "pencil",
+            "flag",
+            "paw"
+          ],
+          "options": [
+            "铅笔",
+            "小旗",
+            "爪印"
+          ],
+          "route": 1,
+          "order": "",
+          "targets": "",
+          "reprise": "粗粗的箭头指向前方。"
+        },
+        {
+          "id": "route2",
+          "play": "mosaic",
+          "line": "红旗从草丛上面露了出来。",
+          "guide": "line085",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "铅笔",
+            "小旗",
+            "爪印"
+          ],
+          "route": 2,
+          "order": "201",
+          "targets": "",
+          "reprise": "红旗从草丛上面露了出来。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "pencil",
+            "flag",
+            "paw"
+          ],
+          "options": [
+            "铅笔",
+            "小旗",
+            "爪印"
+          ],
+          "order": "102",
+          "assist": "小穗"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "上面和下面哪里不同？点点下面那一个。",
+          "guide": "line086",
+          "caption": "上面和下面哪里不同？点点下面那一个。",
+          "hint": "line086",
+          "items": [
+            "pencil",
+            "flag",
+            "paw",
+            "robot",
+            "flag",
+            "paw"
+          ],
+          "options": [
+            "铅笔",
+            "小旗",
+            "爪印",
+            "机器人",
+            "小旗",
+            "爪印"
+          ],
+          "skill": "compare",
+          "order": "3",
+          "outcome": "paw"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "大家在同一棵大树下碰了头。",
+          "guide": "line083",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "paw"
+          ],
+          "options": [
+            "爪印"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden11",
+      "episode": 11,
+      "title": "会飞的花",
+      "guest": "果果",
+      "gift": "会飞的花纪念章",
+      "giftMesh": "pot",
+      "emblem": "pot",
+      "props": [
+        "butterfly",
+        "flower",
+        "pot"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "一朵花从花盆里飞走了。",
+          "guide": "line087",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "butterfly",
+            "flower"
+          ],
+          "options": [
+            "追着看看",
+            "等它回来"
+          ],
+          "steps": [
+            "line088",
+            "line089"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "seek",
+          "line": "它停下来，张开两只小翅膀。",
+          "guide": "line091",
+          "caption": "看看上面的样品，找到一样的。",
+          "hint": "line032",
+          "items": [
+            "butterfly",
+            "flower",
+            "pot"
+          ],
+          "options": [
+            "蝴蝶",
+            "花朵",
+            "花盆"
+          ],
+          "route": 1,
+          "order": "210021",
+          "targets": "102",
+          "reprise": "它停下来，张开两只小翅膀。"
+        },
+        {
+          "id": "route2",
+          "play": "score",
+          "line": "花盆旁多了一对细细的触角。",
+          "guide": "line092",
+          "caption": "从左到右，照着小图点一遍。",
+          "hint": "line034",
+          "items": [
+            "butterfly",
+            "flower",
+            "pot"
+          ],
+          "options": [
+            "蝴蝶",
+            "花朵",
+            "花盆"
+          ],
+          "route": 2,
+          "order": "10212",
+          "targets": "",
+          "reprise": "花盆旁多了一对细细的触角。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "butterfly",
+            "flower",
+            "pot"
+          ],
+          "options": [
+            "蝴蝶",
+            "花朵",
+            "花盆"
+          ],
+          "order": "102",
+          "assist": "果果"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "把上面的东西都收到包里。",
+          "guide": "line093",
+          "caption": "把上面的东西都收到包里。",
+          "hint": "line093",
+          "items": [
+            "butterfly",
+            "flower",
+            "satchel"
+          ],
+          "options": [
+            "蝴蝶",
+            "花朵",
+            "背包"
+          ],
+          "skill": "gather",
+          "order": "",
+          "outcome": "pot"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "会飞的花原来是来喝花蜜的蝴蝶。",
+          "guide": "line090",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "pot"
+          ],
+          "options": [
+            "花盆"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden12",
+      "episode": 12,
+      "title": "树洞收纳铺",
+      "guest": "卷卷",
+      "gift": "树洞收纳铺纪念章",
+      "giftMesh": "key",
+      "emblem": "key",
+      "props": [
+        "case",
+        "satchel",
+        "key"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "树洞要清扫啦，心爱的东西放哪里呢？",
+          "guide": "line094",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "case",
+            "satchel"
+          ],
+          "options": [
+            "放进箱子",
+            "装进背包"
+          ],
+          "steps": [
+            "line095",
+            "line096"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "deliver",
+          "line": "小箱子能把零碎的东西装好。",
+          "guide": "line098",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "case",
+            "satchel",
+            "key"
+          ],
+          "options": [
+            "小盒子",
+            "背包",
+            "钥匙"
+          ],
+          "route": 1,
+          "order": "201",
+          "targets": "",
+          "reprise": "小箱子能把零碎的东西装好。"
+        },
+        {
+          "id": "route2",
+          "play": "scales",
+          "line": "常用的东西放在背包最外面。",
+          "guide": "line099",
+          "caption": "点多的那一边，分到两边一样多。",
+          "hint": "line042",
+          "items": [
+            "case",
+            "satchel"
+          ],
+          "options": [
+            "小盒子",
+            "背包"
+          ],
+          "route": 2,
+          "order": "5135",
+          "targets": "",
+          "reprise": "常用的东西放在背包最外面。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "case"
+          ],
+          "options": [
+            "小盒子"
+          ],
+          "order": "102",
+          "assist": "卷卷"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "从上往下，依次收好前两件。",
+          "guide": "line100",
+          "caption": "从上往下，依次收好前两件。",
+          "hint": "line100",
+          "items": [
+            "case",
+            "satchel",
+            "key"
+          ],
+          "options": [
+            "小盒子",
+            "背包",
+            "钥匙"
+          ],
+          "skill": "lower",
+          "order": "01",
+          "outcome": "key"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "树洞空出了一块能跳舞的地板。",
+          "guide": "line097",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "key"
+          ],
+          "options": [
+            "钥匙"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden13",
+      "episode": 13,
+      "title": "草地合照",
+      "guest": "阿沐",
+      "gift": "草地合照纪念章",
+      "giftMesh": "clover",
+      "emblem": "clover",
+      "props": [
+        "camera",
+        "paw",
+        "clover"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "春游要结束了，还有谁没站进队伍？",
+          "guide": "line101",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "camera",
+            "paw"
+          ],
+          "options": [
+            "举起相机",
+            "找小脚印"
+          ],
+          "steps": [
+            "line102",
+            "line103"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "mosaic",
+          "line": "镜头里还空着一个小位置。",
+          "guide": "line105",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "相机",
+            "爪印",
+            "三叶草"
+          ],
+          "route": 1,
+          "order": "120",
+          "targets": "",
+          "reprise": "镜头里还空着一个小位置。"
+        },
+        {
+          "id": "route2",
+          "play": "bridge",
+          "line": "一串脚印从花丛后走了出来。",
+          "guide": "line106",
+          "caption": "跟着光点，点亮六块踏脚石。",
+          "hint": "line050",
+          "items": [
+            "camera",
+            "paw",
+            "clover"
+          ],
+          "options": [
+            "相机",
+            "爪印",
+            "三叶草"
+          ],
+          "route": 2,
+          "order": "013452",
+          "targets": "",
+          "reprise": "一串脚印从花丛后走了出来。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "camera",
+            "paw",
+            "clover"
+          ],
+          "options": [
+            "相机",
+            "爪印",
+            "三叶草"
+          ],
+          "order": "201",
+          "assist": "阿沐"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "点开外面两层，看看藏着什么。",
+          "guide": "line107",
+          "caption": "点开外面两层，看看藏着什么。",
+          "hint": "line107",
+          "items": [
+            "paper",
+            "case",
+            "clover"
+          ],
+          "options": [
+            "纸片",
+            "小盒子",
+            "三叶草"
+          ],
+          "skill": "peel",
+          "order": "01",
+          "outcome": "clover"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "咔嚓，每一位朋友都在照片里。",
+          "guide": "line104",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "clover"
+          ],
+          "options": [
+            "三叶草"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden14",
+      "episode": 14,
+      "title": "贝壳里的风",
+      "guest": "蓝蓝",
+      "gift": "贝壳里的风纪念章",
+      "giftMesh": "bubble",
+      "emblem": "bubble",
+      "props": [
+        "ear",
+        "drop",
+        "bubble"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "小小的海螺里怎么会有风声？",
+          "guide": "line108",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "ear",
+            "drop"
+          ],
+          "options": [
+            "侧耳听听",
+            "接一滴水"
+          ],
+          "steps": [
+            "line109",
+            "line110"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "score",
+          "line": "沙沙声轻轻地绕了一个弯。",
+          "guide": "line112",
+          "caption": "从左到右，照着小图点一遍。",
+          "hint": "line034",
+          "items": [
+            "ear",
+            "drop",
+            "bubble"
+          ],
+          "options": [
+            "耳朵",
+            "水滴",
+            "泡泡"
+          ],
+          "route": 1,
+          "order": "0120",
+          "targets": "",
+          "reprise": "沙沙声轻轻地绕了一个弯。"
+        },
+        {
+          "id": "route2",
+          "play": "twins",
+          "line": "水滴落下，发出另一个声音。",
+          "guide": "line113",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "ear",
+            "drop",
+            "bubble"
+          ],
+          "options": [
+            "耳朵",
+            "水滴",
+            "泡泡"
+          ],
+          "route": 2,
+          "order": "112020",
+          "targets": "",
+          "reprise": "水滴落下，发出另一个声音。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "ear",
+            "drop",
+            "bubble"
+          ],
+          "options": [
+            "耳朵",
+            "水滴",
+            "泡泡"
+          ],
+          "order": "201",
+          "assist": "蓝蓝"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "按住一会儿，让它变小。",
+          "guide": "line114",
+          "caption": "按住一会儿，让它变小。",
+          "hint": "line114",
+          "items": [
+            "ear"
+          ],
+          "options": [
+            "耳朵"
+          ],
+          "skill": "shrink",
+          "order": "",
+          "outcome": "bubble"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "闭上眼睛，大家也认得海边的声音。",
+          "guide": "line111",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "bubble"
+          ],
+          "options": [
+            "泡泡"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden15",
+      "episode": 15,
+      "title": "午后的凉亭",
+      "guest": "小穗",
+      "gift": "午后的凉亭纪念章",
+      "giftMesh": "sun",
+      "emblem": "sun",
+      "props": [
+        "cloud",
+        "leaf",
+        "sun"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "太阳晒热了长椅，大家想找个阴凉地。",
+          "guide": "line115",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "cloud",
+            "leaf"
+          ],
+          "options": [
+            "找片云",
+            "搭个棚子"
+          ],
+          "steps": [
+            "line116",
+            "line117"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "scales",
+          "line": "云影带来了一小会儿清凉。",
+          "guide": "line119",
+          "caption": "点多的那一边，分到两边一样多。",
+          "hint": "line042",
+          "items": [
+            "cloud",
+            "leaf"
+          ],
+          "options": [
+            "云朵",
+            "叶子"
+          ],
+          "route": 1,
+          "order": "1531",
+          "targets": "",
+          "reprise": "云影带来了一小会儿清凉。"
+        },
+        {
+          "id": "route2",
+          "play": "bloom",
+          "line": "大叶子在头顶连成了屋檐。",
+          "guide": "line120",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "cloud",
+            "leaf",
+            "sun"
+          ],
+          "options": [
+            "云朵",
+            "叶子",
+            "太阳"
+          ],
+          "route": 2,
+          "order": "",
+          "targets": "",
+          "reprise": "大叶子在头顶连成了屋檐。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "cloud"
+          ],
+          "options": [
+            "云朵"
+          ],
+          "order": "201",
+          "assist": "小穗"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "慢慢按住，把泡泡吹大。",
+          "guide": "line121",
+          "caption": "慢慢按住，把泡泡吹大。",
+          "hint": "line121",
+          "items": [
+            "bubble"
+          ],
+          "options": [
+            "泡泡"
+          ],
+          "skill": "inflate",
+          "order": "",
+          "outcome": "sun"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "长椅慢慢凉下来，够大家一起坐了。",
+          "guide": "line118",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "sun"
+          ],
+          "options": [
+            "太阳"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden16",
+      "episode": 16,
+      "title": "码头的绳结",
+      "guest": "栗栗",
+      "gift": "码头的绳结纪念章",
+      "giftMesh": "flag",
+      "emblem": "flag",
+      "props": [
+        "ribbon",
+        "handle",
+        "flag"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "系小船的绳子缠在木桩上了。",
+          "guide": "line122",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "ribbon",
+            "handle"
+          ],
+          "options": [
+            "松开彩带",
+            "帮忙拉住"
+          ],
+          "steps": [
+            "line123",
+            "line124"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bridge",
+          "line": "先把外面一圈慢慢松开。",
+          "guide": "line126",
+          "caption": "跟着光点，点亮六块踏脚石。",
+          "hint": "line050",
+          "items": [
+            "ribbon",
+            "handle",
+            "flag"
+          ],
+          "options": [
+            "彩带",
+            "把手",
+            "小旗"
+          ],
+          "route": 1,
+          "order": "031425",
+          "targets": "",
+          "reprise": "先把外面一圈慢慢松开。"
+        },
+        {
+          "id": "route2",
+          "play": "seek",
+          "line": "握住把手，小船就停稳了。",
+          "guide": "line127",
+          "caption": "看看上面的样品，找到一样的。",
+          "hint": "line032",
+          "items": [
+            "ribbon",
+            "handle",
+            "flag"
+          ],
+          "options": [
+            "彩带",
+            "把手",
+            "小旗"
+          ],
+          "route": 2,
+          "order": "011202",
+          "targets": "102",
+          "reprise": "握住把手，小船就停稳了。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "ribbon",
+            "handle",
+            "flag"
+          ],
+          "options": [
+            "彩带",
+            "把手",
+            "小旗"
+          ],
+          "order": "120",
+          "assist": "栗栗"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "亮灯再点，两盏灯依次放行。",
+          "guide": "line128",
+          "caption": "亮灯再点，两盏灯依次放行。",
+          "hint": "line128",
+          "items": [
+            "ribbon",
+            "handle"
+          ],
+          "options": [
+            "彩带",
+            "把手"
+          ],
+          "skill": "release",
+          "order": "01",
+          "outcome": "flag"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "大家在岸边向出发的小船挥挥手。",
+          "guide": "line125",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "flag"
+          ],
+          "options": [
+            "小旗"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden17",
+      "episode": 17,
+      "title": "冰块去哪了",
+      "guest": "团团",
+      "gift": "冰块去哪了纪念章",
+      "giftMesh": "drop",
+      "emblem": "drop",
+      "props": [
+        "ice",
+        "cup",
+        "drop"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "杯子里的小冰块越来越小。",
+          "guide": "line129",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "ice",
+            "cup"
+          ],
+          "options": [
+            "看看冰块",
+            "看看杯底"
+          ],
+          "steps": [
+            "line130",
+            "line131"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "twins",
+          "line": "冰块的边角变得圆圆的。",
+          "guide": "line133",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "ice",
+            "cup",
+            "drop"
+          ],
+          "options": [
+            "冰块",
+            "水杯",
+            "水滴"
+          ],
+          "route": 1,
+          "order": "112020",
+          "targets": "",
+          "reprise": "冰块的边角变得圆圆的。"
+        },
+        {
+          "id": "route2",
+          "play": "deliver",
+          "line": "杯底的水比刚才多了一点。",
+          "guide": "line134",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "ice",
+            "cup",
+            "drop"
+          ],
+          "options": [
+            "冰块",
+            "水杯",
+            "水滴"
+          ],
+          "route": 2,
+          "order": "201",
+          "targets": "",
+          "reprise": "杯底的水比刚才多了一点。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "ice",
+            "cup",
+            "drop"
+          ],
+          "options": [
+            "冰块",
+            "水杯",
+            "水滴"
+          ],
+          "order": "120",
+          "assist": "团团"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "轻点一下，把它唤醒。",
+          "guide": "line135",
+          "caption": "轻点一下，把它唤醒。",
+          "hint": "line135",
+          "items": [
+            "drop"
+          ],
+          "options": [
+            "水滴"
+          ],
+          "skill": "tap",
+          "order": "0",
+          "outcome": "drop"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "冰块化成了水，留在了杯子里。",
+          "guide": "line132",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "drop"
+          ],
+          "options": [
+            "水滴"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden18",
+      "episode": 18,
+      "title": "圆圆的灯塔",
+      "guest": "铃铃",
+      "gift": "圆圆的灯塔纪念章",
+      "giftMesh": "cloud",
+      "emblem": "cloud",
+      "props": [
+        "star",
+        "bell",
+        "cloud"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "雾慢慢升起来，小船看不清回家的路。",
+          "guide": "line136",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "star",
+            "bell"
+          ],
+          "options": [
+            "点亮星灯",
+            "挂起小铃"
+          ],
+          "steps": [
+            "line137",
+            "line138"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bloom",
+          "line": "一点亮光从塔顶照出去。",
+          "guide": "line140",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "star",
+            "bell",
+            "cloud"
+          ],
+          "options": [
+            "星星",
+            "铃铛",
+            "云朵"
+          ],
+          "route": 1,
+          "order": "",
+          "targets": "",
+          "reprise": "一点亮光从塔顶照出去。"
+        },
+        {
+          "id": "route2",
+          "play": "mosaic",
+          "line": "声音在水面上传得很远。",
+          "guide": "line141",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "星星",
+            "铃铛",
+            "云朵"
+          ],
+          "route": 2,
+          "order": "120",
+          "targets": "",
+          "reprise": "声音在水面上传得很远。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "star"
+          ],
+          "options": [
+            "星星"
+          ],
+          "order": "120",
+          "assist": "铃铃"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "点亮第一盏灯，等下一盏也亮起来。",
+          "guide": "line142",
+          "caption": "点亮第一盏灯，等下一盏也亮起来。",
+          "hint": "line142",
+          "items": [
+            "star",
+            "bell"
+          ],
+          "options": [
+            "星星",
+            "铃铛"
+          ],
+          "skill": "wait",
+          "order": "10",
+          "outcome": "cloud"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "小船靠岸了，雾也慢慢散开。",
+          "guide": "line139",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "cloud"
+          ],
+          "options": [
+            "云朵"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden19",
+      "episode": 19,
+      "title": "沙滩寻物员",
+      "guest": "卷卷",
+      "gift": "沙滩寻物员纪念章",
+      "giftMesh": "satchel",
+      "emblem": "satchel",
+      "props": [
+        "badge",
+        "flag",
+        "satchel"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "退潮以后，沙滩上留下了一只小背包。",
+          "guide": "line143",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "badge",
+            "flag"
+          ],
+          "options": [
+            "找失主",
+            "放到招领处"
+          ],
+          "steps": [
+            "line144",
+            "line145"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "seek",
+          "line": "包上的小徽章是条线索。",
+          "guide": "line147",
+          "caption": "看看上面的样品，找到一样的。",
+          "hint": "line032",
+          "items": [
+            "badge",
+            "flag",
+            "satchel"
+          ],
+          "options": [
+            "徽章",
+            "小旗",
+            "背包"
+          ],
+          "route": 1,
+          "order": "011202",
+          "targets": "102",
+          "reprise": "包上的小徽章是条线索。"
+        },
+        {
+          "id": "route2",
+          "play": "score",
+          "line": "小背包在显眼的旗子下等候。",
+          "guide": "line148",
+          "caption": "从左到右，照着小图点一遍。",
+          "hint": "line034",
+          "items": [
+            "badge",
+            "flag",
+            "satchel"
+          ],
+          "options": [
+            "徽章",
+            "小旗",
+            "背包"
+          ],
+          "route": 2,
+          "order": "0120",
+          "targets": "",
+          "reprise": "小背包在显眼的旗子下等候。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "badge",
+            "flag",
+            "satchel"
+          ],
+          "options": [
+            "徽章",
+            "小旗",
+            "背包"
+          ],
+          "order": "012",
+          "assist": "卷卷"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "让两件摇动的小物都停下来。",
+          "guide": "line149",
+          "caption": "让两件摇动的小物都停下来。",
+          "hint": "line149",
+          "items": [
+            "badge",
+            "flag"
+          ],
+          "options": [
+            "徽章",
+            "小旗"
+          ],
+          "skill": "brake",
+          "order": "01",
+          "outcome": "satchel"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "小海鸟说出了包里的东西，领回了背包。",
+          "guide": "line146",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "satchel"
+          ],
+          "options": [
+            "背包"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden20",
+      "episode": 20,
+      "title": "小鱼的窗户",
+      "guest": "阿沐",
+      "gift": "小鱼的窗户纪念章",
+      "giftMesh": "cloud",
+      "emblem": "cloud",
+      "props": [
+        "mirror",
+        "drop",
+        "cloud"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "浪花在玻璃上留了好多小水点。",
+          "guide": "line150",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "mirror",
+            "drop"
+          ],
+          "options": [
+            "擦擦玻璃",
+            "等风吹干"
+          ],
+          "steps": [
+            "line151",
+            "line152"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "deliver",
+          "line": "圆圆的窗户又能照见自己了。",
+          "guide": "line154",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "mirror",
+            "drop",
+            "cloud"
+          ],
+          "options": [
+            "镜子",
+            "水滴",
+            "云朵"
+          ],
+          "route": 1,
+          "order": "120",
+          "targets": "",
+          "reprise": "圆圆的窗户又能照见自己了。"
+        },
+        {
+          "id": "route2",
+          "play": "scales",
+          "line": "最靠边的小水点先不见了。",
+          "guide": "line155",
+          "caption": "点多的那一边，分到两边一样多。",
+          "hint": "line042",
+          "items": [
+            "mirror",
+            "drop"
+          ],
+          "options": [
+            "镜子",
+            "水滴"
+          ],
+          "route": 2,
+          "order": "1531",
+          "targets": "",
+          "reprise": "最靠边的小水点先不见了。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "mirror",
+            "drop",
+            "cloud"
+          ],
+          "options": [
+            "镜子",
+            "水滴",
+            "云朵"
+          ],
+          "order": "012",
+          "assist": "阿沐"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "跟着光点连成一条路，绕过中间的冰块。",
+          "guide": "line156",
+          "caption": "跟着光点连成一条路，绕过中间的冰块。",
+          "hint": "line156",
+          "items": [
+            "mirror",
+            "drop",
+            "cloud",
+            "flag",
+            "ice"
+          ],
+          "options": [
+            "镜子",
+            "水滴",
+            "云朵",
+            "小旗",
+            "冰块"
+          ],
+          "skill": "path",
+          "order": "0123",
+          "outcome": "cloud",
+          "points": [
+            465,
+            553,
+            590,
+            292,
+            998,
+            292,
+            1135,
+            553,
+            800,
+            515
+          ]
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "窗户清楚了，一群小鱼从前面游过。",
+          "guide": "line153",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "cloud"
+          ],
+          "options": [
+            "云朵"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden21",
+      "episode": 21,
+      "title": "浪花小卖部",
+      "guest": "果果",
+      "gift": "浪花小卖部纪念章",
+      "giftMesh": "cup",
+      "emblem": "cup",
+      "props": [
+        "berry",
+        "pie",
+        "cup"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "今天的小客人想尝一种酸甜的味道。",
+          "guide": "line157",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "berry",
+            "pie"
+          ],
+          "options": [
+            "尝小果子",
+            "切开果派"
+          ],
+          "steps": [
+            "line158",
+            "line159"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "mosaic",
+          "line": "第一口有点酸，第二口甜甜的。",
+          "guide": "line161",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "浆果",
+            "果派",
+            "水杯"
+          ],
+          "route": 1,
+          "order": "201",
+          "targets": "",
+          "reprise": "第一口有点酸，第二口甜甜的。"
+        },
+        {
+          "id": "route2",
+          "play": "bridge",
+          "line": "果派的香味从中间飘了出来。",
+          "guide": "line162",
+          "caption": "跟着光点，点亮六块踏脚石。",
+          "hint": "line050",
+          "items": [
+            "berry",
+            "pie",
+            "cup"
+          ],
+          "options": [
+            "浆果",
+            "果派",
+            "水杯"
+          ],
+          "route": 2,
+          "order": "031425",
+          "targets": "",
+          "reprise": "果派的香味从中间飘了出来。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "berry"
+          ],
+          "options": [
+            "浆果"
+          ],
+          "order": "012",
+          "assist": "果果"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "找出没有晃动的那一件。",
+          "guide": "line163",
+          "caption": "找出没有晃动的那一件。",
+          "hint": "line163",
+          "items": [
+            "berry",
+            "pie",
+            "cup"
+          ],
+          "options": [
+            "浆果",
+            "果派",
+            "水杯"
+          ],
+          "skill": "still",
+          "order": "2",
+          "outcome": "cup"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "大家用自己的小盘子接过了点心。",
+          "guide": "line160",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "cup"
+          ],
+          "options": [
+            "水杯"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden22",
+      "episode": 22,
+      "title": "不肯停的球",
+      "guest": "团团",
+      "gift": "不肯停的球纪念章",
+      "giftMesh": "ball",
+      "emblem": "ball",
+      "props": [
+        "carpet",
+        "paw",
+        "ball"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "皮球滚过斜坡，朝着沙滩跑去了。",
+          "guide": "line164",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "carpet",
+            "paw"
+          ],
+          "options": [
+            "用垫子挡",
+            "请朋友帮忙"
+          ],
+          "steps": [
+            "line165",
+            "line166"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "score",
+          "line": "软垫子接住了跑得快的球。",
+          "guide": "line168",
+          "caption": "从左到右，照着小图点一遍。",
+          "hint": "line034",
+          "items": [
+            "carpet",
+            "paw",
+            "ball"
+          ],
+          "options": [
+            "垫子",
+            "爪印",
+            "皮球"
+          ],
+          "route": 1,
+          "order": "10212",
+          "targets": "",
+          "reprise": "软垫子接住了跑得快的球。"
+        },
+        {
+          "id": "route2",
+          "play": "twins",
+          "line": "朋友在坡下伸出了双手。",
+          "guide": "line169",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "carpet",
+            "paw",
+            "ball"
+          ],
+          "options": [
+            "垫子",
+            "爪印",
+            "皮球"
+          ],
+          "route": 2,
+          "order": "012201",
+          "targets": "",
+          "reprise": "朋友在坡下伸出了双手。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "carpet",
+            "paw",
+            "ball"
+          ],
+          "options": [
+            "垫子",
+            "爪印",
+            "皮球"
+          ],
+          "order": "102",
+          "assist": "团团"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "从背包里给两边各送一份礼物。",
+          "guide": "line170",
+          "caption": "从背包里给两边各送一份礼物。",
+          "hint": "line170",
+          "items": [
+            "carpet",
+            "paw",
+            "satchel"
+          ],
+          "options": [
+            "垫子",
+            "爪印",
+            "背包"
+          ],
+          "skill": "split",
+          "order": "",
+          "outcome": "ball"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "把球放在平地上，它终于歇下了。",
+          "guide": "line167",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "ball"
+          ],
+          "options": [
+            "皮球"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden23",
+      "episode": 23,
+      "title": "小雨来敲门",
+      "guest": "蓝蓝",
+      "gift": "小雨来敲门纪念章",
+      "giftMesh": "drop",
+      "emblem": "drop",
+      "props": [
+        "cup",
+        "ear",
+        "drop"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "雨点落在屋顶上，一会儿多一会儿少。",
+          "guide": "line171",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "cup",
+            "ear"
+          ],
+          "options": [
+            "接雨点",
+            "听雨点"
+          ],
+          "steps": [
+            "line172",
+            "line173"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "scales",
+          "line": "杯子接住了一些圆雨点。",
+          "guide": "line175",
+          "caption": "点多的那一边，分到两边一样多。",
+          "hint": "line042",
+          "items": [
+            "cup",
+            "ear"
+          ],
+          "options": [
+            "水杯",
+            "耳朵"
+          ],
+          "route": 1,
+          "order": "5135",
+          "targets": "",
+          "reprise": "杯子接住了一些圆雨点。"
+        },
+        {
+          "id": "route2",
+          "play": "bloom",
+          "line": "每一滴雨都有自己的脚步声。",
+          "guide": "line176",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "cup",
+            "ear",
+            "drop"
+          ],
+          "options": [
+            "水杯",
+            "耳朵",
+            "水滴"
+          ],
+          "route": 2,
+          "order": "",
+          "targets": "",
+          "reprise": "每一滴雨都有自己的脚步声。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "cup",
+            "ear",
+            "drop"
+          ],
+          "options": [
+            "水杯",
+            "耳朵",
+            "水滴"
+          ],
+          "order": "102",
+          "assist": "蓝蓝"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "还记得开头选的是哪件东西吗？",
+          "guide": "line177",
+          "caption": "还记得开头选的是哪件东西吗？",
+          "hint": "line177",
+          "items": [
+            "cup",
+            "ear",
+            "drop"
+          ],
+          "options": [
+            "水杯",
+            "耳朵",
+            "水滴"
+          ],
+          "skill": "recall",
+          "order": "",
+          "outcome": "drop"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "雨停了，屋檐还在滴答滴答。",
+          "guide": "line174",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "drop"
+          ],
+          "options": [
+            "水滴"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden24",
+      "episode": 24,
+      "title": "海岛邮戳",
+      "guest": "栗栗",
+      "gift": "海岛邮戳纪念章",
+      "giftMesh": "letter",
+      "emblem": "letter",
+      "props": [
+        "pencil",
+        "stamp",
+        "letter"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "一张明信片想把海风送到山那边。",
+          "guide": "line178",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "pencil",
+            "stamp"
+          ],
+          "options": [
+            "画朵浪花",
+            "盖纪念章"
+          ],
+          "steps": [
+            "line179",
+            "line180"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bridge",
+          "line": "几条弯弯的线变成了小浪花。",
+          "guide": "line182",
+          "caption": "跟着光点，点亮六块踏脚石。",
+          "hint": "line050",
+          "items": [
+            "pencil",
+            "stamp",
+            "letter"
+          ],
+          "options": [
+            "铅笔",
+            "印章",
+            "信封"
+          ],
+          "route": 1,
+          "order": "013452",
+          "targets": "",
+          "reprise": "几条弯弯的线变成了小浪花。"
+        },
+        {
+          "id": "route2",
+          "play": "seek",
+          "line": "小小的圆章记住了出发的地方。",
+          "guide": "line183",
+          "caption": "看看上面的样品，找到一样的。",
+          "hint": "line032",
+          "items": [
+            "pencil",
+            "stamp",
+            "letter"
+          ],
+          "options": [
+            "铅笔",
+            "印章",
+            "信封"
+          ],
+          "route": 2,
+          "order": "210021",
+          "targets": "102",
+          "reprise": "小小的圆章记住了出发的地方。"
+        },
+        {
+          "id": "friends",
+          "play": "relay",
+          "line": "把小礼物传给亮起来的朋友。",
+          "guide": "line029",
+          "caption": "把小礼物传给亮起来的朋友。",
+          "hint": "line029",
+          "items": [
+            "pencil"
+          ],
+          "options": [
+            "铅笔"
+          ],
+          "order": "102",
+          "assist": "栗栗"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "慢慢按住，帮它暖一暖。",
+          "guide": "line015",
+          "caption": "慢慢按住，帮它暖一暖。",
+          "hint": "line015",
+          "items": [
+            "pencil"
+          ],
+          "options": [
+            "铅笔"
+          ],
+          "skill": "warm",
+          "order": "",
+          "outcome": "letter"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "山里的朋友会从画上认出大海。",
+          "guide": "line181",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "letter"
+          ],
+          "options": [
+            "信封"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden25",
+      "episode": 25,
+      "title": "落日追光",
+      "guest": "铃铃",
+      "gift": "落日追光纪念章",
+      "giftMesh": "sun",
+      "emblem": "sun",
+      "props": [
+        "camera",
+        "pencil",
+        "sun"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "水面上有一条闪着光的金色小路。",
+          "guide": "line184",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "camera",
+            "pencil"
+          ],
+          "options": [
+            "留张照片",
+            "画下颜色"
+          ],
+          "steps": [
+            "line185",
+            "line186"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "twins",
+          "line": "小路装进了随身的小相机。",
+          "guide": "line188",
+          "caption": "找出三对一样的图案。",
+          "hint": "line012",
+          "items": [
+            "camera",
+            "pencil",
+            "sun"
+          ],
+          "options": [
+            "相机",
+            "铅笔",
+            "太阳"
+          ],
+          "route": 1,
+          "order": "012201",
+          "targets": "",
+          "reprise": "小路装进了随身的小相机。"
+        },
+        {
+          "id": "route2",
+          "play": "deliver",
+          "line": "黄和红在纸上靠得很近。",
+          "guide": "line189",
+          "caption": "先选下面的，再送到上面一样的家。",
+          "hint": "line014",
+          "items": [
+            "camera",
+            "pencil",
+            "sun"
+          ],
+          "options": [
+            "相机",
+            "铅笔",
+            "太阳"
+          ],
+          "route": 2,
+          "order": "120",
+          "targets": "",
+          "reprise": "黄和红在纸上靠得很近。"
+        },
+        {
+          "id": "friends",
+          "play": "peek",
+          "line": "找找谁在发光，依次点一点。",
+          "guide": "line008",
+          "caption": "找找谁在发光，依次点一点。",
+          "hint": "line008",
+          "items": [
+            "camera",
+            "pencil",
+            "sun"
+          ],
+          "options": [
+            "相机",
+            "铅笔",
+            "太阳"
+          ],
+          "order": "201",
+          "assist": "铃铃"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "把一样的两件物品连起来。",
+          "guide": "line025",
+          "caption": "把一样的两件物品连起来。",
+          "hint": "line025",
+          "items": [
+            "camera",
+            "pencil",
+            "pencil",
+            "camera"
+          ],
+          "options": [
+            "相机",
+            "铅笔",
+            "铅笔",
+            "相机"
+          ],
+          "skill": "pair",
+          "order": "10",
+          "outcome": "sun"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "天黑以后，纸上的落日还亮着。",
+          "guide": "line187",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "sun"
+          ],
+          "options": [
+            "太阳"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "garden26",
+      "episode": 26,
+      "title": "夏夜的约定",
+      "guest": "阿沐",
+      "gift": "夏夜的约定纪念章",
+      "giftMesh": "star",
+      "emblem": "star",
+      "props": [
+        "moon",
+        "book",
+        "star"
+      ],
+      "acts": [
+        {
+          "id": "choose",
+          "play": "answer",
+          "line": "朋友们约好等月亮升起再讲最后一个故事。",
+          "guide": "line190",
+          "caption": "选一个你喜欢的办法。",
+          "hint": "line005",
+          "items": [
+            "moon",
+            "book"
+          ],
+          "options": [
+            "等月亮",
+            "找本书"
+          ],
+          "steps": [
+            "line191",
+            "line192"
+          ]
+        },
+        {
+          "id": "route1",
+          "play": "bloom",
+          "line": "屋顶上露出了一小片弯弯的光。",
+          "guide": "line194",
+          "caption": "点一点，让每一朵小花开起来。",
+          "hint": "line022",
+          "items": [
+            "moon",
+            "book",
+            "star"
+          ],
+          "options": [
+            "月亮",
+            "图书",
+            "星星"
+          ],
+          "route": 1,
+          "order": "",
+          "targets": "",
+          "reprise": "屋顶上露出了一小片弯弯的光。"
+        },
+        {
+          "id": "route2",
+          "play": "mosaic",
+          "line": "书里夹着一枚夏天的书签。",
+          "guide": "line195",
+          "caption": "交换两个位置，排成样品的顺序。",
+          "hint": "line024",
+          "items": [],
+          "options": [
+            "月亮",
+            "图书",
+            "星星"
+          ],
+          "route": 2,
+          "order": "201",
+          "targets": "",
+          "reprise": "书里夹着一枚夏天的书签。"
+        },
+        {
+          "id": "friends",
+          "play": "ferry",
+          "line": "帮小船停靠发亮的码头。",
+          "guide": "line019",
+          "caption": "帮小船停靠发亮的码头。",
+          "hint": "line019",
+          "items": [
+            "moon",
+            "book",
+            "star"
+          ],
+          "options": [
+            "月亮",
+            "图书",
+            "星星"
+          ],
+          "order": "201",
+          "assist": "阿沐"
+        },
+        {
+          "id": "work",
+          "play": "spell",
+          "line": "沿着小路，一个接一个找下去。",
+          "guide": "line035",
+          "caption": "沿着小路，一个接一个找下去。",
+          "hint": "line035",
+          "items": [
+            "moon",
+            "star",
+            "book",
+            "badge"
+          ],
+          "options": [
+            "月亮",
+            "星星",
+            "图书",
+            "徽章"
+          ],
+          "skill": "track",
+          "order": "0213",
+          "outcome": "star"
+        },
+        {
+          "id": "home",
+          "play": "award",
+          "line": "最后一页翻完，海面上铺满了星光。",
+          "guide": "line193",
+          "caption": "收好礼物，再听一个故事吧。",
+          "hint": "line010",
+          "items": [
+            "star"
+          ],
+          "options": [
+            "星星"
+          ]
+        }
+      ]
+    }
+  ],
+  "encore": {
+    "title": "萤火回声",
+    "opening": "听一听你做过的选择，找到五件礼物。",
+    "closing": "五颗小小的萤火，照亮了回家的路。",
+    "bells": [
+      "garden01",
+      "garden04",
+      "garden07",
+      "garden19",
+      "garden26"
+    ]
+  }
+}

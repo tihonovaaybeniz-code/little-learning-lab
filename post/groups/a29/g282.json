@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "area": 29,
+  "group": 282,
+  "title": "搭个舞台",
+  "letters": "搭架绸缎",
+  "backdrop": "meadow",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#e85a68",
+    "secondary": "#a67be0",
+    "accent": "#ffc64a",
+    "ground": "#68b86a",
+    "sky": "#d8975b"
+  },
+  "summary": "草地阶梯台座先拼好两块木板，再立稳舞台木架、横拉喜庆彩绸并为小熊系上缎带。",
+  "stage": {
+    "nodes": [
+      {"id": "meadow_base", "shape": "group", "pos": [640, 520, 0]},
+      {"id": "meadow_pad", "shape": "box", "parent": "meadow_base", "pos": [0, 18, -32], "size": [640, 46, 130], "bevel": 16, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "tuft_l", "shape": "oval", "parent": "meadow_base", "pos": [-302, 2, -10], "size": [34, 18, 22], "mat": "leaf", "color": "#82cc72"},
+      {"id": "tuft_r", "shape": "oval", "parent": "meadow_base", "pos": [302, 2, -10], "size": [34, 18, 22], "mat": "leaf", "color": "#82cc72"},
+      {"id": "base_beam", "shape": "box", "parent": "meadow_base", "pos": [0, -24, -8], "size": [340, 40, 96], "bevel": 10, "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "stage_step", "shape": "box", "parent": "meadow_base", "pos": [0, 2, 46], "size": [172, 22, 34], "bevel": 7, "mat": "wood", "color": "#d99658"},
+      {"id": "rest_l", "shape": "box", "parent": "meadow_base", "pos": [-266, -8, 18], "size": [118, 22, 56], "bevel": 7, "mat": "wood", "color": "#a8673a"},
+      {"id": "rest_r", "shape": "box", "parent": "meadow_base", "pos": [266, -8, 18], "size": [118, 22, 56], "bevel": 7, "mat": "wood", "color": "#a8673a"},
+
+      {"id": "slot_l", "shape": "box", "pos": [556, 472, 12], "size": [144, 14, 58], "bevel": 5, "mat": "wood", "color": "#945730"},
+      {"id": "slot_r", "shape": "box", "pos": [724, 472, 12], "size": [144, 14, 58], "bevel": 5, "mat": "wood", "color": "#945730"},
+
+      {"id": "plank_l", "shape": "group", "pos": [374, 486, 36], "shadow": true},
+      {"id": "plank_l_wood", "shape": "box", "parent": "plank_l", "pos": [0, 0, 0], "size": [164, 32, 70], "bevel": 9, "mat": "wood", "color": "#e5ab70"},
+      {"id": "plank_l_trim", "shape": "box", "parent": "plank_l", "pos": [0, -10, 32], "size": [144, 10, 10], "bevel": 3, "mat": "biscuit", "color": "#fae3be"},
+
+      {"id": "plank_r", "shape": "group", "pos": [906, 486, 36], "shadow": true},
+      {"id": "plank_r_wood", "shape": "box", "parent": "plank_r", "pos": [0, 0, 0], "size": [164, 32, 70], "bevel": 9, "mat": "wood", "color": "#da9c60"},
+      {"id": "plank_r_trim", "shape": "box", "parent": "plank_r", "pos": [0, -10, 32], "size": [144, 10, 10], "bevel": 3, "mat": "biscuit", "color": "#fae3be"},
+
+      {"id": "frame_post_l", "shape": "capsule", "pos": [490, 352, -4], "size": [13, 224], "mat": "wood", "color": "#c88248", "visible": false},
+      {"id": "frame_rig", "shape": "group", "pos": [790, 462, 16], "rot": [0, 0, 38], "visible": false},
+      {"id": "post_r_beam", "shape": "capsule", "parent": "frame_rig", "pos": [0, -110, 0], "size": [13, 224], "mat": "wood", "color": "#c88248"},
+      {"id": "post_r_cap", "shape": "box", "parent": "frame_rig", "pos": [0, -218, 4], "size": [44, 22, 26], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "post_r_brace", "shape": "capsule", "parent": "frame_rig", "pos": [-26, -46, 2], "size": [8, 92], "rot": [0, 0, -35], "mat": "wood", "color": "#e6b27b"},
+      {"id": "top_crossbar", "shape": "box", "pos": [640, 240, 0], "size": [340, 22, 28], "bevel": 7, "mat": "wood", "color": "$sky", "visible": false},
+
+      {"id": "silk_drape", "shape": "group", "pos": [520, 266, 18], "scale": [0.18, 1.0, 1.0], "visible": false},
+      {"id": "swag_l", "shape": "oval", "parent": "silk_drape", "pos": [-92, 4, 0], "size": [58, 28, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "swag_c", "shape": "oval", "parent": "silk_drape", "pos": [0, 10, 4], "size": [64, 32, 14], "mat": "gummy", "color": "#ff8f99"},
+      {"id": "swag_r", "shape": "oval", "parent": "silk_drape", "pos": [92, 4, 0], "size": [58, 28, 14], "mat": "gummy", "color": "$primary"},
+
+      {"id": "silk_handle", "shape": "group", "pos": [496, 244, 36], "visible": false},
+      {"id": "tassel_ball", "shape": "oval", "parent": "silk_handle", "pos": [0, 0, 0], "size": [18, 18, 16], "mat": "gold", "color": "$accent"},
+      {"id": "tassel_cone", "shape": "cone", "parent": "silk_handle", "pos": [0, 24, 0], "size": [14, 28], "mat": "gummy", "color": "$primary"},
+
+      {"id": "bear_doll", "shape": "group", "pos": [640, 396, 28], "visible": false, "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "bear_doll", "pos": [0, 24, 0], "size": [35, 38, 28], "mat": "gummy", "color": "#c98856"},
+      {"id": "bear_belly", "shape": "oval", "parent": "bear_doll", "pos": [0, 28, 20], "size": [22, 24, 12], "mat": "biscuit", "color": "#fae3c6"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "bear_doll", "pos": [0, -24, 4], "size": [30, 28, 26], "mat": "gummy", "color": "#d49562"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_doll", "pos": [-22, -46, 2], "size": [11, 11, 8], "mat": "wood", "color": "#b06e3e"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_doll", "pos": [22, -46, 2], "size": [11, 11, 8], "mat": "wood", "color": "#b06e3e"},
+
+      {"id": "ribbon_dot_1", "shape": "star", "pos": [548, 388, 66], "size": [18, 18, 10], "mat": "glow", "color": "$secondary", "visible": false},
+      {"id": "ribbon_dot_2", "shape": "star", "pos": [640, 412, 66], "size": [18, 18, 10], "mat": "glow", "color": "#d4b5ff", "visible": false},
+      {"id": "ribbon_dot_3", "shape": "star", "pos": [732, 388, 66], "size": [18, 18, 10], "mat": "glow", "color": "$secondary", "visible": false},
+
+      {"id": "bear_bow", "shape": "group", "pos": [640, 404, 64], "visible": false},
+      {"id": "bow_l", "shape": "oval", "parent": "bear_bow", "pos": [-18, 0, 0], "size": [16, 11, 7], "rot": [0, 0, -16], "mat": "gummy", "color": "$secondary"},
+      {"id": "bow_r", "shape": "oval", "parent": "bear_bow", "pos": [18, 0, 0], "size": [16, 11, 7], "rot": [0, 0, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "bow_knot", "shape": "heart", "parent": "bear_bow", "pos": [0, 0, 5], "size": [10], "mat": "gold", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1128,
+      "char": "搭",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "拼好木板搭舞台",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "plank_l", "to": "slot_l", "snap_r": 100},
+          {"node": "plank_r", "to": "slot_r", "snap_r": 100}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "plank_l", "to": [556, 468, 14], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "plank_r", "to": [724, 468, 14], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "slot_l", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "slot_r", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "frame_post_l", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "frame_rig", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "plank_r", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1129,
+      "char": "架",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pinned"},
+      "cue": "把木架子扶正扶稳",
+      "verb": "dial",
+      "goal": {
+        "node": "frame_rig",
+        "axis": "z",
+        "from_deg": 38,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "post_r_cap", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "frame_rig", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "top_crossbar", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "silk_drape", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "silk_handle", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "frame_rig", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1130,
+      "char": "绸",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉起漂亮的彩绸子",
+      "verb": "slide",
+      "goal": {
+        "node": "silk_handle",
+        "axis": "right",
+        "dist": 288,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "silk_drape", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "silk_drape", "prop": "move", "to": [640, 266, 18]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "silk_handle", "to": [784, 244, 36], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "silk_drape", "to": [640, 266, 18], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "silk_drape", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "bear_doll", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "show", "target": "ribbon_dot_1", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "ribbon_dot_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "ribbon_dot_3", "pop": true, "dur": 0.3, "delay": 0.24},
+        {"op": "burst", "target": "silk_drape", "style": "flower"}
+      ]
+    },
+    {
+      "card": 1131,
+      "char": "缎",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "给小熊系上缎带",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["ribbon_dot_1", "ribbon_dot_2", "ribbon_dot_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "bear_bow", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "bear_doll", "loop": "bob", "amp": 7.0, "speed": 3.4},
+        {"op": "anim", "target": "bear_bow", "loop": "bob", "amp": 7.0, "speed": 3.4},
+        {"op": "anim", "target": "silk_drape", "loop": "sway", "amp": 4.0, "speed": 2.2},
+        {"op": "burst", "target": "bear_bow", "style": "heart"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "silk_handle", "loop": "sway", "amp": 5.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "top_crossbar", "style": "star"}
+    ]
+  }
+}

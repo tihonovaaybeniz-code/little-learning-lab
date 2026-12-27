@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 67,
+  "title": "月下故事",
+  "letters": "看听说笑",
+  "backdrop": "land07",
+  "mood": "night",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff9375",
+    "secondary": "#5c7bc9",
+    "accent": "#ffe06e",
+    "ground": "#4b8059",
+    "sky": "#2f3d73"
+  },
+  "summary": "月夜山谷庭院中拉开薄云赏圆月、轻听草丛虫鸣、拨亮奶奶故事灯并逗笑围坐伙伴。",
+  "stage": {
+    "nodes": [
+      {"id": "yard_lawn", "shape": "box", "pos": [640, 514, -10], "size": [636, 44, 128], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "night_frame", "shape": "box", "pos": [640, 330, -64], "size": [592, 328, 16], "bevel": 7, "mat": "wood", "color": "#a86c43"},
+      {"id": "night_sky", "shape": "box", "pos": [640, 330, -54], "size": [560, 304, 10], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "full_moon", "shape": "oval", "pos": [656, 232, -38], "size": [44, 44, 16], "mat": "glow", "color": "$accent"},
+      {"id": "moon_glow", "shape": "cone", "pos": [656, 356, -28], "size": [140, 224], "scale": [1.0, 1.0, 0.12], "mat": "frost", "color": "#fff3b8", "visible": false},
+      {"id": "moon_cloud", "shape": "group", "pos": [616, 240, 14]},
+      {"id": "mcloud_c", "shape": "oval", "parent": "moon_cloud", "pos": [0, -4, 0], "size": [52, 30, 20], "mat": "biscuit", "color": "#dce6fa"},
+      {"id": "mcloud_l", "shape": "oval", "parent": "moon_cloud", "pos": [-32, 8, -2], "size": [34, 22, 16], "mat": "biscuit", "color": "#c5d4f2"},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [898, 384, -26], "size": [15, 21, 224], "mat": "wood", "color": "#945b3b"},
+      {"id": "tree_crown_a", "shape": "oval", "pos": [892, 238, -20], "size": [66, 46, 34], "mat": "leaf", "color": "#42825d"},
+      {"id": "tree_crown_b", "shape": "oval", "pos": [846, 260, -16], "size": [44, 34, 26], "mat": "leaf", "color": "#53996d"},
+      {"id": "bush_base", "shape": "oval", "pos": [856, 480, 14], "size": [76, 30, 22], "mat": "leaf", "color": "#498a5e", "shadow": true},
+      {"id": "shroom_decoy", "shape": "oval", "pos": [442, 468, 26], "size": [21, 13, 19], "mat": "gummy", "color": "#f2889b", "shadow": true},
+      {"id": "shroom_stem", "shape": "cyl", "parent": "shroom_decoy", "pos": [0, 17, 0], "size": [9, 11, 22], "mat": "biscuit", "color": "#fff3df"},
+      {"id": "bug_a", "shape": "oval", "pos": [814, 462, 34], "size": [19, 15, 15], "mat": "glow", "color": "#c4f26d", "visible": false},
+      {"id": "bug_b", "shape": "oval", "pos": [922, 452, 34], "size": [19, 15, 15], "mat": "glow", "color": "#ffdb66", "visible": false},
+      {"id": "note_a", "shape": "star", "pos": [814, 410, 38], "size": [16, 16, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "note_b", "shape": "star", "pos": [922, 400, 38], "size": [16, 16, 10], "mat": "glow", "color": "#9ef0d2", "visible": false},
+      {"id": "story_table", "shape": "cyl", "pos": [374, 466, 8], "size": [42, 40, 56], "mat": "wood", "color": "#c8824b", "shadow": true},
+      {"id": "book_page", "shape": "box", "pos": [394, 431, 18], "size": [44, 14, 32], "bevel": 4, "mat": "biscuit", "color": "#fff6e0"},
+      {"id": "lamp_post", "shape": "capsule", "pos": [348, 404, 16], "size": [7, 72], "mat": "wood", "color": "#e2ab70"},
+      {"id": "story_dial", "shape": "group", "pos": [348, 368, 16], "rot": [0, 0, -50]},
+      {"id": "dial_arm", "shape": "capsule", "parent": "story_dial", "pos": [0, -20, 0], "size": [6, 40], "mat": "wood", "color": "#e8b878"},
+      {"id": "lamp_shade", "shape": "cone", "parent": "story_dial", "pos": [0, -44, 0], "size": [28, 32], "scale": [1.0, 1.0, 0.72], "mat": "glow", "color": "#ffd978"},
+      {"id": "story_card", "shape": "card", "pos": [468, 294, 34], "size": [112, 84], "tex": "illus", "card": 270, "visible": false},
+      {"id": "picnic_mat", "shape": "box", "pos": [618, 474, 18], "size": [246, 14, 46], "bevel": 6, "mat": "wood", "color": "#e2a46c", "shadow": true},
+      {"id": "bench_leg_l", "shape": "capsule", "pos": [522, 488, 18], "size": [7, 26], "mat": "wood", "color": "#b36d3e"},
+      {"id": "bench_leg_r", "shape": "capsule", "pos": [714, 488, 18], "size": [7, 26], "mat": "wood", "color": "#b36d3e"},
+      {"id": "pal_1", "shape": "oval", "pos": [530, 452, 20], "size": [18, 17, 16], "mat": "gummy", "color": "#ff9375"},
+      {"id": "pal_1_arms", "shape": "capsule", "parent": "pal_1", "pos": [0, -2, 4], "size": [6, 44], "rot": [0, 0, 82], "mat": "gummy", "color": "#ffad94"},
+      {"id": "pal_1_head", "shape": "oval", "face": "smile", "parent": "pal_1", "pos": [0, -24, 3], "size": [16, 16, 15], "mat": "biscuit", "color": "#ffe6cf"},
+      {"id": "pal_2", "shape": "oval", "pos": [618, 448, 20], "size": [19, 18, 16], "mat": "gummy", "color": "#6dbdf2"},
+      {"id": "pal_2_arms", "shape": "capsule", "parent": "pal_2", "pos": [0, -2, 4], "size": [6, 46], "rot": [0, 0, 90], "mat": "gummy", "color": "#8fd0fa"},
+      {"id": "pal_2_head", "shape": "oval", "face": "smile", "parent": "pal_2", "pos": [0, -25, 3], "size": [17, 17, 16], "mat": "biscuit", "color": "#ffebd6"},
+      {"id": "pal_3", "shape": "oval", "pos": [706, 452, 20], "size": [18, 17, 16], "mat": "gummy", "color": "#8ad47c"},
+      {"id": "pal_3_arms", "shape": "capsule", "parent": "pal_3", "pos": [0, -2, 4], "size": [6, 44], "rot": [0, 0, 98], "mat": "gummy", "color": "#a6e398"},
+      {"id": "pal_3_head", "shape": "oval", "face": "smile", "parent": "pal_3", "pos": [0, -24, 3], "size": [16, 16, 15], "mat": "biscuit", "color": "#ffe6cf"},
+      {"id": "laugh_heart", "shape": "heart", "pos": [618, 356, 36], "size": [24], "mat": "glow", "color": "#ff87a2", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 268,
+      "char": "看",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开云朵看圆月",
+      "verb": "slide",
+      "goal": {
+        "node": "moon_cloud",
+        "axis": "left",
+        "dist": 176,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "full_moon", "prop": "scale", "to": [1.18, 1.18, 1.18]},
+          {"target": "full_moon", "prop": "glow", "to": 1.25}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "moon_cloud", "to": [440, 240, 14], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "moon_glow", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "bug_a", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "bug_b", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "full_moon", "style": "star"}
+      ]
+    },
+    {
+      "card": 269,
+      "char": "听",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点点草丛听小虫叫",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bug_a", "bug_b"],
+        "decoys": ["shroom_decoy"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bush_base", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "note_a", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "note_b", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "anim", "target": "bug_a", "loop": "flutter", "amp": 8.0, "speed": 4.2},
+        {"op": "anim", "target": "bug_b", "loop": "flutter", "amp": 8.0, "speed": 4.6},
+        {"op": "anim", "target": "note_a", "loop": "bob", "amp": 9.0, "speed": 2.4},
+        {"op": "anim", "target": "note_b", "loop": "bob", "amp": 9.0, "speed": 2.7},
+        {"op": "tint", "target": "lamp_shade", "color": "#ffe078", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "note_a", "style": "star"}
+      ]
+    },
+    {
+      "card": 270,
+      "char": "说",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转转小灯讲故事",
+      "verb": "dial",
+      "goal": {
+        "node": "story_dial",
+        "axis": "z",
+        "from_deg": -50,
+        "to_deg": 50,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "lamp_shade", "prop": "glow", "to": 1.35},
+          {"target": "book_page", "prop": "scale", "to": [1.32, 1.32, 1.15]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "story_dial", "to": [0, 0, 50], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "book_page", "to": [0, 0, -14], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "tint", "target": "night_sky", "color": "#3d5091", "glow": 0.25, "dur": 0.45},
+        {"op": "burst", "target": "lamp_shade", "style": "spark"}
+      ]
+    },
+    {
+      "card": 271,
+      "char": "笑",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划一划逗小伙伴笑",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["pal_1", "pal_2", "pal_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "pop",
+        "mark_color": "#ffcf70"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "pal_2", "style": "heart"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "pal_1", "loop": "sway", "amp": 12.0, "speed": 3.4},
+        {"op": "anim", "target": "pal_2", "loop": "bob", "amp": 10.0, "speed": 3.2},
+        {"op": "anim", "target": "pal_3", "loop": "sway", "amp": 12.0, "speed": 3.6},
+        {"op": "show", "target": "laugh_heart", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "laugh_heart", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+        {"op": "burst", "target": "laugh_heart", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "full_moon", "loop": "bob", "amp": 6.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 46,
+  "title": "谁在敲鼓",
+  "letters": "叫声咕咚",
+  "backdrop": "land05",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb5d52",
+    "secondary": "#59a9df",
+    "accent": "#ffcb47",
+    "ground": "#cf8d56",
+    "sky": "#f7e6c4"
+  },
+  "summary": "农场广场木棚上转醒公鸡、划迎远方声波、送铃铛唤白鸽落鼓槌、咚咚敲响圆筒小花鼓。",
+  "stage": {
+    "nodes": [
+      {"id": "plaza_stage", "shape": "box", "pos": [640, 528, -24], "size": [630, 68, 112], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "coop_base", "shape": "box", "pos": [358, 434, 4], "size": [128, 126, 74], "bevel": 12, "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "coop_trim", "shape": "box", "parent": "coop_base", "pos": [0, -64, 4], "size": [148, 22, 84], "bevel": 7, "mat": "gummy", "color": "#de7643"},
+      {"id": "dove_post", "shape": "cyl", "pos": [900, 434, -18], "size": [20, 26, 134], "mat": "wood", "color": "#a86538", "shadow": true},
+
+      {"id": "dove_house", "shape": "group", "parent": "dove_post", "pos": [0, -118, 12], "shadow": true},
+      {"id": "dove_box", "shape": "box", "parent": "dove_house", "pos": [0, 8, -6], "size": [134, 96, 66], "bevel": 12, "mat": "wood", "color": "#e8be8b"},
+      {"id": "dove_roof", "shape": "cone", "parent": "dove_house", "pos": [0, -60, -4], "size": [94, 62], "scale": [1.0, 1.0, 0.38], "mat": "gummy", "color": "$secondary"},
+      {"id": "dove_hole", "shape": "oval", "parent": "dove_house", "pos": [0, 8, 28], "size": [24, 28, 8], "mat": "slot", "color": "#4d2f24"},
+      {"id": "dove_perch", "shape": "capsule", "parent": "dove_house", "pos": [0, 42, 34], "size": [7, 108], "rot": [0, 0, 90], "mat": "wood", "color": "#b8713e"},
+      {"id": "dove_slot", "shape": "torus", "parent": "dove_house", "pos": [-36, 46, 40], "size": [20, 28], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+
+      {"id": "rooster_dial", "shape": "group", "parent": "coop_base", "pos": [0, -108, 16], "rot": [0, 0, 28]},
+      {"id": "rooster_body", "shape": "oval", "parent": "rooster_dial", "pos": [0, 12, 0], "size": [36, 26, 26], "mat": "gummy", "color": "#f59d45"},
+      {"id": "rooster_wing", "shape": "oval", "parent": "rooster_dial", "pos": [-4, 14, 22], "size": [22, 14, 8], "rot": [0, 0, -12], "mat": "gummy", "color": "#e87d38"},
+      {"id": "rooster_head", "shape": "oval", "face": "eyes", "parent": "rooster_dial", "pos": [28, -14, 8], "size": [19, 19, 18], "rot": [0, 16, 0], "mat": "gummy", "color": "#ffbf63"},
+      {"id": "rooster_comb", "shape": "heart", "parent": "rooster_dial", "pos": [28, -36, 10], "size": [15], "mat": "gummy", "color": "$primary"},
+      {"id": "rooster_beak", "shape": "cone", "parent": "rooster_dial", "pos": [48, -12, 10], "size": [7, 16], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "rooster_tail", "shape": "cone", "parent": "rooster_dial", "pos": [-36, -6, -4], "size": [16, 38], "rot": [0, 0, -48], "mat": "gummy", "color": "#e85f52"},
+
+      {"id": "wave_1", "shape": "torus", "pos": [482, 232, 58], "size": [16, 24], "rot": [90, 0, 0], "mat": "glow", "color": "#ffe27a", "visible": false},
+      {"id": "wave_2", "shape": "torus", "pos": [612, 206, 58], "size": [19, 28], "rot": [90, 0, 0], "mat": "glow", "color": "#ffcf5c", "visible": false},
+      {"id": "wave_3", "shape": "torus", "pos": [744, 230, 58], "size": [22, 32], "rot": [90, 0, 0], "mat": "glow", "color": "#ffba4d", "visible": false},
+
+      {"id": "white_dove", "shape": "group", "pos": [896, 312, 46], "visible": false},
+      {"id": "dove_body", "shape": "oval", "parent": "white_dove", "pos": [0, 6, 0], "size": [26, 20, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "dove_wing", "shape": "oval", "parent": "white_dove", "pos": [12, 0, 12], "size": [18, 11, 8], "rot": [0, 0, -24], "mat": "biscuit", "color": "#fff8e8"},
+      {"id": "dove_head", "shape": "oval", "face": "eyes", "parent": "white_dove", "pos": [-20, -10, 8], "size": [15, 15, 15], "rot": [0, -16, 0], "mat": "biscuit", "color": "#fffcf5"},
+      {"id": "dove_beak", "shape": "cone", "parent": "white_dove", "pos": [-34, -8, 10], "size": [5, 12], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+
+      {"id": "grain_bell", "shape": "cone", "pos": [450, 466, 62], "size": [22, 34], "mat": "gold", "color": "$accent", "visible": false, "shadow": true},
+      {"id": "bell_bead", "shape": "oval", "parent": "grain_bell", "pos": [0, 20, 4], "size": [10, 10, 10], "mat": "gummy", "color": "$primary"},
+
+      {"id": "drum_stand", "shape": "box", "pos": [640, 480, 26], "size": [176, 32, 100], "bevel": 10, "mat": "wood", "color": "#9d5b34", "shadow": true},
+      {"id": "big_drum", "shape": "group", "parent": "drum_stand", "pos": [0, -62, 12], "shadow": true},
+      {"id": "drum_shell", "shape": "cyl", "parent": "big_drum", "pos": [0, 6, 0], "size": [74, 74, 78], "mat": "gummy", "color": "$primary"},
+      {"id": "drum_skin", "shape": "cyl", "parent": "big_drum", "pos": [0, -34, 0], "size": [68, 68, 10], "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "drum_rim_top", "shape": "cyl", "parent": "big_drum", "pos": [0, -28, 0], "size": [79, 79, 10], "mat": "gold", "color": "$accent"},
+      {"id": "drum_rim_bot", "shape": "cyl", "parent": "big_drum", "pos": [0, 40, 0], "size": [79, 79, 10], "mat": "gold", "color": "$accent"},
+      {"id": "drum_star", "shape": "star", "parent": "big_drum", "pos": [0, 6, 76], "size": [22, 22, 10], "mat": "gold", "color": "#ffe178"},
+
+      {"id": "mallet_l", "shape": "group", "pos": [552, 348, 68], "rot": [0, 0, -30], "visible": false},
+      {"id": "mallet_l_rod", "shape": "capsule", "parent": "mallet_l", "pos": [24, 0, 0], "size": [6, 64], "rot": [0, 0, 90], "mat": "wood", "color": "#e8ba82"},
+      {"id": "mallet_l_tip", "shape": "oval", "parent": "mallet_l", "pos": [54, 0, 4], "size": [14, 14, 14], "mat": "gummy", "color": "$accent"},
+
+      {"id": "mallet_r", "shape": "group", "pos": [728, 348, 68], "rot": [0, 0, 30], "visible": false},
+      {"id": "mallet_r_rod", "shape": "capsule", "parent": "mallet_r", "pos": [-24, 0, 0], "size": [6, 64], "rot": [0, 0, 90], "mat": "wood", "color": "#e8ba82"},
+      {"id": "mallet_r_tip", "shape": "oval", "parent": "mallet_r", "pos": [-54, 0, 4], "size": [14, 14, 14], "mat": "gummy", "color": "$secondary"},
+
+      {"id": "drum_note_l", "shape": "heart", "pos": [515, 326, 66], "size": [20], "mat": "glow", "color": "#ff8aa8", "visible": false},
+      {"id": "drum_card", "shape": "card", "pos": [640, 258, -18], "size": [120, 90], "tex": "illus", "card": 187, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 184,
+      "char": "叫",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一转叫醒大公鸡",
+      "verb": "dial",
+      "goal": {
+        "node": "rooster_dial",
+        "axis": "z",
+        "from_deg": 28,
+        "to_deg": -24,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "drum_star", "prop": "glow", "to": 1.25},
+          {"target": "big_drum", "prop": "scale", "to": [1.06, 1.04, 1.06]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "rooster_dial", "to": [0, 0, -24], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "rooster_dial", "loop": "sway", "amp": 6.0, "speed": 2.8},
+        {"op": "show", "target": "wave_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "wave_2", "pop": true, "delay": 0.1, "dur": 0.28},
+        {"op": "show", "target": "wave_3", "pop": true, "delay": 0.2, "dur": 0.28},
+        {"op": "burst", "target": "rooster_dial", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 185,
+      "char": "声",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划听远处的声音",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_1", "wave_2", "wave_3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe985"
+      },
+      "effects": [
+        {"op": "anim", "target": "wave_2", "loop": "pulse", "amp": 0.16, "speed": 3.4},
+        {"op": "show", "target": "white_dove", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "white_dove", "to": [886, 332, 54], "arc": 22, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "grain_bell", "pop": true, "delay": 0.15, "dur": 0.35},
+        {"op": "show", "target": "dove_slot", "pop": true, "delay": 0.18, "dur": 0.3},
+        {"op": "tint", "target": "dove_slot", "color": "#ffe470", "glow": 1.1, "dur": 0.4},
+        {"op": "burst", "target": "wave_3", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 186,
+      "char": "咕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把铃铛送给鸽子",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "grain_bell", "to": "dove_slot", "snap_r": 106}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "grain_bell", "to": [864, 362, 52], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "dove_slot", "pop": true, "dur": 0.2},
+        {"op": "anim", "target": "white_dove", "loop": "flutter", "amp": 10.0, "speed": 4.2},
+        {"op": "hide", "target": "wave_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "wave_2", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "wave_3", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "mallet_l", "pop": true, "delay": 0.15, "dur": 0.32},
+        {"op": "show", "target": "mallet_r", "pop": true, "delay": 0.22, "dur": 0.32},
+        {"op": "burst", "target": "white_dove", "style": "heart"}
+      ]
+    },
+    {
+      "card": 187,
+      "char": "咚",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "咚咚敲响大鼓",
+      "verb": "tap",
+      "goal": {
+        "targets": ["big_drum"],
+        "taps_each": 3,
+        "hit_r": 96
+      },
+      "each_effects": [
+        {"op": "scale", "target": "big_drum", "to": [1.12, 0.88, 1.12], "dur": 0.14},
+        {"op": "rotate", "target": "mallet_l", "to": [0, 0, 18], "dur": 0.14, "ease": "bounce"},
+        {"op": "rotate", "target": "mallet_r", "to": [0, 0, -18], "dur": 0.14, "ease": "bounce"},
+        {"op": "burst", "target": "big_drum", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "big_drum", "to": [1.06, 1.06, 1.06], "dur": 0.28, "ease": "bounce"},
+        {"op": "rotate", "target": "mallet_l", "to": [0, 0, -24], "dur": 0.28},
+        {"op": "rotate", "target": "mallet_r", "to": [0, 0, 24], "dur": 0.28},
+        {"op": "anim", "target": "big_drum", "loop": "pulse", "amp": 0.08, "speed": 3.5},
+        {"op": "show", "target": "drum_note_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "drum_card", "pop": true, "delay": 0.18, "dur": 0.4},
+        {"op": "burst", "target": "big_drum", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "drum_note_l", "loop": "bob", "amp": 8.0, "speed": 3.2},
+      {"op": "anim", "target": "drum_card", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "drum_card", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 241,
+  "title": "广场晨光",
+  "letters": "广坪挺立",
+  "backdrop": "land25",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e36d3b",
+    "secondary": "#62c470",
+    "accent": "#ffda57",
+    "ground": "#ebd7b5",
+    "sky": "#ffe8c2"
+  },
+  "summary": "清晨阳光广场台：紧闭烤漆大门拉开升晨光、划生嫩绿草坪、扶正哥哥挺直背、小伙伴齐站立。",
+  "stage": {
+    "nodes": [
+      {"id": "plaza_floor", "shape": "box", "pos": [640, 488, -28], "size": [636, 40, 108], "bevel": 10, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "plaza_steps", "shape": "box", "pos": [640, 456, -24], "size": [576, 28, 78], "bevel": 8, "mat": "biscuit", "color": "#faf0de"},
+      {"id": "lawn_curb", "shape": "box", "pos": [640, 492, 24], "size": [560, 26, 30], "bevel": 7, "mat": "wood", "color": "#c9864f", "shadow": true},
+      {"id": "morning_sun", "shape": "oval", "pos": [640, 334, -24], "size": [46, 46, 16], "mat": "glow", "color": "#ffe25c"},
+      {"id": "pillar_l", "shape": "cyl", "pos": [468, 355, -18], "size": [17, 21, 174], "mat": "wood", "color": "#c9854c"},
+      {"id": "pillar_cap_l", "shape": "oval", "pos": [468, 236, -18], "size": [16, 15, 16], "mat": "gold", "color": "$accent"},
+      {"id": "pillar_r", "shape": "cyl", "pos": [812, 355, -18], "size": [17, 21, 174], "mat": "wood", "color": "#c9854c"},
+      {"id": "pillar_cap_r", "shape": "oval", "pos": [812, 236, -18], "size": [16, 15, 16], "mat": "gold", "color": "$accent"},
+      {"id": "gate_lintel", "shape": "box", "pos": [640, 260, -18], "size": [376, 22, 42], "bevel": 6, "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "gate_left", "shape": "group", "pos": [571, 352, 22]},
+      {"id": "gate_l_panel", "shape": "box", "parent": "gate_left", "pos": [0, 0, 0], "size": [138, 184, 20], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "gate_l_trim", "shape": "box", "parent": "gate_left", "pos": [-2, 0, 8], "size": [98, 140, 8], "bevel": 3, "mat": "wood", "color": "#f2a94b"},
+      {"id": "gate_l_ring", "shape": "torus", "parent": "gate_left", "pos": [38, 8, 16], "size": [11, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "gate_right", "shape": "group", "pos": [709, 352, 22]},
+      {"id": "gate_r_panel", "shape": "box", "parent": "gate_right", "pos": [0, 0, 0], "size": [138, 184, 20], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "gate_r_trim", "shape": "box", "parent": "gate_right", "pos": [2, 0, 8], "size": [98, 140, 8], "bevel": 3, "mat": "wood", "color": "#f2a94b"},
+      {"id": "gate_r_ring", "shape": "torus", "parent": "gate_right", "pos": [-38, 8, 16], "size": [11, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "seed_1", "shape": "oval", "pos": [415, 480, 42], "size": [19, 15, 17], "mat": "leaf", "color": "#9ad67c", "visible": false},
+      {"id": "seed_2", "shape": "oval", "pos": [565, 482, 42], "size": [19, 15, 17], "mat": "leaf", "color": "#9ad67c", "visible": false},
+      {"id": "seed_3", "shape": "oval", "pos": [715, 482, 42], "size": [19, 15, 17], "mat": "leaf", "color": "#9ad67c", "visible": false},
+      {"id": "seed_4", "shape": "oval", "pos": [865, 480, 42], "size": [19, 15, 17], "mat": "leaf", "color": "#9ad67c", "visible": false},
+      {"id": "lawn_l", "shape": "oval", "pos": [475, 478, 28], "size": [108, 30, 18], "mat": "leaf", "color": "$secondary", "visible": false},
+      {"id": "lawn_m", "shape": "oval", "pos": [640, 480, 30], "size": [122, 34, 18], "mat": "leaf", "color": "#74d47c", "visible": false},
+      {"id": "lawn_r", "shape": "oval", "pos": [805, 478, 28], "size": [108, 30, 18], "mat": "leaf", "color": "$secondary", "visible": false},
+      {"id": "brother_feet", "shape": "box", "pos": [498, 434, 30], "size": [44, 18, 26], "bevel": 6, "mat": "wood", "color": "#a8643a", "shadow": true, "visible": false},
+      {"id": "brother_torso", "shape": "group", "pos": [498, 424, 34], "rot": [0, 0, 52], "visible": false},
+      {"id": "torso_body", "shape": "capsule", "parent": "brother_torso", "pos": [0, -28, 0], "size": [18, 64], "mat": "gummy", "color": "#4f9ad9"},
+      {"id": "torso_head", "shape": "oval", "face": "smile", "parent": "brother_torso", "pos": [0, -72, 2], "size": [23, 23, 21], "mat": "biscuit", "color": "#ffe1be"},
+      {"id": "torso_cap", "shape": "cone", "parent": "brother_torso", "pos": [0, -98, 2], "size": [22, 22], "mat": "gummy", "color": "#e85c52"},
+      {"id": "torso_arm", "shape": "capsule", "parent": "brother_torso", "pos": [20, -34, 8], "size": [7, 36], "rot": [0, 0, 40], "mat": "gummy", "color": "#6ab4eb"},
+      {"id": "buddy_1", "shape": "group", "pos": [596, 424, 34], "scale": [1.0, 0.72, 1.0], "visible": false},
+      {"id": "buddy_1_body", "shape": "cyl", "parent": "buddy_1", "pos": [0, 0, 0], "size": [16, 20, 48], "mat": "gummy", "color": "#ff7e8a"},
+      {"id": "buddy_1_head", "shape": "oval", "face": "smile", "parent": "buddy_1", "pos": [0, -38, 0], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe2c0"},
+      {"id": "buddy_2", "shape": "group", "pos": [704, 424, 34], "scale": [1.0, 0.72, 1.0], "visible": false},
+      {"id": "buddy_2_body", "shape": "cyl", "parent": "buddy_2", "pos": [0, 0, 0], "size": [16, 20, 48], "mat": "gummy", "color": "#ffc04d"},
+      {"id": "buddy_2_head", "shape": "oval", "face": "smile", "parent": "buddy_2", "pos": [0, -38, 0], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe2c0"},
+      {"id": "buddy_3", "shape": "group", "pos": [812, 424, 34], "scale": [1.0, 0.72, 1.0], "visible": false},
+      {"id": "buddy_3_body", "shape": "cyl", "parent": "buddy_3", "pos": [0, 0, 0], "size": [16, 20, 48], "mat": "gummy", "color": "#60c4b4"},
+      {"id": "buddy_3_head", "shape": "oval", "face": "smile", "parent": "buddy_3", "pos": [0, -38, 0], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe2c0"},
+      {"id": "plaza_star", "shape": "star", "pos": [460, 204, 24], "size": [24, 24, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "plaza_card", "shape": "card", "pos": [832, 204, 24], "size": [132, 99], "tex": "illus", "card": 967, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 964,
+      "char": "广",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开广场大门看晨光",
+      "verb": "slide",
+      "goal": {
+        "node": "gate_left",
+        "axis": "left",
+        "dist": 200,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "gate_right", "prop": "move", "to": [909, 352, 22]},
+          {"target": "morning_sun", "prop": "move", "to": [640, 192, -24]},
+          {"target": "morning_sun", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "gate_left", "to": [371, 352, 22], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "gate_right", "to": [909, 352, 22], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "morning_sun", "to": [640, 192, -24], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "brother_feet", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "brother_torso", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "seed_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "seed_2", "pop": true, "dur": 0.25, "delay": 0.06},
+        {"op": "show", "target": "seed_3", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "seed_4", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "burst", "target": "morning_sun", "style": "spark"}
+      ]
+    },
+    {
+      "card": 965,
+      "char": "坪",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划出嫩绿小草坪",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["seed_1", "seed_2", "seed_3", "seed_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "pop",
+        "mark_color": "#74d67c"
+      },
+      "effects": [
+        {"op": "show", "target": "lawn_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "lawn_m", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "lawn_r", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "scale", "target": "lawn_m", "to": [1.08, 1.12, 1.05], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "lawn_m", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 966,
+      "char": "挺",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "帮哥哥把背挺直",
+      "verb": "dial",
+      "goal": {
+        "node": "brother_torso",
+        "axis": "z",
+        "from_deg": 52,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "torso_arm", "prop": "rotate", "to": [0, 0, -25]},
+          {"target": "morning_sun", "prop": "glow", "to": 1.4}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "brother_torso", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "torso_arm", "to": [0, 0, -25], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "brother_torso", "to": [1.06, 1.1, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "buddy_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "buddy_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "buddy_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "brother_torso", "style": "star"}
+      ]
+    },
+    {
+      "card": 967,
+      "char": "立",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点点小伙伴一起站立",
+      "verb": "tap",
+      "goal": {
+        "targets": ["buddy_1", "buddy_2", "buddy_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "scale", "target": "buddy_1", "to": [1.04, 1.1, 1.04], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "buddy_1", "to": [596, 415, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "buddy_2", "to": [1.04, 1.1, 1.04], "dur": 0.3, "delay": 0.08, "ease": "bounce"},
+        {"op": "move", "target": "buddy_2", "to": [704, 415, 34], "dur": 0.3, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "buddy_3", "to": [1.04, 1.1, 1.04], "dur": 0.3, "delay": 0.16, "ease": "bounce"},
+        {"op": "move", "target": "buddy_3", "to": [812, 415, 34], "dur": 0.3, "delay": 0.16, "ease": "bounce"},
+        {"op": "show", "target": "plaza_star", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "plaza_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "buddy_2", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "plaza_star", "loop": "spin", "amp": 14.0, "speed": 2.4},
+      {"op": "anim", "target": "brother_torso", "loop": "bob", "amp": 5.0, "speed": 2.8},
+      {"op": "anim", "target": "buddy_2", "loop": "bob", "amp": 5.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "plaza_card", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 296,
+  "title": "找找标牌",
+  "letters": "此何厕所",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#52b384",
+    "secondary": "#4393cc",
+    "accent": "#f5be42",
+    "ground": "#b08256",
+    "sky": "#f5e8cf"
+  },
+  "summary": "公园草地导览木牌钉图钉标此处、转柱顶灯路标指何处、点亮屋顶厕所牌并推开休息小屋门。",
+  "stage": {
+    "nodes": [
+      {"id": "path_strip", "shape": "box", "pos": [638, 480, -14], "size": [640, 26, 124], "bevel": 10, "mat": "wood", "color": "#c4986a", "shadow": true},
+      {"id": "map_post_l", "shape": "cyl", "pos": [334, 418, -14], "size": [11, 13, 114], "mat": "wood", "color": "#9e6d43", "shadow": false},
+      {"id": "map_post_r", "shape": "cyl", "pos": [420, 418, -14], "size": [11, 13, 114], "mat": "wood", "color": "#9e6d43", "shadow": false},
+      {"id": "map_roof", "shape": "box", "pos": [377, 198, -6], "size": [214, 18, 36], "bevel": 6, "mat": "wood", "color": "#9e6d43", "shadow": false},
+      {"id": "map_frame", "shape": "box", "pos": [377, 290, -10], "size": [196, 168, 24], "bevel": 9, "mat": "wood", "color": "#b88252", "shadow": false},
+      {"id": "map_canvas", "shape": "box", "pos": [377, 290, 4], "size": [168, 140, 10], "bevel": 4, "mat": "biscuit", "color": "#cde6b3", "shadow": false},
+      {"id": "map_pond", "shape": "oval", "pos": [334, 318, 11], "size": [30, 20, 6], "mat": "gummy", "color": "#7ec6e8", "shadow": false},
+      {"id": "map_road", "shape": "box", "pos": [380, 286, 11], "size": [136, 16, 6], "bevel": 2, "rot": [0, 0, -16], "mat": "biscuit", "color": "#f5e3bc", "shadow": false},
+      {"id": "here_slot", "shape": "cyl", "pos": [377, 286, 17], "size": [17, 17, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "pin_marker", "shape": "group", "pos": [377, 449, 30], "shadow": false},
+      {"id": "pin_head", "shape": "cyl", "parent": "pin_marker", "pos": [0, -12, 0], "size": [20, 14, 15], "mat": "gummy", "color": "#eb5b4c"},
+      {"id": "pin_needle", "shape": "cone", "parent": "pin_marker", "pos": [0, 7, 0], "size": [7, 24], "rot": [0, 0, 180], "mat": "gold", "color": "$accent"},
+      {"id": "post_base", "shape": "cyl", "pos": [554, 456, -4], "size": [34, 42, 32], "mat": "wood", "color": "#9e6d43", "shadow": true},
+      {"id": "post_pole", "shape": "cyl", "pos": [554, 358, -4], "size": [15, 17, 198], "mat": "wood", "color": "$ground", "shadow": false},
+      {"id": "post_lamp_core", "shape": "oval", "pos": [554, 248, -2], "size": [17, 17, 17], "mat": "gummy", "color": "#d4ad66", "shadow": false},
+      {"id": "post_lamp_cap", "shape": "cone", "pos": [554, 224, -2], "size": [26, 20], "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "sign_arrow", "shape": "group", "pos": [554, 314, 22], "rot": [0, 0, -48], "shadow": false},
+      {"id": "arrow_plank", "shape": "box", "parent": "sign_arrow", "pos": [-12, 0, 0], "size": [104, 34, 16], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "arrow_tip", "shape": "cone", "parent": "sign_arrow", "pos": [55, 0, 0], "size": [24, 34], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "arrow_star", "shape": "star", "parent": "sign_arrow", "pos": [18, 0, 12], "size": [14, 14, 10], "mat": "gummy", "color": "#ffaa24", "visible": false},
+      {"id": "tree_sign", "shape": "group", "pos": [554, 398, 24], "shadow": false},
+      {"id": "tree_sign_board", "shape": "box", "parent": "tree_sign", "pos": [0, 0, 0], "size": [78, 60, 14], "bevel": 6, "mat": "biscuit", "color": "#f5ebd4"},
+      {"id": "tree_sign_leaf", "shape": "oval", "parent": "tree_sign", "pos": [0, -2, 10], "size": [22, 17, 10], "mat": "leaf", "color": "#4eb378"},
+      {"id": "hut_body", "shape": "box", "pos": [836, 396, -16], "size": [244, 144, 104], "bevel": 14, "mat": "biscuit", "color": "#fff3dc", "shadow": true},
+      {"id": "hut_eave", "shape": "box", "pos": [836, 322, -10], "size": [264, 16, 122], "bevel": 6, "mat": "wood", "color": "#b87d4c", "shadow": false},
+      {"id": "hut_roof", "shape": "cone", "pos": [836, 282, -16], "size": [140, 72], "scale": [1.0, 1.0, 0.56], "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "hut_window", "shape": "box", "pos": [924, 378, 38], "size": [52, 52, 10], "bevel": 4, "mat": "frost", "color": "#bfe6f2", "shadow": false},
+      {"id": "hut_flowerbox", "shape": "box", "pos": [924, 418, 42], "size": [58, 20, 18], "bevel": 6, "mat": "wood", "color": "#b87b48", "shadow": false},
+      {"id": "hut_flowers", "shape": "oval", "pos": [924, 406, 44], "size": [21, 10, 9], "mat": "leaf", "color": "#4eb872", "shadow": false},
+      {"id": "hut_step", "shape": "box", "pos": [760, 466, 42], "size": [90, 14, 28], "bevel": 5, "mat": "wood", "color": "#b07647", "shadow": false},
+      {"id": "hut_cavity", "shape": "box", "pos": [760, 408, 30], "size": [74, 108, 14], "bevel": 5, "mat": "slot", "color": "#4f3830", "shadow": false},
+      {"id": "hut_inner_lamp", "shape": "oval", "pos": [760, 366, 38], "size": [14, 13, 13], "mat": "gummy", "color": "#9e7c52", "shadow": false},
+      {"id": "rest_bench", "shape": "box", "pos": [760, 450, 38], "size": [56, 22, 22], "bevel": 6, "mat": "wood", "color": "#d6955c", "visible": false, "shadow": false},
+      {"id": "hut_door", "shape": "group", "pos": [760, 408, 48], "shadow": false},
+      {"id": "hut_door_leaf", "shape": "box", "parent": "hut_door", "pos": [0, 0, 0], "size": [74, 108, 12], "bevel": 5, "mat": "wood", "color": "#d49560"},
+      {"id": "hut_door_knob", "shape": "oval", "parent": "hut_door", "pos": [-19, 2, 10], "size": [10, 10, 10], "mat": "gold", "color": "#d4b572"},
+      {"id": "wc_sign_group", "shape": "group", "pos": [836, 198, -10], "visible": false, "shadow": false},
+      {"id": "wc_sign_stem", "shape": "cyl", "parent": "wc_sign_group", "pos": [0, 56, -6], "size": [9, 12, 46], "mat": "wood", "color": "#9e6d43"},
+      {"id": "wc_sign_rim", "shape": "box", "parent": "wc_sign_group", "pos": [0, 0, 0], "size": [98, 94, 18], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "wc_sign_icon", "shape": "card", "parent": "wc_sign_group", "pos": [0, 0, 12], "size": [72, 72], "tex": "icon", "card": 1186},
+      {"id": "rest_illus", "shape": "card", "pos": [554, 190, 16], "size": [112, 84], "tex": "illus", "card": 1187, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1184,
+      "char": "此",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "用图钉标出此处",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "pin_marker", "to": "here_slot", "snap_r": 100}],
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "move", "target": "pin_marker", "to": [377, 282, 28], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "here_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "map_road", "color": "#ffb338", "glow": 0.72, "dur": 0.35},
+        {"op": "show", "target": "arrow_star", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "pin_marker", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1185,
+      "char": "何",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动标牌，指出在何处",
+      "verb": "dial",
+      "goal": {
+        "node": "sign_arrow",
+        "axis": "z",
+        "from_deg": -48,
+        "to_deg": 12,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "post_lamp_core", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sign_arrow", "to": [0, 0, 12], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "post_lamp_core", "color": "#ffbe2e", "glow": 1.25, "dur": 0.3},
+        {"op": "tint", "target": "arrow_star", "color": "#ffbe2e", "glow": 0.95, "dur": 0.3},
+        {"op": "show", "target": "wc_sign_group", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "sign_arrow", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1186,
+      "char": "厕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮厕所的牌子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["wc_sign_group"],
+        "decoys": ["tree_sign"],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "scale", "target": "wc_sign_group", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "wc_sign_rim", "color": "#329be6", "glow": 0.56, "dur": 0.35},
+        {"op": "tint", "target": "hut_door_knob", "color": "#ffbe3b", "glow": 0.95, "dur": 0.3},
+        {"op": "burst", "target": "wc_sign_group", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1187,
+      "char": "所",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开休息场所的门",
+      "verb": "slide",
+      "goal": {
+        "node": "hut_door",
+        "axis": "right",
+        "dist": 90,
+        "threshold": 0.55,
+        "hit_r": 78,
+        "follow": [
+          {"target": "hut_inner_lamp", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "hut_door", "to": [850, 408, 48], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "hut_inner_lamp", "color": "#ffbe2e", "glow": 1.25, "dur": 0.3},
+        {"op": "show", "target": "rest_bench", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "rest_illus", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "anim", "target": "hut_inner_lamp", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+        {"op": "burst", "target": "hut_body", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "post_lamp_core", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "wc_sign_group", "loop": "pulse", "amp": 0.06, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "rest_illus", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 252,
+  "title": "粽叶飘香",
+  "letters": "端粽艾味",
+  "backdrop": "desk",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#48a868",
+    "secondary": "#e85d4a",
+    "accent": "#ffcb47",
+    "ground": "#c88a55",
+    "sky": "#5cc4d6"
+  },
+  "summary": "端午水榭木玩具舞台划小龙舟、包好三角粽、院门挂艾草并闻飘香粽味。",
+  "stage": {
+    "nodes": [
+      {"id": "waterside_root", "shape": "group", "pos": [640, 350, 0]},
+      {"id": "river_frame", "shape": "box", "parent": "waterside_root", "pos": [0, 138, -22], "size": [634, 40, 114], "bevel": 14, "mat": "wood", "color": "#b87846", "shadow": true},
+      {"id": "water_tray", "shape": "box", "parent": "waterside_root", "pos": [0, 120, -16], "size": [604, 22, 92], "bevel": 6, "mat": "frost", "color": "$sky"},
+      {"id": "lotus_pad", "shape": "cyl", "parent": "waterside_root", "pos": [258, 109, 14], "size": [28, 28, 7], "mat": "leaf", "color": "#55b574"},
+      {"id": "pier_deck", "shape": "box", "parent": "waterside_root", "pos": [0, 42, -32], "size": [606, 28, 84], "bevel": 10, "mat": "wood", "color": "$ground"},
+      {"id": "pier_pile_1", "shape": "cyl", "parent": "waterside_root", "pos": [-262, 88, -24], "size": [14, 16, 72], "mat": "wood", "color": "#9c5e36"},
+      {"id": "pier_pile_2", "shape": "cyl", "parent": "waterside_root", "pos": [-30, 88, -24], "size": [14, 16, 72], "mat": "wood", "color": "#9c5e36"},
+      {"id": "pier_pile_3", "shape": "cyl", "parent": "waterside_root", "pos": [258, 88, -24], "size": [14, 16, 72], "mat": "wood", "color": "#9c5e36"},
+      {"id": "bamboo_tray", "shape": "box", "parent": "waterside_root", "pos": [-155, 20, 8], "size": [306, 16, 62], "bevel": 7, "mat": "wood", "color": "#e2bc7e"},
+      {"id": "porch_door", "shape": "box", "parent": "waterside_root", "pos": [205, -62, -46], "size": [164, 180, 26], "bevel": 8, "mat": "wood", "color": "#9c5c34"},
+      {"id": "door_leaf_l", "shape": "box", "parent": "waterside_root", "pos": [174, -56, -30], "size": [58, 162, 10], "bevel": 4, "mat": "wood", "color": "#e2b680"},
+      {"id": "door_leaf_r", "shape": "box", "parent": "waterside_root", "pos": [236, -56, -30], "size": [58, 162, 10], "bevel": 4, "mat": "wood", "color": "#e2b680"},
+      {"id": "door_ring_l", "shape": "torus", "parent": "waterside_root", "pos": [190, -46, -22], "size": [5, 11], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "door_ring_r", "shape": "torus", "parent": "waterside_root", "pos": [220, -46, -22], "size": [5, 11], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "porch_eave", "shape": "box", "parent": "waterside_root", "pos": [205, -164, -34], "size": [204, 26, 56], "bevel": 10, "mat": "gummy", "color": "#3f8e68"},
+      {"id": "porch_ridge", "shape": "box", "parent": "waterside_root", "pos": [205, -182, -32], "size": [152, 16, 36], "bevel": 7, "mat": "gold", "color": "#f0be54"},
+      {"id": "porch_star", "shape": "star", "parent": "waterside_root", "pos": [205, -202, -14], "size": [16, 16, 8], "mat": "gold", "color": "$accent"},
+      {"id": "door_hook", "shape": "cyl", "parent": "waterside_root", "pos": [205, -136, -18], "size": [8, 8, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dragon_boat", "shape": "group", "pos": [406, 444, 34], "shadow": true},
+      {"id": "boat_hull", "shape": "box", "parent": "dragon_boat", "pos": [0, 6, 0], "size": [134, 26, 44], "bevel": 11, "mat": "gummy", "color": "$secondary"},
+      {"id": "boat_trim", "shape": "box", "parent": "dragon_boat", "pos": [0, 2, 20], "size": [118, 8, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "boat_tail", "shape": "cone", "parent": "dragon_boat", "pos": [-68, -16, 2], "size": [14, 38], "rot": [0, 0, -28], "mat": "gummy", "color": "$primary"},
+      {"id": "boat_neck", "shape": "capsule", "parent": "dragon_boat", "pos": [56, -8, 2], "size": [11, 34], "rot": [0, 0, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "boat_head", "shape": "oval", "parent": "dragon_boat", "pos": [72, -22, 6], "size": [20, 18, 18], "rot": [0, 24, 0], "mat": "gold", "color": "$accent", "face": "eyes"},
+      {"id": "boat_horn", "shape": "cone", "parent": "dragon_boat", "pos": [70, -39, 6], "size": [8, 20], "rot": [0, 0, -18], "mat": "gummy", "color": "$secondary"},
+      {"id": "boat_drum", "shape": "cyl", "parent": "dragon_boat", "pos": [-14, -14, 4], "size": [17, 17, 22], "mat": "gummy", "color": "#ff8a4c"},
+      {"id": "zongzi_1", "shape": "cone", "pos": [376, 336, 30], "size": [34, 52], "mat": "leaf", "color": "$primary", "visible": false},
+      {"id": "zongzi_2", "shape": "cone", "pos": [486, 334, 30], "size": [36, 56], "mat": "leaf", "color": "#3d9b5c", "visible": false},
+      {"id": "zongzi_3", "shape": "cone", "pos": [596, 336, 30], "size": [34, 52], "mat": "leaf", "color": "$primary", "visible": false},
+      {"id": "mugwort_bundle", "shape": "group", "pos": [692, 344, 34], "visible": false},
+      {"id": "mugwort_leaf_l", "shape": "oval", "parent": "mugwort_bundle", "pos": [-15, -12, 0], "size": [13, 28, 10], "rot": [0, 0, -24], "mat": "leaf", "color": "#58b86e"},
+      {"id": "mugwort_leaf_c", "shape": "oval", "parent": "mugwort_bundle", "pos": [0, -18, 2], "size": [14, 32, 10], "mat": "leaf", "color": "#3e9956"},
+      {"id": "mugwort_leaf_r", "shape": "oval", "parent": "mugwort_bundle", "pos": [15, -12, 0], "size": [13, 28, 10], "rot": [0, 0, 24], "mat": "leaf", "color": "#58b86e"},
+      {"id": "mugwort_tie", "shape": "torus", "parent": "mugwort_bundle", "pos": [0, 10, 4], "size": [6, 15], "rot": [76, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "aroma_1", "shape": "oval", "pos": [395, 244, 44], "size": [24, 20, 16], "mat": "frost", "color": "#fff6dc", "visible": false},
+      {"id": "aroma_2", "shape": "oval", "pos": [525, 206, 44], "size": [26, 22, 16], "mat": "frost", "color": "#fff2cf", "visible": false},
+      {"id": "aroma_3", "shape": "oval", "pos": [655, 238, 44], "size": [24, 20, 16], "mat": "frost", "color": "#fff6dc", "visible": false},
+      {"id": "zongzi_pic", "shape": "card", "pos": [818, 424, 56], "size": [128, 96], "tex": "illus", "card": 1009, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1008,
+      "char": "端",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划动小龙舟过端午",
+      "verb": "slide",
+      "goal": {
+        "node": "dragon_boat",
+        "axis": "right",
+        "dist": 230,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "water_tray", "prop": "glow", "to": 0.55}]
+      },
+      "effects": [
+        {"op": "move", "target": "dragon_boat", "to": [636, 444, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "dragon_boat", "loop": "bob", "amp": 5.0, "speed": 2.6},
+        {"op": "show", "target": "zongzi_1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "zongzi_2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "zongzi_3", "pop": true, "dur": 0.3, "delay": 0.24},
+        {"op": "burst", "target": "dragon_boat", "style": "drop"}
+      ]
+    },
+    {
+      "card": 1009,
+      "char": "粽",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一点，包好三角粽",
+      "verb": "tap",
+      "goal": {
+        "targets": ["zongzi_1", "zongzi_2", "zongzi_3"],
+        "order": "any",
+        "hit_r": 74
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bamboo_tray", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "zongzi_1", "to": [1.14, 1.18, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "zongzi_2", "to": [1.18, 1.22, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "zongzi_3", "to": [1.14, 1.18, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "zongzi_2", "color": "#58bd75", "glow": 0.3, "dur": 0.35},
+        {"op": "show", "target": "mugwort_bundle", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "zongzi_2", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 1010,
+      "char": "艾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把艾草挂在门边",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "mugwort_bundle", "to": "door_hook", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "mugwort_bundle", "to": [845, 232, 16], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "mugwort_bundle", "loop": "sway", "amp": 6.0, "speed": 2.0},
+        {"op": "show", "target": "aroma_1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "aroma_2", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "aroma_3", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "mugwort_bundle", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 1011,
+      "char": "味",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划，闻闻粽子的香味",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["aroma_1", "aroma_2", "aroma_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe17d"
+      },
+      "effects": [
+        {"op": "anim", "target": "aroma_2", "loop": "bob", "amp": 6.0, "speed": 2.2},
+        {"op": "anim", "target": "aroma_3", "loop": "bob", "amp": 6.0, "speed": 2.4},
+        {"op": "show", "target": "zongzi_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "zongzi_2", "style": "steam"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "porch_star", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "zongzi_pic", "style": "flower"}
+    ]
+  }
+}

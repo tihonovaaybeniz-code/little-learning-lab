@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 153,
+  "title": "叮铃铃",
+  "letters": "敲响铃丁",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f26b6b",
+    "secondary": "#7ac97a",
+    "accent": "#ffca47",
+    "ground": "#8bc46e",
+    "sky": "#fff2d6"
+  },
+  "summary": "阳光草坪花亭，小熊敲圆鼓、划声波传响、拨晃金铃铛并推栅门迎小园丁。",
+  "stage": {
+    "nodes": [
+      {"id": "courtyard_base", "shape": "box", "pos": [622, 514, -14], "size": [638, 34, 118], "bevel": 10, "mat": "wood", "color": "#c9854c", "shadow": true},
+      {"id": "gazebo_post_l", "shape": "cyl", "pos": [538, 354, -24], "size": [12, 14, 312], "mat": "wood", "color": "#e5c294"},
+      {"id": "gazebo_post_r", "shape": "cyl", "pos": [742, 354, -24], "size": [12, 14, 312], "mat": "wood", "color": "#e5c294"},
+      {"id": "gazebo_beam", "shape": "box", "parent": "gazebo_post_l", "pos": [102, -156, 4], "size": [248, 24, 32], "bevel": 7, "mat": "wood", "color": "#c9834b"},
+      {"id": "gazebo_roof", "shape": "cone", "parent": "gazebo_post_l", "pos": [102, -202, 2], "size": [164, 72], "mat": "gummy", "color": "$primary"},
+      {"id": "drummer_bear", "shape": "group", "pos": [338, 456, 14]},
+      {"id": "dbear_body", "shape": "oval", "parent": "drummer_bear", "pos": [0, 14, 0], "size": [27, 27, 23], "mat": "gummy", "color": "#c97e48"},
+      {"id": "dbear_belly", "shape": "oval", "parent": "drummer_bear", "pos": [0, 16, 15], "size": [16, 17, 11], "mat": "biscuit", "color": "#f2c896"},
+      {"id": "dbear_arm", "shape": "oval", "parent": "drummer_bear", "pos": [23, 8, 12], "size": [12, 10, 11], "mat": "gummy", "color": "#d98f58"},
+      {"id": "dbear_foot_l", "shape": "oval", "parent": "drummer_bear", "pos": [-13, 35, 10], "size": [10, 8, 11], "mat": "gummy", "color": "#b56b38"},
+      {"id": "dbear_foot_r", "shape": "oval", "parent": "drummer_bear", "pos": [13, 35, 10], "size": [10, 8, 11], "mat": "gummy", "color": "#b56b38"},
+      {"id": "dbear_head", "shape": "oval", "face": "muzzle", "parent": "drummer_bear", "pos": [0, -23, 2], "size": [24, 22, 22], "mat": "gummy", "color": "#dc915a"},
+      {"id": "dbear_ear_l", "shape": "oval", "parent": "drummer_bear", "pos": [-18, -40, 0], "size": [9, 9, 8], "mat": "gummy", "color": "#b06534"},
+      {"id": "dbear_ear_r", "shape": "oval", "parent": "drummer_bear", "pos": [18, -40, 0], "size": [9, 9, 8], "mat": "gummy", "color": "#b06534"},
+      {"id": "bear_mallet", "shape": "group", "pos": [362, 464, 26], "rot": [0, 0, -28]},
+      {"id": "mallet_handle", "shape": "capsule", "parent": "bear_mallet", "pos": [18, -14, 0], "size": [5, 58], "rot": [0, 0, 50], "mat": "wood", "color": "#ebba7d"},
+      {"id": "mallet_ball", "shape": "oval", "parent": "bear_mallet", "pos": [38, -30, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$accent"},
+      {"id": "lawn_drum", "shape": "group", "pos": [438, 462, 22], "shadow": true},
+      {"id": "ldrum_stand", "shape": "cyl", "parent": "lawn_drum", "pos": [0, 30, 0], "size": [34, 42, 14], "mat": "wood", "color": "#a66236"},
+      {"id": "ldrum_shell", "shape": "cyl", "parent": "lawn_drum", "pos": [0, 2, 0], "size": [40, 40, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "ldrum_head", "shape": "cyl", "parent": "lawn_drum", "pos": [0, -22, 0], "size": [41, 41, 10], "mat": "biscuit", "color": "$sky"},
+      {"id": "ldrum_rim", "shape": "torus", "parent": "lawn_drum", "pos": [0, -20, 0], "size": [38, 45], "rot": [80, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wave_1", "shape": "torus", "pos": [462, 392, 24], "size": [18, 26], "rot": [0, 0, 0], "mat": "glow", "color": "#ffd970", "visible": false},
+      {"id": "wave_2", "shape": "torus", "pos": [524, 332, 24], "size": [24, 33], "rot": [0, 0, 0], "mat": "glow", "color": "#ffb668", "visible": false},
+      {"id": "wave_3", "shape": "torus", "pos": [586, 272, 24], "size": [30, 40], "rot": [0, 0, 0], "mat": "glow", "color": "#ff907a", "visible": false},
+      {"id": "golden_bell", "shape": "group", "parent": "gazebo_post_l", "pos": [102, -140, 40], "rot": [0, 0, -26]},
+      {"id": "bell_loop", "shape": "torus", "parent": "golden_bell", "pos": [0, -10, 0], "size": [6, 12], "rot": [0, 0, 0], "mat": "gold", "color": "#d69828"},
+      {"id": "bell_cone", "shape": "cyl", "parent": "golden_bell", "pos": [0, 26, 0], "size": [18, 38, 52], "mat": "gold", "color": "$accent"},
+      {"id": "bell_rim", "shape": "torus", "parent": "golden_bell", "pos": [0, 50, 0], "size": [33, 42], "rot": [80, 0, 0], "mat": "gold", "color": "#e8a025"},
+      {"id": "bell_clapper", "shape": "oval", "parent": "golden_bell", "pos": [0, 56, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "fence_gate", "shape": "group", "pos": [844, 446, 34]},
+      {"id": "gate_bar", "shape": "box", "parent": "fence_gate", "pos": [0, 2, 0], "size": [132, 22, 16], "bevel": 6, "mat": "wood", "color": "#e6b478"},
+      {"id": "gate_slat_l", "shape": "capsule", "parent": "fence_gate", "pos": [-40, -2, 4], "size": [10, 108], "mat": "biscuit", "color": "$sky"},
+      {"id": "gate_slat_m", "shape": "capsule", "parent": "fence_gate", "pos": [0, -2, 4], "size": [10, 108], "mat": "biscuit", "color": "$sky"},
+      {"id": "gate_slat_r", "shape": "capsule", "parent": "fence_gate", "pos": [40, -2, 4], "size": [10, 108], "mat": "biscuit", "color": "$sky"},
+      {"id": "gardener", "shape": "group", "pos": [844, 444, 6], "visible": false, "shadow": true},
+      {"id": "gdn_body", "shape": "cyl", "parent": "gardener", "pos": [0, 26, 0], "size": [22, 26, 54], "mat": "gummy", "color": "#56b5a0"},
+      {"id": "gdn_head", "shape": "oval", "face": "smile", "parent": "gardener", "pos": [0, -16, 2], "size": [22, 22, 22], "mat": "biscuit", "color": "#ffe0c2"},
+      {"id": "gdn_hat", "shape": "cone", "parent": "gardener", "pos": [0, -44, 2], "size": [38, 28], "mat": "wood", "color": "#f0c258"},
+      {"id": "cart_box", "shape": "box", "parent": "gardener", "pos": [-56, 26, 8], "size": [62, 34, 42], "bevel": 8, "mat": "wood", "color": "#db854c"},
+      {"id": "cart_wheel", "shape": "cyl", "parent": "gardener", "pos": [-56, 40, 20], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bell_card", "shape": "card", "pos": [906, 250, -10], "size": [132, 99], "tex": "illus", "card": 615, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 612,
+      "char": "敲",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "点点小熊面前的圆鼓",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lawn_drum"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "tap"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "bear_mallet", "to": [0, 0, 22], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "bear_mallet", "loop": "sway", "amp": 10.0, "speed": 4.2},
+        {"op": "scale", "target": "lawn_drum", "to": [1.06, 0.94, 1.06], "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "wave_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "wave_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "wave_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "lawn_drum", "style": "spark"}
+      ]
+    },
+    {
+      "card": 613,
+      "char": "响",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划过声波让声音响到高处",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_1", "wave_2", "wave_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe87a"
+      },
+      "effects": [
+        {"op": "anim", "target": "wave_1", "loop": "pulse", "amp": 0.12, "speed": 3.2},
+        {"op": "anim", "target": "wave_2", "loop": "pulse", "amp": 0.12, "speed": 3.5},
+        {"op": "anim", "target": "wave_3", "loop": "pulse", "amp": 0.12, "speed": 3.8},
+        {"op": "scale", "target": "golden_bell", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "bell_cone", "color": "#ffe478", "glow": 0.65, "dur": 0.35},
+        {"op": "actor", "target": "right", "pose": "look"},
+        {"op": "burst", "target": "golden_bell", "style": "star"}
+      ]
+    },
+    {
+      "card": 614,
+      "char": "铃",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "拨动金铃铛，叮铃铃",
+      "verb": "dial",
+      "goal": {
+        "node": "golden_bell",
+        "axis": "z",
+        "from_deg": -26,
+        "to_deg": 30,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "bell_clapper", "prop": "move", "to": [12, 54, 4]},
+          {"target": "gate_bar", "prop": "glow", "to": 0.5}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "golden_bell", "to": [0, 0, 30], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "golden_bell", "loop": "sway", "amp": 12.0, "speed": 3.4},
+        {"op": "scale", "target": "fence_gate", "to": [1.05, 1.05, 1.05], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "golden_bell", "style": "spark"}
+      ]
+    },
+    {
+      "card": 615,
+      "char": "丁",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开栅栏门迎接小园丁",
+      "verb": "slide",
+      "goal": {
+        "node": "fence_gate",
+        "axis": "right",
+        "dist": 132,
+        "threshold": 0.55,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "fence_gate", "to": [976, 446, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "gardener", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "gardener", "to": [816, 444, 18], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "bell_card", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "gardener", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "drummer_bear", "loop": "sway", "amp": 5.0, "speed": 2.6},
+      {"op": "anim", "target": "gardener", "loop": "sway", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "bell_cone", "loop": "pulse", "amp": 0.08, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "bell_card", "style": "flower"}
+    ]
+  }
+}

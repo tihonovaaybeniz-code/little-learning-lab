@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 253,
+  "title": "汤圆小铺",
+  "letters": "宵锅馅糯",
+  "backdrop": "land26",
+  "mood": "night",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f57654",
+    "secondary": "#4ca6a8",
+    "accent": "#ffd559",
+    "ground": "#9c6142",
+    "sky": "#364278"
+  },
+  "summary": "元宵花灯小铺点亮彩花灯、转开暖炉双耳汤圆锅、包花生馅并裹糯米粉。",
+  "stage": {
+    "nodes": [
+      {"id": "shop_root", "shape": "group", "pos": [640, 350, 0]},
+      {"id": "shop_table", "shape": "box", "parent": "shop_root", "pos": [0, 134, -22], "size": [630, 48, 112], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "shop_pillar_l", "shape": "cyl", "parent": "shop_root", "pos": [-286, -34, -32], "size": [15, 17, 306], "mat": "wood", "color": "#854d38"},
+      {"id": "shop_pillar_r", "shape": "cyl", "parent": "shop_root", "pos": [286, -34, -32], "size": [15, 17, 306], "mat": "wood", "color": "#854d38"},
+      {"id": "night_eave", "shape": "box", "parent": "shop_root", "pos": [0, -192, -32], "size": [634, 30, 68], "bevel": 10, "mat": "wood", "color": "#7c4938"},
+      {"id": "eave_tile", "shape": "box", "parent": "shop_root", "pos": [0, -212, -32], "size": [586, 18, 54], "bevel": 7, "mat": "gummy", "color": "#b84a3c"},
+      {"id": "full_moon", "shape": "oval", "parent": "shop_root", "pos": [214, -130, -54], "size": [28, 28, 12], "mat": "glow", "color": "#ffe89c"},
+      {"id": "pot_stove", "shape": "cyl", "parent": "shop_root", "pos": [-194, 94, -24], "size": [62, 68, 34], "mat": "biscuit", "color": "#e8cfb4"},
+      {"id": "prep_board", "shape": "box", "parent": "shop_root", "pos": [126, 102, 2], "size": [288, 20, 96], "bevel": 8, "mat": "wood", "color": "#e8be84"},
+      {"id": "peanut_bowl", "shape": "cyl", "parent": "shop_root", "pos": [38, 78, 22], "size": [36, 26, 28], "mat": "gummy", "color": "#e69c5c"},
+      {"id": "flour_bowl", "shape": "cyl", "parent": "shop_root", "pos": [124, 78, -14], "size": [26, 20, 26], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "fest_lamp_1", "shape": "group", "parent": "shop_root", "pos": [-206, -126, 4]},
+      {"id": "lamp1_stem", "shape": "cyl", "parent": "fest_lamp_1", "pos": [0, -40, 0], "size": [4, 20, 28], "mat": "gold", "color": "$accent"},
+      {"id": "lamp1_body", "shape": "oval", "parent": "fest_lamp_1", "pos": [0, 0, 0], "size": [30, 32, 30], "mat": "gummy", "color": "#f2937e"},
+      {"id": "lamp1_tassel", "shape": "cone", "parent": "fest_lamp_1", "pos": [0, 40, 0], "size": [10, 20], "mat": "gold", "color": "$accent"},
+      {"id": "fest_lamp_2", "shape": "group", "parent": "shop_root", "pos": [-46, -132, 4]},
+      {"id": "lamp2_stem", "shape": "cyl", "parent": "fest_lamp_2", "pos": [0, -40, 0], "size": [4, 22, 26], "mat": "gold", "color": "$accent"},
+      {"id": "lamp2_body", "shape": "oval", "parent": "fest_lamp_2", "pos": [0, 0, 0], "size": [32, 34, 32], "mat": "gummy", "color": "#f5b878"},
+      {"id": "lamp_star", "shape": "star", "parent": "fest_lamp_2", "pos": [0, 42, 0], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "fest_lamp_3", "shape": "group", "parent": "shop_root", "pos": [114, -126, 4]},
+      {"id": "lamp3_stem", "shape": "cyl", "parent": "fest_lamp_3", "pos": [0, -40, 0], "size": [4, 20, 28], "mat": "gold", "color": "$accent"},
+      {"id": "lamp3_body", "shape": "oval", "parent": "fest_lamp_3", "pos": [0, 0, 0], "size": [30, 32, 30], "mat": "gummy", "color": "#82cfc2"},
+      {"id": "lamp3_tassel", "shape": "cone", "parent": "fest_lamp_3", "pos": [0, 40, 0], "size": [10, 20], "mat": "gold", "color": "$accent"},
+      {"id": "soup_pot", "shape": "group", "pos": [446, 396, -24], "shadow": true},
+      {"id": "pot_body", "shape": "cyl", "parent": "soup_pot", "pos": [0, 6, 0], "size": [56, 48, 58], "mat": "gummy", "color": "$secondary"},
+      {"id": "pot_ear_l", "shape": "torus", "parent": "soup_pot", "pos": [-56, -6, 0], "size": [7, 13], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "pot_ear_r", "shape": "torus", "parent": "soup_pot", "pos": [56, -6, 0], "size": [7, 13], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "pot_water", "shape": "cyl", "parent": "soup_pot", "pos": [0, -21, 0], "size": [48, 48, 8], "mat": "frost", "color": "#92dcf0"},
+      {"id": "warm_dial", "shape": "group", "pos": [446, 444, 50], "rot": [0, 0, -55], "visible": false},
+      {"id": "dial_face", "shape": "cyl", "parent": "warm_dial", "pos": [0, 0, 0], "size": [22, 22, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_ptr", "shape": "capsule", "parent": "warm_dial", "pos": [0, -13, 8], "size": [6, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "pot_bubble_1", "shape": "oval", "pos": [424, 348, 20], "size": [12, 12, 12], "mat": "frost", "color": "#ddf8ff", "visible": false},
+      {"id": "pot_bubble_2", "shape": "oval", "pos": [468, 340, 20], "size": [15, 15, 15], "mat": "frost", "color": "#ddf8ff", "visible": false},
+      {"id": "peanut_fill", "shape": "group", "pos": [678, 408, 42], "visible": false},
+      {"id": "fill_core", "shape": "oval", "parent": "peanut_fill", "pos": [0, 0, 0], "size": [22, 20, 20], "mat": "gummy", "color": "#c78244"},
+      {"id": "fill_nut", "shape": "oval", "parent": "peanut_fill", "pos": [8, -9, 10], "size": [9, 7, 7], "mat": "gold", "color": "#f0ba6b"},
+      {"id": "dough_nest", "shape": "torus", "pos": [852, 434, 26], "size": [17, 32], "rot": [76, 0, 0], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "tangyuan_ball", "shape": "oval", "pos": [852, 416, 30], "size": [30, 30, 30], "mat": "biscuit", "color": "#f7e5cc", "visible": false},
+      {"id": "flour_1", "shape": "oval", "pos": [670, 336, 46], "size": [22, 16, 16], "mat": "biscuit", "color": "#fffaf2", "visible": false},
+      {"id": "flour_2", "shape": "oval", "pos": [766, 312, 46], "size": [24, 16, 16], "mat": "biscuit", "color": "#fffaf2", "visible": false},
+      {"id": "flour_3", "shape": "oval", "pos": [862, 336, 46], "size": [22, 16, 16], "mat": "biscuit", "color": "#fffaf2", "visible": false},
+      {"id": "tangyuan_pic", "shape": "card", "pos": [748, 326, 52], "size": [124, 93], "tex": "illus", "card": 1012, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1012,
+      "char": "宵",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮元宵彩花灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fest_lamp_1", "fest_lamp_2", "fest_lamp_3"],
+        "order": "any",
+        "hit_r": 74
+      },
+      "each_effects": [
+        {"op": "burst", "target": "fest_lamp_2", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "fest_lamp_1", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "fest_lamp_2", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "fest_lamp_3", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "lamp1_body", "color": "#ff9c42", "glow": 1.25, "dur": 0.35},
+        {"op": "tint", "target": "lamp2_body", "color": "#ffcf52", "glow": 1.3, "dur": 0.35},
+        {"op": "tint", "target": "lamp3_body", "color": "#ff8259", "glow": 1.25, "dur": 0.35},
+        {"op": "anim", "target": "fest_lamp_2", "loop": "sway", "amp": 5.0, "speed": 1.8},
+        {"op": "show", "target": "warm_dial", "pop": true, "dur": 0.35, "delay": 0.14}
+      ]
+    },
+    {
+      "card": 1013,
+      "char": "锅",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一转，锅里咕嘟响",
+      "verb": "dial",
+      "goal": {
+        "node": "warm_dial",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 65,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [{"target": "pot_water", "prop": "glow", "to": 0.9}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "warm_dial", "to": [0, 0, 65], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "pot_bubble_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "pot_bubble_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "anim", "target": "pot_bubble_2", "loop": "bob", "amp": 8.0, "speed": 3.8},
+        {"op": "show", "target": "peanut_fill", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "pot_water", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 1014,
+      "char": "馅",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把花生馅包进去",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "peanut_fill", "to": "dough_nest", "snap_r": 105, "hide_on_drop": true}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "hide", "target": "dough_nest", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "tangyuan_ball", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "flour_1", "pop": true, "dur": 0.26, "delay": 0.08},
+        {"op": "show", "target": "flour_2", "pop": true, "dur": 0.26, "delay": 0.14},
+        {"op": "show", "target": "flour_3", "pop": true, "dur": 0.26, "delay": 0.2},
+        {"op": "burst", "target": "tangyuan_ball", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1015,
+      "char": "糯",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "滚一圈，裹上白糯米粉",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["flour_1", "flour_2", "flour_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "tint", "target": "tangyuan_ball", "color": "#ffffff", "glow": 0.35, "dur": 0.3},
+        {"op": "move", "target": "tangyuan_ball", "to": [446, 360, -14], "arc": 85, "dur": 0.55, "ease": "bounce"},
+        {"op": "scale", "target": "tangyuan_ball", "to": [1.15, 1.15, 1.15], "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "tangyuan_pic", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "tangyuan_ball", "style": "snow"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "full_moon", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "anim", "target": "tangyuan_ball", "loop": "bob", "amp": 5.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tangyuan_pic", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 227,
+  "title": "肥皂泡",
+  "letters": "皂沫消失",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ff8fa3",
+    "secondary": "#5ec6e8",
+    "accent": "#ffd65c",
+    "ground": "#d99a5b",
+    "sky": "#c4f0ff"
+  },
+  "summary": "花园木架洗手台放爱心肥皂入水盆、揉搓出蓬松泡沫与泡泡群、戳破大泡泡并划消小泡泡。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_table", "shape": "box", "pos": [640, 522, -14], "size": [636, 52, 134], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "faucet_post_l", "shape": "cyl", "pos": [435, 354, -44], "size": [12, 15, 294], "mat": "wood", "color": "#c98b52"},
+      {"id": "faucet_post_r", "shape": "cyl", "pos": [845, 354, -44], "size": [12, 15, 294], "mat": "wood", "color": "#c98b52"},
+      {"id": "faucet_beam", "shape": "capsule", "pos": [640, 206, -44], "size": [11, 440], "rot": [0, 0, 90], "mat": "wood", "color": "#dfb076"},
+      {"id": "splash_back", "shape": "box", "pos": [640, 424, -46], "size": [428, 146, 18], "bevel": 7, "mat": "wood", "color": "#e8bc84"},
+      {"id": "faucet_neck", "shape": "cyl", "pos": [640, 352, -32], "size": [10, 12, 54], "mat": "gold", "color": "#e6b85c"},
+      {"id": "faucet_spout", "shape": "capsule", "pos": [640, 326, -12], "size": [9, 44], "rot": [82, 0, 0], "mat": "gold", "color": "#f0c76e"},
+      {"id": "faucet_knob", "shape": "oval", "pos": [640, 314, -28], "size": [14, 9, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "vine_l", "shape": "oval", "pos": [478, 224, -36], "size": [28, 14, 14], "rot": [0, 0, -14], "mat": "leaf", "color": "#6fd47c"},
+      {"id": "vine_r", "shape": "oval", "pos": [802, 224, -36], "size": [28, 14, 14], "rot": [0, 0, 14], "mat": "leaf", "color": "#6fd47c"},
+      {"id": "soap_dish", "shape": "cyl", "pos": [392, 488, 16], "size": [56, 46, 16], "rot": [14, 0, 0], "scale": [1, 1, 0.68], "mat": "biscuit", "color": "#fff6e8", "shadow": true},
+      {"id": "soap_bar", "shape": "group", "pos": [392, 464, 30], "shadow": true},
+      {"id": "soap_body", "shape": "box", "parent": "soap_bar", "pos": [0, 0, 0], "size": [84, 36, 48], "bevel": 15, "mat": "gummy", "color": "$primary"},
+      {"id": "soap_heart", "shape": "heart", "parent": "soap_bar", "pos": [0, -6, 26], "size": [13], "mat": "biscuit", "color": "#fffaf2"},
+      {"id": "wash_basin", "shape": "group", "pos": [640, 452, 8], "shadow": true},
+      {"id": "basin_wall", "shape": "cyl", "parent": "wash_basin", "pos": [0, 8, 0], "size": [130, 102, 74], "rot": [14, 0, 0], "scale": [1, 1, 0.62], "mat": "gummy", "color": "$secondary"},
+      {"id": "basin_rim", "shape": "torus", "parent": "wash_basin", "pos": [0, -28, 9], "size": [120, 134], "rot": [-76, 0, 0], "scale": [1, 0.62, 1], "mat": "biscuit", "color": "#fff6e8"},
+      {"id": "basin_water", "shape": "cyl", "parent": "wash_basin", "pos": [0, -20, 7], "size": [118, 114, 10], "rot": [14, 0, 0], "scale": [1, 1, 0.6], "mat": "frost", "color": "#8ce3ff"},
+      {"id": "basin_heart", "shape": "heart", "parent": "wash_basin", "pos": [0, 10, 68], "size": [12], "mat": "biscuit", "color": "#fff7eb"},
+      {"id": "water_slot", "shape": "torus", "pos": [640, 422, 26], "size": [26, 38], "rot": [72, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wand_stand", "shape": "cyl", "pos": [894, 480, 10], "size": [30, 36, 32], "mat": "wood", "color": "#c8864e", "shadow": true},
+      {"id": "wand_stick", "shape": "capsule", "pos": [894, 424, 16], "size": [7, 94], "mat": "gummy", "color": "#ffd058"},
+      {"id": "wand_loop", "shape": "torus", "pos": [894, 356, 18], "size": [22, 30], "rot": [90, 0, 0], "mat": "gummy", "color": "#ff7e96"},
+      {"id": "foam_a", "shape": "oval", "pos": [542, 396, 34], "size": [28, 22, 22], "mat": "gummy", "color": "#fffdf8", "visible": false},
+      {"id": "foam_b", "shape": "oval", "pos": [640, 386, 36], "size": [32, 24, 24], "mat": "gummy", "color": "#fff8fc", "visible": false},
+      {"id": "foam_c", "shape": "oval", "pos": [738, 396, 34], "size": [28, 22, 22], "mat": "gummy", "color": "#f4fcff", "visible": false},
+      {"id": "foam_pile_l", "shape": "oval", "pos": [582, 416, 24], "size": [44, 24, 22], "mat": "biscuit", "color": "#fffdf8", "visible": false},
+      {"id": "foam_pile_r", "shape": "oval", "pos": [698, 416, 24], "size": [44, 24, 22], "mat": "biscuit", "color": "#fffdf8", "visible": false},
+      {"id": "big_bubble", "shape": "group", "pos": [640, 262, 40], "visible": false},
+      {"id": "big_bub_orb", "shape": "oval", "parent": "big_bubble", "pos": [0, 0, 0], "size": [60, 60, 52], "mat": "frost", "color": "#b8f0ff"},
+      {"id": "big_bub_glint", "shape": "oval", "parent": "big_bubble", "pos": [-20, -20, 42], "size": [14, 10, 8], "mat": "glow", "color": "#ffffff"},
+      {"id": "mini_bub_1", "shape": "oval", "pos": [465, 244, 34], "size": [32, 32, 28], "mat": "frost", "color": "#c4f4ff", "visible": false},
+      {"id": "mini_bub_2", "shape": "oval", "pos": [558, 198, 34], "size": [28, 28, 24], "mat": "frost", "color": "#ffdcf4", "visible": false},
+      {"id": "mini_bub_3", "shape": "oval", "pos": [722, 198, 34], "size": [28, 28, 24], "mat": "frost", "color": "#fff1c4", "visible": false},
+      {"id": "mini_bub_4", "shape": "oval", "pos": [815, 244, 34], "size": [32, 32, 28], "mat": "frost", "color": "#d6f7c8", "visible": false},
+      {"id": "rainbow_arc", "shape": "torus", "pos": [640, 264, -6], "size": [86, 98], "rot": [90, 0, 0], "mat": "gold", "color": "#ffe18c", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [640, 264, 4], "size": [128, 96], "tex": "illus", "card": 911, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 908,
+      "char": "皂",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把肥皂放进水盆里",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "soap_bar", "to": "water_slot", "snap_r": 110}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "water_slot", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "soap_bar", "to": [640, 434, 22], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "foam_a", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "foam_b", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "foam_c", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "soap_bar", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 909,
+      "char": "沫",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "小手搓出泡沫",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["foam_a", "foam_b", "foam_c"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "pop"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "foam_b", "style": "bubble"}
+      ],
+      "effects": [
+        {"op": "show", "target": "foam_pile_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "foam_pile_r", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "big_bubble", "pop": true, "dur": 0.45, "delay": 0.1},
+        {"op": "anim", "target": "big_bubble", "loop": "bob", "amp": 7, "speed": 2.2},
+        {"op": "show", "target": "mini_bub_1", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "show", "target": "mini_bub_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "mini_bub_3", "pop": true, "dur": 0.3, "delay": 0.25},
+        {"op": "show", "target": "mini_bub_4", "pop": true, "dur": 0.3, "delay": 0.3},
+        {"op": "burst", "target": "big_bubble", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 910,
+      "char": "消",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点破大泡泡",
+      "verb": "tap",
+      "goal": {
+        "targets": ["big_bubble"],
+        "taps_each": 1,
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "anim", "target": "big_bubble", "loop": "none"},
+        {"op": "hide", "target": "big_bubble", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "mini_bub_1", "loop": "bob", "amp": 6, "speed": 2.4},
+        {"op": "anim", "target": "mini_bub_4", "loop": "bob", "amp": 6, "speed": 2.1},
+        {"op": "burst", "at": [640, 262, 40], "style": "bubble"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 911,
+      "char": "失",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划破小泡泡",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mini_bub_1", "mini_bub_2", "mini_bub_3", "mini_bub_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "wash_basin", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "rainbow_arc", "pop": true, "dur": 0.45},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.45, "delay": 0.12},
+        {"op": "anim", "target": "soap_bar", "loop": "sway", "amp": 5, "speed": 2.2},
+        {"op": "burst", "target": "story_pic", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "rainbow_arc", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "wash_basin", "style": "bubble"}
+    ]
+  }
+}

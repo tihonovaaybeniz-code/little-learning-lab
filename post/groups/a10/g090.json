@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 90,
+  "title": "辨方向",
+  "letters": "东南北边",
+  "backdrop": "land10",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f57d42",
+    "secondary": "#4a9ae0",
+    "accent": "#ffd447",
+    "ground": "#79c964",
+    "sky": "#bfe8ff"
+  },
+  "summary": "晨曦草坡推升东方暖阳、拨准指南针辨南北，再把露营帐篷搭在大树旁。",
+  "stage": {
+    "nodes": [
+      {"id": "meadow_rim", "shape": "box", "pos": [640, 494, -18], "size": [636, 24, 96], "bevel": 8, "mat": "wood", "color": "#c8864e", "shadow": true},
+      {"id": "meadow_base", "shape": "box", "pos": [640, 466, -18], "size": [618, 42, 88], "bevel": 14, "mat": "leaf", "color": "$ground"},
+      {"id": "far_hill_l", "shape": "oval", "pos": [458, 404, -56], "size": [130, 68, 20], "mat": "leaf", "color": "#57aa6e"},
+      {"id": "far_hill_r", "shape": "oval", "pos": [814, 396, -56], "size": [138, 74, 20], "mat": "leaf", "color": "#4fa36b"},
+      {"id": "west_hill_back", "shape": "oval", "pos": [436, 444, -40], "size": [112, 42, 22], "mat": "leaf", "color": "#77cb64"},
+      {"id": "mid_hill_soft", "shape": "oval", "pos": [625, 448, -44], "size": [148, 38, 22], "mat": "leaf", "color": "#86d46d"},
+      {"id": "east_hill_ridge", "shape": "oval", "pos": [838, 434, -38], "size": [116, 52, 24], "mat": "leaf", "color": "#6ec25f"},
+
+      {"id": "sun_orb", "shape": "group", "pos": [886, 326, 16]},
+      {"id": "sun_aura", "shape": "oval", "parent": "sun_orb", "pos": [0, 0, -10], "size": [60, 60, 14], "mat": "glow", "color": "#ffe066"},
+      {"id": "sun_halo", "shape": "star", "parent": "sun_orb", "pos": [0, 0, -4], "size": [48, 48, 10], "mat": "gold", "color": "#ffa938"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_orb", "pos": [0, 0, 2], "size": [34, 34, 22], "mat": "glow", "color": "$accent"},
+      {"id": "sun_ray", "shape": "star", "pos": [886, 176, -8], "size": [62, 62, 10], "rot": [0, 0, 36], "mat": "glow", "color": "#ffea78", "visible": false},
+
+      {"id": "camp_tree", "shape": "group", "pos": [352, 412, 8], "shadow": true},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "camp_tree", "pos": [0, 24, 0], "size": [14, 21, 96], "mat": "wood", "color": "#a8663a"},
+      {"id": "tree_crown_l", "shape": "oval", "parent": "camp_tree", "pos": [-30, -28, 4], "size": [38, 34, 28], "mat": "leaf", "color": "#4eb459"},
+      {"id": "tree_crown_r", "shape": "oval", "parent": "camp_tree", "pos": [28, -24, 2], "size": [40, 34, 28], "mat": "leaf", "color": "#5bc261"},
+      {"id": "tree_crown_t", "shape": "oval", "parent": "camp_tree", "pos": [-2, -56, 8], "size": [44, 36, 30], "mat": "leaf", "color": "#7dd66d"},
+      {"id": "tree_fruit", "shape": "oval", "parent": "camp_tree", "pos": [22, -34, 24], "size": [9, 9, 8], "mat": "gummy", "color": "#ff6e61"},
+
+      {"id": "compass_stand", "shape": "group", "pos": [595, 456, 6], "shadow": true},
+      {"id": "compass_plinth", "shape": "cyl", "parent": "compass_stand", "pos": [0, 12, 0], "size": [44, 52, 22], "mat": "wood", "color": "#ba7440"},
+      {"id": "compass_post", "shape": "cyl", "parent": "compass_stand", "pos": [0, -18, 0], "size": [14, 18, 46], "mat": "wood", "color": "#d4935a"},
+      {"id": "compass_case", "shape": "cyl", "parent": "compass_stand", "pos": [0, -80, 14], "size": [68, 68, 18], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff7e4"},
+      {"id": "compass_bezel", "shape": "torus", "parent": "compass_stand", "pos": [0, -80, 20], "size": [64, 76], "rot": [0, 0, 0], "mat": "gold", "color": "#eba938"},
+      {"id": "compass_tick_n", "shape": "oval", "parent": "compass_stand", "pos": [0, -132, 25], "size": [7, 7, 5], "mat": "gummy", "color": "$secondary"},
+      {"id": "south_mark", "shape": "oval", "pos": [595, 434, 34], "size": [14, 14, 10], "mat": "gummy", "color": "#f26b5b"},
+
+      {"id": "needle_pivot", "shape": "group", "pos": [595, 376, 38], "rot": [0, 0, -105]},
+      {"id": "needle_south", "shape": "cone", "parent": "needle_pivot", "pos": [0, 22, 0], "size": [12, 42], "rot": [0, 0, 180], "mat": "gummy", "color": "#f2574f"},
+      {"id": "needle_north", "shape": "cone", "parent": "needle_pivot", "pos": [0, -22, 0], "size": [12, 42], "mat": "gummy", "color": "$secondary"},
+      {"id": "needle_cap", "shape": "oval", "parent": "needle_pivot", "pos": [0, 0, 6], "size": [11, 11, 9], "mat": "gold", "color": "$accent"},
+
+      {"id": "north_star", "shape": "star", "pos": [595, 256, 38], "size": [26, 26, 14], "mat": "glow", "color": "#80c4ff", "visible": false},
+      {"id": "north_beam", "shape": "cone", "pos": [595, 206, -8], "size": [46, 98], "scale": [1.0, 1.0, 0.25], "mat": "glow", "color": "#cfeaff", "visible": false},
+
+      {"id": "tent_slot", "shape": "torus", "pos": [466, 448, 20], "size": [18, 48], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "camp_tent", "shape": "group", "pos": [792, 444, 34], "shadow": true},
+      {"id": "tent_mat", "shape": "box", "parent": "camp_tent", "pos": [0, 24, 0], "size": [92, 12, 54], "bevel": 4, "mat": "wood", "color": "#d99d62"},
+      {"id": "tent_wall", "shape": "box", "parent": "camp_tent", "pos": [0, 4, 0], "size": [80, 34, 46], "bevel": 10, "mat": "biscuit", "color": "#fff4d9"},
+      {"id": "tent_roof", "shape": "cone", "parent": "camp_tent", "pos": [0, -28, 0], "size": [54, 46], "scale": [1.0, 1.0, 0.72], "mat": "gummy", "color": "$primary"},
+      {"id": "tent_door", "shape": "capsule", "parent": "camp_tent", "pos": [0, 10, 21], "size": [14, 30], "mat": "slot", "color": "#543226"},
+      {"id": "tent_awning", "shape": "box", "parent": "camp_tent", "pos": [0, -10, 22], "size": [42, 10, 14], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "tent_flag", "shape": "star", "parent": "camp_tent", "pos": [0, -54, 2], "size": [12, 12, 7], "mat": "gold", "color": "$accent"},
+      {"id": "tent_lamp", "shape": "oval", "parent": "camp_tent", "pos": [28, 12, 26], "size": [10, 12, 10], "mat": "glow", "color": "#ffe46e", "visible": false},
+
+      {"id": "story_pic", "shape": "card", "pos": [882, 315, 22], "size": [128, 96], "tex": "illus", "card": 363, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 360,
+      "char": "东",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "推起东边的太阳",
+      "verb": "slide",
+      "goal": {
+        "node": "sun_orb",
+        "axis": "up",
+        "dist": 150,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "sun_aura", "prop": "glow", "to": 1.25},
+          {"target": "compass_bezel", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sun_orb", "to": [886, 176, 16], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "sun_ray", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "sun_ray", "loop": "spin", "amp": 12.0, "speed": 1.2},
+        {"op": "tint", "target": "sun_core", "color": "#ffe363", "glow": 1.2, "dur": 0.4},
+        {"op": "burst", "target": "sun_orb", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 361,
+      "char": "南",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "拨动小针指向南方",
+      "verb": "dial",
+      "goal": {
+        "node": "needle_pivot",
+        "axis": "z",
+        "from_deg": -105,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "south_mark", "prop": "scale", "to": [1.3, 1.3, 1.3]},
+          {"target": "south_mark", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "needle_pivot", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "south_mark", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "south_mark", "color": "#ffbe3b", "glow": 0.95, "dur": 0.35},
+        {"op": "show", "target": "north_star", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "south_mark", "style": "spark"}
+      ]
+    },
+    {
+      "card": 362,
+      "char": "北",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮北方的小星星",
+      "verb": "tap",
+      "goal": {
+        "targets": ["north_star"],
+        "decoys": ["south_mark"],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "scale", "target": "north_star", "to": [1.35, 1.35, 1.35], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "north_star", "color": "#ffe866", "glow": 1.15, "dur": 0.35},
+        {"op": "anim", "target": "north_star", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "show", "target": "north_beam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "tent_slot", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "burst", "target": "north_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 363,
+      "char": "边",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把帐篷搭在树边",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "camp_tent", "to": "tent_slot", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "camp_tent", "to": [466, 442, 34], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "tent_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "tent_lamp", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.18},
+        {"op": "burst", "target": "camp_tent", "style": "flower"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_orb", "loop": "bob", "amp": 6.0, "speed": 2.0},
+      {"op": "anim", "target": "camp_tree", "loop": "sway", "amp": 3.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

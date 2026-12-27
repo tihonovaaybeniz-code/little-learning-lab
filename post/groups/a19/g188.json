@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 188,
+  "title": "联系家人",
+  "letters": "借用电话",
+  "backdrop": "desk",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#4a9ff5",
+    "secondary": "#ff8566",
+    "accent": "#ffd147",
+    "ground": "#d69459",
+    "sky": "#fff6e5"
+  },
+  "summary": "拉过老师桌上的借用座机电话、按响三个拨号键、放上安全充电座并划连通话声波。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_top", "shape": "box", "pos": [640, 512, -6], "size": [640, 40, 168], "bevel": 11, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "desk_mat", "shape": "box", "pos": [640, 490, 4], "size": [600, 10, 132], "bevel": 4, "mat": "biscuit", "color": "#faefd8"},
+      {"id": "phone_pad", "shape": "box", "pos": [582, 482, 24], "size": [140, 10, 68], "bevel": 4, "mat": "biscuit", "color": "#ffe296"},
+      {"id": "stand_leg_l", "shape": "cyl", "pos": [430, 412, -46], "size": [10, 14, 164], "mat": "wood", "color": "#b97540"},
+      {"id": "stand_leg_r", "shape": "cyl", "pos": [538, 412, -46], "size": [10, 14, 164], "mat": "wood", "color": "#b97540"},
+      {"id": "dad_frame", "shape": "group", "pos": [484, 272, -40]},
+      {"id": "frame_outer", "shape": "box", "parent": "dad_frame", "pos": [0, 0, 0], "size": [164, 128, 20], "bevel": 8, "mat": "wood", "color": "#c88249"},
+      {"id": "frame_inner", "shape": "box", "parent": "dad_frame", "pos": [0, 0, 10], "size": [138, 104, 6], "bevel": 2, "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "dad_pic", "shape": "card", "pos": [484, 272, -20], "size": [128, 96], "tex": "illus", "card": 755, "visible": false},
+      {"id": "call_heart", "shape": "heart", "pos": [574, 214, 2], "size": [22], "mat": "gummy", "color": "#ff7597", "visible": false},
+      {"id": "phone_tray", "shape": "group", "pos": [386, 448, 28], "shadow": true},
+      {"id": "tray_base", "shape": "box", "parent": "phone_tray", "pos": [0, 34, 0], "size": [128, 16, 62], "bevel": 6, "mat": "wood", "color": "#de9e62"},
+      {"id": "phone_body", "shape": "box", "parent": "phone_tray", "pos": [0, 8, 2], "size": [118, 48, 52], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "phone_keypad", "shape": "box", "parent": "phone_tray", "pos": [0, 12, 28], "size": [72, 26, 8], "bevel": 3, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "phone_bell", "shape": "oval", "parent": "phone_tray", "pos": [0, -6, 28], "size": [9, 9, 6], "mat": "gold", "color": "$accent"},
+      {"id": "cradle_l", "shape": "cyl", "parent": "phone_tray", "pos": [-28, -20, 4], "size": [7, 9, 18], "mat": "gold", "color": "#ebb852"},
+      {"id": "cradle_r", "shape": "cyl", "parent": "phone_tray", "pos": [28, -20, 4], "size": [7, 9, 18], "mat": "gold", "color": "#ebb852"},
+      {"id": "handset_bar", "shape": "capsule", "parent": "phone_tray", "pos": [0, -32, 8], "size": [12, 98], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "handset_ear_l", "shape": "cyl", "parent": "phone_tray", "pos": [-46, -26, 10], "size": [18, 22, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "handset_ear_r", "shape": "cyl", "parent": "phone_tray", "pos": [46, -26, 10], "size": [18, 22, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "key_1", "shape": "cyl", "pos": [464, 344, 54], "size": [28, 28, 18], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "key_2", "shape": "cyl", "pos": [582, 344, 54], "size": [28, 28, 18], "rot": [90, 0, 0], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "key_3", "shape": "cyl", "pos": [700, 344, 54], "size": [28, 28, 18], "rot": [90, 0, 0], "mat": "gummy", "color": "#5ed19d", "visible": false},
+      {"id": "cell_stand", "shape": "box", "pos": [748, 476, 14], "size": [72, 20, 44], "bevel": 6, "mat": "wood", "color": "#cf8f56", "shadow": true},
+      {"id": "cell_phone", "shape": "group", "pos": [748, 434, 24], "rot": [-8, 0, 0], "shadow": true},
+      {"id": "cell_shell", "shape": "box", "parent": "cell_phone", "pos": [0, 0, 0], "size": [64, 104, 18], "bevel": 7, "mat": "gummy", "color": "#4da7f5"},
+      {"id": "cell_screen", "shape": "box", "parent": "cell_phone", "pos": [0, -4, 9], "size": [52, 72, 6], "bevel": 2, "mat": "glow", "color": "#ffd078"},
+      {"id": "cell_speaker", "shape": "box", "parent": "cell_phone", "pos": [0, -44, 10], "size": [22, 6, 6], "bevel": 2, "mat": "slot", "color": "#3b4c63"},
+      {"id": "cell_btn", "shape": "oval", "parent": "cell_phone", "pos": [0, 40, 10], "size": [7, 7, 4], "mat": "gold", "color": "$accent"},
+      {"id": "charge_dock", "shape": "group", "pos": [898, 442, 16], "shadow": true},
+      {"id": "dock_base", "shape": "box", "parent": "charge_dock", "pos": [0, 32, 0], "size": [110, 32, 62], "bevel": 10, "mat": "wood", "color": "#c6854d"},
+      {"id": "dock_back", "shape": "box", "parent": "charge_dock", "pos": [0, -14, -14], "size": [92, 82, 18], "bevel": 7, "mat": "biscuit", "color": "#ebf5ff"},
+      {"id": "dock_groove", "shape": "box", "parent": "charge_dock", "pos": [0, 14, 4], "size": [72, 12, 24], "bevel": 3, "mat": "slot", "color": "#4a382c"},
+      {"id": "batt_bar", "shape": "box", "parent": "charge_dock", "pos": [0, 32, 31], "size": [62, 12, 8], "bevel": 3, "mat": "glow", "color": "#98b4c9"},
+      {"id": "dock_cord", "shape": "capsule", "parent": "charge_dock", "pos": [52, 38, -6], "size": [5, 24], "rot": [0, 0, 82], "mat": "gummy", "color": "#7690ab"},
+      {"id": "dock_slot", "shape": "box", "pos": [898, 424, 24], "size": [68, 14, 24], "bevel": 5, "mat": "glow", "color": "#ffe478", "visible": false},
+      {"id": "voice_wave_1", "shape": "oval", "pos": [818, 304, 52], "size": [21, 21, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "voice_wave_2", "shape": "oval", "pos": [712, 250, 52], "size": [23, 23, 14], "mat": "glow", "color": "#7ce0b2", "visible": false},
+      {"id": "voice_wave_3", "shape": "oval", "pos": [604, 232, 52], "size": [25, 25, 14], "mat": "glow", "color": "#7cc8ff", "visible": false},
+      {"id": "talk_badge", "shape": "card", "pos": [898, 224, 30], "size": [58, 58], "tex": "icon", "card": 755, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 752,
+      "char": "借",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把电话拉过来借用",
+      "verb": "slide",
+      "goal": {
+        "node": "phone_tray",
+        "axis": "right",
+        "dist": 196,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "phone_bell", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "phone_tray", "to": [582, 448, 28], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "key_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "key_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "key_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "phone_tray", "style": "spark"}
+      ]
+    },
+    {
+      "card": 753,
+      "char": "用",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "按响三个拨号键",
+      "verb": "tap",
+      "goal": {
+        "targets": ["key_1", "key_2", "key_3"],
+        "order": "seq",
+        "hit_r": 74
+      },
+      "each_effects": [
+        {"op": "burst", "target": "phone_bell", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "hide", "target": "key_1", "pop": true, "dur": 0.24},
+        {"op": "hide", "target": "key_2", "pop": true, "dur": 0.24},
+        {"op": "hide", "target": "key_3", "pop": true, "dur": 0.24},
+        {"op": "anim", "target": "phone_tray", "loop": "bob", "amp": 4.0, "speed": 3.0},
+        {"op": "show", "target": "dock_slot", "pop": true, "dur": 0.32},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 754,
+      "char": "电",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "放到安全充电座上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "cell_phone", "to": "dock_slot", "snap_r": 105}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "cell_phone", "to": [898, 408, 22], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "dock_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "batt_bar", "to": [1.22, 1.25, 1.1], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "batt_bar", "color": "#64e08f", "glow": 1.25, "dur": 0.35},
+        {"op": "tint", "target": "cell_screen", "color": "#7be8a3", "glow": 1.1, "dur": 0.35},
+        {"op": "show", "target": "voice_wave_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "voice_wave_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "voice_wave_3", "pop": true, "dur": 0.28, "delay": 0.16}
+      ]
+    },
+    {
+      "card": 755,
+      "char": "话",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划连通话声波",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["voice_wave_1", "voice_wave_2", "voice_wave_3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffd147"
+      },
+      "effects": [
+        {"op": "show", "target": "dad_pic", "pop": true, "dur": 0.36},
+        {"op": "show", "target": "call_heart", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "show", "target": "talk_badge", "pop": true, "dur": 0.32, "delay": 0.14},
+        {"op": "anim", "target": "voice_wave_2", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "burst", "target": "dad_pic", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "call_heart", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "talk_badge", "loop": "bob", "amp": 5.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "call_heart", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 179,
+  "title": "抱一抱",
+  "letters": "牵亲爱泪",
+  "backdrop": "land18",
+  "mood": "sunset",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f5687a",
+    "secondary": "#f5a45d",
+    "accent": "#ffd966",
+    "ground": "#c9844e",
+    "sky": "#f7dfbe"
+  },
+  "summary": "傍晚绘本小屋门廊：推近妹妹牵手、点亮暖窗与壁灯、拥抱爱心抱枕并擦干小泪珠。",
+  "stage": {
+    "nodes": [
+      {"id": "porch_floor", "shape": "box", "pos": [640, 480, -10], "size": [604, 56, 126], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "home_wall", "shape": "box", "pos": [640, 326, -54], "size": [476, 256, 34], "bevel": 10, "mat": "biscuit", "color": "$sky"},
+      {"id": "home_roof", "shape": "cone", "pos": [640, 160, -40], "size": [175, 76], "scale": [1.56, 1.0, 0.24], "mat": "gummy", "color": "#de6350"},
+      {"id": "roof_eave", "shape": "box", "pos": [640, 198, -36], "size": [534, 20, 48], "bevel": 6, "mat": "wood", "color": "#b35440"},
+      {"id": "door_frame", "shape": "box", "pos": [492, 366, -34], "size": [108, 174, 16], "bevel": 6, "mat": "wood", "color": "#b66c3e"},
+      {"id": "door_panel", "shape": "box", "pos": [492, 370, -24], "size": [86, 160, 8], "bevel": 3, "mat": "wood", "color": "#d99256"},
+      {"id": "dad_window", "shape": "group", "pos": [686, 282, -26], "shadow": true},
+      {"id": "win_frame", "shape": "box", "parent": "dad_window", "pos": [0, 0, -4], "size": [124, 96, 18], "bevel": 6, "mat": "wood", "color": "#a86238"},
+      {"id": "win_glass", "shape": "box", "parent": "dad_window", "pos": [0, 0, 8], "size": [98, 72, 8], "bevel": 3, "mat": "frost", "color": "#a5c8e8"},
+      {"id": "win_flowerbox", "shape": "box", "parent": "dad_window", "pos": [0, 52, 8], "size": [132, 22, 24], "bevel": 5, "mat": "wood", "color": "#9a5632"},
+      {"id": "win_flower_puff", "shape": "oval", "parent": "dad_window", "pos": [0, 38, 12], "size": [48, 14, 14], "mat": "gummy", "color": "#ff8ca0"},
+      {"id": "porch_lamp", "shape": "group", "pos": [822, 282, -20], "shadow": true},
+      {"id": "lamp_bracket", "shape": "box", "parent": "porch_lamp", "pos": [-20, -14, -12], "size": [26, 14, 22], "bevel": 4, "mat": "wood", "color": "#8d4e34"},
+      {"id": "lamp_cap", "shape": "cone", "parent": "porch_lamp", "pos": [0, -22, 4], "size": [24, 22], "mat": "gold", "color": "#d48e42"},
+      {"id": "lamp_bulb", "shape": "oval", "parent": "porch_lamp", "pos": [0, 2, 4], "size": [18, 22, 18], "mat": "glow", "color": "#f7cb72"},
+      {"id": "me_doll", "shape": "group", "pos": [460, 404, 34], "shadow": true},
+      {"id": "me_head", "shape": "oval", "face": "smile", "parent": "me_doll", "pos": [0, -28, 2], "size": [23, 23, 21], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "me_hair", "shape": "oval", "parent": "me_doll", "pos": [0, -40, -1], "size": [25, 15, 22], "mat": "gummy", "color": "#6e4736"},
+      {"id": "me_collar", "shape": "cyl", "parent": "me_doll", "pos": [0, -11, 2], "size": [18, 20, 8], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "me_body", "shape": "cyl", "parent": "me_doll", "pos": [0, 8, 0], "size": [17, 23, 40], "mat": "gummy", "color": "#56a4d6"},
+      {"id": "me_arm_l", "shape": "capsule", "parent": "me_doll", "pos": [-22, 8, 4], "size": [6, 26], "rot": [0, 0, 18], "mat": "gummy", "color": "#56a4d6"},
+      {"id": "me_arm_r", "shape": "capsule", "parent": "me_doll", "pos": [24, 6, 8], "size": [6, 30], "rot": [0, 0, -68], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "me_leg_l", "shape": "capsule", "parent": "me_doll", "pos": [-9, 36, 0], "size": [6, 26], "mat": "wood", "color": "#5c463c"},
+      {"id": "me_leg_r", "shape": "capsule", "parent": "me_doll", "pos": [9, 36, 0], "size": [6, 26], "mat": "wood", "color": "#5c463c"},
+      {"id": "sister_doll", "shape": "group", "pos": [728, 406, 38], "shadow": true},
+      {"id": "sis_head", "shape": "oval", "face": "smile", "parent": "sister_doll", "pos": [0, -26, 2], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "sis_hair", "shape": "oval", "parent": "sister_doll", "pos": [0, -34, -4], "size": [24, 17, 20], "mat": "gummy", "color": "#7c4d3b"},
+      {"id": "sis_bow", "shape": "heart", "parent": "sister_doll", "pos": [0, -47, 8], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "sis_dress", "shape": "cone", "parent": "sister_doll", "pos": [0, 8, 0], "size": [26, 44], "mat": "gummy", "color": "#ff96b0"},
+      {"id": "sis_arm_l", "shape": "capsule", "parent": "sister_doll", "pos": [-23, 6, 8], "size": [6, 28], "rot": [0, 0, 68], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "sis_arm_r", "shape": "capsule", "parent": "sister_doll", "pos": [21, 8, 4], "size": [6, 24], "rot": [0, 0, -22], "mat": "gummy", "color": "#ff96b0"},
+      {"id": "sis_leg_l", "shape": "capsule", "parent": "sister_doll", "pos": [-8, 34, 0], "size": [5.5, 24], "mat": "biscuit", "color": "#f2cba8"},
+      {"id": "sis_leg_r", "shape": "capsule", "parent": "sister_doll", "pos": [8, 34, 0], "size": [5.5, 24], "mat": "biscuit", "color": "#f2cba8"},
+      {"id": "hand_link", "shape": "heart", "pos": [530, 410, 52], "size": [16], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "love_pillow", "shape": "heart", "pos": [840, 422, 52], "size": [36], "mat": "gummy", "color": "$primary", "visible": false, "shadow": true},
+      {"id": "tear_1", "shape": "oval", "pos": [432, 344, 68], "size": [13, 18, 12], "mat": "frost", "color": "#8cd8ff", "visible": false},
+      {"id": "tear_2", "shape": "oval", "pos": [530, 326, 68], "size": [13, 18, 12], "mat": "frost", "color": "#9de2ff", "visible": false},
+      {"id": "tear_3", "shape": "oval", "pos": [628, 344, 68], "size": [13, 18, 12], "mat": "frost", "color": "#8cd8ff", "visible": false},
+      {"id": "smile_star", "shape": "star", "pos": [530, 336, 60], "size": [26, 26, 12], "mat": "glow", "color": "#ffe36b", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [825, 386, 36], "size": [128, 96], "tex": "illus", "card": 719, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 716,
+      "char": "牵",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "推着妹妹靠近牵手",
+      "verb": "slide",
+      "goal": {
+        "node": "sister_doll",
+        "axis": "left",
+        "dist": 162,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "me_doll", "prop": "move", "to": [492, 404, 34]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sister_doll", "to": [566, 406, 38], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "me_doll", "to": [492, 404, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "hand_link", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "hand_link", "style": "heart"}
+      ]
+    },
+    {
+      "card": 717,
+      "char": "亲",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮亲人的暖灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["dad_window", "porch_lamp"],
+        "order": "any",
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "tint", "target": "win_glass", "color": "#ffe28a", "glow": 1.1, "dur": 0.4},
+        {"op": "tint", "target": "lamp_bulb", "color": "#ffe67a", "glow": 1.2, "dur": 0.4},
+        {"op": "scale", "target": "porch_lamp", "to": [1.1, 1.1, 1.1], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "love_pillow", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "burst", "target": "dad_window", "style": "spark"}
+      ]
+    },
+    {
+      "card": 718,
+      "char": "爱",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把爱心抱枕抱好",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "love_pillow", "to": "hand_link", "snap_r": 112, "drop_offset": [0, 12, 8]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "love_pillow", "to": [530, 422, 60], "arc": 48, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "hand_link", "to": [1.25, 1.25, 1.25], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "tear_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "tear_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "tear_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "love_pillow", "style": "heart"}
+      ]
+    },
+    {
+      "card": 719,
+      "char": "泪",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "擦干亮晶晶的泪珠",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["tear_1", "tear_2", "tear_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "smile_star", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "smile_star", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "tint", "target": "home_wall", "color": "#ffe2bd", "glow": 0.2, "dur": 0.5},
+        {"op": "burst", "target": "smile_star", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "love_pillow", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+      {"op": "anim", "target": "porch_lamp", "loop": "sway", "amp": 6.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "story_card", "style": "star"}
+    ]
+  }
+}

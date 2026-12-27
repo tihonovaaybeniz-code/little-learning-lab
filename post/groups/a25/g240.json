@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 240,
+  "title": "坐车进京",
+  "letters": "中国京都",
+  "backdrop": "land25",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e8524a",
+    "secondary": "#4eb884",
+    "accent": "#ffbe3b",
+    "ground": "#dfb078",
+    "sky": "#6db7e8"
+  },
+  "summary": "暖木沙盘进京微缩台：点亮居中地图星灯、贴上心愿徽章、推火车进北京城楼、划亮首都彩灯。",
+  "stage": {
+    "nodes": [
+      {"id": "sand_table", "shape": "box", "pos": [640, 488, -22], "size": [636, 40, 108], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "map_frame", "shape": "box", "pos": [538, 360, -34], "size": [286, 218, 26], "bevel": 8, "mat": "wood", "color": "#b97340", "shadow": true},
+      {"id": "map_canvas", "shape": "box", "pos": [538, 360, -19], "size": [256, 178, 8], "bevel": 3, "mat": "biscuit", "color": "#fbf1da"},
+      {"id": "map_west", "shape": "oval", "pos": [474, 352, -9], "size": [54, 42, 10], "mat": "leaf", "color": "#7ec887"},
+      {"id": "map_east", "shape": "oval", "pos": [578, 342, -8], "size": [62, 50, 10], "mat": "leaf", "color": "$secondary"},
+      {"id": "map_south", "shape": "oval", "pos": [540, 396, -9], "size": [52, 28, 10], "mat": "leaf", "color": "#6bc28c"},
+      {"id": "center_beacon", "shape": "group", "pos": [538, 356, 24]},
+      {"id": "beacon_base", "shape": "cyl", "parent": "center_beacon", "pos": [0, 18, -4], "size": [14, 18, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "beacon_bulb", "shape": "oval", "parent": "center_beacon", "pos": [0, 0, 2], "size": [17, 17, 15], "mat": "glow", "color": "#ffdf66"},
+      {"id": "beacon_star", "shape": "star", "parent": "center_beacon", "pos": [0, -24, 4], "size": [16, 16, 8], "mat": "gold", "color": "$accent"},
+      {"id": "heart_slot", "shape": "torus", "pos": [582, 394, 18], "size": [19, 27], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "badge_stand", "shape": "box", "pos": [352, 456, 14], "size": [56, 24, 42], "bevel": 6, "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "wish_badge", "shape": "group", "pos": [352, 422, 26]},
+      {"id": "badge_back", "shape": "cyl", "parent": "wish_badge", "pos": [0, 0, -4], "size": [22, 22, 8], "rot": [90, 0, 0], "mat": "gold", "color": "#ffd966"},
+      {"id": "badge_heart", "shape": "heart", "parent": "wish_badge", "pos": [0, 2, 5], "size": [19], "mat": "gummy", "color": "$primary"},
+      {"id": "rail_bed", "shape": "box", "pos": [604, 464, 24], "size": [424, 10, 34], "bevel": 4, "mat": "wood", "color": "#a86438"},
+      {"id": "rail_bar", "shape": "capsule", "pos": [604, 458, 32], "size": [4, 412], "rot": [0, 0, 90], "mat": "gold", "color": "#e6c78c"},
+      {"id": "red_train", "shape": "group", "pos": [456, 434, 40], "shadow": true},
+      {"id": "train_cab", "shape": "box", "parent": "red_train", "pos": [-24, -8, 0], "size": [48, 46, 36], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "train_roof", "shape": "box", "parent": "red_train", "pos": [-24, -34, 0], "size": [56, 10, 40], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "train_boiler", "shape": "cyl", "parent": "red_train", "pos": [22, 0, 0], "size": [19, 19, 52], "rot": [0, 0, 90], "mat": "gummy", "color": "#f26355"},
+      {"id": "train_chimney", "shape": "cyl", "parent": "red_train", "pos": [30, -25, 0], "size": [11, 7, 22], "mat": "wood", "color": "#874534"},
+      {"id": "train_lamp", "shape": "oval", "parent": "red_train", "pos": [49, 0, 2], "size": [8, 10, 10], "mat": "glow", "color": "#ffe47a"},
+      {"id": "train_wheel_l", "shape": "cyl", "parent": "red_train", "pos": [-24, 16, 16], "size": [12, 12, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "train_wheel_r", "shape": "cyl", "parent": "red_train", "pos": [24, 16, 16], "size": [12, 12, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "train_steam", "shape": "oval", "parent": "red_train", "pos": [30, -50, 4], "size": [17, 13, 13], "mat": "biscuit", "color": "#fff8eb", "visible": false},
+      {"id": "beijing_gate", "shape": "group", "pos": [856, 392, -6], "shadow": true},
+      {"id": "gate_plinth", "shape": "box", "parent": "beijing_gate", "pos": [0, 68, 0], "size": [188, 20, 60], "bevel": 5, "mat": "biscuit", "color": "#f5ebd8"},
+      {"id": "gate_wall", "shape": "box", "parent": "beijing_gate", "pos": [0, 22, 0], "size": [172, 76, 50], "bevel": 7, "mat": "gummy", "color": "#d9433b"},
+      {"id": "gate_arch", "shape": "box", "parent": "beijing_gate", "pos": [0, 36, 24], "size": [48, 50, 10], "bevel": 4, "mat": "slot", "color": "#422428"},
+      {"id": "gate_roof_low", "shape": "box", "parent": "beijing_gate", "pos": [0, -14, 4], "size": [194, 14, 58], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "gate_upper", "shape": "box", "parent": "beijing_gate", "pos": [0, -34, 0], "size": [134, 30, 42], "bevel": 5, "mat": "gummy", "color": "#e65047"},
+      {"id": "gate_roof_top", "shape": "box", "parent": "beijing_gate", "pos": [0, -54, 4], "size": [158, 18, 50], "bevel": 7, "mat": "gold", "color": "#f5b53d"},
+      {"id": "gate_lantern_l", "shape": "oval", "parent": "beijing_gate", "pos": [-56, 2, 28], "size": [11, 14, 11], "mat": "glow", "color": "#ff6b4a"},
+      {"id": "gate_lantern_r", "shape": "oval", "parent": "beijing_gate", "pos": [56, 2, 28], "size": [11, 14, 11], "mat": "glow", "color": "#ff6b4a"},
+      {"id": "sky_lamp_1", "shape": "star", "pos": [725, 252, 42], "size": [22, 22, 12], "mat": "glow", "color": "#ffd275", "visible": false},
+      {"id": "sky_lamp_2", "shape": "oval", "pos": [805, 198, 42], "size": [19, 23, 19], "mat": "glow", "color": "#ff8566", "visible": false},
+      {"id": "sky_lamp_3", "shape": "oval", "pos": [905, 198, 42], "size": [19, 23, 19], "mat": "glow", "color": "#ff8566", "visible": false},
+      {"id": "sky_lamp_4", "shape": "star", "pos": [985, 252, 42], "size": [22, 22, 12], "mat": "glow", "color": "#ffd275", "visible": false},
+      {"id": "capital_card", "shape": "card", "pos": [332, 206, 44], "size": [132, 99], "tex": "illus", "card": 963, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 960,
+      "char": "中",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮地图中心的灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["center_beacon"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "scale", "target": "center_beacon", "to": [1.16, 1.16, 1.16], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "beacon_bulb", "color": "#fff085", "glow": 1.35, "dur": 0.35},
+        {"op": "anim", "target": "beacon_star", "loop": "spin", "amp": 12.0, "speed": 2.2},
+        {"op": "show", "target": "heart_slot", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "center_beacon", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 961,
+      "char": "国",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把爱心贴到地图上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "wish_badge", "to": "heart_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "wish_badge", "to": [582, 394, 26], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "heart_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "map_east", "to": [1.06, 1.06, 1.06], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "map_west", "color": "#68cf8f", "glow": 0.3, "dur": 0.4},
+        {"op": "show", "target": "train_steam", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "wish_badge", "style": "heart"}
+      ]
+    },
+    {
+      "card": 962,
+      "char": "京",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推火车开进北京",
+      "verb": "slide",
+      "goal": {
+        "node": "red_train",
+        "axis": "right",
+        "dist": 256,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "train_steam", "prop": "scale", "to": [1.45, 1.45, 1.45]},
+          {"target": "train_lamp", "prop": "glow", "to": 1.3},
+          {"target": "gate_lantern_l", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "red_train", "to": [712, 434, 40], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "train_steam", "loop": "bob", "amp": 7.0, "speed": 3.2},
+        {"op": "tint", "target": "gate_lantern_r", "color": "#ff875c", "glow": 1.2, "dur": 0.3},
+        {"op": "show", "target": "sky_lamp_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "sky_lamp_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "sky_lamp_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "sky_lamp_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "beijing_gate", "style": "steam"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 963,
+      "char": "都",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮首都的彩灯拱门",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sky_lamp_1", "sky_lamp_2", "sky_lamp_3", "sky_lamp_4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe269"
+      },
+      "effects": [
+        {"op": "show", "target": "capital_card", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "sky_lamp_2", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+        {"op": "anim", "target": "sky_lamp_3", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+        {"op": "tint", "target": "gate_roof_top", "color": "#ffdf66", "glow": 0.85, "dur": 0.4},
+        {"op": "burst", "target": "beijing_gate", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wish_badge", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+      {"op": "anim", "target": "red_train", "loop": "bob", "amp": 4.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "capital_card", "style": "flower"}
+    ]
+  }
+}

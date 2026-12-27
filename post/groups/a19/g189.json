@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 189,
+  "title": "社区伙伴",
+  "letters": "保卫命令",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#4a9ff5",
+    "secondary": "#57c985",
+    "accent": "#ffd147",
+    "ground": "#cf9966",
+    "sky": "#eef8ff"
+  },
+  "summary": "搭好社区花坛护栏、擦净草面灰点、倾倒水壶浇灌幼苗并按响集合广播喇叭。",
+  "stage": {
+    "nodes": [
+      {"id": "plaza_deck", "shape": "box", "pos": [640, 514, -8], "size": [638, 36, 152], "bevel": 11, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "planter_frame", "shape": "box", "pos": [676, 480, -18], "size": [256, 34, 96], "bevel": 12, "mat": "wood", "color": "#b87946", "shadow": true},
+      {"id": "garden_lawn", "shape": "box", "pos": [676, 460, -18], "size": [232, 18, 80], "bevel": 7, "mat": "leaf", "color": "#60c975"},
+      {"id": "bush_side_l", "shape": "oval", "pos": [586, 444, -44], "size": [30, 18, 22], "mat": "leaf", "color": "#72d682"},
+      {"id": "bush_side_r", "shape": "oval", "pos": [766, 444, -44], "size": [30, 18, 22], "mat": "leaf", "color": "#72d682"},
+      {"id": "fence_slot", "shape": "box", "pos": [494, 488, 12], "size": [96, 18, 34], "bevel": 6, "mat": "wood", "color": "#eab668"},
+      {"id": "guard_fence", "shape": "group", "pos": [374, 456, 26], "shadow": true},
+      {"id": "picket_l", "shape": "capsule", "parent": "guard_fence", "pos": [-36, 0, 0], "size": [9, 76], "mat": "wood", "color": "#f2d6a7"},
+      {"id": "picket_m", "shape": "capsule", "parent": "guard_fence", "pos": [0, -4, 0], "size": [9, 84], "mat": "wood", "color": "#f2d6a7"},
+      {"id": "picket_r", "shape": "capsule", "parent": "guard_fence", "pos": [36, 0, 0], "size": [9, 76], "mat": "wood", "color": "#f2d6a7"},
+      {"id": "fence_rail_t", "shape": "box", "parent": "guard_fence", "pos": [0, -10, 8], "size": [96, 12, 12], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "fence_rail_b", "shape": "box", "parent": "guard_fence", "pos": [0, 14, 8], "size": [96, 12, 12], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "fence_badge", "shape": "heart", "parent": "guard_fence", "pos": [0, 2, 18], "size": [14], "mat": "gold", "color": "$accent"},
+      {"id": "flower_pot", "shape": "cyl", "pos": [676, 434, -4], "size": [46, 36, 44], "mat": "gummy", "color": "#de8454", "shadow": true},
+      {"id": "pot_soil", "shape": "oval", "pos": [676, 412, -4], "size": [38, 8, 26], "mat": "wood", "color": "#7a5136"},
+      {"id": "sprout_rig", "shape": "group", "pos": [676, 386, 2], "scale": [0.78, 0.78, 0.78]},
+      {"id": "sprout_stem", "shape": "capsule", "parent": "sprout_rig", "pos": [0, 12, 0], "size": [7, 50], "mat": "leaf", "color": "#3eb368"},
+      {"id": "sprout_leaf_l", "shape": "oval", "parent": "sprout_rig", "pos": [-24, -2, 4], "size": [26, 13, 12], "rot": [0, 0, -26], "mat": "leaf", "color": "$secondary"},
+      {"id": "sprout_leaf_r", "shape": "oval", "parent": "sprout_rig", "pos": [24, -2, 4], "size": [26, 13, 12], "rot": [0, 0, 26], "mat": "leaf", "color": "$secondary"},
+      {"id": "bloom_heart", "shape": "heart", "parent": "sprout_rig", "pos": [0, -30, 8], "size": [24], "mat": "gummy", "color": "#ff7296", "visible": false},
+      {"id": "soap_badge", "shape": "card", "pos": [378, 224, 28], "size": [60, 60], "tex": "icon", "card": 757, "visible": false},
+      {"id": "dust_1", "shape": "oval", "pos": [588, 434, 36], "size": [22, 16, 14], "mat": "biscuit", "color": "#b89f86", "visible": false},
+      {"id": "dust_2", "shape": "oval", "pos": [676, 424, 42], "size": [24, 17, 14], "mat": "biscuit", "color": "#b89f86", "visible": false},
+      {"id": "dust_3", "shape": "oval", "pos": [764, 434, 36], "size": [22, 16, 14], "mat": "biscuit", "color": "#b89f86", "visible": false},
+      {"id": "water_can", "shape": "group", "pos": [782, 264, 42], "rot": [0, 0, 18], "visible": false},
+      {"id": "can_body", "shape": "cyl", "parent": "water_can", "pos": [0, 0, 0], "size": [24, 28, 54], "mat": "gummy", "color": "$primary"},
+      {"id": "can_spout", "shape": "capsule", "parent": "water_can", "pos": [-36, -6, 2], "size": [7, 48], "rot": [0, 0, -62], "mat": "gold", "color": "$accent"},
+      {"id": "can_handle", "shape": "torus", "parent": "water_can", "pos": [28, 0, 0], "size": [14, 22], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "water_drop", "shape": "oval", "pos": [708, 330, 46], "size": [11, 18, 10], "mat": "frost", "color": "#8be0ff", "visible": false},
+      {"id": "horn_base", "shape": "cyl", "pos": [894, 484, 12], "size": [30, 38, 26], "mat": "wood", "color": "#b57542", "shadow": true},
+      {"id": "horn_stand", "shape": "cyl", "pos": [894, 422, 12], "size": [11, 14, 106], "mat": "wood", "color": "#cc8c54"},
+      {"id": "horn_joint", "shape": "oval", "pos": [894, 366, 16], "size": [16, 14, 16], "mat": "gold", "color": "#e6b450"},
+      {"id": "horn_rig", "shape": "group", "pos": [894, 342, 22]},
+      {"id": "horn_back", "shape": "cyl", "parent": "horn_rig", "pos": [22, 0, 0], "size": [18, 18, 34], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "horn_cone", "shape": "cone", "parent": "horn_rig", "pos": [-20, 0, 0], "size": [34, 64], "rot": [0, 0, 90], "mat": "gummy", "color": "#ff7c60"},
+      {"id": "horn_rim", "shape": "cyl", "parent": "horn_rig", "pos": [-52, 0, 0], "size": [36, 36, 10], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "horn_handle", "shape": "capsule", "parent": "horn_rig", "pos": [24, 24, 0], "size": [7, 34], "rot": [0, 0, -14], "mat": "wood", "color": "#d99b62"},
+      {"id": "sound_star_1", "shape": "star", "pos": [792, 336, 56], "size": [20, 20, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "sound_star_2", "shape": "star", "pos": [824, 276, 56], "size": [22, 22, 12], "mat": "glow", "color": "#ff8fa3", "visible": false},
+      {"id": "plaza_pic", "shape": "card", "pos": [378, 224, 30], "size": [128, 96], "tex": "illus", "card": 759, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 756,
+      "char": "保",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "搭好家园护栏",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "guard_fence", "to": "fence_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "guard_fence", "to": [494, 448, 12], "arc": 45, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_rig", "to": [0.92, 0.92, 0.92], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "soap_badge", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "dust_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "dust_2", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "dust_3", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "burst", "target": "guard_fence", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 757,
+      "char": "卫",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦干净花园的小灰点",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dust_1", "dust_2", "dust_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "soap_badge", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "garden_lawn", "color": "#6be084", "glow": 0.25, "dur": 0.38},
+        {"op": "show", "target": "water_can", "pop": true, "dur": 0.34},
+        {"op": "burst", "target": "flower_pot", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 758,
+      "char": "命",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动水壶来浇花",
+      "verb": "dial",
+      "goal": {
+        "node": "water_can",
+        "axis": "z",
+        "from_deg": 18,
+        "to_deg": -45,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "sprout_rig", "prop": "scale", "to": [1.26, 1.26, 1.26]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "water_can", "to": [0, 0, -45], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "water_drop", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "bloom_heart", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "scale", "target": "horn_rig", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "horn_rim", "color": "#ffe26a", "glow": 1.15, "dur": 0.35},
+        {"op": "burst", "target": "sprout_rig", "style": "flower"}
+      ]
+    },
+    {
+      "card": 759,
+      "char": "令",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "按响集合喇叭",
+      "verb": "tap",
+      "goal": {
+        "targets": ["horn_rig"],
+        "taps_each": 2,
+        "hit_r": 90
+      },
+      "each_effects": [
+        {"op": "burst", "target": "horn_rig", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "horn_rig", "to": [0, 0, -16], "dur": 0.28, "ease": "bounce"},
+        {"op": "anim", "target": "horn_rig", "loop": "sway", "amp": 10.0, "speed": 4.2},
+        {"op": "show", "target": "sound_star_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "sound_star_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "plaza_pic", "pop": true, "dur": 0.36, "delay": 0.12},
+        {"op": "burst", "target": "horn_rig", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bloom_heart", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "anim", "target": "sound_star_2", "loop": "bob", "amp": 6.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "plaza_pic", "style": "flower"}
+    ]
+  }
+}

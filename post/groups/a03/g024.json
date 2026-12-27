@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 24,
+  "title": "摆好餐具",
+  "letters": "刀勺碗筷",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#eb6d57",
+    "secondary": "#5bb3e0",
+    "accent": "#ffcb48",
+    "ground": "#d89656",
+    "sky": "#fff3dc"
+  },
+  "summary": "一体化双层木餐具柜上关门收好菜刀，再在中下层板摆齐小勺、饭碗与成双木筷。",
+  "stage": {
+    "nodes": [
+      {"id": "cabinet_unit", "shape": "group", "pos": [640, 496, -24], "shadow": true},
+      {"id": "base_desk", "shape": "box", "parent": "cabinet_unit", "pos": [0, 22, 12], "size": [638, 36, 134], "bevel": 12, "mat": "wood", "color": "#d48d50"},
+      {"id": "table_mat", "shape": "box", "parent": "cabinet_unit", "pos": [-67, 1, 22], "size": [434, 8, 96], "bevel": 3, "mat": "gummy", "color": "#f5c28b"},
+      {"id": "cab_side_l", "shape": "box", "parent": "cabinet_unit", "pos": [-304, -144, -14], "size": [26, 304, 88], "bevel": 6, "mat": "wood", "color": "#c47c44"},
+      {"id": "cab_side_r", "shape": "box", "parent": "cabinet_unit", "pos": [304, -144, -14], "size": [26, 304, 88], "bevel": 6, "mat": "wood", "color": "#c47c44"},
+      {"id": "mid_shelf", "shape": "box", "parent": "cabinet_unit", "pos": [-74, -74, 4], "size": [456, 20, 98], "bevel": 6, "mat": "wood", "color": "#e6b072"},
+      {"id": "mid_divider", "shape": "box", "parent": "cabinet_unit", "pos": [154, -24, 0], "size": [18, 96, 86], "bevel": 4, "mat": "wood", "color": "#c47c44"},
+      {"id": "cab_box", "shape": "box", "parent": "cabinet_unit", "pos": [0, -278, -22], "size": [636, 128, 86], "bevel": 12, "mat": "wood", "color": "#c87e45"},
+      {"id": "cab_recess", "shape": "box", "parent": "cabinet_unit", "pos": [-122, -278, 16], "size": [296, 94, 16], "bevel": 6, "mat": "slot", "color": "#523226"},
+      {"id": "chop_holder_l", "shape": "cyl", "parent": "cabinet_unit", "pos": [194, -35, 52], "size": [24, 21, 78], "mat": "wood", "color": "#cf8649"},
+      {"id": "chop_holder_r", "shape": "cyl", "parent": "cabinet_unit", "pos": [264, -16, 54], "size": [22, 20, 42], "mat": "wood", "color": "#cf8649"},
+      {"id": "toy_knife", "shape": "group", "pos": [468, 218, 28]},
+      {"id": "knife_metal_blade", "shape": "box", "parent": "toy_knife", "pos": [-22, 2, 0], "size": [92, 48, 12], "bevel": 5, "mat": "gummy", "color": "#dce8f0"},
+      {"id": "knife_hole", "shape": "oval", "parent": "toy_knife", "pos": [-52, -10, 7], "size": [6, 6, 4], "mat": "slot", "color": "#523226"},
+      {"id": "knife_grip", "shape": "capsule", "parent": "toy_knife", "pos": [46, -4, 2], "size": [11, 52], "rot": [0, 0, 90], "mat": "wood", "color": "#d48545"},
+      {"id": "cab_door", "shape": "group", "pos": [796, 218, 42]},
+      {"id": "door_panel", "shape": "box", "parent": "cab_door", "pos": [0, 0, 0], "size": [286, 106, 20], "bevel": 8, "mat": "wood", "color": "#e8b272"},
+      {"id": "door_ring", "shape": "torus", "parent": "cab_door", "pos": [-96, 0, 14], "size": [7, 16], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "door_heart", "shape": "heart", "parent": "cab_door", "pos": [24, 0, 14], "size": [16], "mat": "leaf", "color": "#4ec48b"},
+      {"id": "safety_lock", "shape": "star", "pos": [640, 218, 54], "size": [18, 18, 10], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "child_spoon", "shape": "group", "pos": [388, 398, 36], "shadow": true},
+      {"id": "spoon_head", "shape": "oval", "parent": "child_spoon", "pos": [-18, 0, 2], "size": [19, 13, 8], "mat": "gummy", "color": "$accent"},
+      {"id": "spoon_stem", "shape": "capsule", "parent": "child_spoon", "pos": [12, 0, 0], "size": [6.5, 42], "rot": [0, 0, 90], "mat": "gummy", "color": "#ff8c61"},
+      {"id": "bowl_1", "shape": "group", "pos": [482, 396, 32], "shadow": true},
+      {"id": "b1_body", "shape": "cyl", "parent": "bowl_1", "pos": [0, 2, 0], "size": [36, 22, 30], "mat": "gummy", "color": "$primary"},
+      {"id": "b1_inner", "shape": "oval", "parent": "bowl_1", "pos": [0, -11, 2], "size": [31, 9, 24], "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "bowl_2", "shape": "group", "pos": [572, 476, 32], "shadow": true},
+      {"id": "b2_body", "shape": "cyl", "parent": "bowl_2", "pos": [0, 2, 0], "size": [36, 22, 30], "mat": "gummy", "color": "$secondary"},
+      {"id": "b2_inner", "shape": "oval", "parent": "bowl_2", "pos": [0, -11, 2], "size": [31, 9, 24], "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "bowl_3", "shape": "group", "pos": [662, 396, 32], "shadow": true},
+      {"id": "b3_body", "shape": "cyl", "parent": "bowl_3", "pos": [0, 2, 0], "size": [36, 22, 30], "mat": "gummy", "color": "#63c9a7"},
+      {"id": "b3_inner", "shape": "oval", "parent": "bowl_3", "pos": [0, -11, 2], "size": [31, 9, 24], "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "rest_1", "shape": "capsule", "pos": [740, 404, 24], "size": [7, 32], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "rest_2", "shape": "capsule", "pos": [740, 486, 24], "size": [7, 32], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "chop_pair_a", "shape": "group", "pos": [834, 396, 22], "rot": [0, 0, -14], "shadow": true},
+      {"id": "chop_a1", "shape": "capsule", "parent": "chop_pair_a", "pos": [-6, 0, 0], "size": [4.5, 82], "mat": "gummy", "color": "#ff7c8e"},
+      {"id": "chop_a2", "shape": "capsule", "parent": "chop_pair_a", "pos": [6, 0, 0], "size": [4.5, 82], "mat": "gummy", "color": "#ff7c8e"},
+      {"id": "chop_pair_b", "shape": "group", "pos": [904, 448, 24], "rot": [0, 0, 14], "shadow": true},
+      {"id": "chop_b1", "shape": "capsule", "parent": "chop_pair_b", "pos": [-6, 0, 0], "size": [4.5, 78], "mat": "gummy", "color": "#59c9b8"},
+      {"id": "chop_b2", "shape": "capsule", "parent": "chop_pair_b", "pos": [6, 0, 0], "size": [4.5, 78], "mat": "gummy", "color": "#59c9b8"},
+      {"id": "story_pic", "shape": "card", "pos": [518, 336, -10], "size": [120, 90], "tex": "illus", "card": 99, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 96,
+      "char": "刀",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "关好柜门收菜刀",
+      "verb": "slide",
+      "goal": {
+        "node": "cab_door",
+        "axis": "left",
+        "dist": 204,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [{"target": "door_heart", "prop": "scale", "to": [1.22, 1.22, 1.22]}]
+      },
+      "effects": [
+        {"op": "move", "target": "cab_door", "to": [518, 218, 42], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "toy_knife", "pop": false, "dur": 0.2},
+        {"op": "show", "target": "safety_lock", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "child_spoon", "loop": "bob", "amp": 4.0, "speed": 2.8},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "safety_lock", "style": "star"}
+      ]
+    },
+    {
+      "card": 97,
+      "char": "勺",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点小勺摆到餐垫上",
+      "verb": "tap",
+      "goal": {
+        "targets": ["child_spoon"],
+        "taps_each": 1,
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "anim", "target": "child_spoon", "loop": "none"},
+        {"op": "move", "target": "child_spoon", "to": [388, 480, 36], "arc": 44, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "child_spoon", "to": [0, 0, -6], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "bowl_2", "loop": "bob", "amp": 4.0, "speed": 2.6},
+        {"op": "burst", "target": "child_spoon", "style": "spark"}
+      ]
+    },
+    {
+      "card": 98,
+      "char": "碗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划摆齐三只小饭碗",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bowl_1", "bowl_2", "bowl_3"],
+        "order": "any",
+        "hit_r": 82,
+        "mark": "glow",
+        "mark_color": "#ffe47a"
+      },
+      "effects": [
+        {"op": "anim", "target": "bowl_2", "loop": "none"},
+        {"op": "move", "target": "bowl_1", "to": [482, 476, 32], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "bowl_2", "to": [572, 476, 32], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "bowl_3", "to": [662, 476, 32], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "rest_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "rest_2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "bowl_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 99,
+      "char": "筷",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把彩色筷子放上筷架",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "chop_pair_a", "to": "rest_1", "snap_r": 106, "drop_offset": [0, -8, 12]},
+          {"node": "chop_pair_b", "to": "rest_2", "snap_r": 106, "drop_offset": [0, -8, 12]}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "chop_pair_a", "to": [740, 396, 36], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "chop_pair_a", "to": [0, 0, 90], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "chop_pair_b", "to": [740, 478, 36], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "chop_pair_b", "to": [0, 0, 90], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "table_mat", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "safety_lock", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "bowl_2", "loop": "bob", "amp": 4.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

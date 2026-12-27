@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 119,
+  "title": "傍晚回港",
+  "letters": "潮退港湾",
+  "backdrop": "land12",
+  "mood": "sunset",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#ee7258",
+    "secondary": "#4694c8",
+    "accent": "#ffc852",
+    "ground": "#e8b670",
+    "sky": "#f5b07c"
+  },
+  "summary": "傍晚海湾点观潮石台看潮水、推退潮带露宽阔金滩与海星、拖大船回灯塔港口并转落夕阳照海湾。",
+  "stage": {
+    "nodes": [
+      {"id": "beach_sand", "shape": "box", "pos": [640, 488, -36], "size": [634, 44, 86], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bay_sea", "shape": "box", "pos": [640, 418, -44], "size": [628, 78, 44], "bevel": 10, "mat": "frost", "color": "$secondary"},
+      {"id": "sun_dial", "shape": "group", "pos": [596, 204, 14], "rot": [0, 0, -15]},
+      {"id": "sun_orb", "shape": "oval", "parent": "sun_dial", "pos": [0, 0, 2], "size": [30, 30, 20], "mat": "glow", "color": "#ffd65c"},
+      {"id": "sun_ray_1", "shape": "star", "parent": "sun_dial", "pos": [40, -14, 4], "size": [11, 11, 8], "mat": "gold", "color": "#ffbe52"},
+      {"id": "sun_ray_2", "shape": "star", "parent": "sun_dial", "pos": [-40, -14, 4], "size": [11, 11, 8], "mat": "gold", "color": "#ffbe52"},
+      {"id": "sun_ray_3", "shape": "star", "parent": "sun_dial", "pos": [0, -26, 6], "size": [10, 10, 8], "mat": "gold", "color": "#ffe272"},
+      {"id": "harbor_grp", "shape": "group", "pos": [912, 344, -12], "shadow": true},
+      {"id": "headland", "shape": "oval", "parent": "harbor_grp", "pos": [0, 122, 0], "size": [84, 42, 44], "mat": "wood", "color": "#8f725e"},
+      {"id": "lh_base", "shape": "cyl", "parent": "harbor_grp", "pos": [6, 36, 2], "size": [26, 38, 126], "mat": "gummy", "color": "#fff7e6"},
+      {"id": "lh_stripe", "shape": "cyl", "parent": "harbor_grp", "pos": [6, 34, 4], "size": [30, 34, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "lh_gallery", "shape": "cyl", "parent": "harbor_grp", "pos": [6, -28, 4], "size": [32, 28, 12], "mat": "wood", "color": "#c88248"},
+      {"id": "lh_lantern", "shape": "oval", "parent": "harbor_grp", "pos": [6, -48, 6], "size": [21, 22, 21], "mat": "glow", "color": "#ffe89a"},
+      {"id": "lh_roof", "shape": "cone", "parent": "harbor_grp", "pos": [6, -80, 6], "size": [28, 38], "mat": "gummy", "color": "$primary"},
+      {"id": "lh_beam", "shape": "cone", "pos": [818, 296, 8], "size": [54, 178], "rot": [0, 0, 90], "mat": "glow", "color": "#ffe27a", "visible": false},
+      {"id": "berth_dock", "shape": "box", "pos": [786, 408, -14], "size": [160, 22, 64], "bevel": 8, "mat": "wood", "color": "#be7e4a", "shadow": true},
+      {"id": "dock_post_l", "shape": "cyl", "pos": [732, 456, -14], "size": [13, 14, 78], "mat": "wood", "color": "#8f5934"},
+      {"id": "dock_post_r", "shape": "cyl", "pos": [824, 456, -14], "size": [13, 14, 78], "mat": "wood", "color": "#8f5934"},
+      {"id": "port_slot", "shape": "torus", "pos": [762, 376, 26], "size": [24, 35], "rot": [82, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "wave_crest", "shape": "box", "pos": [604, 396, 8], "size": [360, 18, 16], "bevel": 6, "mat": "frost", "color": "#8ce2f8", "visible": false},
+      {"id": "tide_band", "shape": "group", "pos": [604, 456, 22]},
+      {"id": "tide_water", "shape": "box", "parent": "tide_band", "pos": [0, 0, 0], "size": [344, 42, 22], "bevel": 8, "mat": "frost", "color": "#58bce0"},
+      {"id": "tide_foam_l", "shape": "oval", "parent": "tide_band", "pos": [-110, 18, 12], "size": [52, 12, 10], "mat": "biscuit", "color": "#f2fbff"},
+      {"id": "tide_foam_c", "shape": "oval", "parent": "tide_band", "pos": [0, 20, 12], "size": [60, 13, 10], "mat": "biscuit", "color": "#f6fdff"},
+      {"id": "tide_foam_r", "shape": "oval", "parent": "tide_band", "pos": [108, 18, 12], "size": [50, 12, 10], "mat": "biscuit", "color": "#f2fbff"},
+      {"id": "tide_rock", "shape": "oval", "pos": [342, 466, 8], "size": [82, 36, 40], "mat": "wood", "color": "#8f7564", "shadow": true},
+      {"id": "tide_marker", "shape": "group", "pos": [342, 426, 24]},
+      {"id": "marker_deck", "shape": "box", "parent": "tide_marker", "pos": [0, 14, 0], "size": [112, 16, 52], "bevel": 6, "mat": "wood", "color": "#d89d60"},
+      {"id": "marker_pl", "shape": "capsule", "parent": "tide_marker", "pos": [-42, -6, 10], "size": [6, 34], "mat": "wood", "color": "#b47440"},
+      {"id": "marker_pr", "shape": "capsule", "parent": "tide_marker", "pos": [42, -6, 10], "size": [6, 34], "mat": "wood", "color": "#b47440"},
+      {"id": "marker_rail", "shape": "capsule", "parent": "tide_marker", "pos": [0, -18, 10], "size": [6, 94], "rot": [0, 0, 90], "mat": "wood", "color": "#e5b47a"},
+      {"id": "marker_top", "shape": "star", "parent": "tide_marker", "pos": [0, -28, 14], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "starfish_1", "shape": "star", "pos": [520, 474, 34], "size": [22, 22, 10], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "starfish_2", "shape": "star", "pos": [668, 478, 34], "size": [20, 20, 10], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "ship_grp", "shape": "group", "pos": [482, 354, 36]},
+      {"id": "ship_hull", "shape": "box", "parent": "ship_grp", "pos": [0, 16, 0], "size": [168, 38, 48], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "ship_deck", "shape": "box", "parent": "ship_grp", "pos": [0, -8, 4], "size": [130, 24, 40], "bevel": 8, "mat": "gummy", "color": "#fff7e6"},
+      {"id": "ship_bridge", "shape": "box", "parent": "ship_grp", "pos": [-16, -28, 4], "size": [54, 24, 34], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "ship_funnel", "shape": "cyl", "parent": "ship_grp", "pos": [26, -32, 4], "size": [13, 15, 34], "mat": "gold", "color": "$accent"},
+      {"id": "ship_ring", "shape": "torus", "parent": "ship_grp", "pos": [38, 16, 26], "size": [6, 12], "rot": [0, 0, 0], "mat": "gummy", "color": "#fff6e2"},
+      {"id": "story_card", "shape": "card", "pos": [355, 215, 18], "size": [120, 90], "tex": "illus", "card": 479, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 476,
+      "char": "潮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点石台看潮水",
+      "verb": "tap",
+      "goal": {
+        "targets": ["tide_marker"],
+        "taps_each": 1,
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "show", "target": "wave_crest", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "wave_crest", "loop": "sway", "amp": 12.0, "speed": 2.2},
+        {"op": "move", "target": "tide_band", "by": [0, 12, 0], "dur": 0.35, "ease": "in_out"},
+        {"op": "tint", "target": "marker_top", "color": "#ffe87a", "glow": 0.9, "dur": 0.3},
+        {"op": "burst", "target": "tide_band", "style": "bubble"},
+        {"op": "actor", "target": "left", "pose": "look"}
+      ]
+    },
+    {
+      "card": 477,
+      "char": "退",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推着潮水退下露出沙滩",
+      "verb": "slide",
+      "goal": {
+        "node": "tide_band",
+        "axis": "up",
+        "dist": 90,
+        "threshold": 0.55,
+        "hit_r": 94,
+        "follow": [
+          {"target": "tide_band", "prop": "scale", "to": [0.92, 0.58, 1.0]},
+          {"target": "beach_sand", "prop": "scale", "to": [1.0, 1.18, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "tide_band", "to": [604, 378, 22], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "tide_band", "to": [0.92, 0.58, 1.0], "dur": 0.35},
+        {"op": "scale", "target": "beach_sand", "to": [1.0, 1.18, 1.0], "dur": 0.35},
+        {"op": "show", "target": "starfish_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "starfish_2", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "port_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "burst", "target": "starfish_1", "style": "star"}
+      ]
+    },
+    {
+      "card": 478,
+      "char": "港",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把大船开回港口",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "ship_grp", "to": "port_slot", "snap_r": 110, "drop_offset": [0, -10, 12]}
+        ],
+        "hit_r": 94
+      },
+      "effects": [
+        {"op": "move", "target": "ship_grp", "to": [762, 366, 38], "arc": 22, "dur": 0.4, "ease": "out"},
+        {"op": "hide", "target": "port_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "lh_lantern", "color": "#ffe373", "glow": 1.2, "dur": 0.4},
+        {"op": "anim", "target": "ship_grp", "loop": "bob", "amp": 4.5, "speed": 2.0},
+        {"op": "burst", "target": "lh_lantern", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 479,
+      "char": "湾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动夕阳照亮海湾",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_dial",
+        "axis": "z",
+        "from_deg": -15,
+        "to_deg": 75,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "sun_orb", "prop": "glow", "to": 1.35},
+          {"target": "bay_sea", "prop": "glow", "to": 0.55}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_dial", "to": [0, 0, 75], "dur": 0.4, "ease": "out"},
+        {"op": "tint", "target": "bay_sea", "color": "#f0a968", "glow": 0.55, "dur": 0.5},
+        {"op": "tint", "target": "tide_water", "color": "#f4bc6d", "glow": 0.45, "dur": 0.5},
+        {"op": "show", "target": "lh_beam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "sun_dial", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "starfish_1", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "lh_lantern", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

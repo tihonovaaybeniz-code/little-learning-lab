@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 95,
+  "title": "车站买票",
+  "letters": "公交票铁",
+  "backdrop": "land10",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f7b844",
+    "secondary": "#4da8c9",
+    "accent": "#f26b5b",
+    "ground": "#c99668",
+    "sky": "#f7ebd4"
+  },
+  "summary": "木质候车亭点亮站牌迎公交，拨绿路口信号杆，售票机出票收进票夹再推地铁进站。",
+  "stage": {
+    "nodes": [
+      {"id": "road_deck", "shape": "box", "pos": [640, 514, -18], "size": [640, 52, 118], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "platform_curb", "shape": "box", "pos": [640, 482, 8], "size": [618, 16, 30], "bevel": 6, "mat": "biscuit", "color": "#f6e5c3"},
+      {"id": "station_wall", "shape": "box", "pos": [660, 340, -52], "size": [580, 308, 18], "bevel": 7, "mat": "biscuit", "color": "$sky"},
+      {"id": "pillar_l", "shape": "cyl", "pos": [378, 338, -38], "size": [12, 14, 312], "mat": "wood", "color": "#b87644"},
+      {"id": "pillar_r", "shape": "cyl", "pos": [942, 338, -38], "size": [12, 14, 312], "mat": "wood", "color": "#b87644"},
+      {"id": "awning_roof", "shape": "box", "pos": [660, 174, -26], "size": [604, 28, 66], "bevel": 11, "mat": "gummy", "color": "$accent"},
+      {"id": "shelter_win", "shape": "box", "pos": [468, 282, -38], "size": [140, 108, 10], "bevel": 4, "mat": "frost", "color": "#bfe9fc"},
+
+      {"id": "kiosk_body", "shape": "box", "pos": [712, 280, -32], "size": [86, 122, 26], "bevel": 10, "mat": "gummy", "color": "#5aa6cc"},
+      {"id": "kiosk_screen", "shape": "box", "pos": [712, 252, -18], "size": [60, 44, 8], "bevel": 3, "mat": "frost", "color": "#d4f3ff"},
+      {"id": "kiosk_slot", "shape": "box", "pos": [712, 302, -18], "size": [52, 16, 8], "bevel": 3, "mat": "slot", "color": "#3d2830"},
+
+      {"id": "subway_arch", "shape": "capsule", "pos": [874, 446, -29], "size": [56, 152], "scale": [1.0, 1.0, 0.24], "mat": "gummy", "color": "$secondary"},
+      {"id": "tunnel_cave", "shape": "capsule", "pos": [874, 452, -15], "size": [38, 128], "scale": [1.0, 1.0, 0.16], "mat": "slot", "color": "#3f2932"},
+
+      {"id": "stop_sign", "shape": "group", "pos": [332, 344, 28], "shadow": true},
+      {"id": "stop_base", "shape": "cyl", "parent": "stop_sign", "pos": [0, 142, 0], "size": [24, 30, 20], "mat": "wood", "color": "#9c5d36"},
+      {"id": "stop_pole", "shape": "cyl", "parent": "stop_sign", "pos": [0, 66, 0], "size": [9, 11, 140], "mat": "wood", "color": "#ba7948"},
+      {"id": "stop_board", "shape": "box", "parent": "stop_sign", "pos": [0, -24, 2], "size": [78, 86, 22], "bevel": 9, "mat": "gummy", "color": "$secondary"},
+      {"id": "stop_cap", "shape": "box", "parent": "stop_sign", "pos": [0, -72, 2], "size": [56, 16, 20], "bevel": 6, "mat": "gummy", "color": "$accent"},
+      {"id": "stop_lamp", "shape": "box", "parent": "stop_sign", "pos": [0, -24, 14], "size": [58, 56, 10], "bevel": 4, "mat": "glow", "color": "#fff0bf"},
+
+      {"id": "bus_group", "shape": "group", "pos": [268, 444, 22], "visible": false, "shadow": true},
+      {"id": "bus_body", "shape": "box", "parent": "bus_group", "pos": [0, 0, 0], "size": [136, 68, 52], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "bus_win", "shape": "box", "parent": "bus_group", "pos": [6, -12, 24], "size": [96, 22, 10], "bevel": 4, "mat": "frost", "color": "#c2edff"},
+      {"id": "bus_wheel_l", "shape": "cyl", "parent": "bus_group", "pos": [-38, 32, 16], "size": [15, 15, 14], "rot": [90, 0, 0], "mat": "wood", "color": "#614942"},
+      {"id": "bus_wheel_r", "shape": "cyl", "parent": "bus_group", "pos": [38, 32, 16], "size": [15, 15, 14], "rot": [90, 0, 0], "mat": "wood", "color": "#614942"},
+
+      {"id": "traffic_post", "shape": "cyl", "pos": [578, 418, 12], "size": [11, 15, 152], "mat": "wood", "color": "#946244", "shadow": true},
+      {"id": "traffic_box", "shape": "box", "pos": [578, 290, 22], "size": [64, 122, 36], "bevel": 14, "mat": "gummy", "color": "#625c75"},
+      {"id": "light_red", "shape": "oval", "pos": [578, 258, 42], "size": [17, 17, 9], "mat": "glow", "color": "#f26b5b"},
+      {"id": "light_green", "shape": "oval", "pos": [578, 320, 42], "size": [17, 17, 9], "mat": "glow", "color": "#7fa390"},
+      {"id": "traffic_dial", "shape": "group", "pos": [614, 294, 26], "rot": [0, 0, 38]},
+      {"id": "dial_hub", "shape": "cyl", "parent": "traffic_dial", "pos": [0, 0, 0], "size": [14, 14, 20], "rot": [90, 0, 0], "mat": "gold", "color": "$primary"},
+      {"id": "dial_arm", "shape": "capsule", "parent": "traffic_dial", "pos": [0, -22, 4], "size": [6, 40], "mat": "gold", "color": "#ffe17d"},
+
+      {"id": "ticket_item", "shape": "group", "pos": [712, 304, 44], "visible": false},
+      {"id": "ticket_card", "shape": "box", "parent": "ticket_item", "pos": [0, 0, 0], "size": [86, 52, 12], "bevel": 5, "mat": "biscuit", "color": "#fff5d6"},
+      {"id": "ticket_star", "shape": "star", "parent": "ticket_item", "pos": [0, 0, 8], "size": [18, 18, 8], "mat": "gold", "color": "$primary"},
+
+      {"id": "ticket_wallet", "shape": "group", "pos": [862, 266, -30], "visible": false},
+      {"id": "wallet_body", "shape": "box", "parent": "ticket_wallet", "pos": [0, 4, 0], "size": [102, 74, 24], "bevel": 10, "mat": "gummy", "color": "$accent"},
+      {"id": "wallet_heart", "shape": "heart", "parent": "ticket_wallet", "pos": [0, 8, 16], "size": [17], "mat": "biscuit", "color": "#fff3dc"},
+
+      {"id": "metro_train", "shape": "group", "pos": [874, 450, 22], "visible": false, "shadow": true},
+      {"id": "metro_body", "shape": "box", "parent": "metro_train", "pos": [0, -2, 0], "size": [160, 66, 50], "bevel": 20, "mat": "gummy", "color": "$secondary"},
+      {"id": "metro_chassis", "shape": "box", "parent": "metro_train", "pos": [0, 34, 0], "size": [144, 16, 40], "bevel": 6, "mat": "wood", "color": "#5c4b4e"},
+      {"id": "metro_win", "shape": "box", "parent": "metro_train", "pos": [6, -12, 23], "size": [104, 24, 10], "bevel": 4, "mat": "frost", "color": "#c6f0ff"},
+      {"id": "metro_lamp", "shape": "oval", "parent": "metro_train", "pos": [-74, 4, 14], "size": [11, 11, 8], "mat": "glow", "color": "#ffe57a"},
+
+      {"id": "story_pic", "shape": "card", "pos": [468, 282, 28], "size": [124, 93], "tex": "illus", "card": 383, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 380,
+      "char": "公",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮站牌等公交",
+      "verb": "tap",
+      "goal": {
+        "targets": ["stop_lamp"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "tint", "target": "stop_lamp", "color": "#ffeb8c", "glow": 1.3, "dur": 0.3},
+        {"op": "show", "target": "bus_group", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "bus_group", "to": [432, 444, 22], "dur": 0.65, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "stop_lamp", "style": "star"}
+      ]
+    },
+    {
+      "card": 381,
+      "char": "交",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨到绿灯就能走啦",
+      "verb": "dial",
+      "goal": {
+        "node": "traffic_dial",
+        "axis": "z",
+        "from_deg": 38,
+        "to_deg": 138,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "light_green", "prop": "glow", "to": 1.3},
+          {"target": "bus_group", "prop": "move", "to": [482, 444, 22]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "traffic_dial", "to": [0, 0, 138], "dur": 0.25, "ease": "out"},
+        {"op": "tint", "target": "light_red", "color": "#a8706b", "glow": 0.1, "dur": 0.25},
+        {"op": "tint", "target": "light_green", "color": "#52de96", "glow": 1.35, "dur": 0.3},
+        {"op": "move", "target": "bus_group", "to": [482, 444, 22], "dur": 0.45, "ease": "in_out"},
+        {"op": "tint", "target": "kiosk_screen", "color": "#fff0a8", "glow": 0.9, "dur": 0.3},
+        {"op": "show", "target": "ticket_item", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "show", "target": "ticket_wallet", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "burst", "target": "light_green", "style": "spark"}
+      ]
+    },
+    {
+      "card": 382,
+      "char": "票",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把车票收进票夹",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "ticket_item", "to": "ticket_wallet", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "ticket_item", "to": [862, 234, -8], "arc": 45, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "ticket_item", "to": [0.76, 0.76, 0.76], "dur": 0.25},
+        {"op": "tint", "target": "wallet_heart", "color": "#ffda6b", "glow": 1.1, "dur": 0.3},
+        {"op": "show", "target": "metro_train", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "ticket_wallet", "style": "heart"}
+      ]
+    },
+    {
+      "card": 383,
+      "char": "铁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推地铁进站台",
+      "verb": "slide",
+      "goal": {
+        "node": "metro_train",
+        "axis": "left",
+        "dist": 175,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "metro_lamp", "prop": "glow", "to": 1.4},
+          {"target": "subway_arch", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "metro_train", "to": [699, 450, 22], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "metro_train", "loop": "bob", "amp": 3.5, "speed": 2.6},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "metro_train", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bus_group", "loop": "bob", "amp": 4.0, "speed": 2.4},
+      {"op": "anim", "target": "wallet_heart", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

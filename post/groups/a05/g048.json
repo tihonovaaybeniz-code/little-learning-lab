@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 48,
+  "title": "小小田地",
+  "letters": "草地田禾",
+  "backdrop": "land05",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f2c14e",
+    "secondary": "#68c1e8",
+    "accent": "#63c46b",
+    "ground": "#c98c58",
+    "sky": "#ff9f66"
+  },
+  "summary": "矮围栏梯田微缩台点醒饱满小草、拖微笑雨云润土地、划出金黄稻田、拨转丰收禾苗点头。",
+  "stage": {
+    "nodes": [
+      {"id": "box_frame", "shape": "box", "pos": [640, 520, -24], "size": [620, 74, 118], "bevel": 14, "mat": "wood", "color": "#9e6036", "shadow": true},
+      {"id": "ridge_front", "shape": "box", "pos": [640, 474, -8], "size": [588, 36, 98], "bevel": 12, "mat": "leaf", "color": "#6bb862"},
+      {"id": "soil_mid", "shape": "box", "pos": [640, 424, -22], "size": [512, 66, 86], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "soil_top", "shape": "box", "pos": [640, 368, -36], "size": [426, 48, 72], "bevel": 12, "mat": "wood", "color": "#bd804d"},
+      {"id": "fence_post_l", "shape": "cyl", "parent": "soil_top", "pos": [-192, -24, -10], "size": [9, 10, 56], "mat": "wood", "color": "#d9a46c"},
+      {"id": "fence_post_r", "shape": "cyl", "parent": "soil_top", "pos": [192, -24, -10], "size": [9, 10, 56], "mat": "wood", "color": "#d9a46c"},
+      {"id": "fence_rail", "shape": "capsule", "parent": "soil_top", "pos": [0, -42, -10], "size": [7, 404], "rot": [0, 0, 90], "mat": "wood", "color": "#e0b07a"},
+      {"id": "water_slot", "shape": "torus", "pos": [640, 392, 18], "size": [34, 44], "rot": [76, 0, 0], "mat": "glow", "color": "#7fd6ff", "visible": false},
+
+      {"id": "sprout_1", "shape": "group", "pos": [430, 458, 38], "scale": [0.92, 0.92, 0.92]},
+      {"id": "s1_blade_l", "shape": "oval", "parent": "sprout_1", "pos": [-12, -16, 0], "size": [14, 24, 12], "rot": [0, 0, -26], "mat": "leaf", "color": "$accent"},
+      {"id": "s1_blade_r", "shape": "oval", "parent": "sprout_1", "pos": [12, -14, 4], "size": [14, 22, 12], "rot": [0, 0, 26], "mat": "leaf", "color": "#7ad97a"},
+
+      {"id": "sprout_2", "shape": "group", "pos": [640, 462, 38], "scale": [0.92, 0.92, 0.92]},
+      {"id": "s2_blade_l", "shape": "oval", "parent": "sprout_2", "pos": [-12, -16, 0], "size": [14, 24, 12], "rot": [0, 0, -24], "mat": "leaf", "color": "#58be64"},
+      {"id": "s2_blade_r", "shape": "oval", "parent": "sprout_2", "pos": [12, -14, 4], "size": [14, 22, 12], "rot": [0, 0, 24], "mat": "leaf", "color": "$accent"},
+
+      {"id": "sprout_3", "shape": "group", "pos": [850, 458, 38], "scale": [0.92, 0.92, 0.92]},
+      {"id": "s3_blade_l", "shape": "oval", "parent": "sprout_3", "pos": [-12, -16, 0], "size": [14, 24, 12], "rot": [0, 0, -24], "mat": "leaf", "color": "$accent"},
+      {"id": "s3_blade_r", "shape": "oval", "parent": "sprout_3", "pos": [12, -14, 4], "size": [14, 22, 12], "rot": [0, 0, 24], "mat": "leaf", "color": "#7ad97a"},
+
+      {"id": "rain_cloud", "shape": "group", "pos": [380, 224, 62], "visible": false, "shadow": true},
+      {"id": "cloud_p1", "shape": "oval", "parent": "rain_cloud", "pos": [-26, 6, 0], "size": [26, 20, 18], "mat": "biscuit", "color": "#e8f6ff"},
+      {"id": "cloud_p2", "shape": "oval", "face": "smile", "parent": "rain_cloud", "pos": [0, -6, 6], "size": [32, 26, 22], "mat": "biscuit", "color": "#f5fbff"},
+      {"id": "cloud_p3", "shape": "oval", "parent": "rain_cloud", "pos": [26, 6, 2], "size": [24, 19, 18], "mat": "biscuit", "color": "#dff2ff"},
+      {"id": "cloud_drop", "shape": "oval", "parent": "rain_cloud", "pos": [0, 26, 10], "size": [9, 13, 9], "mat": "frost", "color": "$secondary"},
+
+      {"id": "rain_drops", "shape": "group", "pos": [640, 276, 64], "visible": false},
+      {"id": "rain_drop_1", "shape": "oval", "parent": "rain_drops", "pos": [-80, 16, 0], "size": [10, 15, 10], "mat": "frost", "color": "#7fd0f5"},
+      {"id": "rain_drop_2", "shape": "oval", "parent": "rain_drops", "pos": [0, 0, 0], "size": [10, 15, 10], "mat": "frost", "color": "#7fd0f5"},
+      {"id": "rain_drop_3", "shape": "oval", "parent": "rain_drops", "pos": [80, 16, 0], "size": [10, 15, 10], "mat": "frost", "color": "#7fd0f5"},
+
+      {"id": "rice_1", "shape": "cyl", "pos": [432, 386, 16], "size": [14, 11, 52], "mat": "leaf", "color": "#67c46a", "visible": false, "shadow": true},
+      {"id": "rice_1_ear", "shape": "oval", "parent": "rice_1", "pos": [6, -30, 6], "size": [24, 14, 14], "rot": [0, 0, 22], "mat": "gummy", "color": "#98dc6f"},
+
+      {"id": "rice_2", "shape": "cyl", "pos": [562, 344, -12], "size": [14, 11, 52], "mat": "leaf", "color": "#67c46a", "visible": false, "shadow": true},
+      {"id": "rice_2_ear", "shape": "oval", "parent": "rice_2", "pos": [6, -30, 6], "size": [24, 14, 14], "rot": [0, 0, 22], "mat": "gummy", "color": "#98dc6f"},
+
+      {"id": "rice_3", "shape": "cyl", "pos": [718, 344, -12], "size": [14, 11, 52], "mat": "leaf", "color": "#67c46a", "visible": false, "shadow": true},
+      {"id": "rice_3_ear", "shape": "oval", "parent": "rice_3", "pos": [6, -30, 6], "size": [24, 14, 14], "rot": [0, 0, 22], "mat": "gummy", "color": "#98dc6f"},
+
+      {"id": "rice_4", "shape": "cyl", "pos": [848, 386, 16], "size": [14, 11, 52], "mat": "leaf", "color": "#67c46a", "visible": false, "shadow": true},
+      {"id": "rice_4_ear", "shape": "oval", "parent": "rice_4", "pos": [6, -30, 6], "size": [24, 14, 14], "rot": [0, 0, 22], "mat": "gummy", "color": "#98dc6f"},
+
+      {"id": "hero_grain", "shape": "group", "pos": [640, 392, 72], "rot": [0, 0, -24], "visible": false, "shadow": true},
+      {"id": "grain_stem", "shape": "capsule", "parent": "hero_grain", "pos": [0, -24, 0], "size": [9, 98], "mat": "leaf", "color": "#78c756"},
+      {"id": "grain_leaf", "shape": "oval", "parent": "hero_grain", "pos": [-26, -18, 4], "size": [28, 10, 8], "rot": [0, 0, -26], "mat": "leaf", "color": "$accent"},
+      {"id": "grain_head", "shape": "oval", "parent": "hero_grain", "pos": [22, -70, 8], "size": [28, 18, 18], "rot": [0, 0, 36], "mat": "gold", "color": "$primary"},
+      {"id": "grain_star", "shape": "star", "parent": "hero_grain", "pos": [34, -92, 12], "size": [18, 18, 10], "mat": "glow", "color": "#ffe675"},
+
+      {"id": "field_card", "shape": "card", "pos": [430, 212, -26], "size": [120, 90], "tex": "illus", "card": 194, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 192,
+      "char": "草",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点醒脚边小草",
+      "verb": "tap",
+      "goal": {
+        "targets": ["sprout_1", "sprout_2", "sprout_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "burst", "target": "ridge_front", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "sprout_1", "to": [1.22, 1.32, 1.15], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_2", "to": [1.26, 1.36, 1.18], "delay": 0.08, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_3", "to": [1.22, 1.32, 1.15], "delay": 0.16, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "sprout_2", "loop": "sway", "amp": 7.0, "speed": 2.4},
+        {"op": "show", "target": "rain_cloud", "pop": true, "delay": 0.2, "dur": 0.38},
+        {"op": "show", "target": "water_slot", "pop": true, "delay": 0.22, "dur": 0.32},
+        {"op": "tint", "target": "water_slot", "color": "#7fd6ff", "glow": 0.9, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 193,
+      "char": "地",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拖雨云浇土地",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "rain_cloud", "to": "water_slot", "snap_r": 112}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "rain_cloud", "to": [640, 224, 62], "arc": 42, "dur": 0.38, "ease": "out"},
+        {"op": "hide", "target": "water_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "rain_drops", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "rain_drops", "to": [640, 336, 64], "delay": 0.1, "dur": 0.38, "ease": "in_out"},
+        {"op": "tint", "target": "soil_mid", "color": "#8d5a38", "dur": 0.45},
+        {"op": "tint", "target": "soil_top", "color": "#855332", "dur": 0.45},
+        {"op": "show", "target": "rice_1", "pop": true, "delay": 0.24, "dur": 0.32},
+        {"op": "show", "target": "rice_2", "pop": true, "delay": 0.3, "dur": 0.32},
+        {"op": "show", "target": "rice_3", "pop": true, "delay": 0.36, "dur": 0.32},
+        {"op": "show", "target": "rice_4", "pop": true, "delay": 0.42, "dur": 0.32},
+        {"op": "burst", "target": "soil_mid", "style": "drop"}
+      ]
+    },
+    {
+      "card": 194,
+      "char": "田",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮金黄稻田",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["rice_1", "rice_2", "rice_3", "rice_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "tint",
+        "mark_color": "#f7c744"
+      },
+      "effects": [
+        {"op": "hide", "target": "rain_drops", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "rain_cloud", "to": [310, 178, 30], "dur": 0.45, "ease": "in_out"},
+        {"op": "tint", "target": "rice_1_ear", "color": "$primary", "glow": 0.45, "dur": 0.35},
+        {"op": "tint", "target": "rice_2_ear", "color": "$primary", "glow": 0.45, "dur": 0.35},
+        {"op": "tint", "target": "rice_3_ear", "color": "$primary", "glow": 0.45, "dur": 0.35},
+        {"op": "tint", "target": "rice_4_ear", "color": "$primary", "glow": 0.45, "dur": 0.35},
+        {"op": "scale", "target": "rice_1", "to": [1.16, 1.18, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "rice_4", "to": [1.16, 1.18, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hero_grain", "pop": true, "delay": 0.22, "dur": 0.38},
+        {"op": "burst", "target": "hero_grain", "style": "spark"}
+      ]
+    },
+    {
+      "card": 195,
+      "char": "禾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨拨穗子让禾苗点头",
+      "verb": "dial",
+      "goal": {
+        "node": "hero_grain",
+        "axis": "z",
+        "from_deg": -24,
+        "to_deg": 40,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "rice_2", "prop": "rotate", "to": [0, 0, 16]},
+          {"target": "rice_3", "prop": "rotate", "to": [0, 0, 16]},
+          {"target": "grain_star", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "hero_grain", "to": [0, 0, 40], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "hero_grain", "loop": "sway", "amp": 12.0, "speed": 2.6},
+        {"op": "anim", "target": "rice_2", "loop": "sway", "amp": 8.0, "speed": 2.2},
+        {"op": "anim", "target": "rice_3", "loop": "sway", "amp": 8.0, "speed": 2.4},
+        {"op": "show", "target": "field_card", "pop": true, "delay": 0.2, "dur": 0.4},
+        {"op": "burst", "target": "hero_grain", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "grain_star", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "anim", "target": "sprout_1", "loop": "sway", "amp": 6.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "field_card", "style": "flower"}
+    ]
+  }
+}

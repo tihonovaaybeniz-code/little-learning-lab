@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 132,
+  "title": "雪人一家",
+  "letters": "堆顶胖瘦",
+  "backdrop": "land14",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ef5b67",
+    "secondary": "#5ea67a",
+    "accent": "#ff8c38",
+    "ground": "#eef6fd",
+    "sky": "#9ad0ec"
+  },
+  "summary": "阳光雪坡堆雪人：搬雪球堆身体、点两下戴小帽、划雪变胖爸爸、安上瘦胡萝卜鼻。",
+  "stage": {
+    "nodes": [
+      {"id": "snow_ground", "shape": "box", "pos": [640, 488, -36], "size": [640, 36, 108], "bevel": 14, "mat": "gummy", "color": "$ground", "shadow": true},
+      {"id": "snow_hill_l", "shape": "oval", "parent": "snow_ground", "pos": [-208, -28, -18], "size": [150, 46, 34], "mat": "gummy", "color": "#f5faff"},
+      {"id": "snow_hill_c", "shape": "oval", "parent": "snow_ground", "pos": [0, -38, -28], "size": [220, 56, 32], "mat": "gummy", "color": "#e9f3fc"},
+      {"id": "snow_hill_r", "shape": "oval", "parent": "snow_ground", "pos": [208, -28, -18], "size": [150, 46, 34], "mat": "gummy", "color": "#f5faff"},
+      {"id": "pine_l_trunk", "shape": "cyl", "pos": [264, 462, -56], "size": [13, 18, 86], "mat": "wood", "color": "#9e633b", "shadow": true},
+      {"id": "pine_l_bot", "shape": "cone", "parent": "pine_l_trunk", "pos": [0, -48, 0], "size": [56, 94], "mat": "leaf", "color": "$secondary"},
+      {"id": "pine_l_top", "shape": "cone", "parent": "pine_l_trunk", "pos": [0, -104, 2], "size": [42, 78], "mat": "leaf", "color": "#6bb889"},
+      {"id": "pine_l_snow", "shape": "cone", "parent": "pine_l_trunk", "pos": [0, -126, 4], "size": [24, 42], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "pine_r_trunk", "shape": "cyl", "pos": [1016, 462, -56], "size": [13, 18, 86], "mat": "wood", "color": "#9e633b", "shadow": true},
+      {"id": "pine_r_bot", "shape": "cone", "parent": "pine_r_trunk", "pos": [0, -48, 0], "size": [56, 94], "mat": "leaf", "color": "$secondary"},
+      {"id": "pine_r_top", "shape": "cone", "parent": "pine_r_trunk", "pos": [0, -104, 2], "size": [42, 78], "mat": "leaf", "color": "#6bb889"},
+      {"id": "pine_r_snow", "shape": "cone", "parent": "pine_r_trunk", "pos": [0, -126, 4], "size": [24, 42], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "snow_base", "shape": "group", "pos": [640, 442, 2], "shadow": true},
+      {"id": "belly_ball", "shape": "oval", "parent": "snow_base", "pos": [0, 0, 0], "size": [74, 62, 34], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "snow_scarf", "shape": "torus", "parent": "snow_base", "pos": [0, -54, 4], "size": [12, 42], "rot": [74, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "btn_top", "shape": "oval", "parent": "snow_base", "pos": [0, -16, 33], "size": [9, 9, 6], "mat": "gummy", "color": "#52423f"},
+      {"id": "btn_bot", "shape": "oval", "parent": "snow_base", "pos": [0, 14, 33], "size": [9, 9, 6], "mat": "gummy", "color": "#52423f"},
+      {"id": "arm_l", "shape": "capsule", "pos": [528, 418, 18], "size": [7, 74], "rot": [0, 0, -58], "mat": "wood", "color": "#9e633b", "visible": false},
+      {"id": "arm_r", "shape": "capsule", "pos": [752, 418, 18], "size": [7, 74], "rot": [0, 0, 58], "mat": "wood", "color": "#9e633b", "visible": false},
+      {"id": "head_slot", "shape": "torus", "pos": [640, 372, 26], "size": [11, 40], "rot": [75, 0, 0], "mat": "gold", "color": "#ffc947"},
+      {"id": "snow_head", "shape": "group", "pos": [366, 456, 34], "shadow": true},
+      {"id": "head_ball", "shape": "oval", "face": "eyes", "parent": "snow_head", "pos": [0, 0, 0], "size": [48, 44, 26], "mat": "gummy", "color": "#f7fcff"},
+      {"id": "hat_stump", "shape": "cyl", "pos": [908, 474, 12], "size": [46, 54, 62], "mat": "wood", "color": "#b56f3e", "shadow": true},
+      {"id": "stump_top", "shape": "cyl", "parent": "hat_stump", "pos": [0, -32, 0], "size": [54, 50, 14], "mat": "wood", "color": "#dfa368"},
+      {"id": "top_hat", "shape": "group", "pos": [908, 412, 16]},
+      {"id": "hat_brim", "shape": "cyl", "parent": "top_hat", "pos": [0, 20, 0], "size": [48, 50, 12], "mat": "gummy", "color": "#524340"},
+      {"id": "hat_band", "shape": "cyl", "parent": "top_hat", "pos": [0, 8, 0], "size": [34, 34, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "hat_crown", "shape": "cyl", "parent": "top_hat", "pos": [0, -14, 0], "size": [31, 33, 38], "mat": "gummy", "color": "#524340"},
+      {"id": "hat_star", "shape": "star", "parent": "top_hat", "pos": [16, 6, 34], "size": [11, 11, 6], "mat": "gold", "color": "#ffd25a"},
+      {"id": "puff_1", "shape": "oval", "pos": [520, 434, 52], "size": [26, 26, 16], "mat": "glow", "color": "#e8f6ff", "visible": false},
+      {"id": "puff_2", "shape": "oval", "pos": [640, 474, 54], "size": [28, 28, 16], "mat": "glow", "color": "#e8f6ff", "visible": false},
+      {"id": "puff_3", "shape": "oval", "pos": [760, 434, 52], "size": [26, 26, 16], "mat": "glow", "color": "#e8f6ff", "visible": false},
+      {"id": "carrot_nose", "shape": "group", "pos": [908, 424, 22], "visible": false},
+      {"id": "carrot_cone", "shape": "cone", "parent": "carrot_nose", "pos": [0, 0, 0], "size": [8.5, 52], "rot": [0, 0, 90], "mat": "gummy", "color": "$accent"},
+      {"id": "carrot_leaf", "shape": "oval", "parent": "carrot_nose", "pos": [-26, 0, -2], "size": [6, 5, 5], "mat": "leaf", "color": "$secondary"},
+      {"id": "nose_slot", "shape": "torus", "pos": [640, 358, 48], "size": [8, 22], "mat": "gold", "color": "#ffd25a", "visible": false},
+      {"id": "snowman_pic", "shape": "card", "pos": [422, 212, 22], "size": [116, 87], "tex": "illus", "card": 530, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 528,
+      "char": "堆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "搬雪球堆雪人",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "snow_head", "to": "head_slot", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "snow_head", "to": [640, 352, 16], "arc": 54, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "head_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "top_hat", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "snow_head", "style": "snow"}
+      ]
+    },
+    {
+      "card": 529,
+      "char": "顶",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点两下戴上小帽子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["top_hat"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "top_hat", "by": [0, 0, -14], "dur": 0.2, "ease": "bounce"},
+        {"op": "burst", "target": "top_hat", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "top_hat", "to": [640, 284, 22], "arc": 72, "dur": 0.45, "ease": "bounce"},
+        {"op": "scale", "target": "top_hat", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "top_hat", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "puff_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "puff_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "puff_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 530,
+      "char": "胖",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把雪球划得胖胖的",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["puff_1", "puff_2", "puff_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "scale", "target": "snow_base", "to": [1.28, 1.14, 1.16], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "arm_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "arm_r", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "carrot_nose", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "show", "target": "nose_slot", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "snow_base", "style": "snow"}
+      ]
+    },
+    {
+      "card": 531,
+      "char": "瘦",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "安上瘦瘦的胡萝卜鼻子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "carrot_nose", "to": "nose_slot", "snap_r": 100}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "carrot_nose", "to": [665, 358, 48], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "nose_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "top_hat", "loop": "sway", "amp": 5.0, "speed": 2.4},
+        {"op": "show", "target": "snowman_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "carrot_nose", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "arm_l", "loop": "sway", "amp": 8.0, "speed": 2.6},
+      {"op": "anim", "target": "arm_r", "loop": "sway", "amp": 8.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "snowman_pic", "style": "snow"}
+    ]
+  }
+}

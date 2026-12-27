@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 20,
+  "group": 198,
+  "title": "谢谢司机",
+  "letters": "司驾师傅",
+  "backdrop": "land20",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f6bd60",
+    "secondary": "#4d82b0",
+    "accent": "#f28482",
+    "ground": "#c9b39c",
+    "sky": "#f7d6bf"
+  },
+  "summary": "晚霞双柱木候车亭前推动圆润巴士进站、点亮驾驶章、献上五瓣鲜花束并挥手道别。",
+  "stage": {
+    "nodes": [
+      {"id": "curb_road", "shape": "box", "pos": [640, 492, -14], "size": [636, 48, 118], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bus_shelter", "shape": "group", "pos": [380, 392, -42]},
+      {"id": "shelter_post_l", "shape": "capsule", "parent": "bus_shelter", "pos": [-46, 8, 0], "size": [10, 152], "mat": "wood", "color": "#a87654"},
+      {"id": "shelter_post_r", "shape": "capsule", "parent": "bus_shelter", "pos": [46, 8, 0], "size": [10, 152], "mat": "wood", "color": "#a87654"},
+      {"id": "shelter_roof", "shape": "box", "parent": "bus_shelter", "pos": [0, -74, 6], "size": [146, 22, 68], "bevel": 8, "mat": "gummy", "color": "$accent"},
+      {"id": "bus_stop", "shape": "group", "pos": [744, 390, -28]},
+      {"id": "stop_base", "shape": "cyl", "parent": "bus_stop", "pos": [0, 78, 0], "size": [22, 26, 20], "mat": "wood", "color": "#b88a64"},
+      {"id": "stop_pole", "shape": "cyl", "parent": "bus_stop", "pos": [0, 2, 0], "size": [9, 10, 146], "mat": "wood", "color": "#9c7052"},
+      {"id": "stop_board", "shape": "cyl", "parent": "bus_stop", "pos": [0, -76, 4], "size": [30, 30, 12], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "stop_lamp", "shape": "oval", "parent": "bus_stop", "pos": [0, -116, 4], "size": [14, 14, 14], "mat": "gummy", "color": "#e6ddd2"},
+      {"id": "flower_stand", "shape": "box", "pos": [888, 454, 22], "size": [100, 44, 54], "bevel": 10, "mat": "wood", "color": "#c88a5b", "shadow": true},
+      {"id": "bus_rig", "shape": "group", "pos": [432, 398, 10], "shadow": true},
+      {"id": "bus_shell", "shape": "box", "parent": "bus_rig", "pos": [0, 6, 0], "size": [226, 94, 60], "bevel": 20, "mat": "gummy", "color": "$primary"},
+      {"id": "bus_roof", "shape": "box", "parent": "bus_rig", "pos": [-4, -44, 0], "size": [194, 20, 54], "bevel": 8, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "bus_glass", "shape": "box", "parent": "bus_rig", "pos": [-2, -16, 29], "size": [184, 34, 8], "bevel": 3, "mat": "frost", "color": "#cdeeff"},
+      {"id": "driver_head", "shape": "oval", "face": "smile", "parent": "bus_rig", "pos": [68, -12, 36], "size": [19, 19, 14], "mat": "biscuit", "color": "#ffe3c8"},
+      {"id": "driver_cap", "shape": "cyl", "parent": "bus_rig", "pos": [68, -31, 36], "size": [20, 22, 11], "mat": "gummy", "color": "$secondary"},
+      {"id": "bus_lamp", "shape": "oval", "parent": "bus_rig", "pos": [110, 22, 18], "size": [9, 9, 9], "mat": "glow", "color": "#ffe57a"},
+      {"id": "bus_door", "shape": "box", "parent": "bus_rig", "pos": [16, 8, 34], "size": [40, 70, 8], "bevel": 3, "mat": "gummy", "color": "#649ccf"},
+      {"id": "bus_wheel_l", "shape": "cyl", "parent": "bus_rig", "pos": [-66, 52, 27], "size": [22, 22, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#544038"},
+      {"id": "bus_wheel_r", "shape": "cyl", "parent": "bus_rig", "pos": [66, 52, 27], "size": [22, 22, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#544038"},
+      {"id": "adult_badge", "shape": "group", "pos": [665, 294, 56], "visible": false},
+      {"id": "badge_ring", "shape": "torus", "parent": "adult_badge", "pos": [0, 0, 0], "size": [22, 32], "rot": [0, 0, 0], "mat": "gold", "color": "#ffd166"},
+      {"id": "badge_core", "shape": "cyl", "parent": "adult_badge", "pos": [0, 0, -2], "size": [22, 22, 10], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "seat_buckle", "shape": "group", "pos": [525, 294, 56], "visible": false},
+      {"id": "buckle_pad", "shape": "box", "parent": "seat_buckle", "pos": [0, 0, 0], "size": [56, 44, 14], "bevel": 6, "mat": "gummy", "color": "#6ec2a2"},
+      {"id": "buckle_heart", "shape": "heart", "parent": "seat_buckle", "pos": [0, 0, 10], "size": [18], "mat": "gold", "color": "#fff5cc"},
+      {"id": "thank_slot", "shape": "torus", "pos": [612, 418, 56], "size": [12, 40], "rot": [80, 0, 0], "mat": "gold", "color": "#ffd166", "visible": false},
+      {"id": "flower_gift", "shape": "group", "pos": [888, 394, 26], "shadow": true},
+      {"id": "flower_stem", "shape": "cyl", "parent": "flower_gift", "pos": [0, 24, 0], "size": [9, 7, 46], "mat": "leaf", "color": "#58b06c"},
+      {"id": "stem_ribbon", "shape": "cyl", "parent": "flower_gift", "pos": [0, 22, 2], "size": [12, 12, 11], "mat": "gold", "color": "#ffd166"},
+      {"id": "leaf_l", "shape": "oval", "parent": "flower_gift", "pos": [-22, 10, 2], "size": [16, 9, 8], "rot": [0, 0, -38], "mat": "leaf", "color": "#66c27a"},
+      {"id": "leaf_r", "shape": "oval", "parent": "flower_gift", "pos": [22, 10, 2], "size": [16, 9, 8], "rot": [0, 0, 38], "mat": "leaf", "color": "#66c27a"},
+      {"id": "bloom_c", "shape": "star", "parent": "flower_gift", "pos": [0, -16, 6], "size": [25, 25, 12], "mat": "gummy", "color": "#ff7a8a"},
+      {"id": "bloom_core", "shape": "oval", "parent": "flower_gift", "pos": [0, -16, 16], "size": [10, 10, 9], "mat": "gold", "color": "#ffd166"},
+      {"id": "bloom_l", "shape": "oval", "parent": "flower_gift", "pos": [-21, -5, 4], "size": [12, 12, 10], "mat": "gummy", "color": "#ffd966"},
+      {"id": "bloom_r", "shape": "oval", "parent": "flower_gift", "pos": [21, -5, 4], "size": [12, 12, 10], "mat": "gummy", "color": "#ff9e75"},
+      {"id": "wave_p1", "shape": "star", "pos": [430, 224, 46], "size": [22, 22, 12], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "wave_p2", "shape": "star", "pos": [548, 190, 46], "size": [22, 22, 12], "mat": "glow", "color": "#ff9f87", "visible": false},
+      {"id": "wave_p3", "shape": "star", "pos": [672, 190, 46], "size": [22, 22, 12], "mat": "glow", "color": "#89d6c2", "visible": false},
+      {"id": "wave_p4", "shape": "star", "pos": [790, 224, 46], "size": [22, 22, 12], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "thanks_pic", "shape": "card", "pos": [340, 214, 24], "size": [124, 93], "tex": "illus", "card": 794, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 792,
+      "char": "司",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把巴士稳稳推进站",
+      "verb": "slide",
+      "goal": {
+        "node": "bus_rig",
+        "axis": "right",
+        "dist": 165,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "bus_wheel_l", "prop": "rotate", "to": [90, 0, 140]},
+          {"target": "bus_wheel_r", "prop": "rotate", "to": [90, 0, 140]},
+          {"target": "stop_lamp", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bus_rig", "to": [597, 398, 10], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "stop_lamp", "color": "#74d69d", "glow": 1.0, "dur": 0.3},
+        {"op": "show", "target": "adult_badge", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "seat_buckle", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "burst", "target": "stop_lamp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 793,
+      "char": "驾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮安全驾驶章",
+      "verb": "tap",
+      "goal": {
+        "targets": ["adult_badge", "seat_buckle"],
+        "order": "any",
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "tint", "target": "badge_ring", "color": "#ffe66d", "glow": 1.1, "dur": 0.28},
+        {"op": "tint", "target": "buckle_heart", "color": "#ffef9f", "glow": 1.1, "dur": 0.28},
+        {"op": "scale", "target": "adult_badge", "to": [0.85, 0.85, 0.85], "dur": 0.3},
+        {"op": "scale", "target": "seat_buckle", "to": [0.85, 0.85, 0.85], "dur": 0.3},
+        {"op": "move", "target": "bus_door", "to": [-18, 8, 37], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "thank_slot", "pop": true, "dur": 0.34},
+        {"op": "burst", "target": "adult_badge", "style": "star"}
+      ]
+    },
+    {
+      "card": 794,
+      "char": "师",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "送花谢谢司机师傅",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "flower_gift", "to": "thank_slot", "snap_r": 108}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "flower_gift", "to": [612, 412, 56], "arc": 64, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "thank_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "driver_cap", "loop": "sway", "amp": 10.0, "speed": 3.4},
+        {"op": "show", "target": "wave_p1", "pop": true, "dur": 0.26},
+        {"op": "show", "target": "wave_p2", "pop": true, "dur": 0.26, "delay": 0.08},
+        {"op": "show", "target": "wave_p3", "pop": true, "dur": 0.26, "delay": 0.16},
+        {"op": "show", "target": "wave_p4", "pop": true, "dur": 0.26, "delay": 0.24},
+        {"op": "burst", "target": "flower_gift", "style": "flower"}
+      ]
+    },
+    {
+      "card": 795,
+      "char": "傅",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挥手和师傅说再见",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_p1", "wave_p2", "wave_p3", "wave_p4"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "anim", "target": "wave_p2", "loop": "bob", "amp": 6.0, "speed": 2.6},
+        {"op": "anim", "target": "wave_p3", "loop": "bob", "amp": 6.0, "speed": 2.6},
+        {"op": "show", "target": "thanks_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "wave"},
+        {"op": "burst", "target": "bus_rig", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bus_rig", "loop": "bob", "amp": 3.5, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "thanks_pic", "style": "flower"}
+    ]
+  }
+}

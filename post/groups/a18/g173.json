@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 173,
+  "title": "陪你玩",
+  "letters": "孤独害怕",
+  "backdrop": "land18",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f7836e",
+    "secondary": "#8e7ae8",
+    "accent": "#ffcf54",
+    "ground": "#84b868",
+    "sky": "#f7be94"
+  },
+  "summary": "送玩伴坐长椅陪孤单小熊、推来共享积木车、划亮落日公园暖串灯并点亮暖心拥抱。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_pad", "shape": "box", "pos": [640, 488, -28], "size": [634, 36, 122], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "tree_left", "shape": "group", "pos": [352, 340, -52]},
+      {"id": "trunk_l", "shape": "cyl", "parent": "tree_left", "pos": [0, 32, 0], "size": [16, 24, 210], "mat": "wood", "color": "#8f5938"},
+      {"id": "canopy_l1", "shape": "oval", "parent": "tree_left", "pos": [-12, -88, 0], "size": [68, 42, 34], "mat": "leaf", "color": "#619e52"},
+      {"id": "canopy_l2", "shape": "oval", "parent": "tree_left", "pos": [24, -108, 6], "size": [58, 38, 32], "mat": "leaf", "color": "#77b55e"},
+      {"id": "tree_right", "shape": "group", "pos": [928, 344, -52]},
+      {"id": "trunk_r", "shape": "cyl", "parent": "tree_right", "pos": [0, 32, 0], "size": [15, 22, 204], "mat": "wood", "color": "#8f5938"},
+      {"id": "canopy_r1", "shape": "oval", "parent": "tree_right", "pos": [8, -84, 0], "size": [64, 40, 32], "mat": "leaf", "color": "#69a655"},
+      {"id": "canopy_r2", "shape": "oval", "parent": "tree_right", "pos": [-22, -104, 6], "size": [54, 36, 30], "mat": "leaf", "color": "#80ba63"},
+      {"id": "park_bench", "shape": "group", "pos": [612, 412, 8], "shadow": true},
+      {"id": "bench_back", "shape": "box", "parent": "park_bench", "pos": [0, -32, -16], "size": [296, 44, 14], "bevel": 6, "mat": "wood", "color": "#c77b42"},
+      {"id": "bench_seat", "shape": "box", "parent": "park_bench", "pos": [0, 10, 4], "size": [316, 20, 56], "bevel": 7, "mat": "wood", "color": "#e39a58"},
+      {"id": "bench_arm_l", "shape": "box", "parent": "park_bench", "pos": [-148, -6, 4], "size": [16, 34, 52], "bevel": 6, "mat": "wood", "color": "#b86d38"},
+      {"id": "bench_arm_r", "shape": "box", "parent": "park_bench", "pos": [148, -6, 4], "size": [16, 34, 52], "bevel": 6, "mat": "wood", "color": "#b86d38"},
+      {"id": "bench_leg_l", "shape": "capsule", "parent": "park_bench", "pos": [-126, 36, 0], "size": [9, 54], "mat": "wood", "color": "#9c5c30"},
+      {"id": "bench_leg_r", "shape": "capsule", "parent": "park_bench", "pos": [126, 36, 0], "size": [9, 54], "mat": "wood", "color": "#9c5c30"},
+      {"id": "seat_pad", "shape": "box", "pos": [692, 406, 18], "size": [74, 12, 46], "bevel": 5, "mat": "biscuit", "color": "#ffebb5"},
+      {"id": "shy_bear", "shape": "group", "pos": [534, 370, 34], "rot": [0, 0, -10], "shadow": true},
+      {"id": "sb_body", "shape": "oval", "parent": "shy_bear", "pos": [0, 16, 0], "size": [26, 28, 22], "mat": "gummy", "color": "#c9885b"},
+      {"id": "sb_vest", "shape": "cyl", "parent": "shy_bear", "pos": [0, 16, 0], "size": [25, 27, 20], "mat": "biscuit", "color": "#ffe4a8"},
+      {"id": "sb_arms", "shape": "capsule", "parent": "shy_bear", "pos": [0, 10, 14], "size": [7, 76], "rot": [0, 0, 90], "mat": "gummy", "color": "#d99b6c"},
+      {"id": "sb_feet", "shape": "capsule", "parent": "shy_bear", "pos": [0, 36, 14], "size": [9, 44], "rot": [0, 0, 90], "mat": "gummy", "color": "#b37247"},
+      {"id": "sb_head", "shape": "oval", "face": "muzzle", "parent": "shy_bear", "pos": [0, -22, 2], "size": [24, 22, 21], "mat": "gummy", "color": "#d99b6c"},
+      {"id": "sb_ear_l", "shape": "oval", "parent": "shy_bear", "pos": [-17, -40, 0], "size": [9, 9, 7], "mat": "gummy", "color": "#b37247"},
+      {"id": "sb_ear_r", "shape": "oval", "parent": "shy_bear", "pos": [17, -40, 0], "size": [9, 9, 7], "mat": "gummy", "color": "#b37247"},
+      {"id": "buddy_doll", "shape": "group", "pos": [896, 422, 42], "shadow": true},
+      {"id": "bd_body", "shape": "cyl", "parent": "buddy_doll", "pos": [0, 24, 0], "size": [17, 25, 48], "mat": "gummy", "color": "$primary"},
+      {"id": "bd_arms", "shape": "capsule", "parent": "buddy_doll", "pos": [0, 12, 2], "size": [7, 62], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "bd_head", "shape": "oval", "face": "smile", "parent": "buddy_doll", "pos": [0, -18, 2], "size": [24, 23, 21], "mat": "biscuit", "color": "#ffe8d2"},
+      {"id": "bd_hat", "shape": "oval", "parent": "buddy_doll", "pos": [0, -35, 0], "size": [25, 14, 23], "mat": "gummy", "color": "$secondary"},
+      {"id": "toy_tray", "shape": "group", "pos": [810, 456, 60], "shadow": true},
+      {"id": "tray_box", "shape": "box", "parent": "toy_tray", "pos": [0, 0, 0], "size": [104, 28, 44], "bevel": 8, "mat": "wood", "color": "#f0b36c"},
+      {"id": "tray_wheels", "shape": "capsule", "parent": "toy_tray", "pos": [0, 12, 16], "size": [9, 86], "rot": [0, 0, 90], "mat": "wood", "color": "#9c5c30"},
+      {"id": "tray_block", "shape": "box", "parent": "toy_tray", "pos": [-18, -22, 2], "size": [26, 26, 22], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "tray_cone", "shape": "cone", "parent": "toy_tray", "pos": [20, -24, 2], "size": [15, 28], "mat": "gummy", "color": "$secondary"},
+      {"id": "lamp_wire", "shape": "capsule", "pos": [640, 200, -18], "size": [4, 540], "rot": [0, 0, 90], "mat": "wood", "color": "#b87e4d", "visible": false},
+      {"id": "light_1", "shape": "oval", "pos": [456, 214, 54], "size": [19, 22, 15], "mat": "glow", "color": "#ffd68a", "visible": false},
+      {"id": "light_2", "shape": "oval", "pos": [578, 206, 54], "size": [19, 22, 15], "mat": "glow", "color": "#ffd68a", "visible": false},
+      {"id": "light_3", "shape": "oval", "pos": [702, 206, 54], "size": [19, 22, 15], "mat": "glow", "color": "#ffd68a", "visible": false},
+      {"id": "light_4", "shape": "oval", "pos": [824, 214, 54], "size": [19, 22, 15], "mat": "glow", "color": "#ffd68a", "visible": false},
+      {"id": "hug_heart", "shape": "heart", "pos": [618, 314, 66], "size": [24], "mat": "glow", "color": "#ff6b81", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [358, 282, 32], "size": [132, 99], "tex": "illus", "card": 695, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 692,
+      "char": "孤",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "送个玩伴去陪小熊",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "buddy_doll", "to": "seat_pad", "snap_r": 112, "drop_offset": [0, -46, 18]}
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "buddy_doll", "to": [692, 360, 36], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "shy_bear", "to": [554, 370, 34], "dur": 0.3, "ease": "out"},
+        {"op": "burst", "target": "buddy_doll", "style": "heart"}
+      ]
+    },
+    {
+      "card": 693,
+      "char": "独",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把积木车推来一起玩",
+      "verb": "slide",
+      "goal": {
+        "node": "toy_tray",
+        "axis": "left",
+        "dist": 198,
+        "threshold": 0.55,
+        "hit_r": 94,
+        "follow": [
+          {"target": "tray_block", "prop": "move", "to": [-18, -32, 2]},
+          {"target": "tray_cone", "prop": "move", "to": [20, -34, 2]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "toy_tray", "to": [612, 456, 60], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "tray_block", "to": [-18, -32, 2], "dur": 0.25},
+        {"op": "move", "target": "tray_cone", "to": [20, -34, 2], "dur": 0.25},
+        {"op": "show", "target": "lamp_wire", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "light_1", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "light_2", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "light_3", "pop": true, "dur": 0.25, "delay": 0.20},
+        {"op": "show", "target": "light_4", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "toy_tray", "style": "spark"}
+      ]
+    },
+    {
+      "card": 694,
+      "char": "害",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮暖暖的小串灯",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["light_1", "light_2", "light_3", "light_4"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffea70"
+      },
+      "effects": [
+        {"op": "rotate", "target": "shy_bear", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "shy_bear", "to": [578, 370, 34], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "hug_heart", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "anim", "target": "light_2", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "burst", "target": "light_3", "style": "star"}
+      ]
+    },
+    {
+      "card": 695,
+      "char": "怕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点爱心抱一抱",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hug_heart"],
+        "taps_each": 2,
+        "hit_r": 92
+      },
+      "each_effects": [
+        {"op": "burst", "target": "hug_heart", "style": "heart"},
+        {"op": "scale", "target": "hug_heart", "to": [1.22, 1.22, 1.22], "dur": 0.18, "ease": "bounce"}
+      ],
+      "effects": [
+        {"op": "move", "target": "shy_bear", "to": [592, 370, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "buddy_doll", "to": [664, 360, 36], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "hug_heart", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "shy_bear", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "anim", "target": "buddy_doll", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "burst", "target": "story_pic", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "hug_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "hug_heart", "style": "heart"}
+    ]
+  }
+}

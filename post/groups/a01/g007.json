@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 1,
+  "group": 7,
+  "title": "镜中朋友",
+  "letters": "头脸眼睛",
+  "backdrop": "land15",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#e89854",
+    "secondary": "#ef7494",
+    "accent": "#ffca45",
+    "ground": "#d28f57",
+    "sky": "#d2eeff"
+  },
+  "summary": "暖阳梳妆台圆镜内顺次梳顺三束立体翘发、拉开镜侧柔粉轻帘展灿烂笑脸、眨左眼并转莓果花钮露弯弯笑眼。",
+  "stage": {
+    "nodes": [
+      {"id": "vanity_top", "shape": "box", "pos": [640, 478, -8], "size": [612, 34, 118], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "vanity_leg_l", "shape": "cyl", "pos": [356, 520, -10], "size": [14, 12, 66], "mat": "wood", "color": "#a86638", "shadow": true},
+      {"id": "vanity_leg_r", "shape": "cyl", "pos": [924, 520, -10], "size": [14, 12, 66], "mat": "wood", "color": "#a86638", "shadow": true},
+      {"id": "mirror_base", "shape": "box", "pos": [640, 452, -12], "size": [288, 18, 52], "bevel": 6, "mat": "wood", "color": "#b8713e"},
+      {"id": "mirror_rim", "shape": "torus", "pos": [640, 304, -12], "size": [144, 164], "rot": [0, 0, 0], "mat": "wood", "color": "$primary", "shadow": true},
+      {"id": "mirror_glass", "shape": "cyl", "pos": [640, 304, -26], "size": [146, 146, 12], "rot": [90, 0, 0], "mat": "frost", "color": "$sky"},
+      {"id": "desk_comb", "shape": "group", "pos": [436, 444, 34]},
+      {"id": "comb_back", "shape": "box", "parent": "desk_comb", "pos": [-16, -9, 0], "size": [68, 14, 12], "bevel": 4, "mat": "wood", "color": "#e5886c"},
+      {"id": "comb_handle", "shape": "capsule", "parent": "desk_comb", "pos": [40, -9, 0], "size": [7, 48], "rot": [0, 0, 90], "mat": "wood", "color": "#d67a52"},
+      {"id": "comb_t1", "shape": "capsule", "parent": "desk_comb", "pos": [-38, 6, 0], "size": [4, 20], "mat": "wood", "color": "#f8ddb0"},
+      {"id": "comb_t2", "shape": "capsule", "parent": "desk_comb", "pos": [-16, 6, 0], "size": [4, 20], "mat": "wood", "color": "#f8ddb0"},
+      {"id": "comb_t3", "shape": "capsule", "parent": "desk_comb", "pos": [6, 6, 0], "size": [4, 20], "mat": "wood", "color": "#f8ddb0"},
+      {"id": "powder_box", "shape": "cyl", "pos": [892, 446, 18], "size": [26, 28, 30], "mat": "biscuit", "color": "#fff3dc", "shadow": true},
+      {"id": "powder_puff", "shape": "oval", "pos": [892, 426, 18], "size": [22, 12, 22], "mat": "biscuit", "color": "#ffb4c6"},
+      {"id": "face_group", "shape": "group", "pos": [640, 304, 10]},
+      {"id": "face_collar", "shape": "box", "parent": "face_group", "pos": [0, 96, -2], "size": [104, 30, 18], "bevel": 7, "mat": "biscuit", "color": "$secondary"},
+      {"id": "hair_base", "shape": "oval", "parent": "face_group", "pos": [0, -18, -6], "size": [92, 66, 22], "mat": "biscuit", "color": "#8b5130"},
+      {"id": "face_ear_l", "shape": "oval", "parent": "face_group", "pos": [-86, 12, -2], "size": [14, 18, 10], "mat": "biscuit", "color": "#ffe7ca"},
+      {"id": "face_ear_r", "shape": "oval", "parent": "face_group", "pos": [86, 12, -2], "size": [14, 18, 10], "mat": "biscuit", "color": "#ffe7ca"},
+      {"id": "face_head", "shape": "oval", "parent": "face_group", "pos": [0, 12, 0], "size": [88, 84, 24], "mat": "biscuit", "color": "#ffe7ca"},
+      {"id": "cheek_l", "shape": "oval", "parent": "face_group", "pos": [-56, 32, 20], "size": [15, 10, 7], "mat": "biscuit", "color": "#ffa4b8"},
+      {"id": "cheek_r", "shape": "oval", "parent": "face_group", "pos": [56, 32, 20], "size": [15, 10, 7], "mat": "biscuit", "color": "#ffa4b8"},
+      {"id": "nose_dot", "shape": "oval", "parent": "face_group", "pos": [0, 20, 26], "size": [9, 7, 7], "mat": "biscuit", "color": "#f29a7c"},
+      {"id": "smile_mouth", "shape": "oval", "parent": "face_group", "pos": [0, 44, 24], "size": [20, 10, 8], "mat": "gummy", "color": "#eb697c"},
+      {"id": "eye_l", "shape": "group", "parent": "face_group", "pos": [-54, 2, 22]},
+      {"id": "eye_l_ball", "shape": "oval", "parent": "eye_l", "pos": [0, 0, 0], "size": [14, 15, 9], "mat": "slot", "color": "#44241e"},
+      {"id": "eye_l_hi", "shape": "oval", "parent": "eye_l", "pos": [-4, -4, 8], "size": [5, 5, 4], "mat": "biscuit", "color": "#fffef8"},
+      {"id": "eye_r", "shape": "group", "parent": "face_group", "pos": [54, 2, 22]},
+      {"id": "eye_r_ball", "shape": "oval", "parent": "eye_r", "pos": [0, 0, 0], "size": [14, 15, 9], "mat": "slot", "color": "#44241e"},
+      {"id": "eye_r_hi", "shape": "oval", "parent": "eye_r", "pos": [-4, -4, 8], "size": [5, 5, 4], "mat": "biscuit", "color": "#fffef8"},
+      {"id": "hair_1", "shape": "cone", "parent": "face_group", "pos": [-80, -64, 18], "size": [18, 44], "rot": [0, 0, -46], "mat": "biscuit", "color": "#985834"},
+      {"id": "hair_2", "shape": "cone", "parent": "face_group", "pos": [0, -86, 20], "size": [19, 46], "rot": [0, 0, 20], "mat": "biscuit", "color": "#a4623a"},
+      {"id": "hair_3", "shape": "cone", "parent": "face_group", "pos": [80, -64, 18], "size": [18, 44], "rot": [0, 0, 46], "mat": "biscuit", "color": "#985834"},
+      {"id": "hair_bow", "shape": "heart", "parent": "face_group", "pos": [0, -92, 30], "size": [20], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "mirror_cloth", "shape": "group", "pos": [502, 308, 28]},
+      {"id": "cloth_body", "shape": "capsule", "parent": "mirror_cloth", "pos": [0, 0, 0], "size": [15, 134], "mat": "biscuit", "color": "#ffc6d4"},
+      {"id": "cloth_tie", "shape": "oval", "parent": "mirror_cloth", "pos": [0, 8, 12], "size": [17, 9, 9], "mat": "gold", "color": "$accent"},
+      {"id": "smile_dial", "shape": "group", "pos": [820, 304, 24], "rot": [0, 0, -50], "visible": false},
+      {"id": "dial_ring", "shape": "torus", "parent": "smile_dial", "pos": [0, 0, 0], "size": [24, 32], "rot": [0, 0, 0], "mat": "gummy", "color": "#ef6688"},
+      {"id": "dial_knob", "shape": "cyl", "parent": "smile_dial", "pos": [0, 0, 4], "size": [14, 14, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#c9466a"},
+      {"id": "dial_star", "shape": "star", "parent": "smile_dial", "pos": [0, -23, 10], "size": [14, 14, 8], "mat": "glow", "color": "#fff4d4"},
+      {"id": "story_card", "shape": "card", "pos": [386, 354, 16], "size": [110, 82], "tex": "illus", "card": 31, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 28,
+      "char": "头",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "理理翘起的头发",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["hair_1", "hair_2", "hair_3"],
+        "order": "seq",
+        "hit_r": 70,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "rotate", "target": "hair_1", "to": [0, 0, -14], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "hair_2", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "hair_3", "to": [0, 0, 14], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hair_bow", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "anim", "target": "desk_comb", "loop": "sway", "amp": 8.0, "speed": 3.4},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "hair_bow", "style": "spark"}
+      ]
+    },
+    {
+      "card": 29,
+      "char": "脸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开帘子看镜子里的笑脸",
+      "verb": "slide",
+      "goal": {
+        "node": "mirror_cloth",
+        "axis": "left",
+        "dist": 112,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "mirror_glass", "prop": "glow", "to": 0.52}
+        ]
+      },
+      "effects": [
+        {"op": "hide", "target": "mirror_cloth", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "smile_mouth", "to": [1.38, 1.34, 1.0], "dur": 0.34, "ease": "bounce"},
+        {"op": "scale", "target": "cheek_l", "to": [1.18, 1.18, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "cheek_r", "to": [1.18, 1.18, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "cheek_l", "color": "#ff82a0", "glow": 0.18, "dur": 0.3},
+        {"op": "tint", "target": "cheek_r", "color": "#ff82a0", "glow": 0.18, "dur": 0.3},
+        {"op": "burst", "target": "face_head", "style": "flower"}
+      ]
+    },
+    {
+      "card": 30,
+      "char": "眼",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "眨眨镜子里的左眼",
+      "verb": "tap",
+      "goal": {
+        "targets": ["eye_l"],
+        "decoys": ["eye_r"],
+        "taps_each": 1,
+        "hit_r": 54
+      },
+      "effects": [
+        {"op": "scale", "target": "eye_l", "to": [1.26, 0.28, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "smile_dial", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "eye_l", "style": "star"}
+      ]
+    },
+    {
+      "card": 31,
+      "char": "睛",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出笑弯弯的眼睛",
+      "verb": "dial",
+      "goal": {
+        "node": "smile_dial",
+        "axis": "z",
+        "from_deg": -50,
+        "to_deg": 65,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "smile_mouth", "prop": "scale", "to": [1.52, 1.42, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "smile_dial", "to": [0, 0, 65], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "eye_l", "to": [1.28, 0.28, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "eye_r", "to": [1.28, 0.28, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "cheek_l", "to": [1.26, 1.26, 1.0], "dur": 0.3},
+        {"op": "scale", "target": "cheek_r", "to": [1.26, 1.26, 1.0], "dur": 0.3},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "face_group", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "face_group", "loop": "sway", "amp": 3.5, "speed": 2.4},
+      {"op": "anim", "target": "hair_bow", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "mirror_rim", "style": "star"}
+    ]
+  }
+}

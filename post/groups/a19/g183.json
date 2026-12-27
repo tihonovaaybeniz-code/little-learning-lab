@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 183,
+  "title": "路边停车",
+  "letters": "辆靠驶侧",
+  "backdrop": "land19",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#4a9ff5",
+    "secondary": "#f47e68",
+    "accent": "#ffd147",
+    "ground": "#e4c9a2",
+    "sky": "#ffd9a8"
+  },
+  "summary": "推小车进车道、打方向盘慢慢靠边、大人亮停车灯并从安全侧下车。",
+  "stage": {
+    "nodes": [
+      {"id": "road_deck", "shape": "box", "pos": [532, 514, 0], "size": [516, 60, 120], "bevel": 12, "mat": "biscuit", "color": "#6b7c93", "shadow": true},
+      {"id": "bay_pad", "shape": "box", "pos": [662, 483, 6], "size": [206, 6, 82], "bevel": 2, "mat": "gummy", "color": "#5d9de0"},
+      {"id": "wheel_stop", "shape": "capsule", "pos": [768, 478, 8], "size": [7, 56], "rot": [90, 0, 0], "mat": "gummy", "color": "$accent"},
+      {"id": "sidewalk_deck", "shape": "box", "pos": [892, 509, 0], "size": [208, 70, 120], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "park_post", "shape": "cyl", "pos": [848, 404, -14], "size": [9, 18, 146], "mat": "gummy", "color": "#7d93b0", "shadow": true},
+      {"id": "park_lamp", "shape": "oval", "pos": [848, 310, -12], "size": [26, 26, 22], "mat": "glow", "color": "#94bfe8"},
+      {"id": "lamp_cap", "shape": "cone", "pos": [848, 286, -12], "size": [28, 16], "mat": "gummy", "color": "#5b7391"},
+      {"id": "tree_pot", "shape": "cyl", "pos": [948, 464, -18], "size": [26, 28, 24], "mat": "wood", "color": "#c97d49", "shadow": true},
+      {"id": "tree_stem", "shape": "cyl", "pos": [948, 422, -18], "size": [10, 13, 66], "mat": "wood", "color": "#a86538"},
+      {"id": "tree_crown_l", "shape": "oval", "pos": [948, 372, -16], "size": [44, 34, 32], "mat": "leaf", "color": "#52bc76"},
+      {"id": "tree_crown_u", "shape": "oval", "pos": [944, 340, -10], "size": [30, 26, 26], "mat": "leaf", "color": "#72d68d"},
+      {"id": "family_car", "shape": "group", "pos": [448, 432, 4], "shadow": true},
+      {"id": "car_base", "shape": "box", "parent": "family_car", "pos": [0, 12, 0], "size": [172, 48, 62], "bevel": 14, "mat": "gummy", "color": "$secondary"},
+      {"id": "car_cabin", "shape": "box", "parent": "family_car", "pos": [-6, -24, 0], "size": [104, 40, 54], "bevel": 13, "mat": "gummy", "color": "#ff9e8a"},
+      {"id": "car_glass", "shape": "box", "parent": "family_car", "pos": [-4, -22, 24], "size": [80, 24, 10], "bevel": 4, "mat": "frost", "color": "#cdeeff"},
+      {"id": "wheel_b", "shape": "cyl", "parent": "family_car", "pos": [-48, 36, 22], "size": [16, 16, 12], "rot": [90, 0, 0], "mat": "slot", "color": "#45332e"},
+      {"id": "hub_b", "shape": "cyl", "parent": "family_car", "pos": [-48, 36, 29], "size": [8, 8, 4], "rot": [90, 0, 0], "mat": "gold", "color": "#ffe49c"},
+      {"id": "wheel_f", "shape": "cyl", "parent": "family_car", "pos": [48, 36, 22], "size": [16, 16, 12], "rot": [90, 0, 0], "mat": "slot", "color": "#45332e"},
+      {"id": "hub_f", "shape": "cyl", "parent": "family_car", "pos": [48, 36, 29], "size": [8, 8, 4], "rot": [90, 0, 0], "mat": "gold", "color": "#ffe49c"},
+      {"id": "head_lamp", "shape": "oval", "parent": "family_car", "pos": [83, 8, 12], "size": [10, 11, 10], "mat": "glow", "color": "$accent"},
+      {"id": "tail_lamp", "shape": "oval", "parent": "family_car", "pos": [-83, 10, 12], "size": [7, 9, 8], "mat": "glow", "color": "#ff6b6b"},
+      {"id": "safe_door", "shape": "box", "parent": "family_car", "pos": [14, 14, 33], "size": [56, 38, 10], "bevel": 4, "rot": [0, 0, 0], "mat": "gummy", "color": "#ffd452"},
+      {"id": "steer_stand", "shape": "cyl", "pos": [312, 456, 26], "size": [11, 18, 66], "mat": "wood", "color": "#b86b3a", "shadow": true},
+      {"id": "steer_wheel", "shape": "group", "pos": [312, 408, 34], "rot": [0, 0, -45], "shadow": true},
+      {"id": "steer_rim", "shape": "torus", "parent": "steer_wheel", "pos": [0, 0, 0], "size": [29, 38], "rot": [90, 0, 0], "mat": "wood", "color": "#b86b3a"},
+      {"id": "steer_hub", "shape": "cyl", "parent": "steer_wheel", "pos": [0, 0, 4], "size": [13, 13, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "steer_spoke_l", "shape": "capsule", "parent": "steer_wheel", "pos": [-16, 5, 0], "size": [5, 30], "rot": [0, 0, 70], "mat": "wood", "color": "#d48c53"},
+      {"id": "steer_spoke_r", "shape": "capsule", "parent": "steer_wheel", "pos": [16, 5, 0], "size": [5, 30], "rot": [0, 0, -70], "mat": "wood", "color": "#d48c53"},
+      {"id": "steer_spoke_b", "shape": "capsule", "parent": "steer_wheel", "pos": [0, 18, 0], "size": [5, 28], "mat": "wood", "color": "#d48c53"},
+      {"id": "driver_badge", "shape": "group", "pos": [664, 356, 24], "visible": false},
+      {"id": "driver_ring", "shape": "torus", "parent": "driver_badge", "pos": [0, 0, 0], "size": [19, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "driver_star", "shape": "star", "parent": "driver_badge", "pos": [0, 0, 5], "size": [16, 16, 10], "mat": "glow", "color": "#fff2a6"},
+      {"id": "kid_rider", "shape": "group", "pos": [684, 448, 48], "visible": false, "shadow": true},
+      {"id": "rider_body", "shape": "capsule", "parent": "kid_rider", "pos": [0, 12, 0], "size": [16, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "rider_head", "shape": "oval", "face": "smile", "parent": "kid_rider", "pos": [0, -21, 2], "size": [17, 17, 17], "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "rider_cap", "shape": "cone", "parent": "kid_rider", "pos": [0, -37, 2], "size": [18, 16], "mat": "gummy", "color": "$accent"},
+      {"id": "rider_heart", "shape": "heart", "parent": "kid_rider", "pos": [0, 10, 17], "size": [10], "mat": "glow", "color": "$accent"},
+      {"id": "safe_pad", "shape": "cyl", "pos": [872, 472, 22], "size": [42, 46, 10], "mat": "gummy", "color": "#5ce0a0", "visible": false},
+      {"id": "park_card", "shape": "card", "pos": [475, 224, -18], "size": [132, 99], "tex": "illus", "card": 735, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 732,
+      "char": "辆",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "推小车开进停车位",
+      "verb": "slide",
+      "goal": {
+        "node": "family_car",
+        "axis": "right",
+        "dist": 170,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "head_lamp", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "family_car", "to": [618, 428, 4], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "bay_pad", "color": "#4a9ff5", "glow": 0.35, "dur": 0.35},
+        {"op": "scale", "target": "steer_wheel", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "family_car", "style": "spark"}
+      ]
+    },
+    {
+      "card": 733,
+      "char": "靠",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转方向盘靠路边",
+      "verb": "dial",
+      "goal": {
+        "node": "steer_wheel",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "family_car", "prop": "move", "to": [664, 428, 12]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "steer_wheel", "to": [0, 0, 45], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "family_car", "to": [664, 428, 12], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "driver_badge", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "park_lamp", "color": "#ffd859", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "family_car", "style": "star"}
+      ]
+    },
+    {
+      "card": 734,
+      "char": "驶",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "点亮安全停车灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["driver_badge", "park_lamp"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "tint", "target": "park_lamp", "color": "#52e092", "glow": 1.2, "dur": 0.35},
+        {"op": "rotate", "target": "safe_door", "to": [0, -45, 0], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "kid_rider", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "safe_pad", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "park_lamp", "style": "star"}
+      ]
+    },
+    {
+      "card": 735,
+      "char": "侧",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "从安全的一侧下车",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "kid_rider", "to": "safe_pad", "snap_r": 100}],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "kid_rider", "to": [872, 440, 22], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "safe_pad", "pop": true, "dur": 0.25},
+        {"op": "rotate", "target": "safe_door", "to": [0, 0, 0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "park_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "kid_rider", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "kid_rider", "loop": "bob", "amp": 6.0, "speed": 3.0},
+      {"op": "anim", "target": "park_lamp", "loop": "pulse", "amp": 0.12, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "park_card", "style": "flower"}
+    ]
+  }
+}

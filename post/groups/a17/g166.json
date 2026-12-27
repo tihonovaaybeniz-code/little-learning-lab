@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 166,
+  "title": "认一认",
+  "letters": "这是那哪",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb5757",
+    "secondary": "#f5c542",
+    "accent": "#f78d3b",
+    "ground": "#c98e54",
+    "sky": "#69b86b"
+  },
+  "summary": "规整双层果园展架里认红苹果、擦亮金香梨、送橙入礼碟并拨转立体水果盘。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_post_l", "shape": "cyl", "pos": [358, 314, -44], "size": [13, 15, 294], "mat": "wood", "color": "#a86d3c"},
+      {"id": "stall_post_r", "shape": "cyl", "pos": [922, 314, -44], "size": [13, 15, 294], "mat": "wood", "color": "#a86d3c"},
+      {"id": "stand_frame", "shape": "box", "pos": [640, 234, -60], "size": [572, 138, 24], "bevel": 10, "mat": "wood", "color": "#bc7e48"},
+      {"id": "awning_top", "shape": "box", "pos": [640, 158, -38], "size": [604, 30, 62], "bevel": 12, "mat": "gummy", "color": "#f27560"},
+      {"id": "far_shelf", "shape": "box", "pos": [640, 294, -22], "size": [548, 20, 74], "bevel": 8, "mat": "wood", "color": "#dba067"},
+      {"id": "stall_table", "shape": "box", "pos": [640, 482, -12], "size": [636, 48, 108], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "near_tray", "shape": "cyl", "pos": [392, 452, 24], "size": [40, 44, 12], "mat": "wood", "color": "#b06e3a", "shadow": false},
+      {"id": "display_dish", "shape": "cyl", "pos": [646, 278, 12], "size": [48, 38, 12], "mat": "biscuit", "color": "#fff6e6", "shadow": false},
+      {"id": "gift_dish", "shape": "cyl", "pos": [838, 452, 20], "size": [52, 42, 12], "mat": "gold", "color": "#ffd678", "shadow": false},
+      {"id": "wheel_stand", "shape": "cyl", "pos": [495, 275, 10], "size": [22, 28, 18], "mat": "wood", "color": "#b57642", "shadow": false},
+      {"id": "red_apple", "shape": "group", "pos": [392, 418, 28], "shadow": false},
+      {"id": "apple_body", "shape": "oval", "parent": "red_apple", "pos": [0, 0, 0], "size": [32, 29, 29], "mat": "gummy", "color": "$primary"},
+      {"id": "apple_stem", "shape": "capsule", "parent": "red_apple", "pos": [-2, -31, 0], "size": [3.5, 14], "rot": [0, 0, -14], "mat": "wood", "color": "#804c28"},
+      {"id": "apple_leaf", "shape": "oval", "parent": "red_apple", "pos": [12, -29, 4], "size": [14, 7, 5], "rot": [0, 0, -26], "mat": "leaf", "color": "$sky"},
+      {"id": "green_teacup", "shape": "cyl", "pos": [508, 438, 22], "size": [23, 19, 40], "mat": "gummy", "color": "#55b8a8", "shadow": false},
+      {"id": "pear_plate", "shape": "cyl", "pos": [662, 452, 16], "size": [58, 46, 12], "mat": "biscuit", "color": "#fff1d6", "shadow": false},
+      {"id": "golden_pear", "shape": "group", "pos": [662, 408, 24], "shadow": false},
+      {"id": "pear_bot", "shape": "oval", "parent": "golden_pear", "pos": [0, 12, 0], "size": [28, 26, 26], "mat": "gummy", "color": "#d4b45c"},
+      {"id": "pear_top", "shape": "oval", "parent": "golden_pear", "pos": [0, -14, 0], "size": [18, 20, 18], "mat": "gummy", "color": "#d4b45c"},
+      {"id": "pear_stem", "shape": "capsule", "parent": "golden_pear", "pos": [2, -36, 0], "size": [3.5, 16], "rot": [0, 0, 14], "mat": "wood", "color": "#8c5630"},
+      {"id": "pear_leaf", "shape": "oval", "parent": "golden_pear", "pos": [-11, -32, 4], "size": [12, 6, 4], "rot": [0, 0, 26], "mat": "leaf", "color": "$sky"},
+      {"id": "pear_mist1", "shape": "oval", "pos": [604, 382, 54], "size": [15, 13, 10], "mat": "frost", "color": "#eef8ff", "visible": false},
+      {"id": "pear_mist2", "shape": "oval", "pos": [718, 380, 54], "size": [15, 13, 10], "mat": "frost", "color": "#eef8ff", "visible": false},
+      {"id": "pear_mist3", "shape": "oval", "pos": [662, 444, 54], "size": [15, 13, 10], "mat": "frost", "color": "#eef8ff", "visible": false},
+      {"id": "far_orange", "shape": "group", "pos": [792, 256, 16], "shadow": false},
+      {"id": "orange_body", "shape": "oval", "parent": "far_orange", "pos": [0, 0, 0], "size": [29, 28, 28], "mat": "gummy", "color": "$accent"},
+      {"id": "orange_leaf", "shape": "oval", "parent": "far_orange", "pos": [11, -26, 4], "size": [13, 6.5, 4.5], "rot": [0, 0, -24], "mat": "leaf", "color": "$sky"},
+      {"id": "berry_wheel", "shape": "group", "pos": [495, 226, 22], "rot": [0, 0, 0], "shadow": false},
+      {"id": "wheel_plate", "shape": "oval", "parent": "berry_wheel", "pos": [0, 0, -4], "size": [52, 52, 9], "mat": "biscuit", "color": "#fff7e6"},
+      {"id": "wheel_ring", "shape": "torus", "parent": "berry_wheel", "pos": [0, 0, 2], "size": [47, 55], "rot": [0, 0, 0], "mat": "gold", "color": "#ffd25a"},
+      {"id": "wheel_hub", "shape": "oval", "parent": "berry_wheel", "pos": [0, 0, 8], "size": [10, 10, 7], "mat": "gold", "color": "#f2ba49"},
+      {"id": "strawberry", "shape": "cone", "parent": "berry_wheel", "pos": [-26, 15, 11], "size": [14, 25], "rot": [0, 0, 156], "mat": "gummy", "color": "#f24b6a"},
+      {"id": "berry_cap", "shape": "oval", "parent": "berry_wheel", "pos": [-21, 3, 14], "size": [10, 5, 5], "rot": [0, 0, -24], "mat": "leaf", "color": "$sky"},
+      {"id": "grape_orb", "shape": "oval", "parent": "berry_wheel", "pos": [26, 14, 11], "size": [14, 15, 13], "mat": "gummy", "color": "#9a74d6"},
+      {"id": "melon_orb", "shape": "oval", "parent": "berry_wheel", "pos": [0, -27, 11], "size": [14, 14, 13], "mat": "gummy", "color": "#7cd168"},
+      {"id": "pick_star", "shape": "star", "pos": [495, 158, 42], "size": [22, 22, 12], "mat": "glow", "color": "#ffe066", "visible": false},
+      {"id": "fruit_card", "shape": "card", "pos": [792, 222, 10], "size": [120, 90], "tex": "illus", "card": 664, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 664,
+      "char": "这",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点红苹果",
+      "verb": "tap",
+      "goal": {
+        "targets": ["red_apple"],
+        "decoys": ["green_teacup"],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "move", "target": "red_apple", "to": [646, 243, 22], "arc": 68, "dur": 0.45, "ease": "bounce"},
+        {"op": "scale", "target": "green_teacup", "to": [0.86, 0.86, 0.86], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "red_apple", "loop": "bob", "amp": 3.5, "speed": 2.4},
+        {"op": "show", "target": "pear_mist1", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "pear_mist2", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "pear_mist3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "red_apple", "style": "flower"}
+      ]
+    },
+    {
+      "card": 665,
+      "char": "是",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦亮大香梨",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["pear_mist1", "pear_mist2", "pear_mist3"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "tint", "target": "pear_bot", "color": "$secondary", "glow": 0.65, "dur": 0.4},
+        {"op": "tint", "target": "pear_top", "color": "$secondary", "glow": 0.65, "dur": 0.4},
+        {"op": "scale", "target": "golden_pear", "to": [1.12, 1.12, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "golden_pear", "loop": "sway", "amp": 6.0, "speed": 2.6},
+        {"op": "burst", "target": "golden_pear", "style": "spark"}
+      ]
+    },
+    {
+      "card": 666,
+      "char": "那",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把橙子放到小碟子里",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "far_orange", "to": "gift_dish", "snap_r": 108, "drop_offset": [0, -34, 16]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "far_orange", "to": [838, 418, 36], "arc": 42, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "far_orange", "loop": "bob", "amp": 4.0, "speed": 2.4},
+        {"op": "tint", "target": "gift_dish", "color": "#ffe27a", "glow": 0.85, "dur": 0.4},
+        {"op": "rotate", "target": "berry_wheel", "to": [0, 0, 15], "dur": 0.35, "ease": "out"},
+        {"op": "burst", "target": "gift_dish", "style": "heart"}
+      ]
+    },
+    {
+      "card": 667,
+      "char": "哪",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动水果盘",
+      "verb": "dial",
+      "goal": {
+        "node": "berry_wheel",
+        "axis": "z",
+        "from_deg": 15,
+        "to_deg": 135,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "golden_pear", "prop": "scale", "to": [1.22, 1.22, 1.22]},
+          {"target": "wheel_ring", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "berry_wheel", "to": [0, 0, 135], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "pick_star", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "pick_star", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+        {"op": "show", "target": "fruit_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "pick_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "strawberry", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "fruit_card", "style": "flower"}
+    ]
+  }
+}

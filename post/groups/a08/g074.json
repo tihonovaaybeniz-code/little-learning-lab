@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 74,
+  "title": "菜地寻宝",
+  "letters": "萝卜菜蔬",
+  "backdrop": "land08",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f47b34",
+    "secondary": "#66bd5b",
+    "accent": "#ffd754",
+    "ground": "#9b643c",
+    "sky": "#fff1d8"
+  },
+  "summary": "剖面菜畦扫泥露萝卜、小兔联动拔萝卜、点长大白菜并装满竹篮。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_bed", "shape": "group", "pos": [548, 476, -24], "shadow": true},
+      {"id": "soil_base", "shape": "box", "parent": "garden_bed", "pos": [0, 12, 0], "size": [524, 102, 108], "bevel": 18, "mat": "wood", "color": "$ground"},
+      {"id": "soil_top_turf", "shape": "box", "parent": "garden_bed", "pos": [0, -38, 4], "size": [518, 22, 112], "bevel": 8, "mat": "leaf", "color": "#74c75a"},
+      {"id": "soil_mound_l", "shape": "oval", "parent": "garden_bed", "pos": [-64, -44, 16], "size": [88, 18, 34], "mat": "wood", "color": "#a86d42"},
+      {"id": "fence_rail", "shape": "capsule", "parent": "garden_bed", "pos": [10, -76, -34], "size": [7, 420], "rot": [0, 0, 90], "mat": "wood", "color": "#d99d62"},
+      {"id": "fence_p1", "shape": "capsule", "parent": "garden_bed", "pos": [-185, -72, -34], "size": [9, 64], "mat": "wood", "color": "#c8864c"},
+      {"id": "fence_p2", "shape": "capsule", "parent": "garden_bed", "pos": [15, -72, -34], "size": [9, 64], "mat": "wood", "color": "#c8864c"},
+      {"id": "fence_p3", "shape": "capsule", "parent": "garden_bed", "pos": [215, -72, -34], "size": [9, 64], "mat": "wood", "color": "#c8864c"},
+      {"id": "bunny_group", "shape": "group", "pos": [326, 386, 36], "shadow": true},
+      {"id": "bunny_body", "shape": "oval", "parent": "bunny_group", "pos": [0, 18, 0], "size": [28, 30, 26], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "bunny_foot_l", "shape": "oval", "parent": "bunny_group", "pos": [-16, 40, 14], "size": [14, 9, 14], "mat": "biscuit", "color": "#ffefe2"},
+      {"id": "bunny_foot_r", "shape": "oval", "parent": "bunny_group", "pos": [16, 40, 14], "size": [14, 9, 14], "mat": "biscuit", "color": "#ffefe2"},
+      {"id": "bunny_paw_l", "shape": "oval", "parent": "bunny_group", "pos": [-18, 12, 20], "size": [9, 11, 9], "rot": [0, 0, -24], "mat": "biscuit", "color": "#fff5ea"},
+      {"id": "bunny_paw_r", "shape": "oval", "parent": "bunny_group", "pos": [18, 12, 20], "size": [9, 11, 9], "rot": [0, 0, 24], "mat": "biscuit", "color": "#fff5ea"},
+      {"id": "bunny_tail", "shape": "oval", "parent": "bunny_group", "pos": [-26, 28, -8], "size": [13, 13, 13], "mat": "biscuit", "color": "#fffcf6"},
+      {"id": "bunny_head", "shape": "oval", "parent": "bunny_group", "pos": [2, -22, 6], "size": [26, 24, 25], "mat": "biscuit", "color": "#fff9f0", "face": "muzzle"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "bunny_group", "pos": [-10, -56, 2], "size": [8.5, 42], "rot": [0, 0, -14], "mat": "biscuit", "color": "#fff4ea"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "bunny_group", "pos": [14, -56, 2], "size": [8.5, 42], "rot": [0, 0, 14], "mat": "biscuit", "color": "#fff4ea"},
+      {"id": "bunny_ear_in_l", "shape": "capsule", "parent": "bunny_group", "pos": [-10, -55, 8], "size": [4.5, 28], "rot": [0, 0, -14], "mat": "gummy", "color": "#ffadc0"},
+      {"id": "bunny_ear_in_r", "shape": "capsule", "parent": "bunny_group", "pos": [14, -55, 8], "size": [4.5, 28], "rot": [0, 0, 14], "mat": "gummy", "color": "#ffadc0"},
+      {"id": "garden_heart", "shape": "heart", "pos": [326, 276, 48], "size": [22], "mat": "glow", "color": "#ff8aa5", "visible": false},
+      {"id": "carrot_group", "shape": "group", "pos": [484, 444, 24]},
+      {"id": "carrot_root", "shape": "cone", "parent": "carrot_group", "pos": [0, 22, 0], "size": [32, 98], "rot": [0, 0, 180], "scale": [1.0, 1.0, 0.82], "mat": "gummy", "color": "$primary"},
+      {"id": "carrot_crown", "shape": "oval", "parent": "carrot_group", "pos": [0, -24, 0], "size": [30, 14, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "carrot_leaf_l", "shape": "capsule", "parent": "carrot_group", "pos": [-14, -48, 4], "size": [9, 46], "rot": [0, 0, -24], "mat": "leaf", "color": "#54b846"},
+      {"id": "carrot_leaf_r", "shape": "capsule", "parent": "carrot_group", "pos": [14, -48, 4], "size": [9, 46], "rot": [0, 0, 24], "mat": "leaf", "color": "#66ca54"},
+      {"id": "clod_1", "shape": "oval", "pos": [400, 466, 62], "size": [34, 24, 18], "mat": "wood", "color": "#7c4b2a"},
+      {"id": "clod_2", "shape": "oval", "pos": [484, 456, 64], "size": [38, 28, 20], "mat": "wood", "color": "#8b5632"},
+      {"id": "clod_3", "shape": "oval", "pos": [568, 466, 62], "size": [34, 24, 18], "mat": "wood", "color": "#7c4b2a"},
+      {"id": "cabbage_group", "shape": "group", "pos": [678, 408, 32], "scale": [0.64, 0.64, 0.64]},
+      {"id": "cab_core", "shape": "oval", "parent": "cabbage_group", "pos": [0, 14, 4], "size": [30, 38, 28], "mat": "biscuit", "color": "#fbfce8"},
+      {"id": "cab_leaf_l", "shape": "oval", "parent": "cabbage_group", "pos": [-26, -6, 0], "size": [24, 40, 20], "rot": [0, 0, -24], "mat": "leaf", "color": "#5ec254"},
+      {"id": "cab_leaf_r", "shape": "oval", "parent": "cabbage_group", "pos": [26, -6, 0], "size": [24, 40, 20], "rot": [0, 0, 24], "mat": "leaf", "color": "#5ec254"},
+      {"id": "cab_leaf_top", "shape": "oval", "parent": "cabbage_group", "pos": [0, -24, 6], "size": [32, 24, 22], "mat": "leaf", "color": "#8ce072"},
+      {"id": "veg_basket", "shape": "group", "pos": [918, 474, 18], "shadow": true},
+      {"id": "vb_body", "shape": "cyl", "parent": "veg_basket", "pos": [0, 16, 0], "size": [82, 62, 74], "scale": [1.0, 1.0, 0.72], "mat": "wood", "color": "#d4904a"},
+      {"id": "vb_rim", "shape": "torus", "parent": "veg_basket", "pos": [0, -21, 0], "size": [72, 86], "rot": [-76, 0, 0], "scale": [1.0, 1.0, 0.72], "mat": "wood", "color": "#b46e2e"},
+      {"id": "vb_handle", "shape": "torus", "parent": "veg_basket", "pos": [0, -24, -22], "size": [62, 72], "rot": [0, 0, 0], "mat": "wood", "color": "#c6803b"},
+      {"id": "veg_basket_slot", "shape": "torus", "pos": [918, 444, 34], "size": [34, 44], "rot": [-74, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "extra_veg_l", "shape": "oval", "pos": [918, 424, 32], "size": [18, 17, 16], "mat": "gummy", "color": "#f05042", "visible": false},
+      {"id": "extra_veg_r", "shape": "star", "pos": [918, 320, 48], "size": [22, 22, 10], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 296,
+      "char": "萝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "扫开泥土露出胡萝卜",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["clod_1", "clod_2", "clod_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "scale", "target": "carrot_group", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "carrot_root", "color": "#ff873d", "glow": 0.35, "dur": 0.3},
+        {"op": "rotate", "target": "bunny_group", "to": [0, 0, 8], "dur": 0.28, "ease": "bounce"},
+        {"op": "burst", "target": "carrot_group", "style": "spark"}
+      ]
+    },
+    {
+      "card": 297,
+      "char": "卜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向上拔出萝卜",
+      "verb": "slide",
+      "goal": {
+        "node": "carrot_group",
+        "axis": "up",
+        "dist": 155,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "bunny_group", "prop": "move", "to": [326, 342, 36]},
+          {"target": "bunny_group", "prop": "rotate", "to": [0, 0, -10]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "carrot_group", "to": [484, 289, 46], "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "bunny_group", "to": [326, 386, 36], "arc": 24, "dur": 0.36, "ease": "bounce"},
+        {"op": "rotate", "target": "bunny_group", "to": [0, 0, 0], "dur": 0.3},
+        {"op": "show", "target": "garden_heart", "pop": true, "dur": 0.32},
+        {"op": "anim", "target": "bunny_group", "loop": "bob", "amp": 5.0, "speed": 2.6},
+        {"op": "burst", "target": "carrot_group", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 298,
+      "char": "菜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一点让大白菜长大",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cabbage_group"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "scale", "target": "cabbage_group", "to": [0.86, 0.86, 0.86], "dur": 0.24, "ease": "bounce"},
+        {"op": "tint", "target": "cab_leaf_top", "color": "#94e079", "glow": 0.25, "dur": 0.24}
+      ],
+      "effects": [
+        {"op": "scale", "target": "cabbage_group", "to": [1.08, 1.08, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "cabbage_group", "to": [678, 392, 38], "arc": 20, "dur": 0.34, "ease": "bounce"},
+        {"op": "tint", "target": "veg_basket_slot", "color": "$accent", "glow": 0.75, "dur": 0.35},
+        {"op": "burst", "target": "cabbage_group", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 299,
+      "char": "蔬",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把菜装进竹篮",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "carrot_group", "to": "veg_basket_slot", "snap_r": 110, "drop_offset": [-26, -34, -10]},
+          {"node": "cabbage_group", "to": "veg_basket_slot", "snap_r": 110, "drop_offset": [26, -24, -8]}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "hide", "target": "veg_basket_slot", "pop": true, "dur": 0.2},
+        {"op": "rotate", "target": "carrot_group", "to": [0, 0, -24], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "carrot_group", "to": [0.84, 0.84, 0.84], "dur": 0.3},
+        {"op": "scale", "target": "cabbage_group", "to": [0.82, 0.82, 0.82], "dur": 0.3},
+        {"op": "show", "target": "extra_veg_l", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "extra_veg_r", "pop": true, "dur": 0.34, "delay": 0.12},
+        {"op": "anim", "target": "veg_basket", "loop": "sway", "amp": 3.5, "speed": 2.2},
+        {"op": "burst", "target": "veg_basket", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "yes",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "extra_veg_r", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "anim", "target": "garden_heart", "loop": "bob", "amp": 5.0, "speed": 2.3},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "veg_basket", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 292,
+  "title": "风起云涌",
+  "letters": "忽然狂暴",
+  "backdrop": "room",
+  "mood": "cool",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#e3684c",
+    "secondary": "#3b7fb0",
+    "accent": "#f5b83d",
+    "ground": "#ba7842",
+    "sky": "#567496"
+  },
+  "summary": "暖屋观海大木窗避暴雨：转饱满大风车察起风、拉流苏遮雨帘、插防风门闩亮暖灯、擦散雨水迎晴阳。",
+  "stage": {
+    "nodes": [
+      {"id": "harbor_sky", "shape": "box", "pos": [640, 286, -64], "size": [376, 260, 14], "bevel": 4, "mat": "biscuit", "color": "$sky", "shadow": false},
+      {"id": "sea_wave_l", "shape": "oval", "pos": [558, 386, -30], "size": [96, 36, 24], "mat": "gummy", "color": "#2f70a3", "shadow": false},
+      {"id": "sea_wave_r", "shape": "oval", "pos": [722, 382, -24], "size": [98, 38, 24], "mat": "gummy", "color": "#52a3d4", "shadow": false},
+      {"id": "cloud_a", "shape": "oval", "pos": [554, 224, -34], "size": [52, 28, 22], "mat": "biscuit", "color": "#647c99", "shadow": false},
+      {"id": "cloud_a_puff", "shape": "oval", "parent": "cloud_a", "pos": [30, 6, 4], "size": [36, 22, 20], "mat": "biscuit", "color": "#748ca8"},
+      {"id": "cloud_b", "shape": "oval", "pos": [720, 218, -30], "size": [60, 32, 24], "mat": "biscuit", "color": "#4f6682", "visible": false, "shadow": false},
+      {"id": "after_sun", "shape": "oval", "pos": [640, 226, -36], "size": [36, 36, 16], "mat": "glow", "color": "#ffb62b", "visible": false, "shadow": false},
+      {"id": "window_pane", "shape": "box", "pos": [640, 286, -4], "size": [364, 252, 8], "bevel": 3, "mat": "frost", "color": "#c9ebff", "shadow": false},
+      {"id": "frame_top", "shape": "box", "pos": [640, 150, 16], "size": [404, 30, 50], "bevel": 8, "mat": "wood", "color": "#a36336", "shadow": false},
+      {"id": "frame_l", "shape": "box", "pos": [454, 286, 14], "size": [30, 296, 46], "bevel": 8, "mat": "wood", "color": "#a36336", "shadow": false},
+      {"id": "frame_r", "shape": "box", "pos": [826, 286, 14], "size": [30, 296, 46], "bevel": 8, "mat": "wood", "color": "#a36336", "shadow": false},
+      {"id": "frame_bot", "shape": "box", "pos": [640, 422, 18], "size": [404, 24, 46], "bevel": 8, "mat": "wood", "color": "#a36336", "shadow": false},
+      {"id": "window_sill", "shape": "box", "pos": [640, 462, 18], "size": [640, 58, 108], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": false},
+      {"id": "console_leg_l", "shape": "cyl", "pos": [358, 524, 14], "size": [19, 23, 74], "mat": "wood", "color": "#7d4924", "shadow": true},
+      {"id": "console_leg_r", "shape": "cyl", "pos": [922, 524, 14], "size": [19, 23, 74], "mat": "wood", "color": "#7d4924", "shadow": true},
+      {"id": "vane_post", "shape": "cyl", "pos": [354, 354, 28], "size": [11, 22, 164], "mat": "wood", "color": "#9c5f36", "shadow": false},
+      {"id": "wind_vane", "shape": "group", "pos": [354, 272, 46], "rot": [0, 0, -135], "shadow": false},
+      {"id": "vane_leaf1", "shape": "oval", "parent": "wind_vane", "pos": [0, -34, 0], "size": [20, 34, 12], "rot": [0, 0, -14], "mat": "gummy", "color": "$primary"},
+      {"id": "vane_leaf2", "shape": "oval", "parent": "wind_vane", "pos": [34, 0, 0], "size": [34, 20, 12], "rot": [0, 0, -14], "mat": "gummy", "color": "$accent"},
+      {"id": "vane_leaf3", "shape": "oval", "parent": "wind_vane", "pos": [0, 34, 0], "size": [20, 34, 12], "rot": [0, 0, -14], "mat": "gummy", "color": "#45abbd"},
+      {"id": "vane_leaf4", "shape": "oval", "parent": "wind_vane", "pos": [-34, 0, 0], "size": [34, 20, 12], "rot": [0, 0, -14], "mat": "gummy", "color": "#f28e4b"},
+      {"id": "vane_hub", "shape": "cyl", "parent": "wind_vane", "pos": [0, 0, 12], "size": [18, 18, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "blind_cloth", "shape": "box", "pos": [640, 176, 22], "size": [340, 126, 12], "bevel": 4, "scale": [1.0, 0.2, 1.0], "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "blind_bar", "shape": "group", "pos": [640, 188, 36], "shadow": false},
+      {"id": "blind_rail", "shape": "capsule", "parent": "blind_bar", "pos": [0, 0, 0], "size": [9, 342], "rot": [0, 0, 90], "mat": "wood", "color": "#cf8f4e"},
+      {"id": "blind_cord", "shape": "capsule", "parent": "blind_bar", "pos": [0, 18, 4], "size": [4, 34], "mat": "biscuit", "color": "#f5dfb0"},
+      {"id": "blind_tassel", "shape": "oval", "parent": "blind_bar", "pos": [0, 40, 6], "size": [14, 16, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "latch_slot", "shape": "torus", "pos": [640, 422, 44], "size": [18, 26], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "bolt_pin", "shape": "group", "pos": [472, 422, 48], "visible": false, "shadow": true},
+      {"id": "bolt_bar", "shape": "box", "parent": "bolt_pin", "pos": [0, 0, 0], "size": [92, 22, 18], "bevel": 7, "mat": "wood", "color": "#9e5b32"},
+      {"id": "bolt_knob", "shape": "oval", "parent": "bolt_pin", "pos": [0, 0, 14], "size": [14, 14, 12], "mat": "gold", "color": "$accent"},
+      {"id": "cabin_lamp", "shape": "cyl", "pos": [908, 414, 36], "size": [14, 30, 42], "mat": "wood", "color": "#8f542c", "shadow": true},
+      {"id": "lamp_core", "shape": "oval", "parent": "cabin_lamp", "pos": [0, -24, 4], "size": [16, 16, 14], "mat": "gummy", "color": "#b89356"},
+      {"id": "lamp_shade", "shape": "cyl", "parent": "cabin_lamp", "pos": [0, -44, 0], "size": [24, 42, 38], "mat": "biscuit", "color": "#fae2b4"},
+      {"id": "rain_d1", "shape": "oval", "pos": [504, 330, 48], "size": [15, 21, 12], "mat": "frost", "color": "#8ad9ff", "visible": false, "shadow": false},
+      {"id": "rain_d2", "shape": "oval", "pos": [594, 372, 48], "size": [15, 21, 12], "mat": "frost", "color": "#8ad9ff", "visible": false, "shadow": false},
+      {"id": "rain_d3", "shape": "oval", "pos": [686, 330, 48], "size": [15, 21, 12], "mat": "frost", "color": "#8ad9ff", "visible": false, "shadow": false},
+      {"id": "rain_d4", "shape": "oval", "pos": [776, 372, 48], "size": [15, 21, 12], "mat": "frost", "color": "#8ad9ff", "visible": false, "shadow": false},
+      {"id": "safe_pic", "shape": "card", "pos": [936, 224, 24], "size": [120, 90], "tex": "illus", "card": 1171, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1168,
+      "char": "忽",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "忽然起风了，转转风车",
+      "verb": "dial",
+      "goal": {
+        "node": "wind_vane",
+        "axis": "z",
+        "from_deg": -135,
+        "to_deg": -35,
+        "steps": 2,
+        "hit_r": 80,
+        "follow": [{"target": "cloud_a", "prop": "move", "to": [596, 224, -34]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wind_vane", "to": [0, 0, -35], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "wind_vane", "loop": "spin", "amp": 18.0, "speed": 3.5},
+        {"op": "move", "target": "cloud_a", "to": [596, 224, -34], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "cloud_b", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "wind_vane", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 1169,
+      "char": "然",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "突然飘来乌云，拉好雨帘",
+      "verb": "slide",
+      "goal": {
+        "node": "blind_bar",
+        "axis": "down",
+        "dist": 96,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "blind_cloth", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "blind_cloth", "prop": "move", "to": [640, 224, 22]},
+          {"target": "sea_wave_l", "prop": "move", "to": [558, 370, -30]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "blind_bar", "to": [640, 284, 36], "dur": 0.28, "ease": "bounce"},
+        {"op": "move", "target": "blind_cloth", "to": [640, 224, 22], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "blind_cloth", "to": [1.0, 1.0, 1.0], "dur": 0.28, "ease": "out"},
+        {"op": "anim", "target": "sea_wave_l", "loop": "sway", "amp": 10.0, "speed": 3.2},
+        {"op": "anim", "target": "sea_wave_r", "loop": "sway", "amp": 12.0, "speed": 3.6},
+        {"op": "show", "target": "bolt_pin", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "latch_slot", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "burst", "target": "cloud_b", "style": "drop"}
+      ]
+    },
+    {
+      "card": 1170,
+      "char": "狂",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "插好木门闩挡住狂风",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bolt_pin", "to": "latch_slot", "snap_r": 106}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "bolt_pin", "to": [640, 422, 48], "arc": 28, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "latch_slot", "pop": true, "dur": 0.2},
+        {"op": "tint", "target": "lamp_core", "color": "#ffbc30", "glow": 0.94, "dur": 0.35},
+        {"op": "tint", "target": "lamp_shade", "color": "#ffebb8", "glow": 0.26, "dur": 0.35},
+        {"op": "show", "target": "rain_d1", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "rain_d2", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "rain_d3", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "rain_d4", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "actor", "target": "both", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1171,
+      "char": "暴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦干净雨水，等暴雨过去",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["rain_d1", "rain_d2", "rain_d3", "rain_d4"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "cloud_a", "pop": true, "dur": 0.3},
+        {"op": "hide", "target": "cloud_b", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "blind_bar", "to": [640, 188, 36], "dur": 0.38, "ease": "out"},
+        {"op": "move", "target": "blind_cloth", "to": [640, 176, 22], "dur": 0.38, "ease": "out"},
+        {"op": "scale", "target": "blind_cloth", "to": [1.0, 0.2, 1.0], "dur": 0.38, "ease": "out"},
+        {"op": "tint", "target": "harbor_sky", "color": "#7bcaf5", "glow": 0.22, "dur": 0.45},
+        {"op": "anim", "target": "sea_wave_l", "loop": "bob", "amp": 3.0, "speed": 1.4},
+        {"op": "anim", "target": "sea_wave_r", "loop": "bob", "amp": 3.0, "speed": 1.5},
+        {"op": "show", "target": "after_sun", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "safe_pic", "pop": true, "dur": 0.4, "delay": 0.14},
+        {"op": "burst", "target": "after_sun", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "after_sun", "loop": "pulse", "amp": 0.12, "speed": 2.2},
+      {"op": "anim", "target": "lamp_core", "loop": "pulse", "amp": 0.1, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "safe_pic", "style": "flower"}
+    ]
+  }
+}

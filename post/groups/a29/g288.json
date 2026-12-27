@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 29,
+  "group": 288,
+  "title": "颁奖时刻",
+  "letters": "酷最第奖",
+  "backdrop": "land29",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#3d68b8",
+    "secondary": "#f55d7a",
+    "accent": "#ffcb47",
+    "ground": "#cf854a",
+    "sky": "#2e417d"
+  },
+  "summary": "星光盛典拨转暖金星盘、贴上最爱红心、升起三阶第一名领奖台并颁发奖章。",
+  "stage": {
+    "nodes": [
+      {"id": "gala_board", "shape": "box", "pos": [640, 320, -72], "size": [596, 352, 22], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "gala_arch", "shape": "box", "pos": [640, 148, -48], "size": [626, 26, 36], "bevel": 9, "mat": "gold", "color": "$accent"},
+      {"id": "pillar_l", "shape": "cyl", "pos": [344, 326, -48], "size": [18, 22, 342], "mat": "gold", "color": "$accent"},
+      {"id": "pillar_r", "shape": "cyl", "pos": [936, 326, -48], "size": [18, 22, 342], "mat": "gold", "color": "$accent"},
+      {"id": "stage_base", "shape": "box", "pos": [640, 520, -18], "size": [636, 58, 122], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+
+      {"id": "cool_dial", "shape": "group", "pos": [396, 304, 48], "rot": [0, 0, -60], "shadow": true},
+      {"id": "dial_disc", "shape": "cyl", "parent": "cool_dial", "pos": [0, 0, -4], "size": [36, 38, 12], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff6de"},
+      {"id": "dial_rim", "shape": "torus", "parent": "cool_dial", "pos": [0, 0, 0], "size": [34, 44], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_core", "shape": "star", "parent": "cool_dial", "pos": [0, 0, 8], "size": [25, 25, 11], "mat": "glow", "color": "#ffe159"},
+      {"id": "dial_knob", "shape": "oval", "parent": "cool_dial", "pos": [0, -44, 12], "size": [13, 13, 12], "mat": "gummy", "color": "$secondary"},
+
+      {"id": "show_board", "shape": "box", "pos": [640, 204, 2], "size": [154, 118, 16], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "show_pic", "shape": "card", "parent": "show_board", "pos": [0, 0, 12], "size": [128, 96], "tex": "illus", "card": 1153},
+      {"id": "fav_slot", "shape": "torus", "pos": [726, 204, 28], "size": [18, 28], "rot": [0, 0, 0], "mat": "gold", "color": "#ffe380"},
+      {"id": "love_heart", "shape": "heart", "pos": [890, 304, 52], "size": [30], "mat": "gummy", "color": "$secondary", "visible": false},
+
+      {"id": "podium_group", "shape": "group", "pos": [640, 468, 12], "shadow": true},
+      {"id": "podium_deck", "shape": "box", "parent": "podium_group", "pos": [0, 28, 0], "size": [426, 72, 72], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "podium_mid", "shape": "box", "parent": "podium_group", "pos": [0, 16, 4], "size": [152, 72, 76], "bevel": 12, "mat": "gummy", "color": "#4e7dd4"},
+      {"id": "podium_trim", "shape": "box", "parent": "podium_group", "pos": [0, 36, 41], "size": [408, 14, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "podium_star", "shape": "star", "parent": "podium_group", "pos": [0, 4, 44], "size": [18, 18, 8], "mat": "gold", "color": "#ffe169"},
+
+      {"id": "champ_l", "shape": "group", "parent": "podium_group", "pos": [-138, -42, 16]},
+      {"id": "champ_l_body", "shape": "cyl", "parent": "champ_l", "pos": [0, 14, 0], "size": [15, 24, 42], "mat": "gummy", "color": "#5bc7b6"},
+      {"id": "champ_l_head", "shape": "oval", "face": "smile", "parent": "champ_l", "pos": [0, -20, 2], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe2c4"},
+      {"id": "champ_l_hair", "shape": "oval", "parent": "champ_l", "pos": [0, -31, -5], "size": [23, 15, 17], "mat": "wood", "color": "#7a4b36"},
+      {"id": "crown_l", "shape": "cone", "parent": "champ_l", "pos": [0, -48, 2], "size": [13, 18], "mat": "gold", "color": "$accent", "visible": false},
+
+      {"id": "champ_m", "shape": "group", "parent": "podium_group", "pos": [0, -56, 20]},
+      {"id": "champ_m_body", "shape": "cyl", "parent": "champ_m", "pos": [0, 14, 0], "size": [16, 23, 44], "mat": "gummy", "color": "#f78b4e"},
+      {"id": "champ_m_head", "shape": "oval", "face": "smile", "parent": "champ_m", "pos": [0, -21, 2], "size": [22, 22, 20], "mat": "biscuit", "color": "#ffe2c4"},
+      {"id": "champ_m_hair", "shape": "oval", "parent": "champ_m", "pos": [0, -33, -4], "size": [23, 14, 18], "mat": "wood", "color": "#5a392b"},
+      {"id": "cool_shades", "shape": "box", "parent": "champ_m", "pos": [0, -23, 21], "size": [34, 11, 8], "bevel": 3, "mat": "slot", "color": "#3a2d4c", "visible": false},
+      {"id": "crown_m", "shape": "cone", "parent": "champ_m", "pos": [0, -50, 2], "size": [14, 19], "mat": "gold", "color": "$accent", "visible": false},
+
+      {"id": "champ_r", "shape": "group", "parent": "podium_group", "pos": [138, -42, 16]},
+      {"id": "champ_r_body", "shape": "cyl", "parent": "champ_r", "pos": [0, 14, 0], "size": [15, 24, 42], "mat": "gummy", "color": "#b585f2"},
+      {"id": "champ_r_head", "shape": "oval", "face": "smile", "parent": "champ_r", "pos": [0, -20, 2], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe2c4"},
+      {"id": "champ_r_hair", "shape": "oval", "parent": "champ_r", "pos": [0, -31, -5], "size": [23, 15, 17], "mat": "wood", "color": "#8c563a"},
+      {"id": "crown_r", "shape": "cone", "parent": "champ_r", "pos": [0, -48, 2], "size": [13, 18], "mat": "gold", "color": "$accent", "visible": false},
+
+      {"id": "lift_rail", "shape": "box", "pos": [900, 416, 10], "size": [20, 160, 22], "bevel": 6, "mat": "wood", "color": "#b87442", "visible": false},
+      {"id": "lift_lever", "shape": "group", "pos": [900, 476, 56], "visible": false},
+      {"id": "lever_handle", "shape": "box", "parent": "lift_lever", "pos": [0, 0, 0], "size": [56, 30, 26], "bevel": 10, "mat": "gold", "color": "$accent"},
+      {"id": "lever_gem", "shape": "star", "parent": "lift_lever", "pos": [0, 0, 16], "size": [14, 14, 7], "mat": "glow", "color": "#fff1a3"},
+
+      {"id": "medal_1", "shape": "star", "pos": [502, 296, 56], "size": [24, 24, 12], "mat": "glow", "color": "#ffe169", "visible": false},
+      {"id": "medal_2", "shape": "star", "pos": [640, 282, 56], "size": [24, 24, 12], "mat": "glow", "color": "#ffe169", "visible": false},
+      {"id": "medal_3", "shape": "star", "pos": [778, 296, 56], "size": [24, 24, 12], "mat": "glow", "color": "#ffe169", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1152,
+      "char": "酷",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出酷酷的星星造型",
+      "verb": "dial",
+      "goal": {
+        "node": "cool_dial",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [{"target": "champ_m", "prop": "rotate", "to": [0, 0, 14]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cool_dial", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "champ_m", "to": [0, 0, 14], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "cool_shades", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "love_heart", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "champ_m", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1153,
+      "char": "最",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把红心贴在最爱的牌子上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "love_heart", "to": "fav_slot", "snap_r": 102, "drop_offset": [0, 0, 12]}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "love_heart", "to": [726, 204, 40], "arc": 52, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "fav_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "show_board", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "lift_rail", "pop": true, "dur": 0.25, "delay": 0.04},
+        {"op": "show", "target": "lift_lever", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "show_board", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1154,
+      "char": "第",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "升起第一名的领奖台",
+      "verb": "slide",
+      "goal": {
+        "node": "lift_lever",
+        "axis": "up",
+        "dist": 130,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "podium_group", "prop": "move", "to": [640, 430, 12]}]
+      },
+      "effects": [
+        {"op": "move", "target": "podium_group", "to": [640, 430, 12], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "crown_l", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "crown_m", "pop": true, "dur": 0.25, "delay": 0.05},
+        {"op": "show", "target": "crown_r", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "medal_1", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "medal_2", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "show", "target": "medal_3", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "burst", "target": "podium_group", "style": "star"}
+      ]
+    },
+    {
+      "card": 1155,
+      "char": "奖",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "颁发闪亮小奖章",
+      "verb": "tap",
+      "goal": {
+        "targets": ["medal_1", "medal_2", "medal_3"],
+        "order": "any",
+        "hit_r": 70
+      },
+      "effects": [
+        {"op": "move", "target": "medal_1", "to": [502, 404, 56], "arc": 28, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "medal_2", "to": [640, 390, 56], "arc": 28, "dur": 0.35, "ease": "bounce", "delay": 0.06},
+        {"op": "move", "target": "medal_3", "to": [778, 404, 56], "arc": 28, "dur": 0.35, "ease": "bounce", "delay": 0.12},
+        {"op": "anim", "target": "medal_1", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "anim", "target": "medal_2", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "anim", "target": "medal_3", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "medal_2", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "love_heart", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "anim", "target": "dial_core", "loop": "spin", "speed": 1.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "show_board", "style": "star"}
+    ]
+  }
+}

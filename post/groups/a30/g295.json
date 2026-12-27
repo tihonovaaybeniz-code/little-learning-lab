@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 295,
+  "title": "打个电话",
+  "letters": "拨便告诉",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#e36850",
+    "secondary": "#459e9d",
+    "accent": "#f5be49",
+    "ground": "#bd8352",
+    "sky": "#f7ead2"
+  },
+  "summary": "阳光书桌拨通复古转盘电话、在双层便条板画心留印、将爱心送进落地木架连线框并点亮故事彩球。",
+  "stage": {
+    "nodes": [
+      {"id": "phone_body", "shape": "box", "pos": [362, 418, 12], "size": [174, 102, 112], "bevel": 22, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "desk_mat", "shape": "cyl", "parent": "phone_body", "pos": [0, 58, -14], "size": [108, 118, 22], "mat": "wood", "color": "$ground"},
+      {"id": "phone_cradle_l", "shape": "cyl", "parent": "phone_body", "pos": [-48, -62, 0], "size": [12, 16, 36], "mat": "gold", "color": "$accent"},
+      {"id": "phone_cradle_r", "shape": "cyl", "parent": "phone_body", "pos": [48, -62, 0], "size": [12, 16, 36], "mat": "gold", "color": "$accent"},
+      {"id": "phone_handset", "shape": "group", "pos": [362, 336, 24], "shadow": false},
+      {"id": "handset_bar", "shape": "capsule", "parent": "phone_handset", "pos": [0, 0, 0], "size": [16, 154], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "ear_l", "shape": "cyl", "parent": "phone_handset", "pos": [-66, 12, 4], "size": [22, 27, 26], "mat": "gummy", "color": "$secondary"},
+      {"id": "ear_r", "shape": "cyl", "parent": "phone_handset", "pos": [66, 12, 4], "size": [22, 27, 26], "mat": "gummy", "color": "$secondary"},
+      {"id": "dial_wheel", "shape": "group", "parent": "phone_body", "pos": [-12, 6, 58], "rot": [0, 0, 0]},
+      {"id": "dial_core", "shape": "cyl", "parent": "dial_wheel", "pos": [0, 0, -2], "size": [40, 40, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff6e3"},
+      {"id": "dial_ring", "shape": "torus", "parent": "dial_wheel", "pos": [0, 0, 2], "size": [30, 44], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_hub", "shape": "cyl", "parent": "dial_wheel", "pos": [0, 0, 5], "size": [13, 15, 12], "rot": [90, 0, 0], "mat": "gold", "color": "#e6a639"},
+      {"id": "dial_hole_1", "shape": "oval", "parent": "dial_wheel", "pos": [0, -26, 6], "size": [7, 7, 5], "mat": "slot", "color": "#4f3126"},
+      {"id": "dial_hole_2", "shape": "oval", "parent": "dial_wheel", "pos": [24, -12, 6], "size": [7, 7, 5], "mat": "slot", "color": "#4f3126"},
+      {"id": "dial_peg", "shape": "oval", "parent": "dial_wheel", "pos": [-26, -16, 9], "size": [11, 11, 11], "mat": "gummy", "color": "#e04864"},
+      {"id": "ring_lamp", "shape": "oval", "parent": "phone_body", "pos": [62, -26, 58], "size": [14, 14, 12], "mat": "gummy", "color": "#8c5e3c"},
+      {"id": "story_tray", "shape": "box", "pos": [612, 474, 4], "size": [248, 30, 86], "bevel": 9, "mat": "wood", "color": "#b57b4a", "shadow": true},
+      {"id": "frame_post_l", "shape": "cyl", "pos": [544, 388, -10], "size": [14, 17, 158], "mat": "wood", "color": "#a66d42", "shadow": false},
+      {"id": "frame_post_r", "shape": "cyl", "pos": [680, 388, -10], "size": [14, 17, 158], "mat": "wood", "color": "#a66d42", "shadow": false},
+      {"id": "friend_window", "shape": "group", "pos": [612, 244, -6], "shadow": false},
+      {"id": "friend_frame", "shape": "box", "parent": "friend_window", "pos": [0, 0, 0], "size": [188, 138, 26], "bevel": 10, "mat": "gummy", "color": "$secondary"},
+      {"id": "friend_glass", "shape": "box", "parent": "friend_window", "pos": [0, 0, 12], "size": [154, 108, 8], "bevel": 3, "mat": "biscuit", "color": "#dff2ee"},
+      {"id": "friend_slot", "shape": "torus", "pos": [612, 244, 22], "size": [24, 36], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "story_bub_1", "shape": "oval", "pos": [506, 440, 26], "size": [22, 22, 20], "mat": "gummy", "color": "#e86452", "visible": false, "shadow": false},
+      {"id": "story_bub_2", "shape": "oval", "pos": [612, 440, 26], "size": [22, 22, 20], "mat": "gummy", "color": "#3db8a5", "visible": false, "shadow": false},
+      {"id": "story_bub_3", "shape": "oval", "pos": [718, 440, 26], "size": [22, 22, 20], "mat": "gummy", "color": "#eda932", "visible": false, "shadow": false},
+      {"id": "memo_stand", "shape": "box", "pos": [890, 474, -2], "size": [238, 30, 88], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "memo_board", "shape": "box", "pos": [890, 358, -12], "size": [216, 212, 22], "bevel": 9, "mat": "wood", "color": "#cf9462", "shadow": false},
+      {"id": "memo_under", "shape": "box", "pos": [894, 362, 1], "size": [182, 174, 8], "bevel": 3, "rot": [0, 0, 3], "mat": "biscuit", "color": "#f3ddb8", "shadow": false},
+      {"id": "memo_paper", "shape": "box", "pos": [888, 360, 7], "size": [182, 172, 8], "bevel": 3, "mat": "biscuit", "color": "#fff6e5", "shadow": false},
+      {"id": "memo_clip", "shape": "box", "pos": [888, 266, 16], "size": [54, 28, 16], "bevel": 6, "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "memo_pen", "shape": "capsule", "pos": [994, 418, 24], "size": [8, 106], "rot": [0, 0, 12], "mat": "gummy", "color": "#e85c6b", "shadow": false},
+      {"id": "heart_dot_1", "shape": "oval", "pos": [814, 342, 20], "size": [15, 15, 12], "mat": "gummy", "color": "#c74a6b", "visible": false, "shadow": false},
+      {"id": "heart_dot_2", "shape": "oval", "pos": [888, 294, 20], "size": [15, 15, 12], "mat": "gummy", "color": "#c74a6b", "visible": false, "shadow": false},
+      {"id": "heart_dot_3", "shape": "oval", "pos": [962, 342, 20], "size": [15, 15, 12], "mat": "gummy", "color": "#c74a6b", "visible": false, "shadow": false},
+      {"id": "heart_dot_4", "shape": "oval", "pos": [888, 416, 20], "size": [15, 15, 12], "mat": "gummy", "color": "#c74a6b", "visible": false, "shadow": false},
+      {"id": "memo_mark", "shape": "heart", "pos": [888, 358, 16], "size": [28], "mat": "gummy", "color": "#f06c86", "visible": false, "shadow": false},
+      {"id": "memo_heart", "shape": "heart", "pos": [888, 358, 38], "size": [38], "mat": "gummy", "color": "#f55373", "visible": false, "shadow": false},
+      {"id": "story_illus", "shape": "card", "pos": [612, 244, 24], "size": [128, 96], "tex": "illus", "card": 1183, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1180,
+      "char": "拨",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动电话盘拨打电话",
+      "verb": "dial",
+      "goal": {
+        "node": "dial_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 105,
+        "steps": 2,
+        "hit_r": 80,
+        "follow": [
+          {"target": "phone_handset", "prop": "rotate", "to": [0, 0, -12]},
+          {"target": "ring_lamp", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "dial_wheel", "to": [0, 0, 105], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "phone_handset", "to": [362, 328, 26], "arc": 14, "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "phone_handset", "loop": "sway", "amp": 4.5, "speed": 2.4},
+        {"op": "tint", "target": "ring_lamp", "color": "#ffbe2e", "glow": 1.25, "dur": 0.32},
+        {"op": "show", "target": "heart_dot_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "heart_dot_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "heart_dot_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "heart_dot_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "ring_lamp", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1181,
+      "char": "便",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "在便条上画颗心",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["heart_dot_1", "heart_dot_2", "heart_dot_3", "heart_dot_4"],
+        "order": "seq",
+        "hit_r": 64,
+        "mark": "glow",
+        "mark_color": "#ff5777"
+      },
+      "effects": [
+        {"op": "hide", "target": "heart_dot_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "heart_dot_2", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "heart_dot_3", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "heart_dot_4", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "memo_mark", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "memo_heart", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "show", "target": "friend_slot", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "memo_heart", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1182,
+      "char": "告",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "送颗爱心告诉朋友",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "memo_heart", "to": "friend_slot", "snap_r": 105}],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "move", "target": "memo_heart", "to": [612, 244, 34], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "friend_slot", "pop": true, "dur": 0.2},
+        {"op": "scale", "target": "friend_window", "to": [1.05, 1.05, 1.05], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "friend_frame", "color": "#3fbab4", "glow": 0.32, "dur": 0.3},
+        {"op": "tint", "target": "memo_heart", "color": "#ff5b7c", "glow": 0.72, "dur": 0.3},
+        {"op": "show", "target": "story_bub_1", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "story_bub_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "story_bub_3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "friend_window", "style": "heart"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 1183,
+      "char": "诉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一点，诉说故事",
+      "verb": "tap",
+      "goal": {
+        "targets": ["story_bub_1", "story_bub_2", "story_bub_3"],
+        "order": "any",
+        "hit_r": 70
+      },
+      "effects": [
+        {"op": "tint", "target": "story_bub_1", "color": "#ff7a61", "glow": 0.92, "dur": 0.3},
+        {"op": "tint", "target": "story_bub_2", "color": "#3fd4be", "glow": 0.92, "dur": 0.3},
+        {"op": "tint", "target": "story_bub_3", "color": "#ffc63b", "glow": 0.92, "dur": 0.3},
+        {"op": "scale", "target": "story_bub_1", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "story_bub_2", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "story_bub_3", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "memo_heart", "to": [694, 184, 36], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "memo_heart", "to": [0.64, 0.64, 0.64], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "story_illus", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "anim", "target": "memo_heart", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+        {"op": "burst", "target": "story_illus", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "ring_lamp", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "anim", "target": "story_bub_2", "loop": "pulse", "amp": 0.1, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_illus", "style": "flower"}
+    ]
+  }
+}

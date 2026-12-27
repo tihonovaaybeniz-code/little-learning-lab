@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 137,
+  "title": "雪地邮局",
+  "letters": "屋檐封印",
+  "backdrop": "land14",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ea695b",
+    "secondary": "#82c4ea",
+    "accent": "#ffcf59",
+    "ground": "#f2f7fc",
+    "sky": "#d5eaf9"
+  },
+  "summary": "给雪地小木屋披上雪衣、敲响屋檐冰柱、投递心愿信并踩出雪地脚印。",
+  "stage": {
+    "nodes": [
+      {"id": "snow_yard", "shape": "box", "pos": [640, 504, -56], "size": [628, 76, 76], "bevel": 26, "mat": "gummy", "color": "#edf5fc", "shadow": true},
+      {"id": "yard_path", "shape": "oval", "pos": [610, 508, -16], "size": [218, 26, 12], "mat": "gummy", "color": "#dcebf8"},
+      {"id": "cabin_wall", "shape": "box", "pos": [590, 404, -34], "size": [262, 146, 56], "bevel": 10, "mat": "wood", "color": "#d4955e", "shadow": true},
+      {"id": "cabin_gable", "shape": "cone", "parent": "cabin_wall", "pos": [0, -92, -2], "size": [118, 54], "scale": [1.0, 1.0, 0.23], "mat": "wood", "color": "#d4955e"},
+      {"id": "cabin_door_frame", "shape": "box", "parent": "cabin_wall", "pos": [-52, 26, 27], "size": [68, 96, 10], "bevel": 4, "mat": "wood", "color": "#874e2d"},
+      {"id": "cabin_door", "shape": "box", "parent": "cabin_wall", "pos": [-52, 28, 30], "size": [54, 86, 10], "bevel": 4, "mat": "wood", "color": "#ad6a3e"},
+      {"id": "cabin_knob", "shape": "oval", "parent": "cabin_wall", "pos": [-34, 30, 37], "size": [5.5, 5.5, 5], "mat": "gold", "color": "$accent"},
+      {"id": "cabin_sign", "shape": "heart", "parent": "cabin_wall", "pos": [-52, -36, 33], "size": [14], "mat": "gold", "color": "$accent"},
+      {"id": "cabin_win_frame", "shape": "box", "parent": "cabin_wall", "pos": [58, 2, 27], "size": [74, 66, 12], "bevel": 5, "mat": "wood", "color": "#874e2d"},
+      {"id": "cabin_win", "shape": "box", "parent": "cabin_wall", "pos": [58, 2, 31], "size": [58, 50, 8], "bevel": 3, "mat": "glow", "color": "#ffd97d"},
+      {"id": "cabin_mullion_v", "shape": "box", "parent": "cabin_wall", "pos": [58, 2, 35], "size": [8, 52, 6], "bevel": 2, "mat": "wood", "color": "#a8663b"},
+      {"id": "cabin_mullion_h", "shape": "box", "parent": "cabin_wall", "pos": [58, 2, 35], "size": [60, 8, 6], "bevel": 2, "mat": "wood", "color": "#a8663b"},
+      {"id": "cabin_chimney", "shape": "box", "parent": "cabin_wall", "pos": [86, -126, -6], "size": [30, 62, 28], "bevel": 5, "mat": "gummy", "color": "#a85642"},
+      {"id": "roof_l", "shape": "box", "parent": "cabin_wall", "pos": [-72, -92, 6], "size": [188, 26, 70], "rot": [0, 0, -24], "bevel": 8, "mat": "gummy", "color": "#c95b45"},
+      {"id": "roof_r", "shape": "box", "parent": "cabin_wall", "pos": [72, -92, 6], "size": [188, 26, 70], "rot": [0, 0, 24], "bevel": 8, "mat": "gummy", "color": "#c95b45"},
+      {"id": "snow_coat_l", "shape": "box", "parent": "cabin_wall", "pos": [-74, -108, 10], "size": [194, 22, 74], "rot": [0, 0, -24], "bevel": 9, "mat": "gummy", "color": "#f5faff", "visible": false},
+      {"id": "snow_coat_r", "shape": "box", "parent": "cabin_wall", "pos": [74, -108, 10], "size": [194, 22, 74], "rot": [0, 0, 24], "bevel": 9, "mat": "gummy", "color": "#f5faff", "visible": false},
+      {"id": "snow_puff_1", "shape": "oval", "pos": [484, 304, 32], "size": [30, 20, 18], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "snow_puff_2", "shape": "oval", "pos": [590, 266, 32], "size": [34, 22, 18], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "snow_puff_3", "shape": "oval", "pos": [696, 304, 32], "size": [30, 20, 18], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "icicle_1", "shape": "cone", "pos": [452, 354, 24], "size": [12, 44], "rot": [0, 0, 180], "mat": "frost", "color": "#8fd4f5", "visible": false},
+      {"id": "icicle_2", "shape": "cone", "pos": [590, 316, 24], "size": [14, 48], "rot": [0, 0, 180], "mat": "frost", "color": "#9ce0ff", "visible": false},
+      {"id": "icicle_3", "shape": "cone", "pos": [728, 354, 24], "size": [12, 44], "rot": [0, 0, 180], "mat": "frost", "color": "#8fd4f5", "visible": false},
+      {"id": "post_pillar", "shape": "cyl", "pos": [358, 468, 8], "size": [11, 13, 68], "mat": "wood", "color": "#8f5d3c", "shadow": true},
+      {"id": "mailbox_slot", "shape": "box", "pos": [358, 412, 14], "size": [76, 54, 36], "bevel": 12, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "mailbox_mouth", "shape": "box", "parent": "mailbox_slot", "pos": [0, -8, 19], "size": [48, 12, 6], "bevel": 2, "mat": "slot", "color": "#402024"},
+      {"id": "mail_flag", "shape": "group", "parent": "mailbox_slot", "pos": [41, 2, 10], "rot": [0, 0, 88]},
+      {"id": "mail_flag_arm", "shape": "capsule", "parent": "mail_flag", "pos": [0, -18, 0], "size": [5, 36], "mat": "gold", "color": "$accent"},
+      {"id": "mail_stand", "shape": "cyl", "pos": [890, 470, 16], "size": [26, 28, 66], "mat": "wood", "color": "#b87e4e", "shadow": true},
+      {"id": "mail_letter", "shape": "group", "pos": [890, 412, 42], "shadow": true},
+      {"id": "letter_body", "shape": "box", "parent": "mail_letter", "pos": [0, 0, 0], "size": [82, 52, 12], "bevel": 5, "mat": "gummy", "color": "#fff6e0"},
+      {"id": "letter_seal", "shape": "heart", "parent": "mail_letter", "pos": [0, 0, 9], "size": [13], "mat": "gummy", "color": "$primary"},
+      {"id": "snow_boots", "shape": "group", "pos": [430, 496, 42], "visible": false, "shadow": true},
+      {"id": "boot_l", "shape": "box", "parent": "snow_boots", "pos": [-18, 0, 0], "size": [26, 32, 24], "bevel": 10, "mat": "gummy", "color": "#e87d56"},
+      {"id": "boot_r", "shape": "box", "parent": "snow_boots", "pos": [18, 4, 2], "size": [26, 32, 24], "bevel": 10, "mat": "gummy", "color": "#e87d56"},
+      {"id": "print_1", "shape": "oval", "pos": [470, 510, 4], "size": [18, 11, 4], "rot": [0, 0, -12], "mat": "gummy", "color": "#7ea8cc", "visible": false},
+      {"id": "print_2", "shape": "oval", "pos": [585, 498, 4], "size": [18, 11, 4], "rot": [0, 0, 12], "mat": "gummy", "color": "#7ea8cc", "visible": false},
+      {"id": "print_3", "shape": "oval", "pos": [700, 510, 4], "size": [18, 11, 4], "rot": [0, 0, -12], "mat": "gummy", "color": "#7ea8cc", "visible": false},
+      {"id": "post_card", "shape": "card", "pos": [875, 228, 34], "size": [128, 96], "tex": "illus", "card": 550, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 548,
+      "char": "屋",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "给木屋披上白雪",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["snow_puff_1", "snow_puff_2", "snow_puff_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "hide", "target": "snow_puff_1", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "snow_puff_2", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "snow_puff_3", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "snow_coat_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "snow_coat_r", "pop": true, "dur": 0.35, "delay": 0.06},
+        {"op": "show", "target": "icicle_1", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "icicle_2", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "icicle_3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "snow_coat_l", "style": "snow"}
+      ]
+    },
+    {
+      "card": 549,
+      "char": "檐",
+      "voice": {"intro": "word_line", "hint": "line", "done": "tap"},
+      "cue": "点亮屋檐下的冰柱",
+      "verb": "tap",
+      "goal": {
+        "targets": ["icicle_1", "icicle_2", "icicle_3"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "effects": [
+        {"op": "anim", "target": "icicle_1", "loop": "sway", "amp": 7.0, "speed": 3.0},
+        {"op": "anim", "target": "icicle_2", "loop": "sway", "amp": 7.0, "speed": 3.2},
+        {"op": "anim", "target": "icicle_3", "loop": "sway", "amp": 7.0, "speed": 3.0},
+        {"op": "tint", "target": "icicle_2", "color": "#ccf0ff", "glow": 0.85, "dur": 0.35},
+        {"op": "scale", "target": "mail_letter", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "icicle_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 550,
+      "char": "封",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把信投进邮筒",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "mail_letter", "to": "mailbox_slot", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "rotate", "target": "mail_flag", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "cabin_win", "color": "#ffe89e", "glow": 1.1, "dur": 0.4},
+        {"op": "show", "target": "snow_boots", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "mailbox_slot", "style": "heart"}
+      ]
+    },
+    {
+      "card": 551,
+      "char": "印",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "踩出小脚印",
+      "verb": "slide",
+      "goal": {
+        "node": "snow_boots",
+        "axis": "right",
+        "dist": 330,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "cabin_win", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "snow_boots", "to": [760, 496, 42], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "print_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "print_2", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "print_3", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "post_card", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "burst", "target": "cabin_chimney", "style": "steam"},
+        {"op": "burst", "target": "snow_boots", "style": "snow"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "cabin_sign", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "post_card", "style": "star"}
+    ]
+  }
+}

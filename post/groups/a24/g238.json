@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 238,
+  "title": "不迟到",
+  "letters": "经非迟忘",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4ea6e8",
+    "secondary": "#f47356",
+    "accent": "#ffd04f",
+    "ground": "#cf8b54",
+    "sky": "#fff5e4"
+  },
+  "summary": "温馨室内玄关点齐水壶草帽、划亮开心彩虹、拨准双针双铃闹钟并提书包出门。",
+  "stage": {
+    "nodes": [
+      {"id": "entry_wall", "shape": "box", "pos": [640, 326, -80], "size": [634, 368, 20], "bevel": 8, "mat": "gummy", "color": "$sky"},
+      {"id": "wall_trim", "shape": "box", "pos": [640, 502, -68], "size": [632, 36, 12], "bevel": 4, "mat": "wood", "color": "#d99b66"},
+      {"id": "entry_bench", "shape": "box", "pos": [488, 502, -20], "size": [376, 56, 110], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "door_mat", "shape": "box", "pos": [854, 524, -4], "size": [176, 12, 74], "bevel": 5, "mat": "biscuit", "color": "#ef8868", "shadow": true},
+
+      {"id": "door_frame", "shape": "box", "pos": [854, 366, -66], "size": [192, 316, 18], "bevel": 7, "mat": "wood", "color": "#9e5c34"},
+      {"id": "front_door", "shape": "group", "pos": [936, 368, -52]},
+      {"id": "door_leaf", "shape": "box", "parent": "front_door", "pos": [-82, 0, 0], "size": [164, 296, 22], "bevel": 8, "mat": "wood", "color": "#c47a48"},
+      {"id": "door_glass", "shape": "box", "parent": "front_door", "pos": [-82, -62, 12], "size": [74, 86, 8], "bevel": 3, "mat": "frost", "color": "#bfe9ff"},
+      {"id": "door_knob", "shape": "oval", "parent": "front_door", "pos": [-138, 18, 18], "size": [12, 12, 10], "mat": "gold", "color": "$accent"},
+
+      {"id": "ready_board", "shape": "box", "pos": [482, 266, -24], "size": [300, 128, 16], "bevel": 7, "mat": "wood", "color": "#e6b47c"},
+      {"id": "ready_ledge", "shape": "box", "pos": [482, 322, 8], "size": [288, 16, 56], "bevel": 6, "mat": "wood", "color": "#c8824c"},
+      {"id": "item_bottle", "shape": "group", "pos": [400, 274, 34]},
+      {"id": "bottle_body", "shape": "cyl", "parent": "item_bottle", "pos": [0, 8, 0], "size": [22, 24, 62], "mat": "gummy", "color": "#3cc4a8"},
+      {"id": "bottle_cap", "shape": "cyl", "parent": "item_bottle", "pos": [0, -28, 0], "size": [15, 17, 14], "mat": "gold", "color": "$accent"},
+      {"id": "bottle_loop", "shape": "torus", "parent": "item_bottle", "pos": [22, -6, 0], "size": [6, 13], "rot": [90, 0, 0], "mat": "gummy", "color": "#ff8c66"},
+
+      {"id": "item_hat", "shape": "group", "pos": [558, 280, 34]},
+      {"id": "hat_brim", "shape": "cyl", "parent": "item_hat", "pos": [0, 22, 0], "size": [46, 48, 9], "rot": [16, 0, 0], "mat": "gummy", "color": "#ffe06e"},
+      {"id": "hat_crown", "shape": "oval", "parent": "item_hat", "pos": [0, 4, 0], "size": [29, 24, 28], "mat": "gummy", "color": "$accent"},
+      {"id": "hat_band", "shape": "cyl", "parent": "item_hat", "pos": [0, 14, 0], "size": [30, 31, 9], "rot": [16, 0, 0], "mat": "gummy", "color": "$secondary"},
+
+      {"id": "joy_orb_1", "shape": "oval", "pos": [380, 174, 52], "size": [20, 20, 14], "mat": "gummy", "color": "#ff8599", "visible": false},
+      {"id": "joy_orb_2", "shape": "oval", "pos": [488, 154, 52], "size": [20, 20, 14], "mat": "gummy", "color": "#ffbd59", "visible": false},
+      {"id": "joy_orb_3", "shape": "oval", "pos": [600, 154, 52], "size": [20, 20, 14], "mat": "gummy", "color": "#6cd19b", "visible": false},
+      {"id": "joy_orb_4", "shape": "oval", "pos": [708, 174, 52], "size": [20, 20, 14], "mat": "gummy", "color": "#6cbcf0", "visible": false},
+
+      {"id": "alarm_clock", "shape": "group", "pos": [594, 412, 34], "shadow": true},
+      {"id": "clock_shell", "shape": "cyl", "parent": "alarm_clock", "pos": [0, 0, 0], "size": [58, 58, 30], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "clock_face", "shape": "cyl", "parent": "alarm_clock", "pos": [0, 0, 13], "size": [48, 48, 8], "rot": [90, 0, 0], "mat": "gummy", "color": "#fffcf0"},
+      {"id": "clock_tick_t", "shape": "box", "parent": "alarm_clock", "pos": [0, -37, 19], "size": [6, 12, 6], "bevel": 1, "mat": "gold", "color": "#e6a838"},
+      {"id": "bell_l", "shape": "oval", "parent": "alarm_clock", "pos": [-42, -50, 4], "size": [21, 15, 16], "rot": [0, 0, -35], "mat": "gold", "color": "$accent"},
+      {"id": "bell_r", "shape": "oval", "parent": "alarm_clock", "pos": [42, -50, 4], "size": [21, 15, 16], "rot": [0, 0, 35], "mat": "gold", "color": "$accent"},
+      {"id": "foot_l", "shape": "capsule", "parent": "alarm_clock", "pos": [-32, 50, 0], "size": [8, 28], "rot": [0, 0, 26], "mat": "gold", "color": "$accent"},
+      {"id": "foot_r", "shape": "capsule", "parent": "alarm_clock", "pos": [32, 50, 0], "size": [8, 28], "rot": [0, 0, -26], "mat": "gold", "color": "$accent"},
+      {"id": "hour_hand", "shape": "capsule", "parent": "alarm_clock", "pos": [12, 4, 20], "size": [4, 26], "rot": [0, 0, 72], "mat": "gummy", "color": "#e85d52"},
+      {"id": "clock_hand", "shape": "group", "parent": "alarm_clock", "pos": [0, 0, 24], "rot": [0, 0, -110]},
+      {"id": "hand_rod", "shape": "capsule", "parent": "clock_hand", "pos": [0, -19, 0], "size": [5, 40], "mat": "gummy", "color": "#435da8"},
+      {"id": "hand_pin", "shape": "oval", "parent": "clock_hand", "pos": [0, 0, 6], "size": [9, 9, 7], "mat": "gold", "color": "$accent"},
+
+      {"id": "school_bag", "shape": "group", "pos": [366, 424, 48], "shadow": true},
+      {"id": "bag_body", "shape": "box", "parent": "school_bag", "pos": [0, 0, 0], "size": [84, 96, 48], "bevel": 18, "mat": "gummy", "color": "$primary"},
+      {"id": "bag_pocket", "shape": "box", "parent": "school_bag", "pos": [0, 20, 24], "size": [62, 40, 16], "bevel": 7, "mat": "gummy", "color": "$accent"},
+      {"id": "bag_handle", "shape": "torus", "parent": "school_bag", "pos": [0, -52, 0], "size": [7, 18], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "bag_star", "shape": "star", "parent": "school_bag", "pos": [0, -12, 26], "size": [14, 14, 7], "mat": "gold", "color": "#ffe26a"},
+
+      {"id": "bag_slot", "shape": "torus", "pos": [854, 514, 34], "size": [10, 44], "rot": [76, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "go_pic", "shape": "card", "pos": [854, 224, 36], "size": [124, 93], "tex": "illus", "card": 955, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 952,
+      "char": "经",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "把出门的东西都点一点",
+      "verb": "tap",
+      "goal": {
+        "targets": ["item_bottle", "item_hat"],
+        "order": "any",
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "item_bottle", "to": [412, 274, 38], "arc": 26, "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "item_hat", "to": [546, 280, 38], "arc": 26, "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "joy_orb_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "joy_orb_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "joy_orb_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "joy_orb_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "ready_board", "style": "spark"}
+      ]
+    },
+    {
+      "card": 953,
+      "char": "非",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划亮开心彩虹",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["joy_orb_1", "joy_orb_2", "joy_orb_3", "joy_orb_4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffde66"
+      },
+      "effects": [
+        {"op": "anim", "target": "joy_orb_2", "loop": "bob", "amp": 7.0, "speed": 3.0},
+        {"op": "anim", "target": "joy_orb_3", "loop": "bob", "amp": 7.0, "speed": 3.2},
+        {"op": "scale", "target": "alarm_clock", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "joy_orb_3", "style": "flower"}
+      ]
+    },
+    {
+      "card": 954,
+      "char": "迟",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "拨准早起闹钟",
+      "verb": "dial",
+      "goal": {
+        "node": "clock_hand",
+        "axis": "z",
+        "from_deg": -110,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "front_door", "prop": "rotate", "to": [0, 20, 0]},
+          {"target": "door_glass", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "clock_hand", "to": [0, 0, 0], "dur": 0.28, "ease": "bounce"},
+        {"op": "rotate", "target": "front_door", "to": [0, 24, 0], "dur": 0.36, "ease": "out"},
+        {"op": "show", "target": "bag_slot", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "bag_slot", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "burst", "target": "alarm_clock", "style": "star"}
+      ]
+    },
+    {
+      "card": 955,
+      "char": "忘",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把书包拿到门口",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {
+            "node": "school_bag",
+            "to": "bag_slot",
+            "snap_r": 120,
+            "drop_offset": [0, -38, 16]
+          }
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "school_bag", "to": [854, 476, 50], "arc": 56, "dur": 0.36, "ease": "bounce"},
+        {"op": "hide", "target": "bag_slot", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "go_pic", "pop": true, "dur": 0.38, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "school_bag", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "school_bag", "loop": "bob", "amp": 6.0, "speed": 3.0},
+      {"op": "anim", "target": "bell_l", "loop": "sway", "amp": 10.0, "speed": 4.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "go_pic", "style": "flower"}
+    ]
+  }
+}

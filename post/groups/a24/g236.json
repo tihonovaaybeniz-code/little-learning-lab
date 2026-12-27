@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 236,
+  "title": "日常小事",
+  "letters": "每次久总",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f2a65a",
+    "secondary": "#58c280",
+    "accent": "#ff728a",
+    "ground": "#7cc85a",
+    "sky": "#fff1d0"
+  },
+  "summary": "公园草坪给圆润小狗戴上铃铛项圈、跑向树下木椅、翻转沙漏并点亮三颗爱心。",
+  "stage": {
+    "nodes": [
+      {"id": "park_ground", "shape": "box", "pos": [635, 526, -32], "size": [640, 56, 128], "bevel": 18, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "park_path", "shape": "box", "pos": [555, 496, -12], "size": [480, 18, 64], "bevel": 7, "mat": "gummy", "color": "$sky"},
+      {"id": "meadow_tuft_l", "shape": "oval", "pos": [558, 476, -36], "size": [62, 24, 24], "mat": "leaf", "color": "#69bf6c"},
+
+      {"id": "hook_post", "shape": "cyl", "pos": [322, 412, 12], "size": [15, 18, 174], "mat": "wood", "color": "#c8824d", "shadow": true},
+      {"id": "leash_bell", "shape": "group", "pos": [322, 336, 30]},
+      {"id": "leash_ring", "shape": "torus", "parent": "leash_bell", "pos": [0, 0, 0], "size": [11, 27], "rot": [90, 0, 0], "mat": "gummy", "color": "$accent"},
+      {"id": "leash_charm", "shape": "oval", "parent": "leash_bell", "pos": [0, 22, 8], "size": [12, 12, 11], "mat": "gold", "color": "#ffd64a"},
+
+      {"id": "puppy", "shape": "group", "pos": [410, 444, 44], "shadow": true},
+      {"id": "pup_body", "shape": "oval", "parent": "puppy", "pos": [-6, 8, 0], "size": [40, 29, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "pup_head", "shape": "oval", "parent": "puppy", "pos": [30, -24, 14], "size": [34, 31, 30], "rot": [0, 10, 0], "face": "muzzle", "mat": "gummy", "color": "#f8b870"},
+      {"id": "pup_ear_l", "shape": "oval", "parent": "puppy", "pos": [2, -16, 18], "size": [12, 24, 10], "rot": [0, 0, 18], "mat": "gummy", "color": "#c6713b"},
+      {"id": "pup_ear_r", "shape": "oval", "parent": "puppy", "pos": [58, -16, 14], "size": [12, 23, 10], "rot": [0, 0, -18], "mat": "gummy", "color": "#c6713b"},
+      {"id": "pup_tail", "shape": "capsule", "parent": "puppy", "pos": [-46, -6, 4], "size": [9, 36], "rot": [0, 0, -40], "mat": "gummy", "color": "#d98245"},
+      {"id": "pup_leg_fl", "shape": "capsule", "parent": "puppy", "pos": [18, 32, 12], "size": [9, 30], "mat": "gummy", "color": "#e6944c"},
+      {"id": "pup_leg_fr", "shape": "capsule", "parent": "puppy", "pos": [6, 32, -8], "size": [9, 28], "mat": "gummy", "color": "#cf7d3e"},
+      {"id": "pup_leg_bl", "shape": "capsule", "parent": "puppy", "pos": [-22, 32, 12], "size": [9, 30], "mat": "gummy", "color": "#e6944c"},
+      {"id": "pup_leg_br", "shape": "capsule", "parent": "puppy", "pos": [-32, 32, -8], "size": [9, 28], "mat": "gummy", "color": "#cf7d3e"},
+      {"id": "pup_neck", "shape": "group", "parent": "puppy", "pos": [22, 0, 18]},
+      {"id": "pup_collar", "shape": "torus", "parent": "puppy", "pos": [22, 0, 16], "size": [14, 23], "rot": [76, 0, -18], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "pup_bell", "shape": "oval", "parent": "puppy", "pos": [26, 10, 32], "size": [8, 8, 8], "mat": "gold", "color": "#ffd64a", "visible": false},
+
+      {"id": "park_tree", "shape": "group", "pos": [920, 336, -64], "shadow": true},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "park_tree", "pos": [0, 76, 0], "size": [26, 38, 178], "mat": "wood", "color": "#a8643a"},
+      {"id": "canopy_c", "shape": "oval", "parent": "park_tree", "pos": [0, -72, 4], "size": [92, 66, 56], "mat": "leaf", "color": "$secondary"},
+      {"id": "canopy_l", "shape": "oval", "parent": "park_tree", "pos": [-60, -48, 8], "size": [56, 44, 44], "mat": "leaf", "color": "#72d692"},
+      {"id": "canopy_r", "shape": "oval", "parent": "park_tree", "pos": [58, -42, 6], "size": [56, 46, 44], "mat": "leaf", "color": "#4ab073"},
+
+      {"id": "tree_bench", "shape": "box", "pos": [776, 462, 4], "size": [148, 20, 56], "bevel": 7, "mat": "wood", "color": "#d99254", "shadow": true},
+      {"id": "bench_leg_l", "shape": "box", "pos": [724, 484, 4], "size": [18, 34, 40], "bevel": 4, "mat": "wood", "color": "#a86238"},
+      {"id": "bench_leg_r", "shape": "box", "pos": [828, 484, 4], "size": [18, 34, 40], "bevel": 4, "mat": "wood", "color": "#a86238"},
+
+      {"id": "sandglass", "shape": "group", "pos": [776, 398, 34]},
+      {"id": "sg_cap_top", "shape": "cyl", "parent": "sandglass", "pos": [0, -48, 0], "size": [36, 36, 12], "mat": "wood", "color": "#b86b3a"},
+      {"id": "sg_cap_bot", "shape": "cyl", "parent": "sandglass", "pos": [0, 48, 0], "size": [36, 36, 12], "mat": "wood", "color": "#b86b3a"},
+      {"id": "sg_rod_l", "shape": "cyl", "parent": "sandglass", "pos": [-26, 0, 0], "size": [4, 4, 88], "mat": "gold", "color": "#ebb850"},
+      {"id": "sg_rod_r", "shape": "cyl", "parent": "sandglass", "pos": [26, 0, 0], "size": [4, 4, 88], "mat": "gold", "color": "#ebb850"},
+      {"id": "sg_cone_top", "shape": "cone", "parent": "sandglass", "pos": [0, -21, 0], "size": [24, 40], "rot": [0, 0, 180], "mat": "frost", "color": "#c8ecff"},
+      {"id": "sg_cone_bot", "shape": "cone", "parent": "sandglass", "pos": [0, 21, 0], "size": [24, 40], "mat": "frost", "color": "#c8ecff"},
+      {"id": "sg_sand", "shape": "oval", "parent": "sandglass", "pos": [0, 26, 5], "size": [16, 12, 12], "mat": "glow", "color": "#ffd65c"},
+
+      {"id": "paw_mark_1", "shape": "star", "pos": [560, 486, 14], "size": [14, 14, 8], "mat": "gold", "color": "#ffd15c", "visible": false},
+      {"id": "wait_heart_1", "shape": "heart", "pos": [480, 316, 62], "size": [25], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "wait_heart_2", "shape": "heart", "pos": [638, 254, 62], "size": [28], "mat": "gummy", "color": "#ff91a8", "visible": false},
+      {"id": "wait_heart_3", "shape": "heart", "pos": [764, 316, 62], "size": [25], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "dog_pic", "shape": "card", "pos": [420, 212, 24], "size": [128, 96], "tex": "illus", "card": 947, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 944,
+      "char": "每",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "给小狗戴项圈",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {
+            "node": "leash_bell",
+            "to": "pup_neck",
+            "snap_r": 115,
+            "hide_on_drop": true
+          }
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "show", "target": "pup_collar", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "pup_bell", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "anim", "target": "pup_tail", "loop": "sway", "amp": 18.0, "speed": 5.2},
+        {"op": "show", "target": "paw_mark_1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "burst", "target": "pup_neck", "style": "heart"}
+      ]
+    },
+    {
+      "card": 945,
+      "char": "次",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "带小狗跑起来",
+      "verb": "slide",
+      "goal": {
+        "node": "puppy",
+        "axis": "right",
+        "dist": 230,
+        "threshold": 0.55,
+        "hit_r": 94,
+        "follow": [
+          {"target": "sg_sand", "prop": "glow", "to": 1.15},
+          {"target": "park_tree", "prop": "scale", "to": [1.05, 1.05, 1.05]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "puppy", "to": [640, 444, 44], "arc": 34, "dur": 0.34, "ease": "bounce"},
+        {"op": "hide", "target": "paw_mark_1", "dur": 0.2},
+        {"op": "anim", "target": "sandglass", "loop": "sway", "amp": 5.0, "speed": 2.6},
+        {"op": "burst", "target": "puppy", "style": "spark"}
+      ]
+    },
+    {
+      "card": 946,
+      "char": "久",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "翻转时光沙漏",
+      "verb": "dial",
+      "goal": {
+        "node": "sandglass",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 180,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "sg_sand", "prop": "glow", "to": 1.4},
+          {"target": "canopy_c", "prop": "scale", "to": [1.08, 1.08, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "sandglass", "loop": "none"},
+        {"op": "rotate", "target": "sandglass", "to": [0, 0, 180], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "sg_sand", "to": [0, -26, 5], "dur": 0.45, "delay": 0.2, "ease": "in_out"},
+        {"op": "show", "target": "wait_heart_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "wait_heart_2", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "show", "target": "wait_heart_3", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "burst", "target": "sandglass", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 947,
+      "char": "总",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮三颗爱心",
+      "verb": "tap",
+      "goal": {
+        "targets": ["wait_heart_1", "wait_heart_2", "wait_heart_3"],
+        "order": "any",
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "anim", "target": "wait_heart_2", "loop": "pulse", "amp": 0.18, "speed": 3.4},
+        {"op": "anim", "target": "puppy", "loop": "bob", "amp": 9.0, "speed": 3.8},
+        {"op": "show", "target": "dog_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "wait_heart_2", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wait_heart_1", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "wait_heart_3", "loop": "bob", "amp": 7.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "dog_pic", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 271,
+  "title": "小院故事",
+  "letters": "性之初善",
+  "backdrop": "land28",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#df5146",
+    "secondary": "#5ba458",
+    "accent": "#f7c244",
+    "ground": "#c98b55",
+    "sky": "#fdf0d5"
+  },
+  "summary": "中华小院戏台前轻抚温和黄狗、拉起褶皱红幕现孩童、浇灌初芽并送善良爱心。",
+  "stage": {
+    "nodes": [
+      {"id": "theater_deck", "shape": "box", "pos": [626, 488, -14], "size": [318, 44, 86], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "theater_back", "shape": "box", "pos": [626, 362, -46], "size": [262, 208, 22], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "stage_col_l", "shape": "cyl", "pos": [498, 362, 2], "size": [14, 16, 208], "mat": "wood", "color": "#b84637", "shadow": true},
+      {"id": "stage_col_r", "shape": "cyl", "pos": [754, 362, 2], "size": [14, 16, 208], "mat": "wood", "color": "#b84637", "shadow": true},
+      {"id": "roof_eave_bot", "shape": "box", "pos": [626, 246, 2], "size": [338, 34, 70], "bevel": 10, "mat": "wood", "color": "#4d6b80"},
+      {"id": "roof_eave_top", "shape": "box", "pos": [626, 216, -4], "size": [254, 30, 52], "bevel": 10, "mat": "gummy", "color": "#d95647"},
+      {"id": "stage_bell", "shape": "oval", "pos": [626, 272, 34], "size": [14, 15, 14], "mat": "gold", "color": "$accent"},
+      {"id": "puppy", "shape": "group", "pos": [340, 444, 34], "shadow": true},
+      {"id": "puppy_body", "shape": "oval", "parent": "puppy", "pos": [0, 26, 0], "size": [38, 32, 28], "mat": "gummy", "color": "#eeaf48"},
+      {"id": "puppy_head", "shape": "oval", "parent": "puppy", "pos": [0, -24, 10], "size": [42, 36, 32], "face": "eyes", "mat": "gummy", "color": "#f9cb68"},
+      {"id": "puppy_ear_l", "shape": "capsule", "parent": "puppy", "pos": [-42, -16, 14], "size": [13, 56], "rot": [0, 0, 16], "mat": "gummy", "color": "#b86a30"},
+      {"id": "puppy_ear_r", "shape": "capsule", "parent": "puppy", "pos": [42, -16, 14], "size": [13, 56], "rot": [0, 0, -16], "mat": "gummy", "color": "#b86a30"},
+      {"id": "puppy_muzzle", "shape": "oval", "parent": "puppy", "pos": [0, -12, 38], "size": [20, 13, 14], "mat": "biscuit", "color": "#fff5e0"},
+      {"id": "puppy_nose", "shape": "oval", "parent": "puppy", "pos": [0, -19, 50], "size": [9, 6, 6], "mat": "gummy", "color": "#3d2219"},
+      {"id": "puppy_tongue", "shape": "oval", "parent": "puppy", "pos": [0, -2, 48], "size": [7, 8, 5], "mat": "gummy", "color": "#f26b7a"},
+      {"id": "puppy_paw_l", "shape": "oval", "parent": "puppy", "pos": [-19, 56, 18], "size": [13, 10, 14], "mat": "gummy", "color": "#f6c96c"},
+      {"id": "puppy_paw_r", "shape": "oval", "parent": "puppy", "pos": [19, 56, 18], "size": [13, 10, 14], "mat": "gummy", "color": "#f6c96c"},
+      {"id": "puppy_tail", "shape": "capsule", "parent": "puppy", "pos": [-42, 34, -8], "size": [9, 42], "rot": [0, 0, -56], "mat": "gummy", "color": "#d9923b"},
+      {"id": "story_kid", "shape": "group", "pos": [584, 412, -8], "visible": false, "shadow": true},
+      {"id": "kid_body", "shape": "cyl", "parent": "story_kid", "pos": [0, 24, 0], "size": [18, 26, 60], "mat": "gummy", "color": "#4da6d6"},
+      {"id": "kid_head", "shape": "oval", "parent": "story_kid", "pos": [0, -22, 4], "size": [24, 23, 21], "face": "smile", "mat": "biscuit", "color": "#ffe3c4"},
+      {"id": "kid_hat", "shape": "cone", "parent": "story_kid", "pos": [0, -50, 4], "size": [24, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "curtain_drape", "shape": "group", "pos": [626, 364, 16]},
+      {"id": "curtain_cloth", "shape": "box", "parent": "curtain_drape", "pos": [0, 0, 0], "size": [224, 196, 14], "bevel": 5, "mat": "biscuit", "color": "$primary"},
+      {"id": "curtain_fold_l", "shape": "capsule", "parent": "curtain_drape", "pos": [-64, 0, 8], "size": [14, 188], "mat": "gummy", "color": "#e86358"},
+      {"id": "curtain_fold_r", "shape": "capsule", "parent": "curtain_drape", "pos": [64, 0, 8], "size": [14, 188], "mat": "gummy", "color": "#e86358"},
+      {"id": "curtain_trim", "shape": "box", "parent": "curtain_drape", "pos": [0, 90, 9], "size": [224, 14, 10], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "can_stand", "shape": "cyl", "pos": [824, 480, 26], "size": [28, 32, 60], "mat": "wood", "color": "#b87946", "shadow": true},
+      {"id": "sprout_pot", "shape": "cyl", "pos": [912, 482, 24], "size": [36, 26, 56], "mat": "gummy", "color": "#d97548", "shadow": true},
+      {"id": "sprout_plant", "shape": "group", "pos": [912, 454, 28], "scale": [0.72, 0.65, 0.72]},
+      {"id": "sprout_stem", "shape": "capsule", "parent": "sprout_plant", "pos": [0, -14, 0], "size": [5, 38], "mat": "leaf", "color": "$secondary"},
+      {"id": "sprout_leaf_l", "shape": "oval", "parent": "sprout_plant", "pos": [-16, -28, 4], "size": [18, 10, 7], "rot": [0, 0, 28], "mat": "leaf", "color": "#77c962"},
+      {"id": "sprout_leaf_r", "shape": "oval", "parent": "sprout_plant", "pos": [16, -28, 4], "size": [18, 10, 7], "rot": [0, 0, -28], "mat": "leaf", "color": "#77c962"},
+      {"id": "watering_can", "shape": "group", "pos": [824, 424, 28], "rot": [0, 0, -10], "visible": false, "shadow": true},
+      {"id": "can_body", "shape": "cyl", "parent": "watering_can", "pos": [0, 0, 0], "size": [22, 28, 52], "mat": "gummy", "color": "#4db8db"},
+      {"id": "can_spout", "shape": "capsule", "parent": "watering_can", "pos": [34, -4, 4], "size": [6, 44], "rot": [0, 0, 58], "mat": "gold", "color": "$accent"},
+      {"id": "can_handle", "shape": "torus", "parent": "watering_can", "pos": [-22, -4, 0], "size": [12, 18], "rot": [90, 0, 0], "mat": "gummy", "color": "#3b9ec2"},
+      {"id": "water_stream", "shape": "capsule", "pos": [886, 456, 40], "size": [6, 54], "rot": [0, 0, -54], "mat": "frost", "color": "#8ce0ff", "visible": false},
+      {"id": "kind_heart", "shape": "heart", "pos": [912, 378, 66], "size": [28], "mat": "glow", "color": "#ff5b76", "visible": false},
+      {"id": "kind_slot", "shape": "torus", "pos": [652, 392, 38], "size": [26, 38], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [390, 236, 76], "size": [128, 96], "tex": "illus", "card": 1087, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1084,
+      "char": "性",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "轻轻摸摸小黄狗",
+      "verb": "tap",
+      "goal": {
+        "targets": ["puppy"],
+        "taps_each": 2,
+        "hit_r": 104
+      },
+      "each_effects": [
+        {"op": "burst", "target": "puppy", "style": "heart"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "puppy", "to": [0, 0, -6], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "puppy_tail", "loop": "sway", "amp": 16.0, "speed": 5.5},
+        {"op": "tint", "target": "stage_bell", "color": "#ffe566", "glow": 1.3, "dur": 0.3},
+        {"op": "anim", "target": "stage_bell", "loop": "sway", "amp": 12.0, "speed": 4.8},
+        {"op": "tint", "target": "curtain_cloth", "color": "#ef5b4c", "glow": 0.35, "dur": 0.3},
+        {"op": "burst", "target": "stage_bell", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1085,
+      "char": "之",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开红色小幕布",
+      "verb": "slide",
+      "goal": {
+        "node": "curtain_drape",
+        "axis": "right",
+        "dist": 96,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "curtain_drape", "prop": "scale", "to": [0.22, 1.0, 1.0]}]
+      },
+      "effects": [
+        {"op": "move", "target": "curtain_drape", "to": [722, 364, 16], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "curtain_drape", "to": [0.22, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "story_kid", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "watering_can", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "tint", "target": "can_body", "color": "#5ad0f2", "glow": 0.45, "dur": 0.3, "delay": 0.15},
+        {"op": "burst", "target": "story_kid", "style": "star"}
+      ]
+    },
+    {
+      "card": 1086,
+      "char": "初",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "转动水壶浇嫩芽",
+      "verb": "dial",
+      "goal": {
+        "node": "watering_can",
+        "axis": "z",
+        "from_deg": -10,
+        "to_deg": 48,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [{"target": "sprout_plant", "prop": "scale", "to": [1.32, 1.42, 1.2]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "watering_can", "to": [0, 0, 48], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "water_stream", "pop": true, "dur": 0.2},
+        {"op": "scale", "target": "sprout_plant", "to": [1.32, 1.42, 1.2], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "kind_heart", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "show", "target": "kind_slot", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "sprout_plant", "style": "drop"}
+      ]
+    },
+    {
+      "card": 1087,
+      "char": "善",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "送颗爱心给伙伴",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "kind_heart", "to": "kind_slot", "snap_r": 105}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "kind_heart", "to": [652, 392, 56], "arc": 45, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "kind_slot", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "water_stream", "dur": 0.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "anim", "target": "kind_heart", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "burst", "target": "story_kid", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "story_kid", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "sprout_plant", "loop": "sway", "amp": 5.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

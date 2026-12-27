@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 208,
+  "title": "专心时光",
+  "letters": "静认专思",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ef6d5d",
+    "secondary": "#67b89c",
+    "accent": "#f7c44c",
+    "ground": "#d49864",
+    "sky": "#fffbf0"
+  },
+  "summary": "翻双柱安静沙漏收起音符、拉近精装阅读架、划画板光点并点亮灵感泡泡。",
+  "stage": {
+    "nodes": [
+      {"id": "quiet_desk", "shape": "box", "pos": [640, 514, -10], "size": [636, 52, 114], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "desk_rail", "shape": "box", "pos": [760, 484, 16], "size": [320, 10, 26], "bevel": 4, "mat": "slot", "color": "#6b4936"},
+      {"id": "hg_pedestal", "shape": "cyl", "pos": [392, 482, 28], "size": [48, 52, 14], "mat": "wood", "color": "#b87644", "shadow": true},
+      {"id": "hourglass", "shape": "group", "pos": [392, 412, 36], "rot": [0, 0, 0], "shadow": true},
+      {"id": "hg_cap_top", "shape": "cyl", "parent": "hourglass", "pos": [0, -56, 0], "size": [42, 40, 16], "mat": "wood", "color": "#c27c44"},
+      {"id": "hg_cap_bot", "shape": "cyl", "parent": "hourglass", "pos": [0, 56, 0], "size": [40, 42, 16], "mat": "wood", "color": "#c27c44"},
+      {"id": "hg_pillar_l", "shape": "cyl", "parent": "hourglass", "pos": [-32, 0, 2], "size": [4.5, 4.5, 108], "mat": "gold", "color": "#efc050"},
+      {"id": "hg_pillar_r", "shape": "cyl", "parent": "hourglass", "pos": [32, 0, 2], "size": [4.5, 4.5, 108], "mat": "gold", "color": "#efc050"},
+      {"id": "hg_bulb_top", "shape": "cone", "parent": "hourglass", "pos": [0, -24, 0], "size": [28, 48], "rot": [0, 0, 180], "mat": "frost", "color": "#d4f2ff"},
+      {"id": "hg_bulb_bot", "shape": "cone", "parent": "hourglass", "pos": [0, 24, 0], "size": [28, 48], "mat": "frost", "color": "#d4f2ff"},
+      {"id": "hg_sand", "shape": "cone", "parent": "hourglass", "pos": [0, 34, 2], "size": [22, 28], "mat": "gold", "color": "$accent"},
+      {"id": "noise_a", "shape": "group", "pos": [364, 318, 30]},
+      {"id": "noise_a_head", "shape": "oval", "parent": "noise_a", "pos": [0, 10, 0], "size": [13, 11, 11], "mat": "gummy", "color": "#ff7a6b"},
+      {"id": "noise_a_stem", "shape": "capsule", "parent": "noise_a", "pos": [10, -7, 0], "size": [4, 32], "mat": "gummy", "color": "#ff7a6b"},
+      {"id": "noise_b", "shape": "group", "pos": [420, 306, 30]},
+      {"id": "noise_b_head", "shape": "oval", "parent": "noise_b", "pos": [0, 10, 0], "size": [13, 11, 11], "mat": "gummy", "color": "#ffa84c"},
+      {"id": "noise_b_stem", "shape": "capsule", "parent": "noise_b", "pos": [10, -7, 0], "size": [4, 32], "mat": "gummy", "color": "#ffa84c"},
+      {"id": "read_stand", "shape": "group", "pos": [842, 434, 34], "shadow": true},
+      {"id": "stand_lip", "shape": "box", "parent": "read_stand", "pos": [0, 44, 12], "size": [136, 16, 26], "bevel": 5, "mat": "wood", "color": "#a86938"},
+      {"id": "book_tilt", "shape": "group", "parent": "read_stand", "pos": [0, 8, 0], "rot": [0, 0, -10]},
+      {"id": "stand_board", "shape": "box", "parent": "book_tilt", "pos": [0, 0, -4], "size": [132, 82, 16], "bevel": 7, "mat": "wood", "color": "#c7864e"},
+      {"id": "book_pages", "shape": "box", "parent": "book_tilt", "pos": [6, 2, 10], "size": [96, 64, 12], "bevel": 3, "mat": "gummy", "color": "$sky"},
+      {"id": "story_book", "shape": "box", "parent": "book_tilt", "pos": [2, -2, 15], "size": [98, 68, 10], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "book_spine", "shape": "capsule", "parent": "book_tilt", "pos": [-46, -2, 14], "size": [8, 66], "mat": "gummy", "color": "#c94c3e"},
+      {"id": "book_emblem", "shape": "star", "parent": "book_tilt", "pos": [4, -4, 22], "size": [14, 14, 6], "mat": "gold", "color": "#ffd454"},
+      {"id": "easel_leg_l", "shape": "box", "pos": [544, 378, -22], "size": [18, 224, 18], "bevel": 5, "rot": [0, 0, 8], "mat": "wood", "color": "#c27e46"},
+      {"id": "easel_leg_r", "shape": "box", "pos": [676, 378, -22], "size": [18, 224, 18], "bevel": 5, "rot": [0, 0, -8], "mat": "wood", "color": "#c27e46"},
+      {"id": "easel_brace", "shape": "box", "pos": [610, 392, -16], "size": [146, 16, 22], "bevel": 5, "mat": "wood", "color": "#d99a5e"},
+      {"id": "easel_frame", "shape": "box", "pos": [610, 260, -12], "size": [200, 152, 18], "bevel": 7, "mat": "wood", "color": "#d69156"},
+      {"id": "easel_ledge", "shape": "box", "pos": [610, 338, 0], "size": [216, 18, 30], "bevel": 6, "mat": "wood", "color": "#e6af74"},
+      {"id": "easel_canvas", "shape": "box", "pos": [610, 260, -1], "size": [172, 124, 8], "bevel": 3, "mat": "gummy", "color": "$sky"},
+      {"id": "easel_pic", "shape": "card", "pos": [610, 260, 8], "size": [136, 102], "tex": "illus", "card": 834, "visible": false},
+      {"id": "focus_dot_1", "shape": "star", "pos": [528, 270, 18], "size": [19, 19, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "focus_dot_2", "shape": "star", "pos": [610, 200, 18], "size": [21, 21, 10], "mat": "glow", "color": "#73d1b8", "visible": false},
+      {"id": "focus_dot_3", "shape": "star", "pos": [692, 270, 18], "size": [19, 19, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "idea_bub_1", "shape": "group", "pos": [818, 222, 26], "visible": false},
+      {"id": "bub1_shell", "shape": "oval", "parent": "idea_bub_1", "pos": [0, 0, 0], "size": [34, 34, 24], "mat": "frost", "color": "#c7ecff"},
+      {"id": "bub1_star", "shape": "star", "parent": "idea_bub_1", "pos": [0, 0, 6], "size": [18, 18, 8], "mat": "glow", "color": "$accent"},
+      {"id": "idea_bub_2", "shape": "group", "pos": [928, 286, 26], "visible": false},
+      {"id": "bub2_shell", "shape": "oval", "parent": "idea_bub_2", "pos": [0, 0, 0], "size": [30, 30, 22], "mat": "frost", "color": "#d8f5e9"},
+      {"id": "bub2_star", "shape": "star", "parent": "idea_bub_2", "pos": [0, 0, 6], "size": [16, 16, 8], "mat": "glow", "color": "#ffdd66"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 832,
+      "char": "静",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "翻转安静的小沙漏",
+      "verb": "dial",
+      "goal": {
+        "node": "hourglass",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 180,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "noise_a", "prop": "scale", "to": [0.3, 0.3, 0.3]},
+          {"target": "noise_b", "prop": "scale", "to": [0.3, 0.3, 0.3]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "hourglass", "to": [0, 0, 180], "dur": 0.38, "ease": "out"},
+        {"op": "move", "target": "hg_sand", "to": [0, -34, 2], "dur": 0.45, "ease": "in_out"},
+        {"op": "rotate", "target": "hg_sand", "to": [0, 0, 180], "dur": 0.35},
+        {"op": "hide", "target": "noise_a", "pop": true, "dur": 0.28},
+        {"op": "hide", "target": "noise_b", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "tint", "target": "hg_sand", "color": "#ffe275", "glow": 0.75, "dur": 0.4},
+        {"op": "burst", "target": "hourglass", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 833,
+      "char": "认",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pinned"},
+      "cue": "把阅读架拉近摆好",
+      "verb": "slide",
+      "goal": {
+        "node": "read_stand",
+        "axis": "left",
+        "dist": 170,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "book_tilt", "prop": "rotate", "to": [0, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "read_stand", "to": [672, 434, 34], "dur": 0.32, "ease": "bounce"},
+        {"op": "rotate", "target": "book_tilt", "to": [0, 0, 0], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "focus_dot_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "focus_dot_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "focus_dot_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "read_stand", "style": "spark"}
+      ]
+    },
+    {
+      "card": 834,
+      "char": "专",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮画板上的小光点",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["focus_dot_1", "focus_dot_2", "focus_dot_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe575"
+      },
+      "effects": [
+        {"op": "show", "target": "easel_pic", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "idea_bub_1", "pop": true, "dur": 0.32, "delay": 0.15},
+        {"op": "show", "target": "idea_bub_2", "pop": true, "dur": 0.32, "delay": 0.24},
+        {"op": "actor", "target": "left", "pose": "look"},
+        {"op": "burst", "target": "easel_pic", "style": "star"}
+      ]
+    },
+    {
+      "card": 835,
+      "char": "思",
+      "voice": {"intro": "word_line", "hint": "line", "done": "complete"},
+      "cue": "轻点飘着的灵感泡泡",
+      "verb": "tap",
+      "goal": {
+        "targets": ["idea_bub_1", "idea_bub_2"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "swap_tex", "target": "easel_pic", "tex": "illus", "card": 835, "dur": 0.35},
+        {"op": "scale", "target": "idea_bub_1", "to": [1.18, 1.18, 1.18], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "idea_bub_2", "to": [1.18, 1.18, 1.18], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "idea_bub_1", "loop": "bob", "amp": 6.0, "speed": 2.4},
+        {"op": "anim", "target": "idea_bub_2", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "burst", "target": "idea_bub_1", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "focus_dot_2", "loop": "pulse", "amp": 0.15, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "easel_pic", "style": "flower"}
+    ]
+  }
+}

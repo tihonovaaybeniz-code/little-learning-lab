@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 266,
+  "title": "城堡棋盘",
+  "letters": "攻士战斗",
+  "backdrop": "desk",
+  "mood": "cool",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#5c8ee6",
+    "secondary": "#e87d68",
+    "accent": "#ffd059",
+    "ground": "#d8b48a",
+    "sky": "#fff8eb"
+  },
+  "summary": "立体城堡棋盘上，小兵顺格推进、勇士自城楼迎守，挥起白旗后转盘握手言和。",
+  "stage": {
+    "nodes": [
+      {"id": "board_base", "shape": "box", "pos": [660, 480, -16], "size": [640, 52, 136], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "tile_1", "shape": "box", "pos": [398, 448, 12], "size": [98, 16, 86], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "tile_2", "shape": "box", "pos": [502, 448, 12], "size": [98, 16, 86], "bevel": 4, "mat": "gummy", "color": "#8eb4ed"},
+      {"id": "tile_3", "shape": "box", "pos": [606, 448, 12], "size": [98, 16, 86], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "tile_4", "shape": "box", "pos": [710, 448, 12], "size": [98, 16, 86], "bevel": 4, "mat": "gummy", "color": "#8eb4ed"},
+      {"id": "gate_tower_l", "shape": "cyl", "pos": [804, 376, -8], "size": [26, 30, 156], "mat": "biscuit", "color": "#efe6da", "shadow": true},
+      {"id": "gate_tower_r", "shape": "cyl", "pos": [944, 376, -8], "size": [26, 30, 156], "mat": "biscuit", "color": "#efe6da", "shadow": true},
+      {"id": "gate_roof_l", "shape": "cone", "pos": [804, 260, -8], "size": [34, 76], "mat": "gummy", "color": "$primary"},
+      {"id": "gate_roof_r", "shape": "cone", "pos": [944, 260, -8], "size": [34, 76], "mat": "gummy", "color": "$primary"},
+      {"id": "gate_finial_l", "shape": "oval", "pos": [804, 218, -8], "size": [9, 9, 9], "mat": "gold", "color": "$accent"},
+      {"id": "gate_finial_r", "shape": "oval", "pos": [944, 218, -8], "size": [9, 9, 9], "mat": "gold", "color": "$accent"},
+      {"id": "gate_wall", "shape": "box", "pos": [874, 384, -18], "size": [128, 140, 52], "bevel": 6, "mat": "biscuit", "color": "#e2d8cb"},
+      {"id": "gate_top", "shape": "box", "pos": [874, 312, -10], "size": [132, 24, 68], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "gate_arch", "shape": "oval", "pos": [874, 390, 6], "size": [34, 38, 10], "mat": "slot", "color": "#434c6b"},
+      {"id": "gate_doorway", "shape": "box", "pos": [874, 422, 8], "size": [68, 64, 14], "bevel": 4, "mat": "slot", "color": "#434c6b"},
+      {"id": "gate_crest", "shape": "star", "pos": [874, 338, 13], "size": [12, 12, 6], "mat": "gold", "color": "$accent"},
+      {"id": "pawn_piece", "shape": "group", "pos": [398, 396, 28], "shadow": true},
+      {"id": "pawn_base", "shape": "cyl", "parent": "pawn_piece", "pos": [0, 36, 0], "size": [28, 34, 16], "mat": "gold", "color": "$accent"},
+      {"id": "pawn_body", "shape": "cyl", "parent": "pawn_piece", "pos": [0, 8, 0], "size": [16, 26, 44], "mat": "gummy", "color": "$secondary"},
+      {"id": "pawn_head", "shape": "oval", "face": "smile", "parent": "pawn_piece", "pos": [0, -24, 2], "size": [20, 20, 20], "mat": "biscuit", "color": "#ffe6cf"},
+      {"id": "pawn_helm", "shape": "oval", "parent": "pawn_piece", "pos": [0, -38, -2], "size": [22, 13, 21], "mat": "gummy", "color": "$secondary"},
+      {"id": "pawn_shield", "shape": "oval", "parent": "pawn_piece", "pos": [18, 10, 18], "size": [12, 16, 6], "mat": "gold", "color": "$accent"},
+      {"id": "warrior_piece", "shape": "group", "pos": [874, 252, -4], "shadow": true},
+      {"id": "warrior_base", "shape": "cyl", "parent": "warrior_piece", "pos": [0, 40, 0], "size": [28, 34, 16], "mat": "gold", "color": "$accent"},
+      {"id": "warrior_body", "shape": "cyl", "parent": "warrior_piece", "pos": [0, 10, 0], "size": [18, 28, 46], "mat": "gummy", "color": "$primary"},
+      {"id": "warrior_cape", "shape": "oval", "parent": "warrior_piece", "pos": [0, 14, -18], "size": [30, 26, 10], "mat": "gummy", "color": "#3d66b8"},
+      {"id": "warrior_head", "shape": "oval", "face": "smile", "parent": "warrior_piece", "pos": [0, -24, 2], "size": [21, 21, 21], "mat": "biscuit", "color": "#ffe6cf"},
+      {"id": "warrior_helm", "shape": "oval", "parent": "warrior_piece", "pos": [0, -39, -2], "size": [23, 14, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "warrior_plume", "shape": "cone", "parent": "warrior_piece", "pos": [0, -58, -2], "size": [10, 24], "mat": "gold", "color": "$accent"},
+      {"id": "warrior_shield", "shape": "box", "parent": "warrior_piece", "pos": [-20, 12, 20], "size": [22, 30, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "guard_slot", "shape": "torus", "pos": [710, 424, 34], "size": [14, 36], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "peace_flag", "shape": "group", "pos": [874, 256, 20], "visible": false},
+      {"id": "flag_pole", "shape": "capsule", "parent": "peace_flag", "pos": [-16, 12, 0], "size": [6, 76], "mat": "wood", "color": "$ground"},
+      {"id": "flag_cloth", "shape": "box", "parent": "peace_flag", "pos": [18, -14, 4], "size": [64, 42, 8], "bevel": 3, "mat": "biscuit", "color": "#ffffff"},
+      {"id": "flag_star", "shape": "star", "parent": "peace_flag", "pos": [18, -14, 10], "size": [13, 13, 6], "mat": "gold", "color": "$accent"},
+      {"id": "peace_wheel", "shape": "group", "pos": [606, 480, 58], "rot": [0, 0, -60], "visible": false},
+      {"id": "wheel_ring", "shape": "torus", "parent": "peace_wheel", "pos": [0, 0, 0], "size": [14, 34], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_knob", "shape": "oval", "parent": "peace_wheel", "pos": [0, -24, 8], "size": [11, 11, 11], "mat": "gummy", "color": "$secondary"},
+      {"id": "peace_heart", "shape": "heart", "pos": [606, 316, 56], "size": [28], "mat": "glow", "color": "#ff7b9c", "visible": false},
+      {"id": "handshake_card", "shape": "card", "pos": [410, 224, 28], "size": [128, 96], "tex": "illus", "card": 1067, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1064,
+      "char": "攻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推小兵向前走",
+      "verb": "slide",
+      "goal": {
+        "node": "pawn_piece",
+        "axis": "right",
+        "dist": 104,
+        "threshold": 0.52,
+        "hit_r": 86,
+        "follow": [
+          {"target": "tile_2", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "pawn_piece", "to": [502, 396, 28], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "guard_slot", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "tile_2", "color": "#ffd982", "glow": 0.55, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "look"},
+        {"op": "burst", "target": "pawn_piece", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1065,
+      "char": "士",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "请勇士守城门",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "warrior_piece", "to": "guard_slot", "snap_r": 110}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "warrior_piece", "to": [710, 392, 28], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "guard_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "peace_flag", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "tint", "target": "gate_top", "color": "#8eb8ff", "glow": 0.45, "dur": 0.35},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "warrior_piece", "style": "star"}
+      ]
+    },
+    {
+      "card": 1066,
+      "char": "战",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点白旗结束棋局",
+      "verb": "tap",
+      "goal": {
+        "targets": ["peace_flag"],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "rotate", "target": "peace_flag", "to": [0, 0, -14], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "peace_flag", "loop": "sway", "amp": 8.0, "speed": 2.5},
+        {"op": "move", "target": "pawn_piece", "to": [546, 396, 28], "arc": 22, "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "warrior_piece", "to": [666, 392, 28], "arc": 22, "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "peace_wheel", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "peace_flag", "style": "flower"}
+      ]
+    },
+    {
+      "card": 1067,
+      "char": "斗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转盘握手言和",
+      "verb": "dial",
+      "goal": {
+        "node": "peace_wheel",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "pawn_piece", "prop": "move", "to": [572, 396, 28]},
+          {"target": "warrior_piece", "prop": "move", "to": [640, 392, 28]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "pawn_piece", "to": [572, 396, 28], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "warrior_piece", "to": [640, 392, 28], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "peace_wheel", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "peace_heart", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "handshake_card", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "anim", "target": "peace_heart", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "burst", "target": "peace_heart", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "great",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "pawn_piece", "loop": "bob", "amp": 5.0, "speed": 3.0},
+      {"op": "anim", "target": "warrior_piece", "loop": "bob", "amp": 5.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "handshake_card", "style": "star"}
+    ]
+  }
+}

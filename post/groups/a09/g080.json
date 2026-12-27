@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 80,
+  "title": "球儿飞",
+  "letters": "打拍踢传",
+  "backdrop": "land09",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26b5b",
+    "secondary": "#4ab8b2",
+    "accent": "#ffc947",
+    "ground": "#6fc478",
+    "sky": "#fff5df"
+  },
+  "summary": "操场四球接力：挥拍打乒乓、连拍小篮球、踢球进门再把彩球传给伙伴。",
+  "stage": {
+    "nodes": [
+      {"id": "turf_pad", "shape": "box", "pos": [640, 488, -28], "size": [636, 40, 108], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "court_pad", "shape": "box", "pos": [668, 464, -14], "size": [184, 16, 74], "bevel": 6, "mat": "wood", "color": "#efb97b"},
+      {"id": "bounce_ring", "shape": "torus", "pos": [668, 456, 8], "size": [26, 36], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "pp_table", "shape": "group", "pos": [454, 384, -8], "shadow": true},
+      {"id": "pp_top", "shape": "box", "parent": "pp_table", "pos": [0, -26, 0], "size": [216, 22, 92], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "pp_line", "shape": "box", "parent": "pp_table", "pos": [0, -38, 2], "size": [200, 6, 10], "bevel": 2, "mat": "biscuit", "color": "$sky"},
+      {"id": "pp_leg_l", "shape": "box", "parent": "pp_table", "pos": [-78, 36, -4], "size": [20, 104, 56], "bevel": 5, "mat": "wood", "color": "#c97f45"},
+      {"id": "pp_leg_r", "shape": "box", "parent": "pp_table", "pos": [78, 36, -4], "size": [20, 104, 56], "bevel": 5, "mat": "wood", "color": "#c97f45"},
+      {"id": "pp_brace", "shape": "capsule", "parent": "pp_table", "pos": [0, 50, -4], "size": [7, 152], "rot": [0, 0, 90], "mat": "wood", "color": "#b56e39"},
+      {"id": "pp_net_post", "shape": "cyl", "parent": "pp_table", "pos": [4, -52, 34], "size": [5, 6, 36], "mat": "gold", "color": "$accent"},
+      {"id": "pp_net", "shape": "box", "parent": "pp_table", "pos": [4, -50, 4], "size": [8, 28, 76], "bevel": 3, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "court_btn", "shape": "cyl", "pos": [526, 344, 18], "size": [18, 22, 10], "mat": "gummy", "color": "$accent", "shadow": false},
+      {"id": "paddle_rig", "shape": "group", "parent": "pp_table", "pos": [-110, -24, 48], "rot": [0, 0, -44]},
+      {"id": "paddle_hub", "shape": "cyl", "parent": "paddle_rig", "pos": [0, 0, 0], "size": [13, 13, 24], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "paddle_grip", "shape": "capsule", "parent": "paddle_rig", "pos": [0, -16, 4], "size": [8, 38], "mat": "wood", "color": "#d4844a"},
+      {"id": "paddle_face", "shape": "oval", "parent": "paddle_rig", "pos": [0, -56, 6], "size": [30, 34, 11], "mat": "gummy", "color": "$primary"},
+      {"id": "ping_ball", "shape": "oval", "pos": [404, 316, 44], "size": [14, 14, 14], "mat": "glow", "color": "#fff4cc", "shadow": false},
+      {"id": "ball_rack", "shape": "group", "pos": [764, 344, -4], "shadow": true},
+      {"id": "rack_base", "shape": "box", "parent": "ball_rack", "pos": [38, 116, -8], "size": [62, 24, 56], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "rack_pole", "shape": "cyl", "parent": "ball_rack", "pos": [38, 6, -10], "size": [11, 13, 210], "mat": "wood", "color": "#c97f45"},
+      {"id": "rack_arm", "shape": "capsule", "parent": "ball_rack", "pos": [18, -69, -8], "size": [8, 56], "rot": [0, 0, -57], "mat": "wood", "color": "#dfa163"},
+      {"id": "rack_board", "shape": "box", "parent": "ball_rack", "pos": [-2, -98, -8], "size": [22, 86, 78], "bevel": 7, "mat": "biscuit", "color": "$sky"},
+      {"id": "rack_mark", "shape": "box", "parent": "ball_rack", "pos": [-13, -94, -6], "size": [6, 38, 36], "bevel": 2, "mat": "gummy", "color": "$primary"},
+      {"id": "rack_hoop", "shape": "torus", "parent": "ball_rack", "pos": [-42, -74, 2], "size": [26, 33], "rot": [76, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "rack_net", "shape": "cyl", "parent": "ball_rack", "pos": [-42, -50, 2], "size": [26, 17, 42], "mat": "frost", "color": "#fff5e2"},
+      {"id": "hoop_star", "shape": "star", "parent": "ball_rack", "pos": [0, -148, -8], "size": [18, 18, 10], "mat": "gold", "color": "$accent"},
+      {"id": "bball_grp", "shape": "oval", "pos": [668, 396, 34], "size": [32, 32, 32], "mat": "gummy", "color": "#ff8533", "visible": false, "shadow": true},
+      {"id": "bball_seam", "shape": "torus", "parent": "bball_grp", "pos": [0, 0, 0], "size": [30, 32.5], "rot": [74, 24, 0], "mat": "slot", "color": "#5c2e1c"},
+      {"id": "goal_frame", "shape": "group", "pos": [906, 422, 6], "shadow": true},
+      {"id": "goal_post_l", "shape": "capsule", "parent": "goal_frame", "pos": [-44, 0, 14], "size": [7, 94], "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "goal_post_r", "shape": "capsule", "parent": "goal_frame", "pos": [44, 0, 14], "size": [7, 94], "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "goal_bar", "shape": "capsule", "parent": "goal_frame", "pos": [0, -44, 14], "size": [8, 100], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "goal_net", "shape": "box", "parent": "goal_frame", "pos": [4, 2, -10], "size": [82, 82, 42], "bevel": 6, "mat": "frost", "color": "#e6f6ff"},
+      {"id": "goal_star", "shape": "star", "pos": [906, 348, 30], "size": [24, 24, 12], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "soccer_ball", "shape": "oval", "pos": [408, 444, 42], "size": [28, 28, 28], "mat": "biscuit", "color": "#fff8eb", "visible": false, "shadow": true},
+      {"id": "soccer_patch", "shape": "star", "parent": "soccer_ball", "pos": [0, 0, 24], "size": [14, 14, 6], "mat": "gummy", "color": "#3f659c"},
+      {"id": "pass_ball", "shape": "oval", "pos": [758, 376, 48], "size": [28, 28, 28], "mat": "gummy", "color": "#ff729f", "visible": false, "shadow": false},
+      {"id": "pass_heart", "shape": "heart", "parent": "pass_ball", "pos": [0, -2, 24], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "pass_hoop", "shape": "torus", "pos": [342, 434, 42], "size": [32, 42], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "story_pic", "shape": "card", "pos": [592, 198, 22], "size": [128, 96], "tex": "illus", "card": 323, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 320,
+      "char": "打",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挥拍打乒乓",
+      "verb": "dial",
+      "goal": {
+        "node": "paddle_rig",
+        "axis": "z",
+        "from_deg": -44,
+        "to_deg": 36,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "ping_ball", "prop": "move", "to": [468, 286, 36]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "paddle_rig", "to": [0, 0, 36], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "ping_ball", "to": [526, 328, 24], "arc": 56, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "court_btn", "to": [1.14, 0.56, 1.14], "dur": 0.22, "delay": 0.2},
+        {"op": "show", "target": "bounce_ring", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "bball_grp", "pop": true, "dur": 0.35, "delay": 0.26},
+        {"op": "burst", "target": "court_btn", "style": "spark", "delay": 0.18}
+      ]
+    },
+    {
+      "card": 321,
+      "char": "拍",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "连拍小篮球",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bball_grp"],
+        "taps_each": 3,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "scale", "target": "bounce_ring", "to": [1.16, 1.16, 1.16], "dur": 0.18, "ease": "bounce"},
+        {"op": "burst", "target": "bball_grp", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "bball_grp", "to": [722, 268, 12], "arc": 102, "dur": 0.52, "ease": "bounce"},
+        {"op": "hide", "target": "bounce_ring", "pop": true, "dur": 0.24, "delay": 0.16},
+        {"op": "anim", "target": "hoop_star", "loop": "spin", "speed": 2.8},
+        {"op": "show", "target": "soccer_ball", "pop": true, "dur": 0.35, "delay": 0.34},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "rack_hoop", "style": "star", "delay": 0.28}
+      ]
+    },
+    {
+      "card": 322,
+      "char": "踢",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "一脚踢进球",
+      "verb": "slide",
+      "goal": {
+        "node": "soccer_ball",
+        "axis": "right",
+        "dist": 320,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "soccer_patch", "prop": "rotate", "to": [0, 0, 240]},
+          {"target": "goal_net", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "soccer_ball", "to": [894, 440, 16], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "show", "target": "goal_star", "pop": true, "dur": 0.32, "delay": 0.18},
+        {"op": "anim", "target": "goal_star", "loop": "spin", "speed": 2.4},
+        {"op": "show", "target": "pass_ball", "pop": true, "dur": 0.32, "delay": 0.28},
+        {"op": "show", "target": "pass_hoop", "pop": true, "dur": 0.32, "delay": 0.34},
+        {"op": "burst", "target": "goal_frame", "style": "star", "delay": 0.18}
+      ]
+    },
+    {
+      "card": 323,
+      "char": "传",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把球传给伙伴",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "pass_ball", "to": "pass_hoop", "snap_r": 110}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "pass_ball", "to": [342, 428, 48], "arc": 72, "dur": 0.4, "ease": "bounce"},
+        {"op": "tint", "target": "pass_hoop", "color": "#ffe169", "glow": 1.0, "dur": 0.35},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "anim", "target": "pass_ball", "loop": "bob", "amp": 7.0, "speed": 2.8},
+        {"op": "burst", "target": "pass_hoop", "style": "heart", "delay": 0.16}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bball_grp", "loop": "bob", "amp": 7.0, "speed": 3.0},
+      {"op": "anim", "target": "ping_ball", "loop": "pulse", "amp": 0.12, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

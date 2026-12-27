@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 18,
+  "title": "欢迎回来",
+  "letters": "进出开关",
+  "backdrop": "land02",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f28b50",
+    "secondary": "#5c8ed6",
+    "accent": "#ffd04d",
+    "ground": "#cf8d56",
+    "sky": "#ffe8be"
+  },
+  "summary": "黄昏暖屋玄关：沿轨推门迎爸爸回家、袋中拿毛绒小熊、拧发条开礼盒、关门点亮暖灯。",
+  "stage": {
+    "nodes": [
+      {"id": "hall_floor", "shape": "box", "pos": [640, 502, -4], "size": [640, 32, 172], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "hall_wall", "shape": "box", "pos": [640, 324, -64], "size": [624, 324, 24], "bevel": 10, "mat": "biscuit", "color": "#faead2"},
+      {"id": "door_track", "shape": "box", "pos": [476, 216, -4], "size": [292, 18, 26], "bevel": 6, "mat": "wood", "color": "#9e5b2e"},
+      {"id": "door_frame", "shape": "box", "pos": [532, 354, -44], "size": [164, 264, 22], "bevel": 8, "mat": "wood", "color": "#b86e3c"},
+      {"id": "door_opening", "shape": "box", "pos": [532, 358, -30], "size": [136, 244, 12], "bevel": 5, "mat": "glow", "color": "#ffd694"},
+      {"id": "hall_console", "shape": "box", "pos": [795, 428, -14], "size": [284, 92, 76], "bevel": 8, "mat": "wood", "color": "#d68c4e", "shadow": true},
+      {"id": "console_top", "shape": "box", "pos": [795, 378, -10], "size": [302, 16, 86], "bevel": 6, "mat": "wood", "color": "#ebb276"},
+      {"id": "console_drawer", "shape": "box", "pos": [795, 428, 25], "size": [252, 62, 10], "bevel": 4, "mat": "wood", "color": "#e29f62"},
+      {"id": "drawer_knob_l", "shape": "oval", "pos": [732, 428, 33], "size": [7, 7, 6], "mat": "gold", "color": "$accent"},
+      {"id": "drawer_knob_r", "shape": "oval", "pos": [858, 428, 33], "size": [7, 7, 6], "mat": "gold", "color": "$accent"},
+      {"id": "console_leg_l", "shape": "cyl", "pos": [678, 478, -8], "size": [11, 9, 16], "mat": "wood", "color": "#a45c2c"},
+      {"id": "console_leg_r", "shape": "cyl", "pos": [912, 478, -8], "size": [11, 9, 16], "mat": "wood", "color": "#a45c2c"},
+      {"id": "hall_lamp", "shape": "group", "pos": [914, 326, 8]},
+      {"id": "lamp_stem", "shape": "cyl", "parent": "hall_lamp", "pos": [0, 23, 0], "size": [7, 18, 42], "mat": "wood", "color": "#b56e38"},
+      {"id": "lamp_shade", "shape": "cyl", "parent": "hall_lamp", "pos": [0, -10, 0], "size": [16, 30, 32], "mat": "biscuit", "color": "$sky"},
+      {"id": "lamp_bulb", "shape": "oval", "parent": "hall_lamp", "pos": [0, 8, 6], "size": [10, 10, 10], "mat": "glow", "color": "#ffd466"},
+      {"id": "entry_door", "shape": "group", "pos": [532, 356, -4], "shadow": true},
+      {"id": "door_body", "shape": "box", "parent": "entry_door", "pos": [0, 0, 0], "size": [140, 250, 16], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "door_win", "shape": "box", "parent": "entry_door", "pos": [0, -54, 10], "size": [84, 68, 6], "bevel": 2, "mat": "frost", "color": "#ffecc0"},
+      {"id": "door_pull", "shape": "capsule", "parent": "entry_door", "pos": [44, 12, 14], "size": [8, 52], "mat": "gold", "color": "$accent"},
+      {"id": "papa_doll", "shape": "group", "pos": [532, 416, -16], "visible": false},
+      {"id": "papa_coat", "shape": "cyl", "parent": "papa_doll", "pos": [0, 28, 0], "size": [24, 32, 72], "mat": "gummy", "color": "$secondary"},
+      {"id": "papa_head", "shape": "oval", "face": "smile", "parent": "papa_doll", "pos": [0, -24, 4], "size": [26, 26, 24], "mat": "biscuit", "color": "#ffd8b8"},
+      {"id": "papa_hat", "shape": "cone", "parent": "papa_doll", "pos": [0, -52, 2], "size": [26, 22], "mat": "wood", "color": "#8f5432"},
+      {"id": "toy_bag", "shape": "cyl", "pos": [712, 342, 12], "size": [40, 34, 56], "mat": "biscuit", "color": "#ffdf9e", "shadow": true},
+      {"id": "bag_rim", "shape": "torus", "parent": "toy_bag", "pos": [0, -26, 4], "size": [32, 40], "rot": [74, 0, 0], "mat": "biscuit", "color": "#f08a6c"},
+      {"id": "bag_bear", "shape": "group", "pos": [712, 294, 34]},
+      {"id": "bbear_body", "shape": "oval", "parent": "bag_bear", "pos": [0, 14, 0], "size": [20, 20, 18], "mat": "biscuit", "color": "#c97e48"},
+      {"id": "bbear_head", "shape": "oval", "face": "muzzle", "parent": "bag_bear", "pos": [0, -10, 4], "size": [19, 17, 17], "mat": "biscuit", "color": "#d68c54"},
+      {"id": "bbear_ear_l", "shape": "oval", "parent": "bag_bear", "pos": [-13, -24, 2], "size": [7, 7, 6], "mat": "biscuit", "color": "#b36a36"},
+      {"id": "bbear_ear_r", "shape": "oval", "parent": "bag_bear", "pos": [13, -24, 2], "size": [7, 7, 6], "mat": "biscuit", "color": "#b36a36"},
+      {"id": "bbear_paw_l", "shape": "oval", "parent": "bag_bear", "pos": [-18, 12, 10], "size": [7, 6, 7], "mat": "biscuit", "color": "#e4a874"},
+      {"id": "bbear_paw_r", "shape": "oval", "parent": "bag_bear", "pos": [18, 12, 10], "size": [7, 6, 7], "mat": "biscuit", "color": "#e4a874"},
+      {"id": "bear_spot", "shape": "torus", "pos": [614, 474, 48], "size": [28, 38], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "gift_box", "shape": "group", "pos": [824, 336, 22], "visible": false},
+      {"id": "gift_base", "shape": "box", "parent": "gift_box", "pos": [0, 6, 0], "size": [84, 56, 66], "bevel": 8, "mat": "gummy", "color": "#55c7b2"},
+      {"id": "gift_ribbon", "shape": "box", "parent": "gift_box", "pos": [0, 6, 32], "size": [16, 56, 6], "bevel": 2, "mat": "gummy", "color": "#ff7b89"},
+      {"id": "gift_lid", "shape": "box", "parent": "gift_box", "pos": [0, -24, 2], "size": [94, 20, 74], "bevel": 7, "mat": "gummy", "color": "#ff7b89"},
+      {"id": "gift_key", "shape": "oval", "pos": [824, 296, 44], "size": [12, 12, 12], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "key_wing", "shape": "capsule", "parent": "gift_key", "pos": [0, 0, -2], "size": [8, 56], "rot": [0, 0, 90], "mat": "gold", "color": "#ffd24c"},
+      {"id": "gift_star", "shape": "star", "pos": [824, 316, 48], "size": [28, 28, 12], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 72,
+      "char": "进",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开门，请爸爸进来",
+      "verb": "slide",
+      "goal": {
+        "node": "entry_door",
+        "axis": "left",
+        "dist": 124,
+        "threshold": 0.55,
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "entry_door", "to": [408, 356, -4], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "papa_doll", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "papa_doll", "to": [532, 422, 44], "arc": 22, "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "bear_spot", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "gift_box", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "gift_key", "pop": true, "dur": 0.3, "delay": 0.25},
+        {"op": "burst", "target": "papa_doll", "style": "heart"}
+      ]
+    },
+    {
+      "card": 73,
+      "char": "出",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "从袋子里拿出小熊",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bag_bear", "to": "bear_spot", "snap_r": 110, "drop_offset": [0, -22, 4]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "bag_bear", "to": [614, 452, 52], "arc": 42, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "bag_bear", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "bear_spot", "pop": true, "dur": 0.22},
+        {"op": "anim", "target": "bag_bear", "loop": "bob", "amp": 5.0, "speed": 2.8},
+        {"op": "tint", "target": "gift_key", "glow": 1.0, "dur": 0.3},
+        {"op": "burst", "target": "bag_bear", "style": "star"}
+      ]
+    },
+    {
+      "card": 74,
+      "char": "开",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧动礼盒发条打开礼物",
+      "verb": "dial",
+      "goal": {
+        "node": "gift_key",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "gift_lid", "prop": "move", "to": [0, -52, 2]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "gift_key", "to": [0, 0, 150], "dur": 0.28, "ease": "out"},
+        {"op": "hide", "target": "gift_key", "pop": true, "dur": 0.2, "delay": 0.14},
+        {"op": "move", "target": "gift_lid", "to": [-52, -58, 2], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "gift_lid", "to": [0, 0, -34], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "gift_star", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "gift_star", "to": [824, 248, 58], "arc": 20, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "gift_star", "loop": "spin", "amp": 12.0, "speed": 2.2},
+        {"op": "tint", "target": "door_pull", "glow": 1.2, "dur": 0.35},
+        {"op": "burst", "target": "gift_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 75,
+      "char": "关",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把敞开的大门轻轻关上",
+      "verb": "slide",
+      "goal": {
+        "node": "entry_door",
+        "axis": "right",
+        "dist": 124,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "lamp_bulb", "prop": "glow", "to": 1.4}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "entry_door", "to": [532, 356, -4], "dur": 0.32, "ease": "out"},
+        {"op": "scale", "target": "hall_lamp", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "lamp_shade", "color": "#fff0b5", "glow": 0.9, "dur": 0.4},
+        {"op": "tint", "target": "lamp_bulb", "color": "#ffe275", "glow": 1.4, "dur": 0.4},
+        {"op": "anim", "target": "papa_doll", "loop": "sway", "amp": 5.0, "speed": 2.0},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "hall_lamp", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "gift_star", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "papa_doll", "style": "heart"}
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 138,
+  "title": "树枝变身",
+  "letters": "折断丫棍",
+  "backdrop": "land14",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#a9714b",
+    "secondary": "#6cb889",
+    "accent": "#ffd256",
+    "ground": "#f2f7fc",
+    "sky": "#d8ecfb"
+  },
+  "summary": "积雪压落树枝后捡上木桩，立起成小树枝丫再点化变身魔法小棍子。",
+  "stage": {
+    "nodes": [
+      {"id": "glade_base", "shape": "box", "pos": [640, 512, -52], "size": [630, 62, 74], "bevel": 24, "mat": "gummy", "color": "#e6f2fb", "shadow": true},
+      {"id": "glade_hill_l", "shape": "oval", "pos": [370, 486, -68], "size": [152, 54, 28], "mat": "gummy", "color": "#f3f9ff"},
+      {"id": "glade_hill_r", "shape": "oval", "pos": [885, 484, -68], "size": [155, 56, 28], "mat": "gummy", "color": "$ground"},
+      {"id": "glade_mound", "shape": "oval", "pos": [590, 502, -32], "size": [138, 36, 18], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [342, 392, -16], "size": [28, 36, 198], "mat": "wood", "color": "#8e5d3d", "shadow": true},
+      {"id": "tree_bough", "shape": "capsule", "parent": "tree_trunk", "pos": [76, -86, 4], "size": [12, 128], "rot": [0, 0, 72], "mat": "wood", "color": "#8a5a3a"},
+      {"id": "tree_crown_b", "shape": "oval", "parent": "tree_trunk", "pos": [-6, -118, -4], "size": [108, 66, 36], "mat": "leaf", "color": "$secondary"},
+      {"id": "tree_crown_r", "shape": "oval", "parent": "tree_trunk", "pos": [94, -142, -8], "size": [80, 50, 28], "mat": "leaf", "color": "#5fa97d"},
+      {"id": "tree_crown_t", "shape": "oval", "parent": "tree_trunk", "pos": [-10, -172, 2], "size": [84, 52, 30], "mat": "leaf", "color": "#72bf8f"},
+      {"id": "tree_snow_cap", "shape": "oval", "parent": "tree_trunk", "pos": [-8, -198, 12], "size": [74, 24, 18], "mat": "gummy", "color": "#f5faff"},
+      {"id": "branch_group", "shape": "group", "pos": [486, 282, 34], "rot": [0, 0, 56], "shadow": true},
+      {"id": "branch_stem", "shape": "capsule", "parent": "branch_group", "pos": [0, 0, 0], "size": [10, 118], "mat": "wood", "color": "$primary"},
+      {"id": "branch_fork_l", "shape": "capsule", "parent": "branch_group", "pos": [-20, -24, 2], "size": [7.5, 56], "rot": [0, 0, -40], "mat": "wood", "color": "$primary"},
+      {"id": "branch_fork_r", "shape": "capsule", "parent": "branch_group", "pos": [20, -20, 2], "size": [7.5, 52], "rot": [0, 0, 40], "mat": "wood", "color": "$primary"},
+      {"id": "sprout_l", "shape": "oval", "parent": "branch_group", "pos": [-38, -48, 6], "size": [12, 8, 8], "rot": [0, 0, -35], "mat": "leaf", "color": "#79c993"},
+      {"id": "sprout_r", "shape": "oval", "parent": "branch_group", "pos": [38, -42, 6], "size": [12, 8, 8], "rot": [0, 0, 35], "mat": "leaf", "color": "#79c993"},
+      {"id": "wand_ribbon", "shape": "torus", "parent": "branch_group", "pos": [0, -44, 8], "size": [10, 18], "rot": [76, 0, 0], "mat": "gummy", "color": "#f47b8c", "visible": false},
+      {"id": "wand_star", "shape": "star", "parent": "branch_group", "pos": [0, -70, 10], "size": [28, 28, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "snow_load", "shape": "oval", "pos": [496, 258, 44], "size": [42, 24, 20], "mat": "gummy", "color": "#f7fbff", "shadow": true},
+      {"id": "stump_base", "shape": "cyl", "pos": [775, 466, -12], "size": [36, 44, 68], "mat": "wood", "color": "#a86c40", "shadow": true},
+      {"id": "stump_top", "shape": "cyl", "parent": "stump_base", "pos": [0, -34, 0], "size": [34, 34, 8], "mat": "gummy", "color": "#f3d7a8"},
+      {"id": "stump_root", "shape": "oval", "parent": "stump_base", "pos": [-30, 26, 8], "size": [18, 12, 14], "mat": "wood", "color": "#965d35"},
+      {"id": "stump_slot", "shape": "torus", "pos": [775, 424, 24], "size": [24, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "stump_flower_l", "shape": "oval", "pos": [718, 492, 36], "size": [13, 13, 10], "mat": "gummy", "color": "#ffca58", "visible": false},
+      {"id": "stump_flower_r", "shape": "oval", "pos": [832, 494, 36], "size": [13, 13, 10], "mat": "gummy", "color": "#f58796", "visible": false},
+      {"id": "mini_pine_trunk", "shape": "cyl", "pos": [868, 444, -52], "size": [8, 11, 56], "mat": "wood", "color": "#8f5f3e"},
+      {"id": "mini_pine_top", "shape": "cone", "parent": "mini_pine_trunk", "pos": [0, -40, 2], "size": [34, 66], "mat": "leaf", "color": "#519776"},
+      {"id": "bush_main", "shape": "oval", "pos": [932, 468, -14], "size": [54, 38, 26], "mat": "leaf", "color": "#4f946d", "shadow": true},
+      {"id": "bush_side", "shape": "oval", "parent": "bush_main", "pos": [-46, 12, 6], "size": [36, 26, 20], "mat": "leaf", "color": "#61ab80"},
+      {"id": "bush_snow", "shape": "oval", "parent": "bush_main", "pos": [2, -26, 8], "size": [38, 15, 16], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "berry_1", "shape": "oval", "parent": "bush_main", "pos": [-14, -4, 24], "size": [7, 7, 6], "mat": "gummy", "color": "#ef6259"},
+      {"id": "berry_2", "shape": "oval", "parent": "bush_main", "pos": [16, 4, 24], "size": [7, 7, 6], "mat": "gummy", "color": "#ef6259"},
+      {"id": "spark_1", "shape": "star", "pos": [675, 290, 64], "size": [20, 20, 8], "mat": "glow", "color": "#ffe578", "visible": false},
+      {"id": "spark_2", "shape": "star", "pos": [775, 230, 64], "size": [22, 22, 8], "mat": "glow", "color": "#ffe578", "visible": false},
+      {"id": "spark_3", "shape": "star", "pos": [875, 290, 64], "size": [20, 20, 8], "mat": "glow", "color": "#ffe578", "visible": false},
+      {"id": "wand_card", "shape": "card", "pos": [525, 222, 34], "size": [128, 96], "tex": "illus", "card": 555, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 552,
+      "char": "折",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "推雪把树枝压断",
+      "verb": "slide",
+      "goal": {
+        "node": "snow_load",
+        "axis": "down",
+        "dist": 224,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "branch_group", "prop": "rotate", "to": [0, 0, 82]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "snow_load", "to": [496, 488, 32], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "snow_load", "to": [1.32, 0.56, 1.15], "dur": 0.3},
+        {"op": "move", "target": "branch_group", "to": [548, 476, 44], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "branch_group", "to": [0, 0, 78], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "stump_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "burst", "target": "branch_group", "style": "snow"}
+      ]
+    },
+    {
+      "card": 553,
+      "char": "断",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "捡起小断枝",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "branch_group", "to": "stump_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "branch_group", "to": [775, 412, 44], "arc": 60, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "stump_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "stump_flower_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "stump_flower_r", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "branch_group", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 554,
+      "char": "丫",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转正小枝丫",
+      "verb": "dial",
+      "goal": {
+        "node": "branch_group",
+        "axis": "z",
+        "from_deg": 78,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "branch_group", "prop": "move", "to": [775, 368, 44]},
+          {"target": "sprout_l", "prop": "scale", "to": [1.4, 1.4, 1.4]},
+          {"target": "sprout_r", "prop": "scale", "to": [1.4, 1.4, 1.4]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "branch_group", "to": [775, 368, 44], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "branch_group", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_l", "to": [1.45, 1.45, 1.45], "dur": 0.3},
+        {"op": "scale", "target": "sprout_r", "to": [1.45, 1.45, 1.45], "dur": 0.3},
+        {"op": "show", "target": "spark_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "spark_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "spark_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "branch_group", "style": "spark"}
+      ]
+    },
+    {
+      "card": 555,
+      "char": "棍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "变身魔法棍",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["spark_1", "spark_2", "spark_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#fff09c"
+      },
+      "effects": [
+        {"op": "hide", "target": "branch_fork_l", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "branch_fork_r", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "sprout_l", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "sprout_r", "pop": true, "dur": 0.2},
+        {"op": "tint", "target": "branch_stem", "color": "#e6a34c", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "wand_ribbon", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "wand_star", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "anim", "target": "branch_group", "loop": "bob", "amp": 7.0, "speed": 2.2},
+        {"op": "show", "target": "wand_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "wand_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wand_star", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "wand_card", "style": "flower"}
+    ]
+  }
+}

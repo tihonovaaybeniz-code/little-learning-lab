@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>小芽识字邮局 · 心愿桥</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;user-select:none;touch-action:manipulation}
+body{margin:0;background:#153b41;display:grid;height:100dvh;place-items:center;overflow:hidden;font-family:"PingFang SC",sans-serif}
+main{overflow:hidden;position:relative;width:min(100vw,177.77778dvh);aspect-ratio:16/9;background:center/cover url(BACKGROUND);container-type:inline-size}
+canvas{width:100%;height:100%;display:block}
+button{cursor:pointer;position:absolute;border:0;color:#783d29;font-family:inherit}
+button:focus-visible{outline:.3cqw solid white;outline-offset:.3cqw}
+.round,#again{background:linear-gradient(#fffcdf,#ffe5b6);border:.23cqw solid #fffbec;box-shadow:0 .28cqw #d6965a,0 .55cqw .65cqw #83430a52;top:3.7%;border-radius:8cqw;width:5.6cqw;height:5.6cqw;padding:1.15cqw;color:#ea6549}
+#reset{left:2.2%}#speak{right:2.2%}svg{width:100%;height:100%;display:block}
+.hit{background:none;transform:translate(-50%,-50%);left:50%;height:15%;border-radius:8cqw}
+.stamp{width:11cqw;height:12cqw;top:44%;padding:1cqw;background:#fff8d9;border:.45cqw dotted #f4bd79;box-shadow:0 .45cqw #bb7443,0 .8cqw 1cqw #71371645;border-radius:1cqw;font:bold 7cqw/1 "PingFang SC",sans-serif;color:#783f34}
+.stamp:first-child{left:35%;rotate:-5deg}.stamp+button{right:35%;rotate:5deg}
+#bubble{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);padding:.8cqw 2cqw;border-radius:4cqw;color:#6b3824;background:#fff9e7ed;box-shadow:0 .3cqw .65cqw #68361f30;font-size:1.8cqw;font-weight:700;white-space:nowrap;pointer-events:none}
+#again{top:62%;left:50%;transform:translateX(-50%);width:auto;padding:0 2.8cqw;font-size:2.2cqw;font-weight:bold}
+#sign{position:absolute;bottom:7%;right:12%;font:800 7cqw/1 "PingFang SC",sans-serif;padding:.4cqw 1.2cqw;color:#833d24;border-radius:2cqw;background:#fff4c8;box-shadow:0 .32cqw #d88b4c}
+[hidden]{display:none!important}
+</style>
+<main>
+<canvas></canvas>
+<button id="reset" class="round" aria-label="重新开始"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13a11 11 0 1 1 1 9M5 4v10h10"/></svg></button>
+<button id="speak" class="round" aria-label="再听一次"><svg viewBox="0 0 32 32" fill="currentColor"><path d="M3 10h5l9-7v26l-9-7H3z"/><path d="M21 10q5 6 0 12M25 5q10 11 0 22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></button>
+<div id="pieces"></div>
+<div id="stamps" hidden><button class="stamp"></button><button class="stamp"></button></div>
+<div id="sign" hidden>三</div><div id="bubble" role="status" hidden></div>
+<button id="again" hidden>再送一封</button>
+</main>
+<script>/*BUNDLE*/</script></html>

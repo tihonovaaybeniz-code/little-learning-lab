@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 211,
+  "title": "校园散步",
+  "letters": "同幼宿舍",
+  "backdrop": "meadow",
+  "mood": "sunset",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f47e6a",
+    "secondary": "#59bfa8",
+    "accent": "#ffd154",
+    "ground": "#c98551",
+    "sky": "#f7c9a6"
+  },
+  "summary": "晚霞花径向新同学问好，升起并转动风车看幼儿园，推行李车到宿舍并划亮暖窗。",
+  "stage": {
+    "nodes": [
+      {"id": "walk_path", "shape": "box", "pos": [640, 514, -22], "size": [640, 44, 110], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "road_track", "shape": "box", "pos": [482, 492, 16], "size": [296, 12, 48], "bevel": 4, "mat": "biscuit", "color": "#f6e4c1"},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [348, 424, -24], "size": [11, 16, 140], "mat": "wood", "color": "#a86b42"},
+      {"id": "tree_crown_m", "shape": "oval", "pos": [348, 328, -20], "size": [44, 38, 36], "mat": "leaf", "color": "#5cb86b"},
+      {"id": "tree_crown_l", "shape": "oval", "pos": [320, 344, -14], "size": [28, 26, 26], "mat": "leaf", "color": "#76cc7c"},
+      {"id": "tree_crown_r", "shape": "oval", "pos": [376, 344, -16], "size": [28, 26, 26], "mat": "leaf", "color": "#4da65e"},
+      {"id": "new_mate", "shape": "group", "pos": [436, 434, 12], "shadow": true},
+      {"id": "mate_dress", "shape": "cone", "parent": "new_mate", "pos": [0, 22, 0], "size": [30, 66], "mat": "gummy", "color": "$secondary"},
+      {"id": "mate_head", "shape": "oval", "face": "smile", "parent": "new_mate", "pos": [0, -28, 4], "size": [26, 25, 24], "mat": "biscuit", "color": "#ffe4c9"},
+      {"id": "mate_hair_l", "shape": "oval", "parent": "new_mate", "pos": [-22, -26, -2], "size": [13, 16, 13], "mat": "wood", "color": "#945a3a"},
+      {"id": "mate_hair_r", "shape": "oval", "parent": "new_mate", "pos": [22, -26, -2], "size": [13, 16, 13], "mat": "wood", "color": "#945a3a"},
+      {"id": "mate_arm_l", "shape": "capsule", "parent": "new_mate", "pos": [-22, 10, 4], "size": [7, 26], "rot": [0, 0, 36], "mat": "biscuit", "color": "#ffe4c9"},
+      {"id": "mate_arm_r", "shape": "capsule", "parent": "new_mate", "pos": [24, -4, 4], "size": [7, 26], "rot": [0, 0, 42], "mat": "biscuit", "color": "#ffe4c9"},
+      {"id": "greet_heart", "shape": "heart", "pos": [474, 344, 52], "size": [18], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "pavilion_post", "shape": "cyl", "pos": [548, 386, -8], "size": [10, 14, 212], "mat": "wood", "color": "#b87444", "visible": false},
+      {"id": "kinder_wheel", "shape": "group", "pos": [548, 276, 52], "rot": [0, 0, 0], "visible": false},
+      {"id": "wheel_hub", "shape": "cyl", "parent": "kinder_wheel", "pos": [0, 0, 6], "size": [17, 17, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "vane_h", "shape": "box", "parent": "kinder_wheel", "pos": [0, 0, -4], "size": [112, 24, 12], "bevel": 5, "mat": "gummy", "color": "$primary"},
+      {"id": "vane_v", "shape": "box", "parent": "kinder_wheel", "pos": [0, 0, -4], "size": [24, 112, 12], "bevel": 5, "mat": "gummy", "color": "#7cc8f2"},
+      {"id": "kinder_card", "shape": "card", "pos": [416, 204, 38], "size": [132, 99], "tex": "illus", "card": 845, "visible": false},
+      {"id": "luggage_cart", "shape": "group", "pos": [402, 472, 66], "visible": false, "shadow": true},
+      {"id": "cart_tray", "shape": "box", "parent": "luggage_cart", "pos": [0, 12, 0], "size": [90, 16, 42], "bevel": 6, "mat": "wood", "color": "#d9985b"},
+      {"id": "cart_case", "shape": "box", "parent": "luggage_cart", "pos": [-6, -16, 0], "size": [60, 44, 34], "bevel": 10, "mat": "gummy", "color": "#5faee3"},
+      {"id": "cart_wheel_l", "shape": "torus", "parent": "luggage_cart", "pos": [-26, 24, 12], "size": [5, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cart_wheel_r", "shape": "torus", "parent": "luggage_cart", "pos": [26, 24, 12], "size": [5, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cart_handle", "shape": "capsule", "parent": "luggage_cart", "pos": [38, -14, 0], "size": [6, 54], "rot": [0, 0, 18], "mat": "gold", "color": "$accent"},
+      {"id": "dorm_plinth", "shape": "box", "pos": [796, 482, -10], "size": [336, 26, 74], "bevel": 8, "mat": "wood", "color": "#c8814c"},
+      {"id": "dorm_body", "shape": "box", "pos": [796, 384, -14], "size": [316, 174, 62], "bevel": 12, "mat": "biscuit", "color": "#fff3db"},
+      {"id": "dorm_eave", "shape": "box", "pos": [796, 292, -10], "size": [344, 24, 74], "bevel": 9, "mat": "gummy", "color": "#e87868"},
+      {"id": "dorm_roof", "shape": "box", "pos": [796, 260, -14], "size": [284, 46, 60], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "dorm_balcony", "shape": "box", "pos": [796, 414, 22], "size": [298, 14, 22], "bevel": 5, "mat": "wood", "color": "#de9d64"},
+      {"id": "dorm_pane_1", "shape": "box", "pos": [668, 364, 18], "size": [50, 62, 10], "bevel": 4, "mat": "frost", "color": "#84a8d1"},
+      {"id": "dorm_pane_2", "shape": "box", "pos": [752, 364, 18], "size": [50, 62, 10], "bevel": 4, "mat": "frost", "color": "#84a8d1"},
+      {"id": "dorm_pane_3", "shape": "box", "pos": [836, 364, 18], "size": [50, 62, 10], "bevel": 4, "mat": "frost", "color": "#84a8d1"},
+      {"id": "dorm_pane_4", "shape": "box", "pos": [920, 364, 18], "size": [50, 62, 10], "bevel": 4, "mat": "frost", "color": "#84a8d1"},
+      {"id": "win_lamp_1", "shape": "star", "pos": [668, 364, 46], "size": [21, 21, 12], "mat": "glow", "color": "#a8bde0", "visible": false},
+      {"id": "win_lamp_2", "shape": "star", "pos": [752, 364, 46], "size": [21, 21, 12], "mat": "glow", "color": "#a8bde0", "visible": false},
+      {"id": "win_lamp_3", "shape": "star", "pos": [836, 364, 46], "size": [21, 21, 12], "mat": "glow", "color": "#a8bde0", "visible": false},
+      {"id": "win_lamp_4", "shape": "star", "pos": [920, 364, 46], "size": [21, 21, 12], "mat": "glow", "color": "#a8bde0", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 844,
+      "char": "同",
+      "voice": {"intro": "word_line", "hint": "line", "done": "hello"},
+      "cue": "点一点新同学问好",
+      "verb": "tap",
+      "goal": {
+        "targets": ["new_mate"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "new_mate", "to": [454, 434, 12], "arc": 28, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "greet_heart", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "greet_heart", "loop": "bob", "amp": 6.0, "speed": 2.6},
+        {"op": "show", "target": "pavilion_post", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "kinder_wheel", "pop": true, "dur": 0.4, "delay": 0.14},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "new_mate", "style": "heart"}
+      ]
+    },
+    {
+      "card": 845,
+      "char": "幼",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转动风车看幼儿园",
+      "verb": "dial",
+      "goal": {
+        "node": "kinder_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "greet_heart", "prop": "scale", "to": [1.18, 1.18, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "kinder_wheel", "to": [0, 0, 120], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "kinder_wheel", "loop": "spin", "amp": 18.0, "speed": 1.6},
+        {"op": "show", "target": "kinder_card", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "luggage_cart", "pop": true, "dur": 0.4, "delay": 0.14},
+        {"op": "burst", "target": "kinder_card", "style": "flower"}
+      ]
+    },
+    {
+      "card": 846,
+      "char": "宿",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推着行李车去宿舍",
+      "verb": "slide",
+      "goal": {
+        "node": "luggage_cart",
+        "axis": "right",
+        "dist": 204,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "dorm_roof", "prop": "scale", "to": [1.06, 1.06, 1.06]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "luggage_cart", "to": [606, 472, 66], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "win_lamp_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "win_lamp_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "win_lamp_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "win_lamp_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "luggage_cart", "style": "spark"}
+      ]
+    },
+    {
+      "card": 847,
+      "char": "舍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "complete"},
+      "cue": "划亮一排暖暖的宿舍窗",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["win_lamp_1", "win_lamp_2", "win_lamp_3", "win_lamp_4"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffdf73"
+      },
+      "effects": [
+        {"op": "tint", "target": "dorm_pane_1", "color": "#ffe896", "glow": 0.75, "dur": 0.35},
+        {"op": "tint", "target": "dorm_pane_2", "color": "#ffe896", "glow": 0.75, "dur": 0.35, "delay": 0.06},
+        {"op": "tint", "target": "dorm_pane_3", "color": "#ffe896", "glow": 0.75, "dur": 0.35, "delay": 0.12},
+        {"op": "tint", "target": "dorm_pane_4", "color": "#ffe896", "glow": 0.75, "dur": 0.35, "delay": 0.18},
+        {"op": "anim", "target": "win_lamp_2", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+        {"op": "anim", "target": "win_lamp_3", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+        {"op": "burst", "target": "dorm_body", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "new_mate", "loop": "sway", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "kinder_card", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "dorm_roof", "style": "star"}
+    ]
+  }
+}

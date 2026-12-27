@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 30,
+  "title": "数数积木",
+  "letters": "四五六七",
+  "backdrop": "land04",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4d9be6",
+    "secondary": "#f57652",
+    "accent": "#ffcb47",
+    "ground": "#d9965b",
+    "sky": "#fff1d6"
+  },
+  "summary": "阳光木工台齐排四块蓝积木，开启星盒唤醒五角星，转出木骰六点面并划亮七色彩虹。",
+  "stage": {
+    "nodes": [
+      {"id": "bench_top", "shape": "box", "pos": [640, 504, -12], "size": [636, 42, 132], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bench_leg_l", "shape": "cyl", "pos": [375, 550, -18], "size": [17, 21, 64], "mat": "wood", "color": "#b8713b", "shadow": true},
+      {"id": "bench_leg_r", "shape": "cyl", "pos": [905, 550, -18], "size": [17, 21, 64], "mat": "wood", "color": "#b8713b", "shadow": true},
+      {"id": "tray_base", "shape": "box", "pos": [434, 474, 14], "size": [260, 16, 78], "bevel": 6, "mat": "wood", "color": "#ecc28c", "shadow": true},
+      {"id": "tray_back", "shape": "box", "pos": [434, 462, -16], "size": [260, 24, 12], "bevel": 4, "mat": "wood", "color": "#d9a468"},
+      {"id": "blk_1", "shape": "box", "pos": [344, 442, 20], "size": [48, 48, 48], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "blk_2", "shape": "box", "pos": [404, 442, 20], "size": [48, 48, 48], "bevel": 10, "mat": "gummy", "color": "#58a6ee"},
+      {"id": "blk_3", "shape": "box", "pos": [464, 442, 20], "size": [48, 48, 48], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "blk_slot", "shape": "torus", "pos": [524, 460, 20], "size": [18, 28], "rot": [78, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "blk_4", "shape": "box", "pos": [642, 458, 26], "size": [48, 48, 48], "bevel": 10, "mat": "gummy", "color": "#4592de", "shadow": true},
+      {"id": "star_box", "shape": "box", "pos": [768, 446, 6], "size": [92, 74, 68], "bevel": 12, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "star_lid", "shape": "group", "pos": [768, 402, 8]},
+      {"id": "star_lid_slab", "shape": "box", "parent": "star_lid", "pos": [0, 0, 0], "size": [98, 16, 74], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "star_lid_knob", "shape": "oval", "parent": "star_lid", "pos": [0, -12, 0], "size": [12, 8, 12], "mat": "gold", "color": "#ffd966"},
+      {"id": "star_core", "shape": "oval", "pos": [768, 354, 40], "size": [28, 28, 22], "mat": "glow", "color": "#ffcf4d", "visible": false},
+      {"id": "star_five", "shape": "star", "pos": [768, 330, 34], "size": [58, 58, 20], "mat": "gold", "color": "#ffbe2e", "visible": false},
+      {"id": "die_stand", "shape": "cyl", "pos": [918, 468, 12], "size": [42, 48, 28], "mat": "wood", "color": "#c98147", "shadow": true},
+      {"id": "die_cube", "shape": "group", "pos": [918, 416, 34], "rot": [0, -90, 0]},
+      {"id": "die_body", "shape": "box", "parent": "die_cube", "pos": [0, 0, 0], "size": [76, 76, 76], "bevel": 14, "mat": "biscuit", "color": "#fff7e8"},
+      {"id": "die_side_dot", "shape": "oval", "parent": "die_cube", "pos": [39, 0, 0], "size": [3.5, 13, 13], "mat": "gummy", "color": "#eb5c47"},
+      {"id": "die_pip_1", "shape": "oval", "parent": "die_cube", "pos": [-16, -20, 39], "size": [7.5, 7.5, 3.5], "mat": "gummy", "color": "#3882d6"},
+      {"id": "die_pip_2", "shape": "oval", "parent": "die_cube", "pos": [16, -20, 39], "size": [7.5, 7.5, 3.5], "mat": "gummy", "color": "#3882d6"},
+      {"id": "die_pip_3", "shape": "oval", "parent": "die_cube", "pos": [-16, 0, 39], "size": [7.5, 7.5, 3.5], "mat": "gummy", "color": "#3882d6"},
+      {"id": "die_pip_4", "shape": "oval", "parent": "die_cube", "pos": [16, 0, 39], "size": [7.5, 7.5, 3.5], "mat": "gummy", "color": "#3882d6"},
+      {"id": "die_pip_5", "shape": "oval", "parent": "die_cube", "pos": [-16, 20, 39], "size": [7.5, 7.5, 3.5], "mat": "gummy", "color": "#3882d6"},
+      {"id": "die_pip_6", "shape": "oval", "parent": "die_cube", "pos": [16, 20, 39], "size": [7.5, 7.5, 3.5], "mat": "gummy", "color": "#3882d6"},
+      {"id": "rainbow_arc", "shape": "group", "pos": [638, 224, -12], "visible": false},
+      {"id": "cloud_l", "shape": "oval", "parent": "rainbow_arc", "pos": [-266, 38, -6], "size": [46, 28, 22], "mat": "biscuit", "color": "#eef7ff"},
+      {"id": "cloud_r", "shape": "oval", "parent": "rainbow_arc", "pos": [266, 38, -6], "size": [46, 28, 22], "mat": "biscuit", "color": "#eef7ff"},
+      {"id": "rb_1", "shape": "capsule", "parent": "rainbow_arc", "pos": [-228, 26, 6], "size": [14, 84], "rot": [0, 0, 56], "mat": "gummy", "color": "#eb5757"},
+      {"id": "rb_2", "shape": "capsule", "parent": "rainbow_arc", "pos": [-152, -4, 6], "size": [14, 84], "rot": [0, 0, 70], "mat": "gummy", "color": "#f58a38"},
+      {"id": "rb_3", "shape": "capsule", "parent": "rainbow_arc", "pos": [-76, -22, 6], "size": [14, 86], "rot": [0, 0, 82], "mat": "gummy", "color": "#f7c531"},
+      {"id": "rb_4", "shape": "capsule", "parent": "rainbow_arc", "pos": [0, -30, 6], "size": [14, 86], "rot": [0, 0, 90], "mat": "gummy", "color": "#49b868"},
+      {"id": "rb_5", "shape": "capsule", "parent": "rainbow_arc", "pos": [76, -22, 6], "size": [14, 86], "rot": [0, 0, -82], "mat": "gummy", "color": "#2eb8b8"},
+      {"id": "rb_6", "shape": "capsule", "parent": "rainbow_arc", "pos": [152, -4, 6], "size": [14, 84], "rot": [0, 0, -70], "mat": "gummy", "color": "#4688e8"},
+      {"id": "rb_7", "shape": "capsule", "parent": "rainbow_arc", "pos": [228, 26, 6], "size": [14, 84], "rot": [0, 0, -56], "mat": "gummy", "color": "#9463db"},
+      {"id": "story_pic", "shape": "card", "pos": [456, 336, 12], "size": [132, 99], "tex": "illus", "card": 123, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 120,
+      "char": "四",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "放齐四块积木",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "blk_4", "to": "blk_slot", "snap_r": 106, "drop_offset": [0, -18, 0]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "blk_4", "to": [524, 442, 20], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "blk_slot", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "star_lid", "to": [818, 392, -4], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "star_lid", "to": [0, 0, 54], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "star_core", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "blk_4", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 121,
+      "char": "五",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮星星的五个角",
+      "verb": "tap",
+      "goal": {
+        "targets": ["star_core"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "hide", "target": "star_core", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "star_five", "pop": true, "dur": 0.42},
+        {"op": "anim", "target": "star_five", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+        {"op": "scale", "target": "die_cube", "to": [1.08, 1.08, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "die_stand", "color": "#e8a556", "glow": 0.45, "dur": 0.35},
+        {"op": "burst", "target": "star_five", "style": "spark"}
+      ]
+    },
+    {
+      "card": 122,
+      "char": "六",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转出骰子的六点",
+      "verb": "dial",
+      "goal": {
+        "node": "die_cube",
+        "axis": "y",
+        "from_deg": -90,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [{"target": "star_five", "prop": "rotate", "to": [0, 0, 36]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "die_cube", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "die_cube", "to": [1.0, 1.0, 1.0], "dur": 0.3},
+        {"op": "show", "target": "rainbow_arc", "pop": true, "dur": 0.48, "delay": 0.1},
+        {"op": "burst", "target": "die_cube", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 123,
+      "char": "七",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮七色彩虹",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["rb_1", "rb_3", "rb_5", "rb_7"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "tint", "target": "rb_2", "color": "#f58a38", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "rb_4", "color": "#49b868", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "rb_6", "color": "#4688e8", "glow": 0.55, "dur": 0.35},
+        {"op": "scale", "target": "rainbow_arc", "to": [1.05, 1.05, 1.05], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "rainbow_arc", "loop": "bob", "amp": 5.5, "speed": 2.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.42},
+        {"op": "burst", "target": "rb_4", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "star_five", "loop": "spin", "amp": 12.0, "speed": 1.6},
+      {"op": "anim", "target": "blk_4", "loop": "bob", "amp": 4.0, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

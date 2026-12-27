@@ -1,0 +1,1302 @@
+{
+  "episodes": [
+    {
+      "id": 1,
+      "title": "飞散的车票",
+      "place": 2,
+      "item": "chair",
+      "friend": "bird",
+      "opening": "叮豆说，花铃，车票被风吹散了！那把空椅子，是谁的呀？",
+      "search": "找一找，哪把空椅子上有朵小花？",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "ticket",
+            "petalticket",
+            "moonticket",
+            "starticket"
+          ],
+          "hint": "看一看缺口，把票角放回自己的影子上。"
+        },
+        {
+          "type": "find",
+          "keys": [
+            "petalticket",
+            "moonticket",
+            "starticket",
+            "ticket"
+          ],
+          "hint": "找一张和椅背上花纹一样的票。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "petalticket"
+        ],
+        "hint": "把花车票放进叮豆的朋友本。",
+        "target": "book",
+        "arrival": "flower"
+      },
+      "fin": "票角上有太阳花！花铃翻开朋友本，给还没到的朋友留下一朵花。咦，窗边谁在招手？",
+      "route": [
+        "story",
+        "dress",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "options": [
+        "sofa",
+        "stool",
+        "bench"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "谁在花窗那边",
+      "place": 2,
+      "item": "hand",
+      "friend": "sunda",
+      "opening": "花窗那边有只小手在挥动。一个小小的声音说，我在这儿！能看见我吗？",
+      "search": "哪只小手在招呼我们？",
+      "games": [
+        {
+          "type": "jig",
+          "keys": [
+            "sunwindow"
+          ],
+          "hint": "把花窗拼好，让阳光照进来。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "sun",
+            "star",
+            "sun",
+            "moon"
+          ],
+          "hint": "看着上面的花纹，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "light",
+        "keys": [
+          "sun"
+        ],
+        "hint": "点亮太阳花，让叮豆听清窗边的声音。",
+        "arrival": "sunwindow"
+      },
+      "fin": "我叫小满。请把太阳花信送给妹妹月芽。告诉她，姐姐一直在找她。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "留住小涂鸦",
+      "place": 3,
+      "item": "soap",
+      "friend": "fox",
+      "opening": "暖尾在手心画了一颗星。泡泡要把它洗掉啦！能把星星先留在纸上吗？",
+      "search": "星星留下啦。先点水龙头，再点水滴。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "note",
+            "star",
+            "heart",
+            "book"
+          ],
+          "hint": "把卡片和图案都放回影子上。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "star",
+            "note",
+            "heart"
+          ],
+          "hint": "把每两张一样的卡片配成一对。"
+        }
+      ],
+      "end": {
+        "type": "pop",
+        "keys": [
+          "soap"
+        ],
+        "hint": "轻轻划开泡泡，冲净小手。",
+        "reveal": "towel",
+        "finish": "泡泡冲净啦！点一下小毛巾，把手擦干。"
+      },
+      "fin": "爪子干干净净，纸上的星星还在。暖尾把第一张画寄给了小满。",
+      "route": [
+        "story",
+        "play",
+        "seek",
+        "gift",
+        "stamp"
+      ],
+      "order": [
+        "tap",
+        "drop"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "就穿我喜欢的",
+      "place": 5,
+      "item": "bow",
+      "friend": "rabbit",
+      "opening": "朵朵一直没挑好衣服。她小声问，大家喜欢的，我也得喜欢吗？",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "bow",
+            "hat",
+            "dress",
+            "flower"
+          ],
+          "hint": "看一看形状，帮她找回喜欢的配件。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "hat",
+            "bow",
+            "flower",
+            "dress"
+          ],
+          "hint": "先看她挑了什么，再依次找出来。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "bow"
+        ],
+        "hint": "把她选的蝴蝶结送回去。然后，轮到你试衣服啦。"
+      },
+      "fin": "朵朵说，这一身像我！花铃也穿着自己最喜欢的衣服。剩下的缎带给谁呢？",
+      "route": [
+        "story",
+        "request",
+        "play",
+        "gift",
+        "dress",
+        "stamp"
+      ],
+      "request": {
+        "text": "朵朵说，我想自己选。请把我的蝴蝶结找回来，好吗？",
+        "icon": "bow",
+        "label": "听你的"
+      },
+      "dress_hint": "轮到你啦。挑自己喜欢的衣服，哪一件都行。"
+    },
+    {
+      "id": 5,
+      "title": "风筝又会飞啦",
+      "place": 4,
+      "item": "wing",
+      "friend": "rabbit",
+      "opening": "一根缎带在风里飘。原来，朵朵的蝴蝶风筝坏了。",
+      "search": "找一找，哪一片是风筝的翅膀？",
+      "games": [
+        {
+          "type": "jig",
+          "keys": [
+            "wing"
+          ],
+          "hint": "把翅膀拼好，帮朵朵修好风筝。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "butterfly",
+            "wing",
+            "flower"
+          ],
+          "hint": "看看翅膀，把一样的图案两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "light",
+        "keys": [
+          "wing"
+        ],
+        "hint": "朵朵说，好啦！点亮翅膀，让风筝飞起来。",
+        "arrival": "wingpic"
+      },
+      "fin": "风筝稳稳升起来了！朵朵请叮豆用它去送信，风筝留下一根亮晶晶的金线。",
+      "route": [
+        "story",
+        "seek",
+        "request",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "request": {
+        "text": "朵朵说，帮我修一修吧。等我说好，咱们再让它飞。",
+        "icon": "wing",
+        "label": "一起修"
+      }
+    },
+    {
+      "id": 6,
+      "title": "飞毯的金线",
+      "place": 4,
+      "item": "spool",
+      "friend": "deer",
+      "opening": "小鹿鹿米来送面包。飞毯趴着不动，边上的金线松开啦。",
+      "search": "找到金线绕成的小线轴。",
+      "games": [
+        {
+          "type": "path",
+          "keys": [
+            "spool"
+          ],
+          "hint": "转一转金线，接通两头。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "spool",
+            "bow",
+            "leaf",
+            "star"
+          ],
+          "hint": "看着上面的花纹，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "basket"
+        ],
+        "hint": "把小篮子轻轻放上飞毯。",
+        "target": "carpet",
+        "arrival": "delivery"
+      },
+      "fin": "飞毯托起了篮子。这条金线，晚些时候还能帮大家一个忙。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "三双热心的手",
+      "place": 3,
+      "item": "cup",
+      "friend": "frog",
+      "opening": "露跳跳来端茶杯。鹿米和小栗在旁边等着。怎样才能让三双小手都帮上忙？",
+      "search": "哪只杯子还在等人端呢？",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "cup",
+            "bread",
+            "basket",
+            "berry"
+          ],
+          "hint": "把每件东西放回一样的影子上。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "bread",
+            "basket",
+            "cup"
+          ],
+          "hint": "把一样的东西两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "mark",
+        "keys": [
+          "cup"
+        ],
+        "hint": "点一点三位小帮手，给每个人留一枚邮戳。",
+        "members": [
+          "frog",
+          "mouse",
+          "deer"
+        ]
+      },
+      "fin": "小青蛙把水滴徽章借我们看。它说，换了打扮也要认得我哦。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "雪花邮戳",
+      "place": 3,
+      "item": "box",
+      "friend": "mouse",
+      "opening": "冰凉凉的风吹进窗户，邮戳盒被雪裹住了。小鼠急得团团转。",
+      "search": "找到盒盖有圆扣的小盒子。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "sun",
+            "drop",
+            "snow",
+            "cloud"
+          ],
+          "hint": "把每张图案放回自己的影子上。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "sun",
+            "snow",
+            "sun",
+            "drop"
+          ],
+          "hint": "看着上面的图案，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "pop",
+        "keys": [
+          "snow"
+        ],
+        "hint": "轻轻划开雪花，看看盒子还在吗？",
+        "reveal": "box",
+        "finish": "邮戳盒在这里。点一下，把它还给小栗。"
+      },
+      "fin": "小栗接过邮戳盒。她把盒子交给邮局阿姨保管。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "月光裁缝铺",
+      "place": 5,
+      "item": "dress",
+      "friend": "fox",
+      "opening": "暖尾接到一份礼服委托。花铃也想试一件喜欢的。你会选哪一件？",
+      "games": [
+        {
+          "type": "path",
+          "keys": [
+            "spool"
+          ],
+          "hint": "转动金线，让两边连在一起。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "flower",
+            "star",
+            "bow"
+          ],
+          "hint": "点一点，把一样的花边图案配成一对。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "dress"
+        ],
+        "hint": "帮暖尾把缝好的礼服挂在衣架上。",
+        "target": "hanger",
+        "arrival": "display"
+      },
+      "fin": "花铃和暖尾把衣服挂好。瞧，衣架旁边还留着一截金线！",
+      "route": [
+        "story",
+        "dress",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "dress_hint": "今天，你想让裁缝帮你做哪种礼服呀？"
+    },
+    {
+      "id": 10,
+      "title": "风信塔在哪儿",
+      "place": 4,
+      "item": "map",
+      "friend": "bird",
+      "opening": "花窗里传来小满的呼唤。我在风信塔！叮豆展开一张地图，认出了窗边的小树。",
+      "search": "请找一张画着星星的地图。",
+      "games": [
+        {
+          "type": "path",
+          "keys": [
+            "map"
+          ],
+          "hint": "把弯路转一转，让两端相连。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "leaf",
+            "cloud",
+            "star",
+            "sun"
+          ],
+          "hint": "看着上面的图案，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "light",
+        "keys": [
+          "sun"
+        ],
+        "hint": "把花窗一盏一盏点亮。"
+      },
+      "fin": "找到风信塔的方向啦。不过小满还在等回信，我们接着走。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 11,
+      "title": "给花一滴水",
+      "place": 4,
+      "item": "bud",
+      "friend": "deer",
+      "opening": "花园里有一朵花低下了头。小鹿从叶子上接到一滴露水。",
+      "search": "哪朵小花低下了头？",
+      "games": [
+        {
+          "type": "path",
+          "keys": [
+            "drop"
+          ],
+          "hint": "转一转叶脉，让水滴一路滚到花心。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "drop",
+            "leaf",
+            "flower"
+          ],
+          "hint": "把一样的卡片两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "drop"
+        ],
+        "hint": "把露水送给低下头的小花。",
+        "target": "bud",
+        "arrival": "bloom"
+      },
+      "fin": "花儿抬起头。它送给花铃一颗花种。需要帮忙时，点点我，我就开花。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 12,
+      "title": "轻轻一个哈欠",
+      "place": 6,
+      "item": "awake",
+      "friend": "mouse",
+      "opening": "小栗打了一个大哈欠。呼噜，呼噜，屋子里谁还睁着眼睛呢？",
+      "search": "哪张小脸还睁着眼睛？",
+      "games": [
+        {
+          "type": "pairs",
+          "keys": [
+            "cloud",
+            "moon",
+            "star"
+          ],
+          "hint": "把一样的呼噜卡两两配成一对。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "moon",
+            "cloud",
+            "moon",
+            "star"
+          ],
+          "hint": "看着上面的图案，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "dim",
+        "keys": [
+          "moon"
+        ],
+        "hint": "轻轻点墙灯，让它们暗一点。",
+        "arrival": "sleep"
+      },
+      "fin": "小栗睡着了。一只蓝色的发条鸟从远处飞来。哒哒，哒哒，它在找谁？",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "options": [
+        "sleeping",
+        "sleeping",
+        "sleeping"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "发条客人",
+      "place": 3,
+      "item": "robot",
+      "friend": "robot",
+      "opening": "发条鸟碰伤了翅膀，误开了风扇。信纸吹散了！叮豆、露跳跳和暖尾跟着大人去找信。",
+      "search": "头顶有一根小天线。请找找那只发条鸟。",
+      "games": [
+        {
+          "type": "diff",
+          "keys": [
+            "chair",
+            "bow",
+            "basket",
+            "leaf",
+            "star"
+          ],
+          "hint": "两张画不太一样。点点下面变了的地方。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "chair",
+            "flower",
+            "cup"
+          ],
+          "hint": "把一样的卡片两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "mark",
+        "keys": [
+          "chair"
+        ],
+        "hint": "点一点三把空椅子，给外出的伙伴留好座位。",
+        "members": [
+          "bird",
+          "frog",
+          "fox"
+        ],
+        "away": true
+      },
+      "fin": "大人捎来口信，三位伙伴都在安全的地方。花铃给他们留了座，也给发条鸟盖好小毯子。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 14,
+      "title": "又是这一页",
+      "place": 3,
+      "item": "clock",
+      "friend": "rabbit",
+      "opening": "面包盘又端出来，门铃又响了一遍。日历怎么翻回同一页啦？",
+      "search": "请找找圆圆的小钟。",
+      "games": [
+        {
+          "type": "diff",
+          "keys": [
+            "paw",
+            "bread",
+            "clock",
+            "berry",
+            "leaf"
+          ],
+          "hint": "对比两次的图案。点一点下面一排变了的地方。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "paw",
+            "leaf",
+            "paw",
+            "bow"
+          ],
+          "hint": "看着上排的图案，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "light",
+        "keys": [
+          "clock"
+        ],
+        "hint": "点亮钟面的小灯，让今天继续往前走。"
+      },
+      "fin": "滴答！钟又走了。叮豆寄来一张画，画着它的小圆帽。窗外下起了小雨。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 15,
+      "title": "伞下的影子",
+      "place": 3,
+      "item": "umbrella",
+      "friend": "frog",
+      "opening": "花铃跟着邮局阿姨到屋里避雨。露跳跳跟着送信的大人回来啦！他在窗帘后面招手。",
+      "search": "找一把有弯把手的伞。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "umbrella",
+            "cup",
+            "flower",
+            "basket"
+          ],
+          "hint": "把每张图案放回自己的影子上。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "umbrella",
+            "drop",
+            "cup"
+          ],
+          "hint": "把一样的卡片两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "umbrella"
+        ],
+        "hint": "把小伞交给来避雨的老朋友。"
+      },
+      "fin": "露跳跳把找到的信交给花铃。阿姨说，邮戳盒被人误领了。看，柜子旁有一条发带。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 16,
+      "title": "一条弯弯的发带",
+      "place": 5,
+      "item": "ribbon",
+      "friend": "deer",
+      "opening": "鹿米的发带勾住了邮戳盒。她想帮忙带走盒子。花铃说，我们先问问邮局阿姨吧。",
+      "search": "请找到弯弯的发带。",
+      "games": [
+        {
+          "type": "path",
+          "keys": [
+            "ribbon"
+          ],
+          "hint": "转动发带图，连到盒子那一边。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "bow",
+            "star",
+            "leaf",
+            "bow"
+          ],
+          "hint": "看一看发带上的花纹，照着顺序一个个点出来。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "box"
+        ],
+        "hint": "阿姨说，可以放在这里。把盒子放回保管柜。",
+        "target": "shelf",
+        "arrival": "filled"
+      },
+      "fin": "鹿米说，下次我会先问一问。隔壁，睡醒的发条鸟轻轻动了动翅膀。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 17,
+      "title": "发条鸟的小眼泪",
+      "place": 6,
+      "item": "book",
+      "friend": "robot",
+      "opening": "阿姨扶起发条鸟。它轻轻喊了声姐姐。小画本里，有两道牵着手的影子。",
+      "search": "找出记着那天故事的小画本。",
+      "games": [
+        {
+          "type": "diff",
+          "keys": [
+            "robot",
+            "gear",
+            "drop",
+            "star",
+            "box"
+          ],
+          "hint": "对比两排小画，点一点下面一排变了的地方。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "drop",
+            "gear",
+            "star"
+          ],
+          "hint": "把一样的卡片两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "note"
+        ],
+        "hint": "给发条鸟一张画着小花的纸条。"
+      },
+      "fin": "发条鸟说，我帮妹妹找姐姐。它留下一根月牙羽毛，在阿姨身边休息。暖尾的平安卡到了。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 18,
+      "title": "想停就停",
+      "place": 5,
+      "item": "hat",
+      "friend": "rabbit",
+      "opening": "朵朵试了好几顶帽子。她想自己摘下这顶，可眼睛快要合上啦。",
+      "search": "找找朵朵想自己摘下的帽子。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "hat",
+            "bow",
+            "flower",
+            "dress"
+          ],
+          "hint": "帮朵朵把想收的东西都放回影子上。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "hat",
+            "flower",
+            "bow",
+            "dress"
+          ],
+          "hint": "看着上面的图案，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "basket"
+        ],
+        "hint": "把装好的小提篮交给她。"
+      },
+      "fin": "朵朵说，我休息好了！她自己站起来，和花铃一起去花店。",
+      "route": [
+        "story",
+        "seek",
+        "request",
+        "reply",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "request": {
+        "text": "她说，想先休息一会儿。我们陪陪她好吗？",
+        "icon": "sleep",
+        "label": "陪陪她"
+      },
+      "reply": {
+        "text": "我休息好啦。现在可以请你帮忙收起来吗？",
+        "icon": "hat",
+        "label": "收起来"
+      }
+    },
+    {
+      "id": 19,
+      "title": "两张心事卡",
+      "place": 4,
+      "item": "note",
+      "friend": "fox",
+      "opening": "暖尾跟着邮局阿姨回来了！一阵风吹乱了她的心事卡。花铃请花店阿姨来帮忙。",
+      "search": "找找暖尾装心事卡的小信封。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "sharecard",
+            "keepcard",
+            "note"
+          ],
+          "hint": "把太阳卡和月亮卡分别放回影子上。"
+        },
+        {
+          "type": "wish",
+          "keys": [
+            "sharecard",
+            "keepcard",
+            "note"
+          ],
+          "hint": "先点手上的太阳卡，再点信封里的月亮卡。"
+        }
+      ],
+      "end": {
+        "type": "pop",
+        "keys": [
+          "cloud"
+        ],
+        "hint": "小信封被风吹跑啦。划开小风团，把它找回来。",
+        "reveal": "note",
+        "finish": "风停啦。点点信封，把它交还给暖尾。"
+      },
+      "fin": "暖尾收好两张卡。开心的事，可以自己决定说不说。难过或害怕，要告诉信任的大人。",
+      "route": [
+        "story",
+        "seek",
+        "request",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "request": {
+        "text": "暖尾说，我想把太阳卡送给朋友。月亮卡，我想自己留着。",
+        "icon": "note",
+        "label": "听你的"
+      }
+    },
+    {
+      "id": 20,
+      "title": "篮子的另一边",
+      "place": 4,
+      "item": "basket",
+      "friend": "bird",
+      "opening": "叮豆带着找回的信回来了！鹿米一看见它，就藏起篮子。叮豆想，鹿米在躲我吗？",
+      "search": "找到鹿米藏起来的点心篮。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "basket",
+            "bread",
+            "berry",
+            "leaf"
+          ],
+          "hint": "把图案放回影子上，补好这篮点心。"
+        },
+        {
+          "type": "diff",
+          "keys": [
+            "bread",
+            "basket",
+            "berry",
+            "leaf",
+            "sun"
+          ],
+          "hint": "对比两幅画。点一点下面一排变了的地方。"
+        }
+      ],
+      "fin": "原来，鹿米在给叮豆准备惊喜点心。三个伙伴都回来啦！花铃拿出花种，悄悄浇了水。",
+      "route": [
+        "story",
+        "seek",
+        "request",
+        "reply",
+        "play",
+        "stamp"
+      ],
+      "request": {
+        "text": "叮豆轻轻问，鹿米，你愿意让我看一看吗？",
+        "icon": "basket",
+        "label": "等一等"
+      },
+      "reply": {
+        "text": "鹿米笑了。可以呀！看看这篮点心，你就知道啦。",
+        "icon": "book",
+        "label": "看一看"
+      }
+    },
+    {
+      "id": 21,
+      "title": "水滴徽章",
+      "place": 6,
+      "item": "drop",
+      "friend": "frog",
+      "opening": "风把花窗吹进湖里。邮局阿姨说，离水边远一点，找大人帮忙。花铃和露跳跳在屋里看图。",
+      "search": "找到曾经借给我们看的水滴徽章。",
+      "games": [
+        {
+          "type": "fit",
+          "keys": [
+            "drop",
+            "star",
+            "leaf",
+            "moon"
+          ],
+          "hint": "把每枚徽章放回一样的影子上。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "drop",
+            "moon",
+            "paw"
+          ],
+          "hint": "把一样的印记两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "drop"
+        ],
+        "hint": "把认出来的徽章交给露跳跳。",
+        "crown": true
+      },
+      "fin": "露跳跳戴上皇冠。他是花园小王子！大人送回了花窗。咦，花瓣边去哪儿了？",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 22,
+      "title": "只看见半张画",
+      "place": 6,
+      "item": "book",
+      "friend": "frog",
+      "opening": "小王子说，小满和月芽是姐妹。那天桥上风好大，月芽只看见姐姐转身，以为姐姐走掉了。",
+      "search": "找出画着那座小桥的小画本。",
+      "games": [
+        {
+          "type": "jig",
+          "keys": [
+            "bridge"
+          ],
+          "hint": "拼好旧画，看看桥的另一边。"
+        },
+        {
+          "type": "diff",
+          "keys": [
+            "moon",
+            "note",
+            "hand",
+            "bridge",
+            "sun"
+          ],
+          "hint": "点一点下面一排和上面不同的地方。"
+        }
+      ],
+      "end": {
+        "type": "pop",
+        "keys": [
+          "cloud"
+        ],
+        "hint": "擦去花窗上的云纹。",
+        "reveal": "sunwindow",
+        "finish": "点一下花窗，看看能不能看见小满。"
+      },
+      "fin": "旧画里，小满伸着手，正找妹妹。原来发条鸟在帮月芽！看，花窗后有一朵太阳花。",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 23,
+      "title": "敞开的小舞台",
+      "place": 4,
+      "item": "paw",
+      "friend": "mouse",
+      "opening": "小栗想玩捉迷藏。她躲在小舞台的帘子后面。猜猜谁的小耳朵露出来啦？",
+      "search": "找一找帘子旁的小脚印。",
+      "games": [
+        {
+          "type": "path",
+          "keys": [
+            "paw"
+          ],
+          "hint": "转转小路，接到舞台另一头。"
+        },
+        {
+          "type": "pairs",
+          "keys": [
+            "paw",
+            "hat",
+            "bow"
+          ],
+          "hint": "把一样的卡片两两配成一对。"
+        }
+      ],
+      "end": {
+        "type": "give",
+        "keys": [
+          "flower"
+        ],
+        "hint": "把迎宾花放在小舞台旁边，等小栗自己走出来。",
+        "target": "stage",
+        "arrival": "flower",
+        "hidden": true
+      },
+      "fin": "小栗笑着走出来。花种冒出了小芽，金线也找到了。大家一起去开花窗吧！",
+      "route": [
+        "story",
+        "seek",
+        "play",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 24,
+      "title": "还空着一把椅子",
+      "place": 7,
+      "item": "chair",
+      "friend": "bird",
+      "opening": "舞会要开始了。咦，空着的那把椅子，怎么跟第一天的一模一样？",
+      "search": "找找那把有花的空椅子。我们穿好礼服去接小满。",
+      "games": [
+        {
+          "type": "ring",
+          "keys": [
+            "flower",
+            "leaf",
+            "star",
+            "wing"
+          ],
+          "hint": "把每张图案放进圆环里一样的影子上。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "wing",
+            "spool",
+            "flower",
+            "star"
+          ],
+          "hint": "看着上面的图案，从左往右依次点亮。"
+        }
+      ],
+      "end": {
+        "type": "light",
+        "keys": [
+          "sun"
+        ],
+        "hint": "点亮太阳花，让花窗变成门。",
+        "arrival": "sunwindow"
+      },
+      "fin": "风筝衔来花瓣，飞毯托起光环。花窗变成一扇门，小满就在门那边！",
+      "route": [
+        "story",
+        "seek",
+        "dress",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "options": [
+        "sofa",
+        "stool",
+        "bench"
+      ],
+      "dress_hint": "选件喜欢的衣服去舞会。穿什么都能接回朋友。"
+    },
+    {
+      "id": 25,
+      "title": "回头的那只手",
+      "place": 7,
+      "item": "hand",
+      "friend": "sunda",
+      "opening": "小满在门边停住。月芽的耳朵从灯后探出来啦！小画本里还缺一幅姐姐回头的画。",
+      "search": "小满转过身。请点一下，她伸出来的那只手。",
+      "games": [
+        {
+          "type": "jig",
+          "keys": [
+            "bridge"
+          ],
+          "hint": "再拼好小桥，找到姐姐回来的路。"
+        },
+        {
+          "type": "find",
+          "keys": [
+            "bridge",
+            "leaf",
+            "paw",
+            "star"
+          ],
+          "hint": "看看上面的小桥。哪张图和它一样？"
+        }
+      ],
+      "end": {
+        "type": "light",
+        "keys": [
+          "moon"
+        ],
+        "hint": "帮月芽点亮隔在中间的月牙灯。"
+      },
+      "fin": "月芽认出了姐姐的手，笑了！她从月牙灯后走出来，朝花铃递来的金线迈出一步。",
+      "route": [
+        "story",
+        "play",
+        "seek",
+        "gift",
+        "stamp"
+      ]
+    },
+    {
+      "id": 26,
+      "title": "花信回来了",
+      "place": 7,
+      "item": "moon",
+      "friend": "lunna",
+      "opening": "花铃拉好金线。月芽，我看见你啦！你的太阳花信，也一直在朋友本里等着你。",
+      "search": "找一找月牙头花，接月芽进来吧。",
+      "games": [
+        {
+          "type": "ring",
+          "keys": [
+            "sun",
+            "moon",
+            "flower",
+            "star"
+          ],
+          "hint": "把心意图案都放进圆环里一样的影子上。"
+        },
+        {
+          "type": "echo",
+          "keys": [
+            "moon",
+            "sun",
+            "flower",
+            "star"
+          ],
+          "hint": "看着上面的图案，从左往右依次点出来。"
+        }
+      ],
+      "end": {
+        "type": "open",
+        "keys": [
+          "note"
+        ],
+        "hint": "请翻开朋友本，把小满的太阳花信送给月芽。",
+        "bloom": "还记得浇过水的小花种吗？请点一下，让它开花。"
+      },
+      "fin": "小花开了，月芽也收到了信！朋友们用花瓣和金线修好发条鸟。原来，帮助真的会传回来。",
+      "route": [
+        "story",
+        "seek",
+        "request",
+        "reply",
+        "play",
+        "gift",
+        "stamp"
+      ],
+      "request": {
+        "text": "月芽说，姐姐，我让发条鸟去找你。它碰着翅膀了。我想修好它。",
+        "icon": "moon",
+        "label": "我在听"
+      },
+      "reply": {
+        "text": "小满说，我收到你的心意啦。我们一起修吧！",
+        "icon": "sun",
+        "label": "一起吧"
+      }
+    }
+  ],
+  "extras": {
+    "welcome": "我是花铃。要和我一起送信吗？",
+    "map": "点一下发光的邮票，出发吧。",
+    "closet": "喜欢哪件就穿哪件。花朵和蝴蝶，都能帮忙。",
+    "coat": "挑一件喜欢的衣服吧。",
+    "brooch": "花朵和蝴蝶有两种玩法，哪一种都能送到信。",
+    "hair": "选一顶帽子，或者戴上喜欢的发饰。",
+    "haircolor": "来换一个发色吧。",
+    "retry": "再看看图案，慢慢来。",
+    "rest": "我们休息一下吧。下次还能接着玩。",
+    "badge1": "花朵胸针。",
+    "badge2": "蝴蝶胸针。",
+    "needrest": "她说，想先休息一会儿。我们陪陪她好吗？",
+    "herchoice": "我休息好啦。现在可以请你帮忙收起来吗？",
+    "forgive": "月芽说，姐姐，我让发条鸟去找你。它碰着翅膀了。我想修好它。",
+    "together": "小满说，我收到你的心意啦。我们一起修吧！",
+    "wish": "手上的太阳卡送出去，信封里的月亮卡留下来。看着上面，按顺序点下面。",
+    "locked": "它还在等我们。先把下一封信送到吧。",
+    "medal": "每一枚小邮票，都有一个朋友的故事。",
+    "order": "看看上面，从左往右，照着点出来。",
+    "fit": "把下面的小东西拖到相同的影子上。也可以先点它，再点影子。",
+    "pairs": "点一点，把相同的两张配成一对。",
+    "diff": "两排小图案不太一样。点一点下面变了的地方。",
+    "path": "点一点带小圆点的路，转一转，让路连起来。",
+    "jig": "拼图片放在哪里呢？可以用手指拖，也可以先点一块，再点空位。",
+    "ring": "把小图片放进圆环里。看看相同的影子在哪边。",
+    "hint": "我们一起看看吧。",
+    "guide": "挑一件喜欢的衣服吧。花朵和蝴蝶都能带路。",
+    "dragdrop": "先点小礼物，再点它要去的地方。也可以直接拖过去。",
+    "point": "看看发光的地方。轮到你啦！",
+    "mark": "看看还有谁没盖上邮戳，点一点。",
+    "savechair": "小伙伴都很安全。请给三把空椅子各盖一个邮戳。",
+    "notyet": "这件礼物还在路上，继续送信就能打开。"
+  }
+}

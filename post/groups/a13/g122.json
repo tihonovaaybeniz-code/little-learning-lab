@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 122,
+  "title": "土里寻宝",
+  "letters": "泥皮挖埋",
+  "backdrop": "land13",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#e4b36d",
+    "secondary": "#6cb852",
+    "accent": "#f5be3b",
+    "ground": "#c48048",
+    "sky": "#f7e6bf"
+  },
+  "summary": "秋日菜畦里捏开泥巴找出土豆，擦净薄外皮，再挥小铲挖坑把种子埋进土里发芽。",
+  "stage": {
+    "nodes": [
+      {"id": "planter_foot_l", "shape": "box", "pos": [370, 540, -6], "size": [104, 20, 128], "bevel": 6, "mat": "wood", "color": "#9e5f30", "shadow": true},
+      {"id": "planter_foot_r", "shape": "box", "pos": [910, 540, -6], "size": [104, 20, 128], "bevel": 6, "mat": "wood", "color": "#9e5f30", "shadow": true},
+      {"id": "planter_box", "shape": "box", "pos": [640, 494, -8], "size": [636, 88, 126], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "planter_band", "shape": "box", "pos": [640, 496, 56], "size": [584, 14, 12], "bevel": 5, "mat": "wood", "color": "#d8995a"},
+      {"id": "planter_post_l", "shape": "box", "pos": [336, 496, 52], "size": [28, 108, 22], "bevel": 7, "mat": "wood", "color": "#a86836"},
+      {"id": "planter_post_r", "shape": "box", "pos": [944, 496, 52], "size": [28, 108, 22], "bevel": 7, "mat": "wood", "color": "#a86836"},
+      {"id": "planter_rim", "shape": "box", "pos": [640, 450, -4], "size": [640, 22, 134], "bevel": 8, "mat": "wood", "color": "#d69454"},
+      {"id": "soil_bed", "shape": "box", "pos": [640, 436, -2], "size": [604, 24, 108], "bevel": 10, "mat": "biscuit", "color": "#7b4c2d"},
+      {"id": "mud_clod_1", "shape": "group", "pos": [392, 404, 36], "shadow": true},
+      {"id": "mud1_main", "shape": "oval", "parent": "mud_clod_1", "pos": [0, 4, 0], "size": [44, 32, 26], "mat": "biscuit", "color": "#8f5c3a"},
+      {"id": "mud1_lump", "shape": "oval", "parent": "mud_clod_1", "pos": [-24, 12, 12], "size": [22, 18, 18], "mat": "biscuit", "color": "#75472b"},
+      {"id": "mud1_pebble", "shape": "oval", "parent": "mud_clod_1", "pos": [22, -10, 14], "size": [18, 14, 14], "mat": "biscuit", "color": "#a06a44"},
+      {"id": "mud_clod_2", "shape": "group", "pos": [524, 400, 36], "shadow": true},
+      {"id": "mud2_main", "shape": "oval", "parent": "mud_clod_2", "pos": [0, 4, 0], "size": [48, 34, 26], "mat": "biscuit", "color": "#96613e"},
+      {"id": "mud2_lump", "shape": "oval", "parent": "mud_clod_2", "pos": [26, 12, 12], "size": [22, 18, 18], "mat": "biscuit", "color": "#7b4c2d"},
+      {"id": "mud2_pebble", "shape": "oval", "parent": "mud_clod_2", "pos": [-22, -12, 14], "size": [18, 14, 14], "mat": "biscuit", "color": "#a87049"},
+      {"id": "potato_body", "shape": "oval", "pos": [458, 386, 34], "size": [92, 62, 36], "mat": "biscuit", "color": "$primary", "visible": false, "shadow": true},
+      {"id": "peel_1", "shape": "oval", "pos": [376, 376, 72], "size": [26, 20, 10], "mat": "biscuit", "color": "#875231", "visible": false},
+      {"id": "peel_2", "shape": "oval", "pos": [458, 326, 72], "size": [28, 20, 10], "mat": "biscuit", "color": "#875231", "visible": false},
+      {"id": "peel_3", "shape": "oval", "pos": [540, 376, 72], "size": [26, 20, 10], "mat": "biscuit", "color": "#875231", "visible": false},
+      {"id": "seed_dish", "shape": "cyl", "pos": [636, 422, 40], "size": [42, 34, 16], "mat": "biscuit", "color": "$sky", "visible": false, "shadow": true},
+      {"id": "seed_orb", "shape": "group", "pos": [636, 396, 56], "visible": false, "shadow": true},
+      {"id": "seed_core", "shape": "oval", "parent": "seed_orb", "pos": [0, 4, 0], "size": [24, 28, 22], "mat": "gold", "color": "$accent"},
+      {"id": "seed_tip", "shape": "cone", "parent": "seed_orb", "pos": [0, -24, 2], "size": [12, 22], "mat": "leaf", "color": "#82c94f"},
+      {"id": "dirt_cap", "shape": "oval", "pos": [775, 412, 24], "size": [72, 26, 36], "mat": "biscuit", "color": "#945f3b"},
+      {"id": "soil_pit", "shape": "oval", "pos": [775, 418, 34], "size": [56, 22, 14], "mat": "slot", "color": "#4a2c20", "visible": false},
+      {"id": "pit_ring", "shape": "torus", "pos": [775, 418, 48], "size": [36, 46], "rot": [74, 0, 0], "mat": "gold", "color": "#ffd154", "visible": false},
+      {"id": "bury_mound", "shape": "oval", "pos": [775, 412, 34], "size": [66, 26, 26], "mat": "biscuit", "color": "#945f3b", "visible": false},
+      {"id": "sprout_grp", "shape": "group", "pos": [775, 394, 42], "visible": false},
+      {"id": "sprout_stem", "shape": "capsule", "parent": "sprout_grp", "pos": [0, -18, 0], "size": [8, 62], "mat": "leaf", "color": "#64b044"},
+      {"id": "sprout_leaf_l", "shape": "oval", "parent": "sprout_grp", "pos": [-24, -50, 4], "size": [26, 15, 10], "rot": [0, 0, 28], "mat": "leaf", "color": "#7ad154"},
+      {"id": "sprout_leaf_r", "shape": "oval", "parent": "sprout_grp", "pos": [24, -50, 4], "size": [26, 15, 10], "rot": [0, 0, -28], "mat": "leaf", "color": "#7ad154"},
+      {"id": "shovel", "shape": "group", "pos": [904, 396, 48], "rot": [0, 0, 12], "shadow": true},
+      {"id": "shovel_grip", "shape": "torus", "parent": "shovel", "pos": [0, -76, 0], "size": [10, 17], "rot": [90, 0, 0], "mat": "gummy", "color": "#ef654c"},
+      {"id": "shovel_handle", "shape": "capsule", "parent": "shovel", "pos": [0, -34, 0], "size": [9, 68], "mat": "wood", "color": "#d99655"},
+      {"id": "shovel_collar", "shape": "cyl", "parent": "shovel", "pos": [0, 6, 0], "size": [12, 14, 16], "mat": "gold", "color": "#f5c249"},
+      {"id": "shovel_blade", "shape": "box", "parent": "shovel", "pos": [0, 38, 0], "size": [44, 52, 14], "bevel": 6, "mat": "gummy", "color": "#5b8db8"},
+      {"id": "garden_pic", "shape": "card", "pos": [640, 202, -30], "size": [128, 96], "tex": "illus", "card": 491, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 488,
+      "char": "泥",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "捏开土里的泥巴",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mud_clod_1", "mud_clod_2"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "hide", "target": "mud_clod_1", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "mud_clod_2", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "potato_body", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "peel_1", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "peel_2", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "peel_3", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "potato_body", "style": "spark"}
+      ]
+    },
+    {
+      "card": 489,
+      "char": "皮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦擦土豆的薄外皮",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["peel_1", "peel_2", "peel_3"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "scale", "target": "potato_body", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "potato_body", "color": "#f3cc84", "glow": 0.35, "dur": 0.35},
+        {"op": "rotate", "target": "shovel", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "shovel", "to": [775, 294, 58], "arc": 56, "dur": 0.4, "ease": "out"},
+        {"op": "burst", "target": "potato_body", "style": "star"}
+      ]
+    },
+    {
+      "card": 490,
+      "char": "挖",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "用小铲向下挖土",
+      "verb": "slide",
+      "goal": {
+        "node": "shovel",
+        "axis": "down",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "dirt_cap", "prop": "scale", "to": [0.25, 0.25, 0.25]}
+        ]
+      },
+      "effects": [
+        {"op": "hide", "target": "dirt_cap", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "shovel", "to": [904, 396, 48], "arc": 45, "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "shovel", "to": [0, 0, 12], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "soil_pit", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "pit_ring", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "seed_dish", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "seed_orb", "pop": true, "dur": 0.32, "delay": 0.22},
+        {"op": "burst", "target": "soil_pit", "style": "spark"}
+      ]
+    },
+    {
+      "card": 491,
+      "char": "埋",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把种子埋进土坑",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "seed_orb", "to": "soil_pit", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "soil_pit", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "pit_ring", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "bury_mound", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "sprout_grp", "pop": true, "dur": 0.38, "delay": 0.18},
+        {"op": "show", "target": "garden_pic", "pop": true, "dur": 0.4, "delay": 0.26},
+        {"op": "burst", "target": "sprout_grp", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sprout_grp", "loop": "sway", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "potato_body", "loop": "bob", "amp": 4.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "garden_pic", "style": "flower"}
+    ]
+  }
+}

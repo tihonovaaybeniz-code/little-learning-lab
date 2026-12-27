@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 265,
+  "title": "龙的礼物",
+  "letters": "恶龙宝藏",
+  "backdrop": "land27",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#5ec48e",
+    "secondary": "#b8a392",
+    "accent": "#ffc64a",
+    "ground": "#c98c5b",
+    "sky": "#f5f9ff"
+  },
+  "summary": "童话叠石山洞与礼盒台：划散云雾见软萌小龙，接过宝石摆上丝绒展台再拧蝴蝶结开礼盒。",
+  "stage": {
+    "nodes": [
+      {"id": "cave_floor", "shape": "box", "pos": [455, 488, -14], "size": [336, 36, 124], "bevel": 10, "mat": "biscuit", "color": "#a89886", "shadow": true},
+      {"id": "cave_back", "shape": "oval", "pos": [455, 400, -64], "size": [118, 92, 26], "mat": "slot", "color": "#43303a"},
+      {"id": "rock_l", "shape": "oval", "pos": [338, 408, -24], "size": [58, 72, 50], "rot": [0, 0, 10], "mat": "biscuit", "color": "#a89383"},
+      {"id": "rock_r", "shape": "oval", "pos": [572, 408, -24], "size": [58, 72, 50], "rot": [0, 0, -10], "mat": "biscuit", "color": "#a89383"},
+      {"id": "rock_top_l", "shape": "oval", "pos": [398, 314, -22], "size": [78, 52, 48], "rot": [0, 0, -18], "mat": "biscuit", "color": "$secondary"},
+      {"id": "rock_top_r", "shape": "oval", "pos": [516, 320, -24], "size": [76, 48, 48], "rot": [0, 0, 16], "mat": "biscuit", "color": "#c7b4a4"},
+      {"id": "cave_moss_l", "shape": "oval", "pos": [364, 286, 4], "size": [44, 18, 22], "rot": [0, 0, -18], "mat": "leaf", "color": "#6cc472"},
+      {"id": "cave_moss_r", "shape": "oval", "pos": [552, 302, 4], "size": [36, 16, 20], "rot": [0, 0, 22], "mat": "leaf", "color": "#5cb866"},
+      {"id": "mist_cloud_1", "shape": "oval", "pos": [370, 398, 66], "size": [56, 42, 28], "mat": "biscuit", "color": "$sky"},
+      {"id": "mist_cloud_2", "shape": "oval", "pos": [456, 372, 74], "size": [66, 48, 30], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "mist_cloud_3", "shape": "oval", "pos": [542, 398, 66], "size": [56, 42, 28], "mat": "biscuit", "color": "$sky"},
+      {"id": "dragon_rig", "shape": "group", "pos": [455, 424, 36], "visible": false, "shadow": true},
+      {"id": "dragon_body", "shape": "oval", "parent": "dragon_rig", "pos": [0, 14, 0], "size": [36, 31, 30], "mat": "gummy", "color": "$primary"},
+      {"id": "dragon_belly", "shape": "oval", "parent": "dragon_rig", "pos": [0, 17, 22], "size": [22, 19, 12], "mat": "biscuit", "color": "#fff0bf"},
+      {"id": "dragon_head", "shape": "oval", "face": "muzzle", "parent": "dragon_rig", "pos": [0, -26, 10], "size": [32, 27, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "dragon_horn_l", "shape": "cone", "parent": "dragon_rig", "pos": [-15, -52, 6], "size": [8, 18], "rot": [0, 0, -18], "mat": "gold", "color": "$accent"},
+      {"id": "dragon_horn_r", "shape": "cone", "parent": "dragon_rig", "pos": [15, -52, 6], "size": [8, 18], "rot": [0, 0, 18], "mat": "gold", "color": "$accent"},
+      {"id": "dragon_wing_l", "shape": "oval", "parent": "dragon_rig", "pos": [-36, 2, -10], "size": [22, 14, 8], "rot": [0, 0, 22], "mat": "gummy", "color": "#ff9b66"},
+      {"id": "dragon_wing_r", "shape": "oval", "parent": "dragon_rig", "pos": [36, 2, -10], "size": [22, 14, 8], "rot": [0, 0, -22], "mat": "gummy", "color": "#ff9b66"},
+      {"id": "dragon_tail", "shape": "capsule", "parent": "dragon_rig", "pos": [-32, 24, -14], "size": [8, 34], "rot": [0, 0, -56], "mat": "gummy", "color": "#43ad78"},
+      {"id": "dragon_arm_l", "shape": "oval", "parent": "dragon_rig", "pos": [-28, 10, 16], "size": [9, 11, 9], "rot": [0, 0, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "dragon_arm_r", "shape": "oval", "parent": "dragon_rig", "pos": [28, 10, 16], "size": [9, 11, 9], "rot": [0, 0, -24], "mat": "gummy", "color": "$primary"},
+      {"id": "dragon_foot_l", "shape": "oval", "parent": "dragon_rig", "pos": [-18, 38, 12], "size": [12, 9, 14], "mat": "gummy", "color": "#44ad7a"},
+      {"id": "dragon_foot_r", "shape": "oval", "parent": "dragon_rig", "pos": [18, 38, 12], "size": [12, 9, 14], "mat": "gummy", "color": "#44ad7a"},
+      {"id": "table_base", "shape": "box", "pos": [808, 480, -14], "size": [324, 52, 118], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "gem_pedestal", "shape": "cyl", "pos": [718, 434, 8], "size": [32, 42, 40], "mat": "gold", "color": "#e6b865"},
+      {"id": "gem_cushion", "shape": "oval", "pos": [718, 408, 10], "size": [35, 11, 30], "mat": "gummy", "color": "#7e68c9"},
+      {"id": "gem_slot", "shape": "torus", "pos": [718, 372, 56], "size": [14, 34], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "gem_jewel", "shape": "star", "pos": [565, 384, 62], "size": [28, 30, 18], "mat": "gummy", "color": "#ff5c8d", "visible": false},
+      {"id": "gift_box", "shape": "box", "pos": [884, 408, 14], "size": [116, 92, 92], "bevel": 10, "mat": "gummy", "color": "#ef6258", "shadow": true},
+      {"id": "gift_ribbon_v", "shape": "box", "pos": [884, 408, 14], "size": [22, 94, 96], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "gift_lid", "shape": "box", "pos": [884, 354, 14], "size": [128, 24, 102], "bevel": 7, "mat": "gummy", "color": "#ff8573"},
+      {"id": "gift_bow_dial", "shape": "group", "pos": [884, 326, 22], "rot": [0, 0, 0]},
+      {"id": "bow_knot", "shape": "oval", "parent": "gift_bow_dial", "pos": [0, 8, 4], "size": [12, 11, 12], "mat": "gold", "color": "#ffe066"},
+      {"id": "bow_loop_l", "shape": "torus", "parent": "gift_bow_dial", "pos": [-20, 3, 0], "size": [8, 17], "rot": [0, 0, 16], "mat": "gold", "color": "$accent"},
+      {"id": "bow_loop_r", "shape": "torus", "parent": "gift_bow_dial", "pos": [20, 3, 0], "size": [8, 17], "rot": [0, 0, -16], "mat": "gold", "color": "$accent"},
+      {"id": "gift_heart", "shape": "heart", "pos": [884, 336, 48], "size": [26], "mat": "glow", "color": "#ff6c85", "visible": false},
+      {"id": "gift_card", "shape": "card", "pos": [718, 226, 28], "size": [132, 99], "tex": "illus", "card": 1063, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1060,
+      "char": "恶",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划开洞口的迷雾",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mist_cloud_1", "mist_cloud_2", "mist_cloud_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "dragon_rig", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "dragon_rig", "to": [455, 424, 42], "arc": 18, "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "cave_back", "color": "#5d4347", "glow": 0.25, "dur": 0.4},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "dragon_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1061,
+      "char": "龙",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点可爱的小龙",
+      "verb": "tap",
+      "goal": {
+        "targets": ["dragon_rig"],
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "move", "target": "dragon_rig", "to": [508, 424, 44], "arc": 32, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "dragon_rig", "loop": "bob", "amp": 5.0, "speed": 2.6},
+        {"op": "show", "target": "gem_jewel", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "gem_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "gem_jewel", "style": "star"}
+      ]
+    },
+    {
+      "card": 1062,
+      "char": "宝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把宝石放到展台上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "gem_jewel", "to": "gem_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "gem_jewel", "to": [718, 374, 52], "arc": 38, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "gem_jewel", "to": [1.15, 1.15, 1.15], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "gem_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "gift_bow_dial", "to": [1.16, 1.16, 1.16], "dur": 0.3, "delay": 0.1, "ease": "bounce"},
+        {"op": "tint", "target": "gem_pedestal", "color": "#ffd666", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "gem_jewel", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1063,
+      "char": "藏",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转蝴蝶结打开礼盒",
+      "verb": "dial",
+      "goal": {
+        "node": "gift_bow_dial",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "gift_lid", "prop": "move", "to": [884, 322, 14]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "gift_lid", "to": [944, 320, 18], "arc": 30, "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "gift_lid", "to": [0, 0, 36], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "gift_bow_dial", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "gift_heart", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "gift_card", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "anim", "target": "gift_heart", "loop": "bob", "amp": 7.0, "speed": 2.5},
+        {"op": "burst", "target": "gift_heart", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "gem_jewel", "loop": "spin", "amp": 12.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "gift_card", "style": "star"},
+      {"op": "burst", "target": "dragon_rig", "style": "flower"}
+    ]
+  }
+}

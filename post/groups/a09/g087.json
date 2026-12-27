@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 87,
+  "title": "躲在哪里",
+  "letters": "追赶捉迷",
+  "backdrop": "land09",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f29b45",
+    "secondary": "#4fb56f",
+    "accent": "#ff6b81",
+    "ground": "#d9945a",
+    "sky": "#ffd447"
+  },
+  "summary": "暖阳花园带小狗追彩球、推小猫赶上、翻花坛灌木捉迷藏并亮迷宫路。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_deck", "shape": "box", "pos": [640, 488, -14], "size": [640, 40, 156], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "garden_meadow", "shape": "box", "pos": [640, 464, -2], "size": [616, 18, 136], "bevel": 7, "mat": "leaf", "color": "#72cc6e"},
+      {"id": "hedge_maze", "shape": "group", "pos": [640, 326, -38], "shadow": true},
+      {"id": "hedge_wing_l", "shape": "box", "parent": "hedge_maze", "pos": [-204, 46, -10], "size": [184, 176, 46], "bevel": 20, "mat": "leaf", "color": "#439e62"},
+      {"id": "hedge_wing_r", "shape": "box", "parent": "hedge_maze", "pos": [204, 46, -10], "size": [184, 176, 46], "bevel": 20, "mat": "leaf", "color": "#439e62"},
+      {"id": "hedge_arch_hole", "shape": "box", "parent": "hedge_maze", "pos": [0, 44, -22], "size": [232, 176, 26], "bevel": 10, "mat": "biscuit", "color": "#dcf2be"},
+      {"id": "hedge_arch_top", "shape": "oval", "parent": "hedge_maze", "pos": [0, -76, -4], "size": [168, 50, 44], "mat": "leaf", "color": "#58bd72"},
+      {"id": "bush_terrace", "shape": "box", "pos": [640, 434, -10], "size": [596, 44, 34], "bevel": 10, "mat": "wood", "color": "#d49158", "shadow": true},
+      {"id": "bush_1", "shape": "oval", "pos": [388, 384, -10], "size": [50, 30, 20], "mat": "leaf", "color": "#56b868", "shadow": true},
+      {"id": "bush_1_top", "shape": "oval", "parent": "bush_1", "pos": [14, -18, 4], "size": [30, 22, 18], "mat": "leaf", "color": "#78d67e"},
+      {"id": "bush_2", "shape": "oval", "pos": [640, 382, -10], "size": [54, 32, 20], "mat": "leaf", "color": "$secondary", "shadow": true},
+      {"id": "bush_2_top", "shape": "oval", "parent": "bush_2", "pos": [-14, -20, 4], "size": [32, 22, 18], "mat": "leaf", "color": "#72d178"},
+      {"id": "bush_3", "shape": "oval", "pos": [892, 384, -10], "size": [50, 30, 20], "mat": "leaf", "color": "#5ec272", "shadow": true},
+      {"id": "bush_3_top", "shape": "oval", "parent": "bush_3", "pos": [-14, -18, 4], "size": [30, 22, 18], "mat": "leaf", "color": "#7ed984"},
+      {"id": "chase_ball", "shape": "group", "pos": [668, 427, 42], "shadow": true},
+      {"id": "ball_core", "shape": "oval", "parent": "chase_ball", "pos": [0, 0, 0], "size": [28, 28, 28], "mat": "gummy", "color": "$accent"},
+      {"id": "ball_stripe", "shape": "cyl", "parent": "chase_ball", "pos": [0, 0, 0], "size": [28.0, 28.0, 5.5], "rot": [0, 0, 32], "mat": "gummy", "color": "$sky"},
+      {"id": "pup_fig", "shape": "group", "pos": [370, 422, 42], "shadow": true},
+      {"id": "pup_body", "shape": "oval", "parent": "pup_fig", "pos": [-6, 12, 0], "size": [32, 22, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "pup_head", "shape": "oval", "face": "muzzle", "parent": "pup_fig", "pos": [22, -16, 6], "size": [26, 25, 25], "mat": "gummy", "color": "#ffbe73"},
+      {"id": "pup_ear_l", "shape": "oval", "parent": "pup_fig", "pos": [1, -12, 12], "size": [10, 18, 9], "rot": [0, 0, 22], "mat": "wood", "color": "#a85c2a"},
+      {"id": "pup_ear_r", "shape": "oval", "parent": "pup_fig", "pos": [42, -12, 10], "size": [10, 18, 9], "rot": [0, 0, -22], "mat": "wood", "color": "#a85c2a"},
+      {"id": "pup_collar", "shape": "cyl", "parent": "pup_fig", "pos": [14, 2, 4], "size": [14, 15, 8], "rot": [0, 0, 40], "mat": "gummy", "color": "$accent"},
+      {"id": "pup_paw_f", "shape": "oval", "parent": "pup_fig", "pos": [12, 28, 8], "size": [11, 8, 12], "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "pup_paw_b", "shape": "oval", "parent": "pup_fig", "pos": [-22, 28, 8], "size": [11, 8, 12], "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "pup_tail", "shape": "capsule", "parent": "pup_fig", "pos": [-36, -2, 0], "size": [7, 24], "rot": [0, 0, -40], "mat": "gummy", "color": "#ffbe73"},
+      {"id": "cat_fig", "shape": "group", "pos": [358, 424, 46], "visible": false, "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "cat_fig", "pos": [-4, 12, 0], "size": [26, 19, 20], "mat": "biscuit", "color": "#fff3df"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "cat_fig", "pos": [18, -14, 6], "size": [23, 22, 22], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "cat_fig", "pos": [7, -37, 6], "size": [9, 18], "rot": [0, 0, -14], "mat": "gummy", "color": "#ff9bb2"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "cat_fig", "pos": [29, -37, 6], "size": [9, 18], "rot": [0, 0, 14], "mat": "gummy", "color": "#ff9bb2"},
+      {"id": "cat_paws", "shape": "capsule", "parent": "cat_fig", "pos": [0, 26, 6], "size": [6.5, 44], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffbdd0"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "cat_fig", "pos": [-30, -4, 0], "size": [6, 26], "rot": [0, 0, -28], "mat": "biscuit", "color": "#ffe4c2"},
+      {"id": "peek_1", "shape": "star", "pos": [388, 356, -8], "size": [21, 21, 10], "mat": "gold", "color": "#ffe066", "visible": false},
+      {"id": "peek_2", "shape": "heart", "pos": [640, 350, -8], "size": [22], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "peek_3", "shape": "star", "pos": [892, 356, -8], "size": [21, 21, 10], "mat": "gummy", "color": "#6ccff6", "visible": false},
+      {"id": "maze_p1", "shape": "cyl", "pos": [440, 272, -18], "size": [26, 28, 14], "rot": [80, 0, 0], "mat": "biscuit", "color": "#ffe9b3", "visible": false},
+      {"id": "maze_p2", "shape": "cyl", "pos": [640, 232, -18], "size": [26, 28, 14], "rot": [80, 0, 0], "mat": "biscuit", "color": "#ffe9b3", "visible": false},
+      {"id": "maze_p3", "shape": "cyl", "pos": [840, 272, -18], "size": [26, 28, 14], "rot": [80, 0, 0], "mat": "biscuit", "color": "#ffe9b3", "visible": false},
+      {"id": "maze_prize", "shape": "star", "pos": [640, 198, -12], "size": [30, 30, 14], "mat": "glow", "color": "#ffe26a", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 348,
+      "char": "追",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "拉小狗去追皮球",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "pup_fig", "to": "chase_ball", "snap_r": 115, "drop_offset": [-80, -5, 0]}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "pup_fig", "to": [588, 422, 42], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "chase_ball", "to": [768, 427, 42], "arc": 44, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "chase_ball", "by": [0, 0, 160], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "cat_fig", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "chase_ball", "style": "star"}
+      ]
+    },
+    {
+      "card": 349,
+      "char": "赶",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推小猫赶上小狗",
+      "verb": "slide",
+      "goal": {
+        "node": "cat_fig",
+        "axis": "right",
+        "dist": 145,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "chase_ball", "prop": "rotate", "to": [0, 0, 260]},
+          {"target": "pup_fig", "prop": "rotate", "to": [0, 0, -8]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "cat_fig", "to": [503, 424, 46], "dur": 0.32, "ease": "bounce"},
+        {"op": "rotate", "target": "pup_fig", "to": [0, 0, 0], "dur": 0.25},
+        {"op": "show", "target": "peek_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "peek_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "peek_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "cat_fig", "style": "heart"}
+      ]
+    },
+    {
+      "card": 350,
+      "char": "捉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点草丛玩捉迷藏",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bush_1", "bush_2", "bush_3"],
+        "order": "any",
+        "hit_r": 82
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bush_2", "style": "leaf"},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "bush_1", "loop": "sway", "amp": 6.0, "speed": 4.2},
+        {"op": "anim", "target": "bush_2", "loop": "sway", "amp": 6.0, "speed": 4.5},
+        {"op": "anim", "target": "bush_3", "loop": "sway", "amp": 6.0, "speed": 4.2},
+        {"op": "move", "target": "peek_1", "by": [0, -44, 20], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "peek_2", "by": [0, -44, 20], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "peek_3", "by": [0, -44, 20], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "maze_p1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "maze_p2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "maze_p3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "burst", "target": "peek_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 351,
+      "char": "迷",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "连着划亮草丛迷宫",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["maze_p1", "maze_p2", "maze_p3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffd95e"
+      },
+      "effects": [
+        {"op": "show", "target": "maze_prize", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "maze_prize", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "anim", "target": "pup_fig", "loop": "bob", "amp": 6.0, "speed": 3.4},
+        {"op": "anim", "target": "cat_fig", "loop": "bob", "amp": 6.0, "speed": 3.6},
+        {"op": "burst", "target": "maze_prize", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "peek_2", "loop": "bob", "amp": 6.0, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "maze_prize", "style": "star"}
+    ]
+  }
+}

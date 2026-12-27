@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 228,
+  "title": "磁力游戏",
+  "letters": "磁钉吸引",
+  "backdrop": "land23",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#e85d56",
+    "secondary": "#4c8ee6",
+    "accent": "#ffd15c",
+    "ground": "#cf8d55",
+    "sky": "#fff3df"
+  },
+  "summary": "立体磁力实验台把磁铁放绒垫、轻点大铁钉、沿轨吸住铁钉并转磁铁吸引金属星环。",
+  "stage": {
+    "nodes": [
+      {"id": "lab_desk", "shape": "box", "pos": [640, 514, -14], "size": [636, 54, 134], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "rack_post_l", "shape": "cyl", "pos": [368, 344, -44], "size": [14, 18, 290], "mat": "wood", "color": "#c6844b"},
+      {"id": "rack_post_r", "shape": "cyl", "pos": [912, 344, -44], "size": [14, 18, 290], "mat": "wood", "color": "#c6844b"},
+      {"id": "mag_board", "shape": "box", "pos": [640, 294, -48], "size": [530, 178, 18], "bevel": 7, "mat": "wood", "color": "#e8c28c"},
+      {"id": "mag_field_panel", "shape": "box", "pos": [640, 294, -36], "size": [486, 138, 10], "bevel": 4, "mat": "biscuit", "color": "#f3f8ec"},
+      {"id": "rack_top_bar", "shape": "capsule", "pos": [640, 198, -36], "size": [9, 558], "rot": [0, 0, 90], "mat": "gold", "color": "#e6b85c"},
+      {"id": "mat_pad", "shape": "box", "pos": [696, 480, -4], "size": [430, 18, 92], "bevel": 6, "mat": "biscuit", "color": "#eaf4e2"},
+      {"id": "slide_track", "shape": "box", "pos": [662, 474, 18], "size": [290, 8, 16], "bevel": 3, "mat": "slot", "color": "#695040"},
+      {"id": "tray_box", "shape": "box", "pos": [378, 472, 8], "size": [118, 30, 74], "bevel": 10, "mat": "wood", "color": "#d89358", "shadow": true},
+      {"id": "magnet_rig", "shape": "group", "pos": [378, 424, 34], "shadow": true},
+      {"id": "mag_arch", "shape": "box", "parent": "magnet_rig", "pos": [-28, 0, 0], "size": [24, 72, 28], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "mag_arm_top", "shape": "box", "parent": "magnet_rig", "pos": [4, -24, 0], "size": [56, 22, 28], "bevel": 9, "mat": "gummy", "color": "$primary"},
+      {"id": "mag_arm_bot", "shape": "box", "parent": "magnet_rig", "pos": [4, 24, 0], "size": [56, 22, 28], "bevel": 9, "mat": "gummy", "color": "$secondary"},
+      {"id": "mag_tip_top", "shape": "box", "parent": "magnet_rig", "pos": [35, -24, 0], "size": [18, 22, 28], "bevel": 7, "mat": "gold", "color": "#e4ecf5"},
+      {"id": "mag_tip_bot", "shape": "box", "parent": "magnet_rig", "pos": [35, 24, 0], "size": [18, 22, 28], "bevel": 7, "mat": "gold", "color": "#e4ecf5"},
+      {"id": "mag_slot", "shape": "group", "pos": [562, 460, 20]},
+      {"id": "mag_cushion", "shape": "box", "parent": "mag_slot", "pos": [0, 8, 0], "size": [106, 22, 68], "bevel": 9, "mat": "biscuit", "color": "#ffe68a"},
+      {"id": "mag_slot_ring", "shape": "torus", "parent": "mag_slot", "pos": [0, -2, 8], "size": [28, 38], "rot": [72, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wood_block", "shape": "group", "pos": [908, 449, 26], "shadow": true},
+      {"id": "wood_cube", "shape": "box", "parent": "wood_block", "pos": [0, 2, 0], "size": [56, 44, 46], "bevel": 9, "mat": "wood", "color": "#d89c60"},
+      {"id": "wood_cap", "shape": "cyl", "parent": "wood_block", "pos": [0, -24, 0], "size": [18, 22, 12], "mat": "wood", "color": "#e8b678"},
+      {"id": "iron_nail", "shape": "group", "pos": [774, 444, 34], "shadow": true},
+      {"id": "nail_stem", "shape": "capsule", "parent": "iron_nail", "pos": [-4, 0, 0], "size": [14, 78], "rot": [0, 0, 90], "mat": "gold", "color": "#c5d4e6"},
+      {"id": "nail_cap", "shape": "cyl", "parent": "iron_nail", "pos": [36, 0, 0], "size": [26, 26, 16], "rot": [0, 0, 90], "mat": "gold", "color": "#dce6f2"},
+      {"id": "nail_collar", "shape": "cyl", "parent": "iron_nail", "pos": [25, 0, 0], "size": [18, 18, 8], "rot": [0, 0, 90], "mat": "gummy", "color": "$accent"},
+      {"id": "nail_tip", "shape": "oval", "parent": "iron_nail", "pos": [-40, 0, 0], "size": [13, 13, 13], "mat": "gold", "color": "#e4eef8"},
+      {"id": "mag_wave", "shape": "torus", "pos": [700, 434, 18], "size": [32, 40], "rot": [90, 0, 0], "mat": "glow", "color": "#8ee0ff", "visible": false},
+      {"id": "metal_star_a", "shape": "star", "pos": [518, 260, 22], "size": [24, 24, 12], "mat": "gold", "color": "#cfd9e6", "visible": false},
+      {"id": "metal_star_b", "shape": "star", "pos": [674, 212, 22], "size": [26, 26, 12], "mat": "gold", "color": "#ffd666", "visible": false},
+      {"id": "metal_ring_c", "shape": "torus", "pos": [830, 260, 22], "size": [14, 24], "rot": [90, 0, 0], "mat": "gold", "color": "#c5d3e3", "visible": false},
+      {"id": "force_halo", "shape": "torus", "pos": [674, 294, -10], "size": [88, 100], "rot": [90, 0, 0], "mat": "glow", "color": "#ffe28a", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [452, 286, -8], "size": [120, 90], "tex": "illus", "card": 915, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 912,
+      "char": "磁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把磁铁放到垫子上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "magnet_rig", "to": "mag_slot", "snap_r": 108, "drop_offset": [0, -36, 14]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "mag_slot_ring", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "magnet_rig", "to": [562, 424, 34], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "anim", "target": "iron_nail", "loop": "pulse", "amp": 0.08, "speed": 3.0},
+        {"op": "burst", "target": "magnet_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 913,
+      "char": "钉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点小铁钉",
+      "verb": "tap",
+      "goal": {
+        "targets": ["iron_nail"],
+        "decoys": ["wood_block"],
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "anim", "target": "iron_nail", "loop": "none"},
+        {"op": "scale", "target": "iron_nail", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "nail_stem", "color": "#e6f2ff", "glow": 0.55, "dur": 0.35},
+        {"op": "show", "target": "mag_wave", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "iron_nail", "style": "spark"}
+      ]
+    },
+    {
+      "card": 914,
+      "char": "吸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推磁铁吸住铁钉",
+      "verb": "slide",
+      "goal": {
+        "node": "magnet_rig",
+        "axis": "right",
+        "dist": 112,
+        "threshold": 0.52,
+        "hit_r": 88,
+        "follow": [
+          {"target": "iron_nail", "prop": "move", "to": [760, 424, 34]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "magnet_rig", "to": [674, 424, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "iron_nail", "to": [760, 424, 34], "dur": 0.25, "ease": "bounce"},
+        {"op": "hide", "target": "mag_wave", "dur": 0.25},
+        {"op": "show", "target": "metal_star_a", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "metal_star_b", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "metal_ring_c", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "iron_nail", "style": "star"}
+      ]
+    },
+    {
+      "card": 915,
+      "char": "引",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转磁铁吸引星星",
+      "verb": "dial",
+      "goal": {
+        "node": "magnet_rig",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -90,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "metal_star_a", "prop": "move", "to": [606, 294, 26]},
+          {"target": "metal_star_b", "prop": "move", "to": [674, 272, 26]},
+          {"target": "metal_ring_c", "prop": "move", "to": [742, 294, 26]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "magnet_rig", "to": [0, 0, -90], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "iron_nail", "to": [674, 348, 34], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "iron_nail", "to": [0, 0, -90], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "metal_star_a", "to": [606, 294, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "metal_star_b", "to": [674, 272, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "metal_ring_c", "to": [742, 294, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "force_halo", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "metal_star_b", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "metal_star_a", "loop": "bob", "amp": 6, "speed": 2.4},
+      {"op": "anim", "target": "metal_star_b", "loop": "spin", "amp": 14, "speed": 2.2},
+      {"op": "anim", "target": "metal_ring_c", "loop": "bob", "amp": 6, "speed": 2.1},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "force_halo", "style": "flower"}
+    ]
+  }
+}

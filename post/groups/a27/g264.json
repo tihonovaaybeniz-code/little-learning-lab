@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 264,
+  "title": "魔法帽",
+  "letters": "神奇魔法",
+  "backdrop": "land27",
+  "mood": "festival",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e85d90",
+    "secondary": "#4e6bc8",
+    "accent": "#ffe055",
+    "ground": "#ba7b4c",
+    "sky": "#9c84d6"
+  },
+  "summary": "点亮神奇礼帽绽出奇妙微缩世界，递星尘魔杖给小法师并推亮灵感灯泡。",
+  "stage": {
+    "nodes": [
+      {"id": "magic_desk", "shape": "box", "pos": [640, 534, -24], "size": [636, 44, 144], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stage_runner", "shape": "box", "pos": [615, 509, 2], "size": [276, 10, 114], "bevel": 4, "mat": "biscuit", "color": "#7a52a8"},
+      {"id": "magic_hat", "shape": "group", "pos": [615, 456, 36], "shadow": true},
+      {"id": "hat_crown", "shape": "cyl", "parent": "magic_hat", "pos": [0, 6, 0], "size": [64, 54, 84], "mat": "gummy", "color": "#3f5cc2"},
+      {"id": "hat_collar", "shape": "cyl", "parent": "magic_hat", "pos": [0, -34, 0], "size": [92, 92, 18], "mat": "gummy", "color": "#2e469e"},
+      {"id": "hat_opening", "shape": "cyl", "parent": "magic_hat", "pos": [0, -42, 0], "size": [58, 58, 6], "mat": "slot", "color": "#2d1f4d"},
+      {"id": "hat_ribbon", "shape": "cyl", "parent": "magic_hat", "pos": [0, -16, 0], "size": [66, 63, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "hat_crest", "shape": "star", "parent": "magic_hat", "pos": [0, -16, 66], "size": [22, 22, 10], "mat": "gold", "color": "$accent"},
+      {"id": "wonder_world", "shape": "group", "pos": [615, 306, 20], "scale": [0.7, 0.7, 0.7], "visible": false},
+      {"id": "world_cloud", "shape": "oval", "parent": "wonder_world", "pos": [0, 32, 0], "size": [74, 26, 32], "mat": "biscuit", "color": "#fff4e8"},
+      {"id": "world_tower", "shape": "cone", "parent": "wonder_world", "pos": [0, -22, 4], "size": [32, 82], "mat": "gummy", "color": "$primary"},
+      {"id": "world_ring", "shape": "torus", "parent": "wonder_world", "pos": [0, 6, 8], "size": [48, 56], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "world_heart", "shape": "heart", "parent": "wonder_world", "pos": [0, -72, 10], "size": [16], "mat": "glow", "color": "#ff94b8"},
+      {"id": "wonder_1", "shape": "oval", "pos": [502, 318, 66], "size": [26, 26, 20], "mat": "frost", "color": "#9ee3ff", "visible": false},
+      {"id": "wonder_2", "shape": "oval", "pos": [615, 220, 66], "size": [26, 26, 20], "mat": "frost", "color": "#ffb3d9", "visible": false},
+      {"id": "wonder_3", "shape": "oval", "pos": [728, 318, 66], "size": [26, 26, 20], "mat": "frost", "color": "#ffe88f", "visible": false},
+      {"id": "mini_wizard", "shape": "group", "pos": [456, 444, 34], "shadow": true},
+      {"id": "wiz_robe", "shape": "cone", "parent": "mini_wizard", "pos": [0, 28, 0], "size": [40, 80], "mat": "gummy", "color": "$secondary"},
+      {"id": "wiz_cape", "shape": "cyl", "parent": "mini_wizard", "pos": [0, -2, -2], "size": [24, 38, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "wiz_star", "shape": "star", "parent": "mini_wizard", "pos": [0, 22, 22], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "wiz_arm_l", "shape": "capsule", "parent": "mini_wizard", "pos": [-30, 14, 10], "size": [8, 34], "rot": [0, 0, 32], "mat": "gummy", "color": "$secondary"},
+      {"id": "wiz_arm_r", "shape": "capsule", "parent": "mini_wizard", "pos": [32, 10, 14], "size": [8, 34], "rot": [0, 0, -48], "mat": "gummy", "color": "$secondary"},
+      {"id": "wiz_head", "shape": "oval", "face": "smile", "parent": "mini_wizard", "pos": [0, -26, 4], "size": [26, 26, 24], "mat": "biscuit", "color": "#ffe0c7"},
+      {"id": "wiz_hat_brim", "shape": "cyl", "parent": "mini_wizard", "pos": [0, -46, 4], "size": [36, 38, 8], "rot": [0, 0, -6], "mat": "gummy", "color": "#cc4477"},
+      {"id": "wiz_hat", "shape": "cone", "parent": "mini_wizard", "pos": [-2, -74, 4], "size": [26, 52], "rot": [0, 0, -6], "mat": "gummy", "color": "$primary"},
+      {"id": "wizard_hand", "shape": "torus", "pos": [492, 438, 64], "size": [10, 28], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "wand_stand", "shape": "cyl", "pos": [360, 488, 36], "size": [22, 30, 48], "mat": "wood", "color": "#945a36", "shadow": true},
+      {"id": "wand_stand_ring", "shape": "cyl", "pos": [360, 466, 36], "size": [25, 25, 8], "mat": "gold", "color": "$accent"},
+      {"id": "star_wand", "shape": "group", "pos": [360, 432, 50], "rot": [0, 0, -10], "shadow": true},
+      {"id": "wand_stick", "shape": "capsule", "parent": "star_wand", "pos": [0, 14, 0], "size": [7, 74], "mat": "wood", "color": "#f0b97a"},
+      {"id": "wand_star", "shape": "star", "parent": "star_wand", "pos": [0, -32, 6], "size": [22, 22, 10], "mat": "glow", "color": "$accent"},
+      {"id": "lamp_base", "shape": "box", "pos": [855, 496, 20], "size": [116, 32, 76], "bevel": 10, "mat": "wood", "color": "#965836", "shadow": true},
+      {"id": "lamp_pillar_l", "shape": "cyl", "pos": [806, 376, 12], "size": [7, 8, 212], "mat": "gold", "color": "#d9a740"},
+      {"id": "lamp_pillar_r", "shape": "cyl", "pos": [904, 376, 12], "size": [7, 8, 212], "mat": "gold", "color": "#d9a740"},
+      {"id": "lamp_arch", "shape": "box", "pos": [855, 264, 14], "size": [122, 20, 52], "bevel": 8, "mat": "wood", "color": "#965836"},
+      {"id": "rail_crown", "shape": "star", "pos": [855, 236, 20], "size": [22, 22, 10], "mat": "gold", "color": "$accent"},
+      {"id": "idea_bulb", "shape": "group", "pos": [855, 444, 34]},
+      {"id": "bulb_glass", "shape": "oval", "parent": "idea_bulb", "pos": [0, -10, 0], "size": [32, 36, 28], "mat": "glow", "color": "#e6dff7"},
+      {"id": "bulb_cap", "shape": "cyl", "parent": "idea_bulb", "pos": [0, 26, 0], "size": [18, 22, 22], "mat": "gold", "color": "$accent"},
+      {"id": "magic_card", "shape": "card", "pos": [410, 204, 32], "size": [132, 99], "tex": "illus", "card": 1057, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1056,
+      "char": "神",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点一点神奇礼帽",
+      "verb": "tap",
+      "goal": {
+        "targets": ["magic_hat"],
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "scale", "target": "magic_hat", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "wonder_world", "pop": true, "dur": 0.45},
+        {"op": "show", "target": "wonder_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "wonder_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "wonder_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "magic_hat", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 1057,
+      "char": "奇",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮奇妙小世界",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wonder_1", "wonder_2", "wonder_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "scale", "target": "wonder_world", "to": [1.12, 1.12, 1.12], "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "wonder_world", "loop": "bob", "amp": 6.0, "speed": 2.2},
+        {"op": "show", "target": "wizard_hand", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "anim", "target": "wand_star", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+        {"op": "burst", "target": "wonder_world", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1058,
+      "char": "魔",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把魔杖交给魔法师",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "star_wand", "to": "wizard_hand", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "star_wand", "to": [492, 426, 66], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "star_wand", "to": [0, 0, 24], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "wizard_hand", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "bulb_glass", "color": "#fff29c", "glow": 0.8, "dur": 0.35},
+        {"op": "anim", "target": "star_wand", "loop": "sway", "amp": 8.0, "speed": 2.8},
+        {"op": "burst", "target": "star_wand", "style": "star"}
+      ]
+    },
+    {
+      "card": 1059,
+      "char": "法",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推亮灯泡想出好办法",
+      "verb": "slide",
+      "goal": {
+        "node": "idea_bulb",
+        "axis": "up",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "bulb_glass", "prop": "glow", "to": 1.45},
+          {"target": "rail_crown", "prop": "rotate", "to": [0, 0, 180]}
+        ]
+      },
+      "effects": [
+        {"op": "tint", "target": "bulb_glass", "color": "#ffea68", "glow": 1.45, "dur": 0.35},
+        {"op": "scale", "target": "idea_bulb", "to": [1.16, 1.16, 1.16], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "rail_crown", "loop": "spin", "amp": 1.0, "speed": 2.0},
+        {"op": "show", "target": "magic_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "idea_bulb", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "magic_hat", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "magic_card", "style": "flower"}
+    ]
+  }
+}

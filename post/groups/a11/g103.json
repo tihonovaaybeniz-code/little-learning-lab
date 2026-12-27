@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 103,
+  "title": "四季花摊",
+  "letters": "兰菊梅桂",
+  "backdrop": "land11",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#e87d63",
+    "secondary": "#f5be49",
+    "accent": "#a882eb",
+    "ground": "#cf8d54",
+    "sky": "#f7fbff"
+  },
+  "summary": "通透木质四季花架闻春兰、转赏双层金菊、推雪帘寻红梅并插上金桂。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_base", "shape": "box", "pos": [640, 536, -12], "size": [548, 38, 86], "bevel": 14, "mat": "wood", "color": "#b06c3c", "shadow": true},
+      {"id": "shelf_mid", "shape": "box", "pos": [640, 366, -12], "size": [524, 20, 74], "bevel": 8, "mat": "wood", "color": "$ground"},
+      {"id": "post_l", "shape": "cyl", "pos": [392, 364, -18], "size": [12, 14, 326], "mat": "wood", "color": "#b87442"},
+      {"id": "post_r", "shape": "cyl", "pos": [888, 364, -18], "size": [12, 14, 326], "mat": "wood", "color": "#b87442"},
+      {"id": "stall_roof", "shape": "box", "pos": [640, 198, -12], "size": [566, 28, 82], "bevel": 12, "mat": "wood", "color": "#c67d46"},
+      {"id": "roof_arch", "shape": "oval", "parent": "stall_roof", "pos": [0, -18, -4], "size": [215, 22, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "orchid_pot", "shape": "group", "pos": [504, 288, 6]},
+      {"id": "orchid_vase", "shape": "cyl", "parent": "orchid_pot", "pos": [0, 46, 0], "size": [30, 22, 44], "mat": "gummy", "color": "#6ec4b4"},
+      {"id": "orchid_leaf_l", "shape": "capsule", "parent": "orchid_pot", "pos": [-36, 10, -4], "size": [6, 78], "rot": [0, 0, -42], "mat": "leaf", "color": "#4eb56b"},
+      {"id": "orchid_leaf_r", "shape": "capsule", "parent": "orchid_pot", "pos": [36, 10, -4], "size": [6, 78], "rot": [0, 0, 42], "mat": "leaf", "color": "#5bc474"},
+      {"id": "orchid_stem", "shape": "capsule", "parent": "orchid_pot", "pos": [0, -6, 0], "size": [4, 62], "mat": "leaf", "color": "#52b86a"},
+      {"id": "orchid_bloom", "shape": "group", "parent": "orchid_pot", "pos": [0, -34, 8]},
+      {"id": "orchid_p_top", "shape": "oval", "parent": "orchid_bloom", "pos": [0, -20, -2], "size": [14, 20, 10], "mat": "gummy", "color": "$accent"},
+      {"id": "orchid_p_l", "shape": "oval", "parent": "orchid_bloom", "pos": [-22, -4, 0], "size": [20, 14, 10], "rot": [0, 0, -18], "mat": "gummy", "color": "#e6d6ff"},
+      {"id": "orchid_p_r", "shape": "oval", "parent": "orchid_bloom", "pos": [22, -4, 0], "size": [20, 14, 10], "rot": [0, 0, 18], "mat": "gummy", "color": "#e6d6ff"},
+      {"id": "orchid_lip", "shape": "oval", "parent": "orchid_bloom", "pos": [0, 14, 4], "size": [16, 16, 12], "mat": "gummy", "color": "#c28cf2"},
+      {"id": "orchid_heart", "shape": "oval", "parent": "orchid_bloom", "pos": [0, 2, 10], "size": [8, 8, 6], "mat": "gold", "color": "$secondary"},
+      {"id": "orchid_aroma", "shape": "star", "pos": [504, 214, 58], "size": [16, 16, 10], "mat": "glow", "color": "#ebd9ff", "visible": false},
+      {"id": "mum_wheel", "shape": "group", "pos": [770, 300, 24], "rot": [0, 0, -60]},
+      {"id": "mum_plate", "shape": "cyl", "parent": "mum_wheel", "pos": [0, 0, -10], "size": [54, 54, 12], "rot": [90, 0, 0], "mat": "wood", "color": "#dfa96b"},
+      {"id": "mum_petals_back", "shape": "star", "parent": "mum_wheel", "pos": [0, 0, 0], "size": [48, 48, 12], "mat": "gummy", "color": "#f2aa36"},
+      {"id": "mum_petals_front", "shape": "star", "parent": "mum_wheel", "pos": [0, 0, 6], "size": [38, 38, 12], "rot": [0, 0, 36], "mat": "gummy", "color": "#ffd659"},
+      {"id": "mum_center", "shape": "oval", "parent": "mum_wheel", "pos": [0, 0, 14], "size": [16, 16, 10], "mat": "glow", "color": "#ff9f38"},
+      {"id": "plum_twig", "shape": "capsule", "pos": [498, 484, 8], "size": [8, 148], "rot": [0, 0, 64], "mat": "wood", "color": "#7f4b34"},
+      {"id": "plum_blossom_a", "shape": "star", "pos": [472, 482, 18], "size": [26, 26, 10], "mat": "gummy", "color": "#f2637e"},
+      {"id": "plum_core_a", "shape": "oval", "parent": "plum_blossom_a", "pos": [0, 0, 8], "size": [7, 7, 5], "mat": "gold", "color": "$secondary"},
+      {"id": "plum_blossom_b", "shape": "star", "pos": [532, 468, 22], "size": [28, 28, 10], "rot": [0, 0, 22], "mat": "gummy", "color": "#ff7894", "visible": false},
+      {"id": "plum_blossom_c", "shape": "star", "pos": [508, 444, 20], "size": [20, 20, 9], "rot": [0, 0, -18], "mat": "gummy", "color": "#f78199", "visible": false},
+      {"id": "snow_curtain", "shape": "group", "pos": [504, 446, 48]},
+      {"id": "snow_sheet", "shape": "box", "parent": "snow_curtain", "pos": [0, 0, 0], "size": [212, 128, 12], "bevel": 5, "mat": "frost", "color": "#eaf6ff"},
+      {"id": "snow_eave", "shape": "box", "parent": "snow_curtain", "pos": [0, -60, 6], "size": [216, 20, 14], "bevel": 6, "mat": "gummy", "color": "$sky"},
+      {"id": "snow_handle", "shape": "oval", "parent": "snow_curtain", "pos": [0, 0, 10], "size": [14, 14, 10], "mat": "gold", "color": "#ffd86b"},
+      {"id": "gui_jar", "shape": "cyl", "pos": [774, 488, 0], "size": [28, 36, 58], "mat": "gummy", "color": "#e6994e", "shadow": true},
+      {"id": "gui_jar_slot", "shape": "torus", "pos": [774, 452, 34], "size": [22, 32], "rot": [-78, 0, 0], "mat": "gold", "color": "$secondary", "visible": false},
+      {"id": "osmanthus_sprig", "shape": "group", "pos": [640, 458, 66], "visible": false},
+      {"id": "gui_stem", "shape": "capsule", "parent": "osmanthus_sprig", "pos": [0, 16, 0], "size": [6, 54], "mat": "leaf", "color": "#52b56a"},
+      {"id": "gui_cluster_l", "shape": "oval", "parent": "osmanthus_sprig", "pos": [-16, -12, 4], "size": [15, 15, 12], "mat": "gummy", "color": "#ffd44c"},
+      {"id": "gui_cluster_r", "shape": "oval", "parent": "osmanthus_sprig", "pos": [16, -12, 4], "size": [15, 15, 12], "mat": "gummy", "color": "#ffc13b"},
+      {"id": "gui_cluster_t", "shape": "oval", "parent": "osmanthus_sprig", "pos": [0, -24, 6], "size": [17, 17, 12], "mat": "gold", "color": "#ffe46e"},
+      {"id": "season_sign_card", "shape": "card", "pos": [640, 180, 46], "size": [112, 84], "tex": "illus", "card": 415, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 412,
+      "char": "兰",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点兰花闻一闻",
+      "verb": "tap",
+      "goal": {
+        "targets": ["orchid_pot"],
+        "order": "any",
+        "taps_each": 2,
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "burst", "target": "orchid_pot", "style": "flower"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "orchid_bloom", "to": [1.28, 1.28, 1.28], "dur": 0.34, "ease": "bounce"},
+        {"op": "tint", "target": "orchid_p_top", "color": "#d9b3ff", "glow": 0.55, "dur": 0.35},
+        {"op": "show", "target": "orchid_aroma", "pop": true, "dur": 0.32},
+        {"op": "anim", "target": "orchid_aroma", "loop": "bob", "amp": 6.0, "speed": 2.0},
+        {"op": "tint", "target": "mum_center", "color": "#ffe066", "glow": 1.0, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 413,
+      "char": "菊",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动转盘看菊花",
+      "verb": "dial",
+      "goal": {
+        "node": "mum_wheel",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "mum_center", "prop": "glow", "to": 1.2},
+          {"target": "mum_wheel", "prop": "scale", "to": [1.16, 1.16, 1.16]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "mum_wheel", "to": [0, 0, 60], "dur": 0.34, "ease": "out"},
+        {"op": "scale", "target": "mum_wheel", "to": [1.16, 1.16, 1.16], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "snow_handle", "color": "#ffe880", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "mum_wheel", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 414,
+      "char": "梅",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开雪帘找梅花",
+      "verb": "slide",
+      "goal": {
+        "node": "snow_curtain",
+        "axis": "left",
+        "dist": 100,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "snow_sheet", "prop": "scale", "to": [0.22, 1.0, 1.0]},
+          {"target": "snow_eave", "prop": "scale", "to": [0.22, 1.0, 1.0]},
+          {"target": "plum_blossom_a", "prop": "scale", "to": [1.24, 1.24, 1.24]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "snow_curtain", "to": [404, 446, 48], "dur": 0.34, "ease": "out"},
+        {"op": "scale", "target": "snow_sheet", "to": [0.22, 1.0, 1.0], "dur": 0.32},
+        {"op": "scale", "target": "snow_eave", "to": [0.22, 1.0, 1.0], "dur": 0.32},
+        {"op": "scale", "target": "plum_blossom_a", "to": [1.24, 1.24, 1.24], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "plum_blossom_b", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "plum_blossom_c", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "show", "target": "gui_jar_slot", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "osmanthus_sprig", "pop": true, "dur": 0.36, "delay": 0.14},
+        {"op": "burst", "target": "plum_blossom_a", "style": "snow"}
+      ]
+    },
+    {
+      "card": 415,
+      "char": "桂",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "摆上香甜的桂花",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "osmanthus_sprig", "to": "gui_jar_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "osmanthus_sprig", "to": [774, 442, 4], "arc": 55, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "gui_jar_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "gui_cluster_t", "loop": "pulse", "amp": 0.16, "speed": 2.6},
+        {"op": "show", "target": "season_sign_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "osmanthus_sprig", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "orchid_pot", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "anim", "target": "mum_wheel", "loop": "spin", "amp": 10.0, "speed": 1.5},
+      {"op": "burst", "target": "season_sign_card", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

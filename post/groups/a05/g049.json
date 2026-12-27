@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 49,
+  "title": "粮仓开门",
+  "letters": "主食粮仓",
+  "backdrop": "land05",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#d65847",
+    "secondary": "#f5c249",
+    "accent": "#6abf69",
+    "ground": "#d6a168",
+    "sky": "#f7e2be"
+  },
+  "summary": "红木粮仓晒谷场内框推大门迎谷车、拨麦捆助小鸡觅食、运玉米粮袋上坡、转绞盘入仓。",
+  "stage": {
+    "nodes": [
+      {"id": "yard_floor", "shape": "box", "pos": [640, 526, -24], "size": [640, 68, 112], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+
+      {"id": "gate_post_l", "shape": "cyl", "pos": [332, 444, 22], "size": [9, 10, 104], "mat": "wood", "color": "#9e5d32", "shadow": true},
+      {"id": "gate_post_r", "shape": "cyl", "pos": [494, 444, 22], "size": [9, 10, 104], "mat": "wood", "color": "#9e5d32", "shadow": true},
+      {"id": "gate_track", "shape": "capsule", "parent": "gate_post_l", "pos": [81, -48, 0], "size": [7, 182], "rot": [0, 0, 90], "mat": "wood", "color": "#b8713c"},
+
+      {"id": "farm_gate", "shape": "box", "pos": [454, 446, 40], "size": [72, 82, 12], "bevel": 5, "mat": "wood", "color": "#d99352", "shadow": true},
+      {"id": "gate_latch", "shape": "oval", "parent": "farm_gate", "pos": [24, 0, 9], "size": [8, 8, 7], "mat": "gold", "color": "$secondary"},
+
+      {"id": "barn_wall", "shape": "box", "pos": [878, 398, -28], "size": [184, 190, 92], "bevel": 14, "mat": "wood", "color": "$primary", "shadow": true},
+      {"id": "barn_beam", "shape": "box", "parent": "barn_wall", "pos": [-22, -90, 44], "size": [228, 16, 26], "bevel": 5, "mat": "biscuit", "color": "#fff2dc"},
+      {"id": "barn_roof", "shape": "cone", "parent": "barn_wall", "pos": [0, -136, 4], "size": [132, 84], "scale": [1.0, 1.0, 0.36], "mat": "wood", "color": "#9c4335"},
+      {"id": "barn_cavity", "shape": "box", "parent": "barn_wall", "pos": [-10, 34, 42], "size": [104, 118, 18], "bevel": 7, "mat": "slot", "color": "#4d2b20"},
+      {"id": "barn_door_l", "shape": "box", "parent": "barn_wall", "pos": [-35, 34, 52], "size": [50, 114, 12], "bevel": 5, "mat": "wood", "color": "#e8b074"},
+      {"id": "door_ring_l", "shape": "oval", "parent": "barn_door_l", "pos": [14, 0, 9], "size": [7, 7, 6], "mat": "gold", "color": "$secondary"},
+      {"id": "barn_door_r", "shape": "box", "parent": "barn_wall", "pos": [15, 34, 52], "size": [50, 114, 12], "bevel": 5, "mat": "wood", "color": "#e8b074"},
+      {"id": "door_ring_r", "shape": "oval", "parent": "barn_door_r", "pos": [-14, 0, 9], "size": [7, 7, 6], "mat": "gold", "color": "$secondary"},
+      {"id": "barn_star", "shape": "star", "parent": "barn_wall", "pos": [0, -66, 58], "size": [22, 22, 10], "mat": "gold", "color": "#ffcf54"},
+
+      {"id": "barn_ramp", "shape": "box", "pos": [778, 480, 8], "size": [84, 18, 54], "rot": [0, 0, -12], "bevel": 6, "mat": "wood", "color": "#c88a50", "shadow": true},
+
+      {"id": "hat_cart", "shape": "group", "pos": [442, 458, 48], "visible": false, "shadow": true},
+      {"id": "cart_box", "shape": "box", "parent": "hat_cart", "pos": [0, -2, 0], "size": [68, 38, 40], "bevel": 10, "mat": "wood", "color": "#c87c42"},
+      {"id": "cart_wheel", "shape": "cyl", "parent": "hat_cart", "pos": [16, 22, 12], "size": [16, 16, 10], "rot": [90, 0, 0], "mat": "wood", "color": "#8f4f2b"},
+      {"id": "straw_brim", "shape": "cyl", "parent": "hat_cart", "pos": [-4, -30, 8], "size": [30, 30, 7], "mat": "biscuit", "color": "$secondary"},
+      {"id": "straw_crown", "shape": "cone", "parent": "hat_cart", "pos": [-4, -46, 8], "size": [16, 26], "mat": "gummy", "color": "#f0ad3e"},
+
+      {"id": "little_chick", "shape": "group", "pos": [528, 466, 58], "shadow": true},
+      {"id": "chick_body", "shape": "oval", "parent": "little_chick", "pos": [0, 6, 0], "size": [22, 20, 20], "mat": "gummy", "color": "#ffd954"},
+      {"id": "chick_head", "shape": "oval", "face": "eyes", "parent": "little_chick", "pos": [13, -14, 8], "size": [16, 16, 16], "rot": [0, 16, 0], "mat": "gummy", "color": "#ffe67a"},
+      {"id": "chick_beak", "shape": "cone", "parent": "little_chick", "pos": [29, -12, 10], "size": [6, 13], "rot": [0, 0, 90], "mat": "gummy", "color": "#f27c44"},
+
+      {"id": "grain_pile", "shape": "oval", "pos": [658, 482, 42], "size": [38, 18, 24], "mat": "gold", "color": "#ffcf47", "visible": false},
+      {"id": "hay_1", "shape": "cyl", "pos": [576, 474, 60], "size": [20, 24, 34], "rot": [0, 0, 8], "mat": "biscuit", "color": "#ebc165"},
+      {"id": "hay_2", "shape": "cyl", "pos": [658, 470, 60], "size": [22, 26, 38], "rot": [0, 0, -6], "mat": "biscuit", "color": "#e0b352"},
+      {"id": "hay_3", "shape": "cyl", "pos": [740, 474, 60], "size": [20, 24, 34], "rot": [0, 0, 6], "mat": "biscuit", "color": "#ebc165"},
+
+      {"id": "corn_basket", "shape": "group", "pos": [382, 464, 68], "visible": false, "shadow": true},
+      {"id": "corn_cob", "shape": "capsule", "parent": "corn_basket", "pos": [0, -8, 4], "size": [14, 48], "mat": "gold", "color": "$secondary"},
+      {"id": "corn_leaf", "shape": "oval", "parent": "corn_basket", "pos": [-14, 4, 8], "size": [11, 22, 8], "rot": [0, 0, -28], "mat": "leaf", "color": "$accent"},
+
+      {"id": "wheat_sack", "shape": "group", "pos": [480, 460, 68], "visible": false, "shadow": true},
+      {"id": "sack_body", "shape": "oval", "parent": "wheat_sack", "pos": [0, 6, 0], "size": [25, 28, 22], "mat": "biscuit", "color": "#f0d8a8"},
+      {"id": "sack_tie", "shape": "cyl", "parent": "wheat_sack", "pos": [0, -18, 2], "size": [14, 16, 10], "mat": "gummy", "color": "$accent"},
+
+      {"id": "winch_wheel", "shape": "group", "parent": "barn_wall", "pos": [-124, -90, 64], "rot": [0, 0, 0]},
+      {"id": "winch_ring", "shape": "torus", "parent": "winch_wheel", "pos": [0, 0, 0], "size": [24, 34], "rot": [90, 0, 0], "mat": "wood", "color": "#c87c40"},
+      {"id": "winch_spoke_v", "shape": "capsule", "parent": "winch_wheel", "pos": [0, 0, 2], "size": [5, 58], "mat": "wood", "color": "#e8b272"},
+      {"id": "winch_spoke_h", "shape": "capsule", "parent": "winch_wheel", "pos": [0, 0, 2], "size": [5, 58], "rot": [0, 0, 90], "mat": "wood", "color": "#e8b272"},
+      {"id": "winch_knob", "shape": "oval", "parent": "winch_wheel", "pos": [28, 0, 10], "size": [9, 9, 9], "mat": "gold", "color": "$secondary"},
+
+      {"id": "barn_card", "shape": "card", "pos": [496, 214, -24], "size": [120, 90], "tex": "illus", "card": 199, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 196,
+      "char": "主",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开农场木大门",
+      "verb": "slide",
+      "goal": {
+        "node": "farm_gate",
+        "axis": "left",
+        "dist": 92,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "gate_latch", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "farm_gate", "to": [362, 446, 40], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "hat_cart", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "hat_cart", "to": [448, 458, 52], "delay": 0.12, "dur": 0.42, "ease": "out"},
+        {"op": "anim", "target": "hat_cart", "loop": "sway", "amp": 4.0, "speed": 2.2},
+        {"op": "anim", "target": "little_chick", "loop": "bob", "amp": 5.0, "speed": 3.4},
+        {"op": "burst", "target": "hat_cart", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 197,
+      "char": "食",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨开麦草帮小鸡找食物",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["hay_1", "hay_2", "hay_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "grain_pile", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "little_chick", "to": [604, 468, 54], "arc": 30, "dur": 0.42, "ease": "bounce"},
+        {"op": "show", "target": "corn_basket", "pop": true, "delay": 0.16, "dur": 0.35},
+        {"op": "show", "target": "wheat_sack", "pop": true, "delay": 0.24, "dur": 0.35},
+        {"op": "tint", "target": "barn_ramp", "color": "#f0b768", "glow": 0.55, "dur": 0.4},
+        {"op": "burst", "target": "grain_pile", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 198,
+      "char": "粮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "运粮食到粮仓口",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "corn_basket", "to": "barn_ramp", "snap_r": 110, "drop_offset": [-22, -26, 44]},
+          {"node": "wheat_sack", "to": "barn_ramp", "snap_r": 110, "drop_offset": [22, -38, 44]}
+        ],
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "burst", "target": "barn_ramp", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "corn_basket", "to": [756, 454, 52], "arc": 26, "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "wheat_sack", "to": [800, 442, 52], "arc": 26, "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "winch_knob", "color": "#ffe470", "glow": 1.0, "dur": 0.35},
+        {"op": "burst", "target": "barn_ramp", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 199,
+      "char": "仓",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转木轮送粮食进仓库",
+      "verb": "dial",
+      "goal": {
+        "node": "winch_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "barn_door_l", "prop": "move", "to": [-76, 34, 54]},
+          {"target": "barn_door_r", "prop": "move", "to": [56, 34, 54]},
+          {"target": "barn_star", "prop": "glow", "to": 1.25}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "winch_wheel", "to": [0, 0, 150], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "barn_door_l", "to": [-76, 34, 54], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "barn_door_r", "to": [56, 34, 54], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "barn_cavity", "color": "#ffe688", "glow": 0.85, "dur": 0.3},
+        {"op": "move", "target": "corn_basket", "to": [848, 466, 38], "arc": 24, "dur": 0.45, "ease": "in_out"},
+        {"op": "move", "target": "wheat_sack", "to": [886, 462, 38], "arc": 24, "delay": 0.08, "dur": 0.45, "ease": "in_out"},
+        {"op": "scale", "target": "corn_basket", "to": [0.78, 0.78, 0.78], "dur": 0.4},
+        {"op": "scale", "target": "wheat_sack", "to": [0.78, 0.78, 0.78], "dur": 0.4},
+        {"op": "tint", "target": "barn_star", "color": "#ffe275", "glow": 1.3, "dur": 0.35},
+        {"op": "anim", "target": "barn_star", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "show", "target": "barn_card", "pop": true, "delay": 0.25, "dur": 0.4},
+        {"op": "burst", "target": "barn_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "barn_card", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "anim", "target": "little_chick", "loop": "bob", "amp": 8.0, "speed": 4.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "barn_card", "style": "flower"}
+    ]
+  }
+}

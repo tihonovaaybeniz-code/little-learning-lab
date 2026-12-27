@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 279,
+  "title": "夏夜晚安",
+  "letters": "蚊帐咬痒",
+  "backdrop": "land28",
+  "mood": "night",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#8ce6dc",
+    "secondary": "#f5b26b",
+    "accent": "#ffe078",
+    "ground": "#c49254",
+    "sky": "#3b4b82"
+  },
+  "summary": "夏夜庭院团扇赶走小蚊、拉落青纱蚊帐、挂起艾草花露瓶并逗小猫晚安。",
+  "stage": {
+    "nodes": [
+      {"id": "bed_frame", "shape": "box", "pos": [610, 504, -18], "size": [392, 48, 76], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bed_quilt", "shape": "box", "pos": [610, 474, -12], "size": [358, 30, 62], "bevel": 11, "mat": "biscuit", "color": "#fbe9d0"},
+      {"id": "bed_pillow", "shape": "oval", "pos": [474, 454, -10], "size": [42, 18, 24], "mat": "biscuit", "color": "#fff7e8"},
+      {"id": "post_l", "shape": "cyl", "pos": [426, 368, -22], "size": [11, 13, 286], "mat": "wood", "color": "#b07c40"},
+      {"id": "post_r", "shape": "cyl", "pos": [794, 368, -22], "size": [11, 13, 286], "mat": "wood", "color": "#b07c40"},
+      {"id": "canopy_top", "shape": "box", "pos": [610, 224, -18], "size": [406, 20, 76], "bevel": 7, "mat": "wood", "color": "$ground"},
+      {"id": "crescent_moon", "shape": "oval", "parent": "canopy_top", "pos": [-220, -46, -42], "size": [28, 28, 12], "mat": "glow", "color": "$accent"},
+      {"id": "night_star_a", "shape": "star", "parent": "canopy_top", "pos": [215, -46, -42], "size": [18, 18, 8], "mat": "glow", "color": "#fff0a8"},
+      {"id": "net_curtain", "shape": "box", "pos": [610, 244, 18], "size": [354, 72, 10], "bevel": 3, "scale": [1.0, 0.42, 1.0], "mat": "frost", "color": "$primary"},
+      {"id": "net_bar", "shape": "group", "pos": [610, 260, 24]},
+      {"id": "bar_rod", "shape": "capsule", "parent": "net_bar", "pos": [0, 0, 0], "size": [7, 356], "rot": [0, 0, 90], "mat": "gold", "color": "#f0c96e"},
+      {"id": "bar_ring", "shape": "torus", "parent": "net_bar", "pos": [0, 10, 4], "size": [5, 11], "rot": [90, 0, 0], "mat": "gold", "color": "#ffe48c"},
+      {"id": "bug_1", "shape": "oval", "parent": "bed_frame", "pos": [-135, -158, 72], "size": [18, 10, 10], "rot": [0, 0, -14], "mat": "gummy", "color": "#a884de"},
+      {"id": "bug1_wing_l", "shape": "oval", "parent": "bug_1", "pos": [-10, -16, 4], "size": [20, 10, 4], "rot": [0, 0, -36], "mat": "frost", "color": "#dff6ff"},
+      {"id": "bug1_wing_r", "shape": "oval", "parent": "bug_1", "pos": [12, -16, -2], "size": [19, 9, 4], "rot": [0, 0, 36], "mat": "glow", "color": "#d4f4ff"},
+      {"id": "bug_2", "shape": "oval", "parent": "bed_frame", "pos": [0, -174, 72], "size": [18, 10, 10], "rot": [0, 0, -14], "mat": "gummy", "color": "#a884de"},
+      {"id": "bug2_wing_l", "shape": "oval", "parent": "bug_2", "pos": [-10, -16, 4], "size": [20, 10, 4], "rot": [0, 0, -36], "mat": "frost", "color": "#dff6ff"},
+      {"id": "bug2_wing_r", "shape": "oval", "parent": "bug_2", "pos": [12, -16, -2], "size": [19, 9, 4], "rot": [0, 0, 36], "mat": "glow", "color": "#d4f4ff"},
+      {"id": "bug_3", "shape": "oval", "parent": "bed_frame", "pos": [135, -154, 72], "size": [18, 10, 10], "rot": [0, 0, -14], "mat": "gummy", "color": "#a884de"},
+      {"id": "bug3_wing_l", "shape": "oval", "parent": "bug_3", "pos": [-10, -16, 4], "size": [20, 10, 4], "rot": [0, 0, -36], "mat": "frost", "color": "#dff6ff"},
+      {"id": "bug3_wing_r", "shape": "oval", "parent": "bug_3", "pos": [12, -16, -2], "size": [19, 9, 4], "rot": [0, 0, 36], "mat": "glow", "color": "#d4f4ff"},
+      {"id": "herb_rack", "shape": "cyl", "pos": [344, 434, 8], "size": [8, 16, 188], "mat": "wood", "color": "#a8723c", "shadow": true},
+      {"id": "rack_hook", "shape": "capsule", "pos": [344, 344, 12], "size": [6, 48], "rot": [0, 0, 90], "mat": "wood", "color": "#c99252"},
+      {"id": "herb_slot", "shape": "torus", "pos": [344, 348, 22], "size": [10, 28], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "palm_fan", "shape": "group", "pos": [374, 482, 30], "rot": [0, 0, -10], "shadow": true},
+      {"id": "fan_blade", "shape": "cyl", "parent": "palm_fan", "pos": [0, -14, 0], "size": [26, 26, 7], "rot": [90, 0, 0], "mat": "biscuit", "color": "#f2d694"},
+      {"id": "fan_rim", "shape": "torus", "parent": "palm_fan", "pos": [0, -14, 1], "size": [22, 28], "rot": [90, 0, 0], "mat": "wood", "color": "#c48444"},
+      {"id": "fan_handle", "shape": "capsule", "parent": "palm_fan", "pos": [0, 26, 0], "size": [5, 44], "mat": "wood", "color": "#a86b34"},
+      {"id": "mugwort_bag", "shape": "cyl", "pos": [292, 504, 34], "size": [14, 22, 48], "mat": "leaf", "color": "#52bd78", "shadow": true},
+      {"id": "bag_tie", "shape": "cyl", "parent": "mugwort_bag", "pos": [0, -28, 0], "size": [9, 11, 14], "mat": "gold", "color": "$accent"},
+      {"id": "cozy_cat", "shape": "group", "pos": [902, 490, 38], "shadow": true},
+      {"id": "cozy_body", "shape": "oval", "parent": "cozy_cat", "pos": [0, 14, 0], "size": [36, 24, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "cozy_head", "shape": "oval", "parent": "cozy_cat", "pos": [-22, -10, 6], "size": [26, 24, 24], "mat": "gummy", "color": "#ffd094", "face": "muzzle"},
+      {"id": "cozy_ear_l", "shape": "cone", "parent": "cozy_cat", "pos": [-37, -30, 5], "size": [10, 17], "rot": [0, 0, -24], "mat": "gummy", "color": "$secondary"},
+      {"id": "cozy_ear_r", "shape": "cone", "parent": "cozy_cat", "pos": [-7, -30, 5], "size": [10, 17], "rot": [0, 0, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "cozy_paw", "shape": "oval", "parent": "cozy_cat", "pos": [-20, 32, 16], "size": [15, 7, 12], "mat": "biscuit", "color": "#fff2dc"},
+      {"id": "fluffy_tail", "shape": "group", "parent": "cozy_cat", "pos": [26, 8, 2], "rot": [0, 0, -20]},
+      {"id": "tail_stem", "shape": "capsule", "parent": "fluffy_tail", "pos": [6, -16, 0], "size": [8, 42], "rot": [0, 0, 16], "mat": "gummy", "color": "#ffbe73"},
+      {"id": "tail_puff", "shape": "oval", "parent": "fluffy_tail", "pos": [12, -34, 2], "size": [12, 12, 11], "mat": "biscuit", "color": "#fff0d2"},
+      {"id": "giggle_heart", "shape": "heart", "pos": [726, 336, 76], "size": [26], "mat": "gummy", "color": "#ff7a99", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1116,
+      "char": "蚊",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划动扇子赶走蚊子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bug_1", "bug_2", "bug_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "bug_1", "pop": true, "dur": 0.22},
+        {"op": "hide", "target": "bug_2", "pop": true, "dur": 0.22},
+        {"op": "hide", "target": "bug_3", "pop": true, "dur": 0.22},
+        {"op": "anim", "target": "palm_fan", "loop": "sway", "amp": 10.0, "speed": 3.4},
+        {"op": "tint", "target": "bar_ring", "color": "#fff08a", "glow": 1.2, "dur": 0.35},
+        {"op": "scale", "target": "net_bar", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "net_bar", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1117,
+      "char": "帐",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "拉下青纱蚊帐",
+      "verb": "slide",
+      "goal": {
+        "node": "net_bar",
+        "axis": "down",
+        "dist": 145,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "net_curtain", "prop": "scale", "to": [1.0, 2.45, 1.0]},
+          {"target": "net_curtain", "prop": "move", "to": [610, 320, 18]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "net_bar", "to": [610, 405, 24], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "net_curtain", "to": [1.0, 2.45, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "net_curtain", "to": [610, 320, 18], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "herb_slot", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "net_curtain", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 1118,
+      "char": "咬",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "挂起艾草香囊",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "mugwort_bag", "to": "herb_slot", "snap_r": 106, "drop_offset": [0, 32, 0]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "mugwort_bag", "to": [344, 380, 22], "arc": 44, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "herb_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "mugwort_bag", "color": "#7de38b", "glow": 0.85, "dur": 0.4},
+        {"op": "move", "target": "cozy_cat", "to": [726, 424, 54], "arc": 56, "dur": 0.42, "ease": "bounce", "delay": 0.1},
+        {"op": "burst", "target": "mugwort_bag", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 1119,
+      "char": "痒",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拨拨尾巴逗得痒痒的",
+      "verb": "dial",
+      "goal": {
+        "node": "fluffy_tail",
+        "axis": "z",
+        "from_deg": -20,
+        "to_deg": 55,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [{"target": "crescent_moon", "prop": "glow", "to": 1.2}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "fluffy_tail", "to": [0, 0, 55], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "fluffy_tail", "loop": "sway", "amp": 18.0, "speed": 4.0},
+        {"op": "show", "target": "giggle_heart", "pop": true, "dur": 0.4, "delay": 0.08},
+        {"op": "anim", "target": "giggle_heart", "loop": "bob", "amp": 8.0, "speed": 2.6},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "giggle_heart", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "crescent_moon", "loop": "bob", "amp": 6.0, "speed": 1.6},
+      {"op": "anim", "target": "night_star_a", "loop": "spin", "amp": 16.0, "speed": 1.4},
+      {"op": "anim", "target": "palm_fan", "loop": "none"},
+      {"op": "burst", "target": "crescent_moon", "style": "star"}
+    ]
+  }
+}

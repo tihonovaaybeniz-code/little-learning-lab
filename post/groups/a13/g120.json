@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 120,
+  "title": "田间来信",
+  "letters": "丰收稻谷",
+  "backdrop": "land13",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e86248",
+    "secondary": "#72b34c",
+    "accent": "#ffc94a",
+    "ground": "#bf7e45",
+    "sky": "#fbf0d5"
+  },
+  "summary": "金色梯田点熟稻穗迎丰收，推收割车收割，拨弯稻穗并送谷子排队进粮仓。",
+  "stage": {
+    "nodes": [
+      {"id": "terrace_lower", "shape": "box", "pos": [505, 518, -2], "size": [500, 64, 140], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "terrace_soil", "shape": "box", "pos": [505, 480, -4], "size": [474, 22, 108], "bevel": 8, "mat": "biscuit", "color": "#8f5a34"},
+      {"id": "paddy_water", "shape": "box", "pos": [505, 468, 4], "size": [444, 12, 84], "bevel": 5, "mat": "frost", "color": "#8fd4cf"},
+      {"id": "terrace_ridge", "shape": "box", "pos": [505, 456, -44], "size": [482, 30, 26], "bevel": 10, "mat": "leaf", "color": "$secondary"},
+      {"id": "bud_1", "shape": "group", "pos": [345, 418, 18], "scale": [0.88, 0.85, 0.88], "shadow": true},
+      {"id": "bud_1_leaf", "shape": "cone", "parent": "bud_1", "pos": [0, 32, -4], "size": [30, 62], "rot": [0, 0, 180], "mat": "leaf", "color": "#5ea040"},
+      {"id": "bud_1_ear_a", "shape": "oval", "parent": "bud_1", "pos": [-11, -14, 6], "size": [19, 34, 16], "rot": [0, 0, -24], "mat": "leaf", "color": "#9ec24c"},
+      {"id": "bud_1_ear_b", "shape": "oval", "parent": "bud_1", "pos": [15, -6, 10], "size": [17, 30, 15], "rot": [0, 0, 28], "mat": "leaf", "color": "#b4cc54"},
+      {"id": "bud_2", "shape": "group", "pos": [500, 412, 18], "scale": [0.88, 0.85, 0.88], "shadow": true},
+      {"id": "bud_2_leaf", "shape": "cone", "parent": "bud_2", "pos": [0, 34, -4], "size": [32, 66], "rot": [0, 0, 180], "mat": "leaf", "color": "#64a846"},
+      {"id": "bud_2_ear_a", "shape": "oval", "parent": "bud_2", "pos": [-11, -16, 6], "size": [20, 36, 17], "rot": [0, 0, -22], "mat": "leaf", "color": "#a8c952"},
+      {"id": "bud_2_ear_b", "shape": "oval", "parent": "bud_2", "pos": [16, -6, 10], "size": [18, 32, 15], "rot": [0, 0, 26], "mat": "leaf", "color": "#bdd45a"},
+      {"id": "bud_3", "shape": "group", "pos": [655, 418, 18], "scale": [0.88, 0.85, 0.88], "shadow": true},
+      {"id": "bud_3_leaf", "shape": "cone", "parent": "bud_3", "pos": [0, 32, -4], "size": [30, 62], "rot": [0, 0, 180], "mat": "leaf", "color": "#5ea040"},
+      {"id": "bud_3_ear_a", "shape": "oval", "parent": "bud_3", "pos": [-11, -14, 6], "size": [19, 34, 16], "rot": [0, 0, -24], "mat": "leaf", "color": "#9ec24c"},
+      {"id": "bud_3_ear_b", "shape": "oval", "parent": "bud_3", "pos": [15, -6, 10], "size": [17, 30, 15], "rot": [0, 0, 28], "mat": "leaf", "color": "#b4cc54"},
+      {"id": "silo_plinth", "shape": "box", "pos": [895, 518, -8], "size": [176, 64, 144], "bevel": 14, "mat": "wood", "color": "#b4733f", "shadow": true},
+      {"id": "silo_body", "shape": "cyl", "pos": [895, 396, -16], "size": [56, 60, 186], "mat": "biscuit", "color": "$sky", "shadow": true},
+      {"id": "silo_eave", "shape": "cyl", "pos": [895, 300, -16], "size": [70, 74, 14], "mat": "wood", "color": "#c97e44"},
+      {"id": "silo_roof", "shape": "cone", "pos": [895, 256, -16], "size": [76, 82], "mat": "gummy", "color": "$primary"},
+      {"id": "silo_door_frame", "shape": "box", "pos": [895, 442, 42], "size": [64, 84, 16], "bevel": 6, "mat": "wood", "color": "#c98247"},
+      {"id": "silo_door", "shape": "box", "pos": [895, 446, 48], "size": [46, 72, 12], "bevel": 5, "mat": "slot", "color": "#4a2b22"},
+      {"id": "silo_ring", "shape": "torus", "pos": [895, 442, 62], "size": [34, 42], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "silo_star", "shape": "star", "pos": [895, 206, -10], "size": [24, 24, 12], "mat": "gold", "color": "#ffd24d", "visible": false},
+      {"id": "harvester", "shape": "group", "pos": [715, 446, 26], "visible": false, "shadow": true},
+      {"id": "harv_body", "shape": "box", "parent": "harvester", "pos": [4, -2, 0], "size": [98, 46, 48], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "harv_cab", "shape": "box", "parent": "harvester", "pos": [22, -32, 2], "size": [46, 32, 42], "bevel": 9, "mat": "biscuit", "color": "#fff2d4"},
+      {"id": "harv_reel", "shape": "cyl", "parent": "harvester", "pos": [-54, 6, 4], "size": [20, 20, 56], "rot": [90, 0, 0], "mat": "gold", "color": "#f5b83d"},
+      {"id": "harv_wheel_l", "shape": "cyl", "parent": "harvester", "pos": [-22, 24, 22], "size": [17, 17, 14], "rot": [90, 0, 0], "mat": "slot", "color": "#4a2e25"},
+      {"id": "harv_wheel_r", "shape": "cyl", "parent": "harvester", "pos": [28, 22, 22], "size": [19, 19, 14], "rot": [90, 0, 0], "mat": "slot", "color": "#4a2e25"},
+      {"id": "rice_stalk", "shape": "group", "pos": [525, 396, 26], "rot": [0, 0, -14], "visible": false},
+      {"id": "stalk_stem", "shape": "capsule", "parent": "rice_stalk", "pos": [-4, 24, 0], "size": [9, 92], "mat": "leaf", "color": "#72a846"},
+      {"id": "stalk_head", "shape": "oval", "parent": "rice_stalk", "pos": [10, -40, 4], "size": [28, 46, 22], "rot": [0, 0, 22], "mat": "gold", "color": "#f7be38"},
+      {"id": "stalk_head_tip", "shape": "oval", "parent": "rice_stalk", "pos": [28, -22, 6], "size": [18, 28, 16], "rot": [0, 0, 46], "mat": "gold", "color": "#ffd24d"},
+      {"id": "stalk_leaf", "shape": "cone", "parent": "rice_stalk", "pos": [-24, 14, 4], "size": [15, 56], "rot": [0, 0, -56], "mat": "leaf", "color": "#5fa042"},
+      {"id": "grain_a", "shape": "group", "pos": [575, 450, 36], "visible": false, "shadow": true},
+      {"id": "grain_a_sack", "shape": "oval", "parent": "grain_a", "pos": [0, 4, 0], "size": [32, 34, 24], "mat": "biscuit", "color": "#efd08b"},
+      {"id": "grain_a_tie", "shape": "torus", "parent": "grain_a", "pos": [0, -24, 0], "size": [11, 16], "rot": [75, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "grain_b", "shape": "group", "pos": [705, 450, 36], "visible": false, "shadow": true},
+      {"id": "grain_b_sack", "shape": "oval", "parent": "grain_b", "pos": [0, 4, 0], "size": [32, 34, 24], "mat": "biscuit", "color": "#efd08b"},
+      {"id": "grain_b_tie", "shape": "torus", "parent": "grain_b", "pos": [0, -24, 0], "size": [11, 16], "rot": [75, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "harvest_pic", "shape": "card", "pos": [355, 225, -34], "size": [132, 99], "tex": "illus", "card": 480, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 480,
+      "char": "丰",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一点稻田丰收啦",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bud_1", "bud_2", "bud_3"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "scale", "target": "bud_1", "to": [1.14, 1.22, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "bud_2", "to": [1.16, 1.24, 1.16], "dur": 0.3, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "bud_3", "to": [1.14, 1.22, 1.14], "dur": 0.3, "delay": 0.16, "ease": "bounce"},
+        {"op": "tint", "target": "bud_1_ear_a", "color": "#f7c842", "glow": 0.45, "dur": 0.35},
+        {"op": "tint", "target": "bud_2_ear_a", "color": "#ffd24a", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "bud_3_ear_a", "color": "#f7c842", "glow": 0.45, "dur": 0.35},
+        {"op": "tint", "target": "bud_1_ear_b", "color": "#ffd552", "glow": 0.35, "dur": 0.35},
+        {"op": "tint", "target": "bud_2_ear_b", "color": "#ffdc5e", "glow": 0.4, "dur": 0.35},
+        {"op": "tint", "target": "bud_3_ear_b", "color": "#ffd552", "glow": 0.35, "dur": 0.35},
+        {"op": "show", "target": "harvester", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "bud_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 481,
+      "char": "收",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推收割车去稻田收割",
+      "verb": "slide",
+      "goal": {
+        "node": "harvester",
+        "axis": "left",
+        "dist": 340,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bud_3", "prop": "scale", "to": [0.3, 0.25, 0.3]},
+          {"target": "bud_2", "prop": "scale", "to": [0.3, 0.25, 0.3]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "harvester", "to": [375, 446, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "bud_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "bud_2", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "bud_3", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "rice_stalk", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "burst", "target": "harvester", "style": "spark"}
+      ]
+    },
+    {
+      "card": 482,
+      "char": "稻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨动金色的大稻穗",
+      "verb": "dial",
+      "goal": {
+        "node": "rice_stalk",
+        "axis": "z",
+        "from_deg": -14,
+        "to_deg": 42,
+        "steps": 2,
+        "hit_r": 118,
+        "follow": [
+          {"target": "stalk_head", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "rice_stalk", "to": [0, 0, 42], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "grain_a", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "grain_b", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "silo_ring", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "stalk_head", "style": "star"}
+      ]
+    },
+    {
+      "card": 483,
+      "char": "谷",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "送谷子排队进粮仓",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "grain_a", "to": "silo_ring", "snap_r": 105, "hide_on_drop": true},
+          {"node": "grain_b", "to": "silo_ring", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "silo_ring", "pop": true, "dur": 0.2},
+        {"op": "scale", "target": "silo_body", "to": [1.08, 1.06, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "silo_star", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "harvest_pic", "pop": true, "dur": 0.4, "delay": 0.18},
+        {"op": "burst", "target": "silo_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "rice_stalk", "loop": "sway", "amp": 4.0, "speed": 2.2},
+      {"op": "anim", "target": "silo_star", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "harvest_pic", "style": "flower"}
+    ]
+  }
+}

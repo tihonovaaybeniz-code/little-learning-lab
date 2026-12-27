@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "area": 1,
+  "group": 1,
+  "title": "天台看星",
+  "letters": "爸妈爷奶",
+  "backdrop": "land26",
+  "mood": "night",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff735c",
+    "secondary": "#fff0d6",
+    "accent": "#ffe066",
+    "ground": "#cf905c",
+    "sky": "#28376b"
+  },
+  "summary": "星夜木露台护栏高灯下搬好爸爸暖垫木凳、推稳黄铜望远镜、帮爷爷仰转寻北斗并陪奶奶数星开温热奶杯。",
+  "stage": {
+    "nodes": [
+      {"id": "terrace_deck", "shape": "box", "pos": [640, 488, -16], "size": [638, 36, 152], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": false},
+      {"id": "terrace_leg_l", "shape": "box", "pos": [350, 516, -16], "size": [34, 48, 96], "bevel": 6, "mat": "wood", "color": "#a8693c", "shadow": true},
+      {"id": "terrace_leg_r", "shape": "box", "pos": [930, 516, -16], "size": [34, 48, 96], "bevel": 6, "mat": "wood", "color": "#a8693c", "shadow": true},
+      {"id": "terrace_frame", "shape": "group", "pos": [640, 414, -70], "shadow": false},
+      {"id": "parapet_wall", "shape": "box", "parent": "terrace_frame", "pos": [0, 30, -4], "size": [634, 52, 26], "bevel": 8, "mat": "biscuit", "color": "#ebd8ba"},
+      {"id": "rail_top", "shape": "capsule", "parent": "terrace_frame", "pos": [0, -56, 2], "size": [9, 636], "rot": [0, 0, 90], "mat": "wood", "color": "#dca066"},
+      {"id": "rail_post_l", "shape": "cyl", "parent": "terrace_frame", "pos": [-304, -2, 2], "size": [11, 13, 116], "mat": "wood", "color": "#b57140"},
+      {"id": "rail_post_r", "shape": "cyl", "parent": "terrace_frame", "pos": [304, -2, 2], "size": [11, 13, 116], "mat": "wood", "color": "#b57140"},
+      {"id": "lantern_post", "shape": "group", "pos": [354, 356, -34], "shadow": true},
+      {"id": "lantern_pole", "shape": "cyl", "parent": "lantern_post", "pos": [0, 26, 0], "size": [10, 15, 176], "mat": "wood", "color": "#ad6b3e"},
+      {"id": "lantern_glow", "shape": "oval", "parent": "lantern_post", "pos": [0, -82, 0], "size": [24, 28, 24], "mat": "gummy", "color": "#b5854b"},
+      {"id": "lantern_cap", "shape": "cone", "parent": "lantern_post", "pos": [0, -112, 0], "size": [30, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "lantern_heart", "shape": "heart", "parent": "lantern_post", "pos": [0, -80, 25], "size": [12], "mat": "gummy", "color": "#ff7496"},
+      {"id": "stool_mat", "shape": "cyl", "pos": [542, 467, 24], "size": [54, 56, 6], "mat": "biscuit", "color": "#fff3d6", "shadow": false},
+      {"id": "scope_spot", "shape": "cyl", "pos": [666, 467, 24], "size": [50, 52, 6], "mat": "gold", "color": "#e6b85c", "shadow": false},
+      {"id": "dad_stool", "shape": "group", "pos": [422, 428, 28], "shadow": true},
+      {"id": "stool_seat", "shape": "cyl", "parent": "dad_stool", "pos": [0, -14, 0], "size": [52, 50, 18], "mat": "wood", "color": "#ebad63"},
+      {"id": "stool_cushion", "shape": "oval", "parent": "dad_stool", "pos": [0, -27, 0], "size": [47, 16, 44], "mat": "gummy", "color": "#ff7e5a"},
+      {"id": "stool_leg_l", "shape": "capsule", "parent": "dad_stool", "pos": [-25, 14, 0], "size": [9, 54], "rot": [0, 0, 11], "mat": "wood", "color": "#cf8347"},
+      {"id": "stool_leg_r", "shape": "capsule", "parent": "dad_stool", "pos": [25, 14, 0], "size": [9, 54], "rot": [0, 0, -11], "mat": "wood", "color": "#cf8347"},
+      {"id": "stool_rung", "shape": "capsule", "parent": "dad_stool", "pos": [0, 18, 0], "size": [6, 52], "rot": [0, 0, 90], "mat": "wood", "color": "#b8713c"},
+      {"id": "scope_rig", "shape": "group", "pos": [778, 384, 28], "shadow": true},
+      {"id": "tripod_leg_l", "shape": "capsule", "parent": "scope_rig", "pos": [-28, 34, 0], "size": [7, 108], "rot": [0, 0, 22], "mat": "wood", "color": "#f0cb98"},
+      {"id": "tripod_leg_r", "shape": "capsule", "parent": "scope_rig", "pos": [28, 34, 0], "size": [7, 108], "rot": [0, 0, -22], "mat": "wood", "color": "#f0cb98"},
+      {"id": "tripod_head", "shape": "cyl", "parent": "scope_rig", "pos": [0, -16, 0], "size": [14, 16, 18], "mat": "gold", "color": "$accent"},
+      {"id": "scope_tube", "shape": "group", "parent": "scope_rig", "pos": [0, -34, 6], "rot": [0, 0, 14]},
+      {"id": "tube_barrel", "shape": "cyl", "parent": "scope_tube", "pos": [6, 0, 0], "size": [24, 15, 134], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "tube_ring", "shape": "cyl", "parent": "scope_tube", "pos": [74, 0, 0], "size": [28, 25, 16], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "lens_glass", "shape": "oval", "parent": "scope_tube", "pos": [82, 0, 0], "size": [7, 22, 22], "mat": "frost", "color": "#7ec6e8"},
+      {"id": "nana_box_base", "shape": "box", "pos": [890, 444, -10], "size": [86, 52, 58], "bevel": 10, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "nana_box_lid", "shape": "box", "pos": [890, 414, -10], "size": [92, 16, 62], "bevel": 6, "mat": "gummy", "color": "#e24a3e", "shadow": false},
+      {"id": "nana_treats", "shape": "group", "pos": [890, 434, -8], "visible": false, "shadow": false},
+      {"id": "milk_mug", "shape": "cyl", "parent": "nana_treats", "pos": [0, 0, 0], "size": [21, 18, 40], "mat": "gummy", "color": "#74d0f5"},
+      {"id": "rooftop_pic", "shape": "card", "pos": [474, 304, -44], "size": [96, 72], "tex": "illus", "card": 6, "visible": false, "shadow": false},
+      {"id": "star_beam", "shape": "cone", "pos": [769, 212, -24], "size": [82, 178], "rot": [0, 0, -144], "mat": "glow", "color": "#ffe888", "visible": false, "shadow": false},
+      {"id": "dipper_1", "shape": "star", "pos": [456, 188, -34], "size": [22, 22, 9], "mat": "glow", "color": "#a2b6f5", "visible": false, "shadow": false},
+      {"id": "dipper_2", "shape": "star", "pos": [566, 204, -34], "size": [22, 22, 9], "mat": "glow", "color": "#a2b6f5", "visible": false, "shadow": false},
+      {"id": "dipper_3", "shape": "star", "pos": [678, 224, -34], "size": [22, 22, 9], "mat": "glow", "color": "#a2b6f5", "visible": false, "shadow": false},
+      {"id": "dipper_4", "shape": "star", "pos": [786, 204, -34], "size": [24, 24, 10], "mat": "glow", "color": "#a2b6f5", "visible": false, "shadow": false},
+      {"id": "dipper_5", "shape": "star", "pos": [812, 278, -34], "size": [21, 21, 9], "mat": "glow", "color": "#889ee6", "visible": false, "shadow": false},
+      {"id": "dipper_6", "shape": "star", "pos": [918, 268, -34], "size": [21, 21, 9], "mat": "glow", "color": "#889ee6", "visible": false, "shadow": false},
+      {"id": "dipper_7", "shape": "star", "pos": [948, 174, -34], "size": [24, 24, 10], "mat": "glow", "color": "#889ee6", "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 4,
+      "char": "爸",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "帮爸爸搬好小木凳",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "dad_stool", "to": "stool_mat", "snap_r": 96}],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "dad_stool", "to": [542, 426, 26], "arc": 44, "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "stool_mat", "to": [1.06, 1.0, 1.06], "dur": 0.24, "ease": "bounce"},
+        {"op": "burst", "target": "dad_stool", "style": "star"}
+      ]
+    },
+    {
+      "card": 5,
+      "char": "妈",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推来妈妈的望远镜",
+      "verb": "slide",
+      "goal": {
+        "node": "scope_rig",
+        "axis": "left",
+        "dist": 112,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "scope_tube", "prop": "rotate", "to": [0, 0, -8]},
+          {"target": "lantern_glow", "prop": "glow", "to": 1.42},
+          {"target": "lens_glass", "prop": "glow", "to": 0.72}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "scope_rig", "to": [666, 384, 28], "dur": 0.25, "ease": "out"},
+        {"op": "rotate", "target": "scope_tube", "to": [0, 0, -8], "dur": 0.25, "ease": "out"},
+        {"op": "tint", "target": "lantern_glow", "color": "#ffeb80", "glow": 1.42, "dur": 0.35},
+        {"op": "tint", "target": "lens_glass", "color": "#b8f2ff", "glow": 0.78, "dur": 0.32},
+        {"op": "tint", "target": "scope_spot", "color": "#ffdc72", "glow": 0.55, "dur": 0.32},
+        {"op": "scale", "target": "lantern_heart", "to": [1.2, 1.2, 1.2], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "lantern_post", "style": "spark"}
+      ]
+    },
+    {
+      "card": 6,
+      "char": "爷",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "帮爷爷转望远镜找星星",
+      "verb": "dial",
+      "goal": {
+        "node": "scope_tube",
+        "axis": "z",
+        "from_deg": -8,
+        "to_deg": -54,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [{"target": "lantern_glow", "prop": "glow", "to": 1.48}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "scope_tube", "to": [0, 0, -54], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "star_beam", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "dipper_1", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "dipper_2", "pop": true, "dur": 0.24, "delay": 0.05},
+        {"op": "show", "target": "dipper_3", "pop": true, "dur": 0.24, "delay": 0.10},
+        {"op": "show", "target": "dipper_4", "pop": true, "dur": 0.24, "delay": 0.15},
+        {"op": "show", "target": "dipper_5", "pop": true, "dur": 0.24, "delay": 0.20},
+        {"op": "show", "target": "dipper_6", "pop": true, "dur": 0.24, "delay": 0.25},
+        {"op": "show", "target": "dipper_7", "pop": true, "dur": 0.26, "delay": 0.30},
+        {"op": "burst", "target": "dipper_4", "style": "star", "delay": 0.26}
+      ]
+    },
+    {
+      "card": 7,
+      "char": "奶",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "陪奶奶数小星星",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dipper_1", "dipper_2", "dipper_3", "dipper_4"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe46b"
+      },
+      "effects": [
+        {"op": "tint", "target": "dipper_5", "color": "#ffe46b", "glow": 0.96, "dur": 0.24, "delay": 0.06},
+        {"op": "tint", "target": "dipper_6", "color": "#ffe46b", "glow": 0.96, "dur": 0.24, "delay": 0.10},
+        {"op": "tint", "target": "dipper_7", "color": "#ffe46b", "glow": 0.96, "dur": 0.26, "delay": 0.14},
+        {"op": "move", "target": "nana_box_lid", "to": [846, 378, -10], "arc": 18, "dur": 0.32, "delay": 0.14, "ease": "out"},
+        {"op": "rotate", "target": "nana_box_lid", "to": [0, 0, -98], "dur": 0.32, "delay": 0.14, "ease": "out"},
+        {"op": "show", "target": "nana_treats", "pop": true, "dur": 0.34, "delay": 0.20},
+        {"op": "move", "target": "nana_treats", "to": [890, 404, -6], "arc": 16, "dur": 0.34, "delay": 0.22, "ease": "bounce"},
+        {"op": "show", "target": "rooftop_pic", "pop": true, "dur": 0.38, "delay": 0.26},
+        {"op": "anim", "target": "dipper_4", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "burst", "target": "nana_treats", "style": "steam", "delay": 0.26}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lantern_heart", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "anim", "target": "dipper_7", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "dipper_3", "style": "star"}
+    ]
+  }
+}

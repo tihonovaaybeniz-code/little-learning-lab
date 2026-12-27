@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 267,
+  "title": "城门开了",
+  "letters": "无办解决",
+  "backdrop": "land27",
+  "mood": "sunset",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#c9744a",
+    "secondary": "#e884a4",
+    "accent": "#ffc94a",
+    "ground": "#d8a06b",
+    "sky": "#ffeaa8"
+  },
+  "summary": "童话城堡解谜门：敲锁栓门环、转雕花齿轮盘亮灯、嵌小兔拼图解锁再推门迎暖阳。",
+  "stage": {
+    "nodes": [
+      {"id": "gate_step", "shape": "box", "pos": [640, 491, -6], "size": [446, 30, 128], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "sun_orb", "shape": "oval", "pos": [640, 336, -38], "size": [46, 46, 16], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "tower_l", "shape": "cyl", "pos": [466, 360, 18], "size": [28, 32, 234], "mat": "biscuit", "color": "#f4e1c8", "shadow": true},
+      {"id": "tower_r", "shape": "cyl", "pos": [814, 360, 18], "size": [28, 32, 234], "mat": "biscuit", "color": "#f4e1c8", "shadow": true},
+      {"id": "roof_l", "shape": "cone", "pos": [466, 208, 18], "size": [36, 76], "mat": "gummy", "color": "$secondary"},
+      {"id": "roof_r", "shape": "cone", "pos": [814, 208, 18], "size": [36, 76], "mat": "gummy", "color": "$secondary"},
+      {"id": "arch_lintel", "shape": "box", "pos": [640, 244, 16], "size": [370, 44, 54], "bevel": 10, "mat": "biscuit", "color": "#ebd3b4"},
+      {"id": "arch_crest", "shape": "star", "pos": [640, 236, 46], "size": [22, 22, 10], "mat": "gold", "color": "$accent"},
+      {"id": "door_left", "shape": "box", "pos": [566, 369, -22], "size": [146, 214, 18], "bevel": 6, "mat": "wood", "color": "$primary"},
+      {"id": "door_right", "shape": "box", "pos": [714, 369, -22], "size": [146, 214, 18], "bevel": 6, "mat": "wood", "color": "$primary"},
+      {"id": "door_latch", "shape": "box", "pos": [640, 354, -8], "size": [158, 22, 14], "bevel": 4, "mat": "gold", "color": "#c98534"},
+      {"id": "lock_plate", "shape": "box", "pos": [640, 356, 2], "size": [46, 52, 16], "bevel": 6, "mat": "gold", "color": "#eba93a"},
+      {"id": "lock_keyhole", "shape": "oval", "pos": [640, 354, 11], "size": [7, 11, 3], "mat": "slot", "color": "#3d241c"},
+      {"id": "door_ring", "shape": "group", "pos": [640, 404, 6]},
+      {"id": "ring_hoop", "shape": "torus", "parent": "door_ring", "pos": [0, 0, 0], "size": [20, 29], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "lock_slot", "shape": "torus", "pos": [640, 356, 18], "size": [18, 32], "rot": [0, 0, 0], "mat": "glow", "color": "#ffe26a", "visible": false},
+      {"id": "idea_base", "shape": "box", "pos": [342, 488, 16], "size": [108, 36, 86], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "idea_body", "shape": "box", "pos": [342, 404, 14], "size": [86, 134, 66], "bevel": 12, "mat": "biscuit", "color": "#f4e2cc"},
+      {"id": "idea_trim", "shape": "box", "pos": [342, 332, 14], "size": [100, 16, 78], "bevel": 5, "mat": "gold", "color": "#e6b04a"},
+      {"id": "idea_hub", "shape": "cyl", "pos": [342, 396, 48], "size": [25, 25, 10], "rot": [90, 0, 0], "mat": "gummy", "color": "#5ea6eb"},
+      {"id": "idea_dial", "shape": "group", "pos": [342, 396, 54], "rot": [0, 0, -70]},
+      {"id": "idea_wheel", "shape": "torus", "parent": "idea_dial", "pos": [0, 0, 0], "size": [22, 32], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "idea_pointer", "shape": "cone", "parent": "idea_dial", "pos": [0, -16, 6], "size": [11, 48], "mat": "gold", "color": "#ffe275"},
+      {"id": "idea_bulb", "shape": "oval", "pos": [342, 298, 14], "size": [26, 28, 26], "mat": "glow", "color": "#f5e6c8"},
+      {"id": "idea_finial", "shape": "cone", "pos": [342, 262, 14], "size": [30, 32], "mat": "gummy", "color": "$secondary"},
+      {"id": "bunny_stump", "shape": "cyl", "pos": [936, 474, 16], "size": [46, 54, 64], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bunny_rig", "shape": "group", "pos": [936, 400, 22], "shadow": true},
+      {"id": "bunny_body", "shape": "oval", "parent": "bunny_rig", "pos": [0, 12, 0], "size": [26, 28, 24], "mat": "biscuit", "color": "#fff4e6"},
+      {"id": "bunny_head", "shape": "oval", "face": "muzzle", "parent": "bunny_rig", "pos": [0, -26, 4], "size": [26, 24, 24], "mat": "biscuit", "color": "#fff4e6"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "bunny_rig", "pos": [-11, -58, 2], "size": [8, 36], "rot": [0, 0, -14], "mat": "biscuit", "color": "#ffeef2"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "bunny_rig", "pos": [11, -58, 2], "size": [8, 36], "rot": [0, 0, 14], "mat": "biscuit", "color": "#ffeef2"},
+      {"id": "bunny_arm_l", "shape": "oval", "parent": "bunny_rig", "pos": [-24, 8, 10], "size": [8, 13, 8], "rot": [0, 0, 28], "mat": "biscuit", "color": "#fff4e6"},
+      {"id": "bunny_arm_r", "shape": "oval", "parent": "bunny_rig", "pos": [24, 8, 10], "size": [8, 13, 8], "rot": [0, 0, -28], "mat": "biscuit", "color": "#fff4e6"},
+      {"id": "bunny_foot_l", "shape": "oval", "parent": "bunny_rig", "pos": [-13, 36, 10], "size": [11, 8, 13], "mat": "biscuit", "color": "#ffebd4"},
+      {"id": "bunny_foot_r", "shape": "oval", "parent": "bunny_rig", "pos": [13, 36, 10], "size": [11, 8, 13], "mat": "biscuit", "color": "#ffebd4"},
+      {"id": "bunny_bow", "shape": "heart", "parent": "bunny_rig", "pos": [0, -6, 24], "size": [10], "mat": "gummy", "color": "$secondary"},
+      {"id": "puzzle_key", "shape": "group", "pos": [906, 276, 62], "visible": false},
+      {"id": "puzzle_tile", "shape": "box", "parent": "puzzle_key", "pos": [0, 0, 0], "size": [64, 64, 18], "bevel": 7, "mat": "gold", "color": "$accent"},
+      {"id": "puzzle_icon", "shape": "card", "parent": "puzzle_key", "pos": [0, 0, 12], "size": [48, 48], "tex": "icon", "card": 1070},
+      {"id": "victory_pic", "shape": "card", "pos": [640, 392, 34], "size": [140, 105], "tex": "illus", "card": 1071, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1068,
+      "char": "无",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "敲敲紧锁的门环",
+      "verb": "tap",
+      "goal": {
+        "targets": ["door_ring"],
+        "taps_each": 2,
+        "hit_r": 92
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "door_ring", "by": [0, 0, 14], "dur": 0.2, "ease": "bounce"},
+        {"op": "burst", "target": "door_ring", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "door_ring", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "idea_bulb", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "idea_bulb", "color": "#ffe394", "glow": 0.55, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "look"},
+        {"op": "burst", "target": "idea_bulb", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1069,
+      "char": "办",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动转盘想个好办法",
+      "verb": "dial",
+      "goal": {
+        "node": "idea_dial",
+        "axis": "z",
+        "from_deg": -70,
+        "to_deg": 70,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "idea_bulb", "prop": "glow", "to": 1.25},
+          {"target": "idea_bulb", "prop": "scale", "to": [1.18, 1.18, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "idea_dial", "to": [0, 0, 70], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "idea_bulb", "to": [1.22, 1.22, 1.22], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "idea_bulb", "color": "#ffe259", "glow": 1.3, "dur": 0.35},
+        {"op": "show", "target": "lock_slot", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "puzzle_key", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "move", "target": "bunny_rig", "to": [936, 398, 24], "arc": 24, "dur": 0.38, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "idea_bulb", "style": "star"}
+      ]
+    },
+    {
+      "card": 1070,
+      "char": "解",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把拼图放进门锁里",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "puzzle_key", "to": "lock_slot", "snap_r": 115}],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "puzzle_key", "to": [640, 356, 16], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "lock_slot", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "door_ring", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "door_latch", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "lock_plate", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "lock_keyhole", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "door_left", "to": [546, 369, -22], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "sun_orb", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "puzzle_key", "style": "star"}
+      ]
+    },
+    {
+      "card": 1071,
+      "char": "决",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开厚重的大城门",
+      "verb": "slide",
+      "goal": {
+        "node": "door_right",
+        "axis": "right",
+        "dist": 92,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "door_left", "prop": "move", "to": [474, 369, -22]},
+          {"target": "door_left", "prop": "scale", "to": [0.46, 1.0, 1.0]},
+          {"target": "door_right", "prop": "scale", "to": [0.46, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "door_right", "to": [806, 369, -22], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "door_right", "to": [0.46, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "door_left", "to": [474, 369, -22], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "door_left", "to": [0.46, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "puzzle_key", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "sun_orb", "to": [1.35, 1.35, 1.35], "dur": 0.4, "ease": "bounce"},
+        {"op": "tint", "target": "sun_orb", "color": "#ffd94a", "glow": 1.35, "dur": 0.4},
+        {"op": "show", "target": "victory_pic", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "sun_orb", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "complete",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_orb", "loop": "pulse", "amp": 0.14, "speed": 2.2},
+      {"op": "anim", "target": "bunny_rig", "loop": "bob", "amp": 6.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "victory_pic", "style": "star"}
+    ]
+  }
+}

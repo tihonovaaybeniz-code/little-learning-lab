@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 180,
+  "title": "出发之前",
+  "letters": "安全注意",
+  "backdrop": "land19",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4a9ff5",
+    "secondary": "#f08558",
+    "accent": "#ffd147",
+    "ground": "#d69c66",
+    "sky": "#cbe7ff"
+  },
+  "summary": "玄关背好反光包、叫齐全家出门、划亮安全步道并转凸面镜看来车。",
+  "stage": {
+    "nodes": [
+      {"id": "sidewalk_deck", "shape": "box", "pos": [540, 514, 18], "size": [510, 56, 132], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "road_lane", "shape": "box", "pos": [905, 522, -6], "size": [230, 40, 112], "bevel": 10, "mat": "biscuit", "color": "#6b7f96", "shadow": true},
+      {"id": "porch_step", "shape": "box", "pos": [445, 470, -24], "size": [310, 36, 52], "bevel": 8, "mat": "wood", "color": "#e3b682", "shadow": true},
+      {"id": "porch_wall", "shape": "box", "pos": [438, 344, -62], "size": [296, 224, 28], "bevel": 10, "mat": "biscuit", "color": "#fff2dc"},
+      {"id": "porch_eave", "shape": "box", "pos": [438, 232, -54], "size": [324, 20, 46], "bevel": 7, "mat": "wood", "color": "#c97d49"},
+      {"id": "porch_roof", "shape": "cone", "pos": [438, 184, -56], "size": [174, 82], "mat": "gummy", "color": "$secondary"},
+      {"id": "door_frame", "shape": "box", "pos": [356, 378, -46], "size": [98, 152, 14], "bevel": 6, "mat": "wood", "color": "#a86234"},
+      {"id": "front_door", "shape": "box", "pos": [356, 381, -38], "size": [80, 142, 12], "bevel": 5, "mat": "wood", "color": "#d1844c"},
+      {"id": "door_knob", "shape": "oval", "parent": "front_door", "pos": [26, 6, 9], "size": [6, 6, 6], "mat": "gold", "color": "$accent"},
+      {"id": "porch_win", "shape": "box", "pos": [502, 314, -44], "size": [70, 58, 10], "bevel": 4, "mat": "frost", "color": "#cdeeff"},
+      {"id": "pack_slot", "shape": "cyl", "pos": [622, 483, 48], "size": [30, 34, 10], "mat": "gummy", "color": "#ffe07a"},
+      {"id": "safe_pack", "shape": "group", "pos": [380, 458, 56], "shadow": true},
+      {"id": "pack_body", "shape": "box", "parent": "safe_pack", "pos": [0, 2, 0], "size": [56, 54, 30], "bevel": 12, "mat": "gummy", "color": "$accent"},
+      {"id": "pack_pocket", "shape": "box", "parent": "safe_pack", "pos": [0, 12, 16], "size": [42, 24, 10], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "pack_handle", "shape": "torus", "parent": "safe_pack", "pos": [0, -26, 0], "size": [9, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "pack_star", "shape": "star", "parent": "safe_pack", "pos": [0, -6, 18], "size": [14, 14, 8], "mat": "glow", "color": "#fff4b0"},
+      {"id": "fam_dad", "shape": "group", "pos": [358, 412, -16], "shadow": true},
+      {"id": "dad_body", "shape": "cyl", "parent": "fam_dad", "pos": [0, 12, 0], "size": [19, 24, 56], "mat": "gummy", "color": "$primary"},
+      {"id": "dad_head", "shape": "oval", "face": "smile", "parent": "fam_dad", "pos": [0, -32, 2], "size": [20, 20, 20], "mat": "biscuit", "color": "#ffdfc4"},
+      {"id": "dad_hair", "shape": "oval", "parent": "fam_dad", "pos": [0, -44, -2], "size": [21, 11, 20], "mat": "wood", "color": "#7c4e32"},
+      {"id": "fam_mom", "shape": "group", "pos": [466, 413, -16], "shadow": true},
+      {"id": "mom_body", "shape": "cone", "parent": "fam_mom", "pos": [0, 12, 0], "size": [27, 54], "mat": "gummy", "color": "#f27e96"},
+      {"id": "mom_head", "shape": "oval", "face": "smile", "parent": "fam_mom", "pos": [0, -29, 2], "size": [19, 19, 19], "mat": "biscuit", "color": "#ffdfc4"},
+      {"id": "mom_hair", "shape": "oval", "parent": "fam_mom", "pos": [0, -40, -3], "size": [21, 13, 20], "mat": "gummy", "color": "#a35b44"},
+      {"id": "fam_kid", "shape": "group", "pos": [574, 424, -16], "shadow": true},
+      {"id": "kid_body", "shape": "capsule", "parent": "fam_kid", "pos": [0, 8, 0], "size": [16, 40], "mat": "gummy", "color": "#52c9a7"},
+      {"id": "kid_head", "shape": "oval", "face": "smile", "parent": "fam_kid", "pos": [0, -22, 2], "size": [17, 17, 17], "mat": "biscuit", "color": "#ffdfc4"},
+      {"id": "kid_cap", "shape": "cone", "parent": "fam_kid", "pos": [0, -38, 2], "size": [18, 16], "mat": "gummy", "color": "$accent"},
+      {"id": "path_dot1", "shape": "cyl", "pos": [430, 481, 64], "size": [16, 18, 12], "mat": "glow", "color": "#7ab8f5", "visible": false},
+      {"id": "path_dot2", "shape": "cyl", "pos": [560, 481, 64], "size": [16, 18, 12], "mat": "glow", "color": "#7ab8f5", "visible": false},
+      {"id": "path_dot3", "shape": "cyl", "pos": [690, 481, 64], "size": [16, 18, 12], "mat": "glow", "color": "#7ab8f5", "visible": false},
+      {"id": "mirror_post", "shape": "cyl", "pos": [772, 424, 24], "size": [9, 20, 152], "mat": "wood", "color": "#d98b4e", "shadow": true},
+      {"id": "mirror_head", "shape": "group", "pos": [772, 326, 34], "rot": [0, -45, 0]},
+      {"id": "mirror_back", "shape": "cyl", "parent": "mirror_head", "pos": [0, 0, -4], "size": [42, 36, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "mirror_glass", "shape": "oval", "parent": "mirror_head", "pos": [0, 0, 6], "size": [34, 34, 12], "mat": "frost", "color": "#c8f0ff"},
+      {"id": "mini_bus", "shape": "group", "pos": [955, 454, -4], "shadow": true},
+      {"id": "bus_body", "shape": "box", "parent": "mini_bus", "pos": [0, 4, 0], "size": [118, 52, 46], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "bus_window", "shape": "box", "parent": "mini_bus", "pos": [-10, -4, 21], "size": [78, 22, 10], "bevel": 4, "mat": "frost", "color": "#d6f3ff"},
+      {"id": "bus_lamp", "shape": "oval", "parent": "mini_bus", "pos": [-58, 12, 10], "size": [8, 9, 9], "mat": "glow", "color": "$accent"},
+      {"id": "bus_wheel_l", "shape": "cyl", "parent": "mini_bus", "pos": [-34, 34, 18], "size": [14, 14, 12], "rot": [90, 0, 0], "mat": "slot", "color": "#45332e"},
+      {"id": "bus_wheel_r", "shape": "cyl", "parent": "mini_bus", "pos": [34, 34, 18], "size": [14, 14, 12], "rot": [90, 0, 0], "mat": "slot", "color": "#45332e"},
+      {"id": "trip_card", "shape": "card", "pos": [685, 222, -14], "size": [132, 99], "tex": "illus", "card": 720, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 720,
+      "char": "安",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "背好反光安全包",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "safe_pack", "to": "pack_slot", "snap_r": 100}],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "safe_pack", "to": [622, 456, 48], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "pack_slot", "pop": true, "dur": 0.25},
+        {"op": "rotate", "target": "front_door", "to": [0, -48, 0], "dur": 0.4, "ease": "out"},
+        {"op": "tint", "target": "pack_star", "color": "#ffe96b", "glow": 1.1, "dur": 0.35},
+        {"op": "burst", "target": "safe_pack", "style": "star"}
+      ]
+    },
+    {
+      "card": 721,
+      "char": "全",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "叫齐全家三个小伙伴",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fam_dad", "fam_mom", "fam_kid"],
+        "order": "any",
+        "hit_r": 74
+      },
+      "effects": [
+        {"op": "move", "target": "fam_dad", "to": [345, 446, 40], "arc": 28, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "fam_mom", "to": [448, 447, 40], "arc": 28, "dur": 0.35, "ease": "bounce", "delay": 0.06},
+        {"op": "move", "target": "fam_kid", "to": [548, 458, 40], "arc": 28, "dur": 0.35, "ease": "bounce", "delay": 0.12},
+        {"op": "show", "target": "path_dot1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "path_dot2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "path_dot3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "fam_mom", "style": "heart"}
+      ]
+    },
+    {
+      "card": 722,
+      "char": "注",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划亮前方安全路",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["path_dot1", "path_dot2", "path_dot3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffd147"
+      },
+      "effects": [
+        {"op": "move", "target": "safe_pack", "to": [706, 456, 48], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "mirror_head", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "mirror_back", "color": "#ffae5c", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "path_dot3", "style": "spark"}
+      ]
+    },
+    {
+      "card": 723,
+      "char": "意",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转动安全镜看开来的车",
+      "verb": "dial",
+      "goal": {
+        "node": "mirror_head",
+        "axis": "y",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "mini_bus", "prop": "move", "to": [885, 454, -4]},
+          {"target": "bus_lamp", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "mirror_head", "to": [0, 45, 0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "mini_bus", "to": [865, 454, -4], "dur": 0.45, "ease": "in_out"},
+        {"op": "show", "target": "trip_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "mirror_head", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "pack_star", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "fam_kid", "loop": "bob", "amp": 6.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "trip_card", "style": "flower"}
+    ]
+  }
+}

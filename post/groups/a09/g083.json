@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 83,
+  "title": "操场接力",
+  "letters": "拔扛甩绳",
+  "backdrop": "land09",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f27457",
+    "secondary": "#4ba8e8",
+    "accent": "#ffca42",
+    "ground": "#62be78",
+    "sky": "#fff4db"
+  },
+  "summary": "操场阳光接力赛：齐心拔河过线、扛旗登台、甩起长绳再跟着节拍跳绳。",
+  "stage": {
+    "nodes": [
+      {"id": "field_base", "shape": "box", "pos": [640, 490, -22], "size": [634, 36, 110], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "track_lane", "shape": "box", "pos": [640, 466, -12], "size": [596, 16, 70], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "mid_line", "shape": "box", "pos": [524, 464, 2], "size": [14, 18, 74], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "gate_arch", "shape": "group", "pos": [584, 340, -18], "shadow": true},
+      {"id": "rope_post_l", "shape": "cyl", "parent": "gate_arch", "pos": [-226, 20, 0], "size": [13, 16, 224], "mat": "wood", "color": "#c97e44"},
+      {"id": "rope_post_r", "shape": "cyl", "parent": "gate_arch", "pos": [226, 20, 0], "size": [13, 16, 224], "mat": "wood", "color": "#c97e44"},
+      {"id": "arch_beam", "shape": "capsule", "parent": "gate_arch", "pos": [0, -96, 0], "size": [11, 476], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "bunt_1", "shape": "cone", "parent": "gate_arch", "pos": [-144, -72, 6], "size": [20, 38], "rot": [0, 0, 180], "mat": "gummy", "color": "$primary"},
+      {"id": "bunt_2", "shape": "cone", "parent": "gate_arch", "pos": [-48, -72, 6], "size": [20, 38], "rot": [0, 0, 180], "mat": "gold", "color": "$accent"},
+      {"id": "bunt_3", "shape": "cone", "parent": "gate_arch", "pos": [48, -72, 6], "size": [20, 38], "rot": [0, 0, 180], "mat": "gummy", "color": "$secondary"},
+      {"id": "bunt_4", "shape": "cone", "parent": "gate_arch", "pos": [144, -72, 6], "size": [20, 38], "rot": [0, 0, 180], "mat": "gummy", "color": "#ff85a1"},
+      {"id": "flag_podium", "shape": "group", "pos": [916, 424, 6], "shadow": true},
+      {"id": "pod_step", "shape": "box", "parent": "flag_podium", "pos": [0, 32, 0], "size": [108, 32, 70], "bevel": 10, "mat": "wood", "color": "#d4894f"},
+      {"id": "pod_top", "shape": "box", "parent": "flag_podium", "pos": [0, 2, 0], "size": [76, 36, 56], "bevel": 9, "mat": "gummy", "color": "$secondary"},
+      {"id": "pod_collar", "shape": "cyl", "parent": "flag_podium", "pos": [0, -22, 0], "size": [18, 22, 18], "mat": "gold", "color": "$accent"},
+      {"id": "pod_heart", "shape": "heart", "parent": "flag_podium", "pos": [0, 2, 30], "size": [13], "mat": "gold", "color": "$accent"},
+      {"id": "tug_rope", "shape": "group", "pos": [634, 440, 22], "shadow": true},
+      {"id": "rope_core", "shape": "capsule", "parent": "tug_rope", "pos": [0, 0, 0], "size": [12, 232], "rot": [0, 0, 90], "mat": "biscuit", "color": "#f0c888"},
+      {"id": "rope_ring_l", "shape": "torus", "parent": "tug_rope", "pos": [-116, 0, 4], "size": [14, 24], "rot": [0, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "rope_ring_r", "shape": "torus", "parent": "tug_rope", "pos": [116, 0, 4], "size": [14, 24], "rot": [0, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "rope_knot_c", "shape": "oval", "parent": "tug_rope", "pos": [0, 0, 4], "size": [18, 18, 17], "mat": "gummy", "color": "#f24e68"},
+      {"id": "rope_ribbon", "shape": "box", "parent": "tug_rope", "pos": [0, 12, 10], "size": [18, 28, 8], "bevel": 3.2, "mat": "gummy", "color": "#ff5570"},
+      {"id": "team_flag", "shape": "group", "pos": [388, 356, 44], "visible": false, "shadow": false},
+      {"id": "flag_pole", "shape": "capsule", "parent": "team_flag", "pos": [-22, 10, 0], "size": [7, 114], "mat": "wood", "color": "#c77d46"},
+      {"id": "flag_cloth", "shape": "box", "parent": "team_flag", "pos": [18, -22, 2], "size": [76, 48, 10], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "flag_emblem", "shape": "star", "parent": "team_flag", "pos": [18, -22, 10], "size": [16, 16, 6], "mat": "gold", "color": "$accent"},
+      {"id": "flag_finial", "shape": "oval", "parent": "team_flag", "pos": [-22, -52, 0], "size": [11, 11, 11], "mat": "gold", "color": "$accent"},
+      {"id": "flag_socket", "shape": "torus", "pos": [916, 352, 28], "size": [22, 32], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "wave_r1", "shape": "oval", "pos": [426, 370, 44], "size": [20, 20, 16], "mat": "glow", "color": "#7dd4f5", "visible": false, "shadow": false},
+      {"id": "wave_r2", "shape": "oval", "pos": [530, 316, 44], "size": [20, 20, 16], "mat": "glow", "color": "#ff9e7d", "visible": false, "shadow": false},
+      {"id": "wave_r3", "shape": "oval", "pos": [640, 316, 44], "size": [20, 20, 16], "mat": "glow", "color": "#ffe066", "visible": false, "shadow": false},
+      {"id": "wave_r4", "shape": "oval", "pos": [744, 370, 44], "size": [20, 20, 16], "mat": "glow", "color": "#7fe0b2", "visible": false, "shadow": false},
+      {"id": "hop_buddy", "shape": "group", "pos": [608, 412, 50], "visible": false, "shadow": true},
+      {"id": "buddy_body", "shape": "oval", "parent": "hop_buddy", "pos": [0, 10, 0], "size": [25, 29, 23], "mat": "gummy", "color": "$secondary"},
+      {"id": "buddy_arm_l", "shape": "capsule", "parent": "hop_buddy", "pos": [-28, 6, 4], "size": [8, 34], "rot": [0, 0, 32], "mat": "gummy", "color": "#69b9f0"},
+      {"id": "buddy_arm_r", "shape": "capsule", "parent": "hop_buddy", "pos": [28, 6, 4], "size": [8, 34], "rot": [0, 0, -32], "mat": "gummy", "color": "#69b9f0"},
+      {"id": "buddy_head", "shape": "oval", "face": "smile", "parent": "hop_buddy", "pos": [0, -30, 2], "size": [26, 25, 24], "mat": "biscuit", "color": "#ffe3c2"},
+      {"id": "buddy_cap", "shape": "cone", "parent": "hop_buddy", "pos": [0, -60, 2], "size": [24, 30], "mat": "gummy", "color": "$primary"},
+      {"id": "buddy_shoe_l", "shape": "oval", "parent": "hop_buddy", "pos": [-15, 42, 8], "size": [14, 9, 18], "mat": "gold", "color": "$accent"},
+      {"id": "buddy_shoe_r", "shape": "oval", "parent": "hop_buddy", "pos": [15, 42, 8], "size": [14, 9, 18], "mat": "gold", "color": "$accent"},
+      {"id": "relay_cup", "shape": "star", "pos": [916, 232, 38], "size": [28, 28, 14], "mat": "gold", "color": "$accent", "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 332,
+      "char": "拔",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向左拉动拔河绳",
+      "verb": "slide",
+      "goal": {
+        "node": "tug_rope",
+        "axis": "left",
+        "dist": 220,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "pod_collar", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "tug_rope", "to": [414, 440, 22], "dur": 0.34, "ease": "bounce"},
+        {"op": "show", "target": "team_flag", "pop": true, "dur": 0.34, "delay": 0.14},
+        {"op": "show", "target": "flag_socket", "pop": true, "dur": 0.32, "delay": 0.22},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "mid_line", "style": "spark"}
+      ]
+    },
+    {
+      "card": 333,
+      "char": "扛",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把彩旗扛上台",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "team_flag", "to": "flag_socket", "snap_r": 110}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "team_flag", "to": [938, 336, 12], "arc": 76, "dur": 0.44, "ease": "bounce"},
+        {"op": "rotate", "target": "team_flag", "to": [0, 0, -6], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "flag_socket", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "wave_r1", "pop": true, "dur": 0.26, "delay": 0.16},
+        {"op": "show", "target": "wave_r2", "pop": true, "dur": 0.26, "delay": 0.22},
+        {"op": "show", "target": "wave_r3", "pop": true, "dur": 0.26, "delay": 0.28},
+        {"op": "show", "target": "wave_r4", "pop": true, "dur": 0.26, "delay": 0.34},
+        {"op": "burst", "target": "flag_podium", "style": "star", "delay": 0.15}
+      ]
+    },
+    {
+      "card": 334,
+      "char": "甩",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划个大弯甩起长绳",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_r1", "wave_r2", "wave_r3", "wave_r4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe066"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "rope_post_l", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "wave_r1", "loop": "sway", "amp": 6.0, "speed": 3.2},
+        {"op": "anim", "target": "wave_r2", "loop": "bob", "amp": 12.0, "speed": 3.6},
+        {"op": "anim", "target": "wave_r3", "loop": "bob", "amp": 12.0, "speed": 3.6},
+        {"op": "anim", "target": "wave_r4", "loop": "sway", "amp": 6.0, "speed": 3.2},
+        {"op": "show", "target": "hop_buddy", "pop": true, "dur": 0.36, "delay": 0.14},
+        {"op": "burst", "target": "hop_buddy", "style": "star", "delay": 0.16}
+      ]
+    },
+    {
+      "card": 335,
+      "char": "绳",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点小人来跳绳",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hop_buddy"],
+        "taps_each": 3,
+        "hit_r": 90
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "hop_buddy", "by": [0, 120, 0], "dur": 0.22, "ease": "out"},
+        {"op": "burst", "target": "hop_buddy", "style": "star"}
+      ],
+      "effects": [
+        {"op": "move", "target": "hop_buddy", "to": [608, 392, 54], "arc": 72, "dur": 0.44, "ease": "bounce"},
+        {"op": "anim", "target": "hop_buddy", "loop": "bob", "amp": 14.0, "speed": 4.2},
+        {"op": "show", "target": "relay_cup", "pop": true, "dur": 0.36, "delay": 0.18},
+        {"op": "anim", "target": "relay_cup", "loop": "spin", "speed": 2.5},
+        {"op": "burst", "target": "relay_cup", "style": "flower", "delay": 0.2}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "team_flag", "loop": "sway", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "hop_buddy", "style": "heart"}
+    ]
+  }
+}

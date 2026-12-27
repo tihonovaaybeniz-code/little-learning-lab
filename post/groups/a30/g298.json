@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 298,
+  "title": "看看世界",
+  "letters": "世界各州",
+  "backdrop": "land25",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#458fd4",
+    "secondary": "#eb7d4d",
+    "accent": "#f5be45",
+    "ground": "#bd8252",
+    "sky": "#cde7f5"
+  },
+  "summary": "江南山水草坪转动铜轴地球仪、在海陆卷轴划小镇边界、点亮各地地标并推帆船到杭州拱桥亭。",
+  "stage": {
+    "nodes": [
+      {"id": "globe_pedestal", "shape": "cyl", "pos": [348, 460, 18], "size": [30, 66, 68], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "globe_arc", "shape": "torus", "pos": [348, 352, 18], "size": [70, 80], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "globe_axis", "shape": "capsule", "pos": [348, 352, 18], "size": [6, 158], "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "globe_spin", "shape": "group", "pos": [348, 352, 18], "rot": [0, -50, 0], "shadow": false},
+      {"id": "globe_ocean", "shape": "oval", "parent": "globe_spin", "pos": [0, 0, 0], "size": [64, 64, 64], "mat": "gummy", "color": "$primary"},
+      {"id": "globe_land_a", "shape": "oval", "parent": "globe_spin", "pos": [-22, -16, 48], "size": [28, 22, 16], "mat": "leaf", "color": "#4eb86b"},
+      {"id": "globe_land_b", "shape": "oval", "parent": "globe_spin", "pos": [26, 16, 44], "size": [24, 20, 15], "mat": "leaf", "color": "#64c977"},
+      {"id": "globe_land_c", "shape": "oval", "parent": "globe_spin", "pos": [-14, 30, 44], "size": [22, 14, 14], "mat": "leaf", "color": "#7fd474"},
+      {"id": "hangzhou_illus", "shape": "card", "pos": [348, 204, -36], "size": [112, 84], "tex": "illus", "card": 1195, "visible": false},
+      {"id": "scroll_stand_l", "shape": "cyl", "pos": [488, 320, -68], "size": [12, 16, 332], "mat": "wood", "color": "#9e683f", "shadow": true},
+      {"id": "scroll_stand_r", "shape": "cyl", "pos": [778, 320, -68], "size": [12, 16, 332], "mat": "wood", "color": "#9e683f", "shadow": true},
+      {"id": "scroll_paper", "shape": "box", "pos": [633, 210, -56], "size": [300, 114, 16], "bevel": 7, "mat": "biscuit", "color": "$sky", "shadow": false},
+      {"id": "map_continent_l", "shape": "oval", "pos": [568, 212, -46], "size": [48, 30, 6], "mat": "leaf", "color": "#79c786", "shadow": false},
+      {"id": "map_continent_r", "shape": "oval", "pos": [698, 204, -46], "size": [52, 32, 6], "mat": "leaf", "color": "#89d18a", "shadow": false},
+      {"id": "scroll_shelf", "shape": "box", "pos": [633, 350, -50], "size": [326, 24, 78], "bevel": 7, "mat": "wood", "color": "#c48a58", "shadow": false},
+      {"id": "border_p1", "shape": "star", "pos": [524, 234, -32], "size": [19, 19, 11], "mat": "gummy", "color": "#4a78c4", "visible": false, "shadow": false},
+      {"id": "border_p2", "shape": "star", "pos": [633, 182, -32], "size": [19, 19, 11], "mat": "gummy", "color": "#4a78c4", "visible": false, "shadow": false},
+      {"id": "border_p3", "shape": "star", "pos": [742, 234, -32], "size": [19, 19, 11], "mat": "gummy", "color": "#4a78c4", "visible": false, "shadow": false},
+      {"id": "friend_isle_1", "shape": "group", "pos": [518, 318, -46], "visible": false, "shadow": false},
+      {"id": "isle_1_roof", "shape": "cone", "parent": "friend_isle_1", "pos": [0, -2, 0], "size": [28, 46], "mat": "leaf", "color": "#4eb378"},
+      {"id": "friend_isle_2", "shape": "group", "pos": [633, 314, -46], "visible": false, "shadow": false},
+      {"id": "isle_2_tower", "shape": "cyl", "parent": "friend_isle_2", "pos": [0, 6, 0], "size": [18, 24, 42], "mat": "gummy", "color": "$secondary"},
+      {"id": "isle_2_lamp", "shape": "oval", "parent": "friend_isle_2", "pos": [0, -20, 0], "size": [14, 14, 14], "mat": "gummy", "color": "#d4a450"},
+      {"id": "friend_isle_3", "shape": "group", "pos": [748, 318, -46], "visible": false, "shadow": false},
+      {"id": "isle_3_body", "shape": "box", "parent": "friend_isle_3", "pos": [0, 6, 0], "size": [46, 32, 32], "bevel": 8, "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "isle_3_top", "shape": "cone", "parent": "friend_isle_3", "pos": [0, -20, 0], "size": [32, 26], "mat": "gummy", "color": "#e07845"},
+      {"id": "pool_frame", "shape": "box", "pos": [742, 476, 4], "size": [484, 38, 102], "bevel": 12, "mat": "wood", "color": "#b57e4e", "shadow": true},
+      {"id": "lake_water", "shape": "box", "pos": [742, 464, 10], "size": [454, 18, 86], "bevel": 6, "mat": "frost", "color": "#56b5e0", "shadow": false},
+      {"id": "arch_bridge_l", "shape": "box", "pos": [852, 444, -8], "size": [64, 24, 54], "bevel": 7, "rot": [0, 0, -24], "mat": "biscuit", "color": "#ebd7b7", "shadow": false},
+      {"id": "arch_bridge_top", "shape": "box", "pos": [896, 428, -8], "size": [66, 20, 56], "bevel": 6, "mat": "biscuit", "color": "#f7ead2", "shadow": false},
+      {"id": "arch_bridge_r", "shape": "box", "pos": [940, 444, -8], "size": [64, 24, 54], "bevel": 7, "rot": [0, 0, 24], "mat": "biscuit", "color": "#ebd7b7", "shadow": false},
+      {"id": "bridge_rail", "shape": "box", "pos": [896, 416, 16], "size": [66, 10, 8], "bevel": 3, "mat": "wood", "color": "#b87644", "shadow": false},
+      {"id": "bridge_lamp", "shape": "oval", "pos": [896, 405, -4], "size": [15, 16, 15], "mat": "gummy", "color": "#c9964e", "shadow": false},
+      {"id": "bridge_lamp_cap", "shape": "cone", "pos": [896, 383, -4], "size": [38, 22], "mat": "gummy", "color": "#d96548", "shadow": false},
+      {"id": "willow_trunk", "shape": "capsule", "pos": [966, 424, -18], "size": [10, 86], "rot": [0, 0, -6], "mat": "wood", "color": "#8f603c", "shadow": false},
+      {"id": "willow_crown", "shape": "oval", "pos": [956, 366, -12], "size": [40, 32, 28], "mat": "leaf", "color": "#4eb36b", "shadow": false},
+      {"id": "willow_crown_b", "shape": "oval", "pos": [982, 384, -8], "size": [28, 24, 24], "mat": "leaf", "color": "#68c97a", "shadow": false},
+      {"id": "hangzhou_boat", "shape": "group", "pos": [558, 436, 26], "shadow": false},
+      {"id": "boat_hull", "shape": "box", "parent": "hangzhou_boat", "pos": [0, 12, 0], "size": [114, 30, 48], "bevel": 11, "mat": "wood", "color": "#c97440"},
+      {"id": "boat_mast", "shape": "capsule", "parent": "hangzhou_boat", "pos": [0, -26, 0], "size": [6, 66], "mat": "wood", "color": "#9c6036"},
+      {"id": "boat_sail", "shape": "cone", "parent": "hangzhou_boat", "pos": [18, -30, 2], "size": [34, 58], "rot": [0, 0, -10], "mat": "gummy", "color": "$secondary"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1192,
+      "char": "世",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转地球看世界",
+      "verb": "dial",
+      "goal": {
+        "node": "globe_spin",
+        "axis": "y",
+        "from_deg": -50,
+        "to_deg": 40,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "scroll_paper", "prop": "scale", "to": [1.05, 1.06, 1.05]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "globe_spin", "to": [0, 40, 0], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "globe_spin", "loop": "pulse", "amp": 0.04, "speed": 1.8},
+        {"op": "show", "target": "border_p1", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "border_p2", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "border_p3", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "globe_spin", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 1193,
+      "char": "界",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "画出小镇的边界",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["border_p1", "border_p2", "border_p3"],
+        "order": "seq",
+        "hit_r": 64,
+        "mark": "glow",
+        "mark_color": "#ffae2e"
+      },
+      "effects": [
+        {"op": "tint", "target": "scroll_paper", "color": "#d6eefc", "glow": 0.28, "dur": 0.35},
+        {"op": "show", "target": "friend_isle_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "friend_isle_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "friend_isle_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "border_p2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1194,
+      "char": "各",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一点各地的朋友",
+      "verb": "tap",
+      "goal": {
+        "targets": ["friend_isle_1", "friend_isle_2", "friend_isle_3"],
+        "order": "any",
+        "hit_r": 68
+      },
+      "effects": [
+        {"op": "scale", "target": "friend_isle_1", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "friend_isle_2", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "friend_isle_3", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "friend_isle_1", "loop": "pulse", "amp": 0.06, "speed": 2.2},
+        {"op": "anim", "target": "friend_isle_2", "loop": "pulse", "amp": 0.06, "speed": 2.4},
+        {"op": "anim", "target": "friend_isle_3", "loop": "pulse", "amp": 0.06, "speed": 2.1},
+        {"op": "tint", "target": "isle_2_lamp", "color": "#ffcf36", "glow": 1.2, "dur": 0.32},
+        {"op": "tint", "target": "bridge_lamp", "color": "#ffbe2e", "glow": 1.1, "dur": 0.35},
+        {"op": "burst", "target": "friend_isle_2", "style": "heart"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 1195,
+      "char": "州",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "开船到杭州",
+      "verb": "slide",
+      "goal": {
+        "node": "hangzhou_boat",
+        "axis": "right",
+        "dist": 196,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "willow_crown", "prop": "rotate", "to": [0, 0, 12]},
+          {"target": "bridge_lamp", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "hangzhou_boat", "to": [754, 436, 26], "dur": 0.4, "ease": "out"},
+        {"op": "anim", "target": "hangzhou_boat", "loop": "bob", "amp": 3.5, "speed": 2.0},
+        {"op": "tint", "target": "bridge_lamp", "color": "#ffe054", "glow": 1.35, "dur": 0.35},
+        {"op": "show", "target": "hangzhou_illus", "pop": true, "dur": 0.4, "delay": 0.14},
+        {"op": "burst", "target": "hangzhou_boat", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bridge_lamp", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "hangzhou_illus", "style": "star"}
+    ]
+  }
+}

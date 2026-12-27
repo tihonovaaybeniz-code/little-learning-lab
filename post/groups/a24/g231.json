@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 231,
+  "title": "昨天今天",
+  "letters": "昨又才了",
+  "backdrop": "land24",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#eb8e54",
+    "secondary": "#5ea5e6",
+    "accent": "#ffd559",
+    "ground": "#cf8952",
+    "sky": "#f48797"
+  },
+  "summary": "转动木座日历轮到今天、推开对称小院门迎小熊、划亮思念爱心并请小熊坐软垫。",
+  "stage": {
+    "nodes": [
+      {"id": "porch_deck", "shape": "box", "pos": [640, 490, 0], "size": [630, 36, 136], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "wheel_stand", "shape": "cyl", "pos": [380, 434, 8], "size": [34, 54, 78], "mat": "wood", "color": "#ba723f", "shadow": true},
+      {"id": "wheel_housing", "shape": "box", "pos": [380, 336, 12], "size": [122, 114, 38], "bevel": 14, "mat": "wood", "color": "#d9935a", "shadow": true},
+      {"id": "day_wheel_ring", "shape": "torus", "pos": [380, 334, 43], "size": [48, 59], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_pointer", "shape": "cone", "pos": [380, 270, 48], "size": [10, 18], "rot": [0, 0, 180], "mat": "gummy", "color": "#f26b5b"},
+      {"id": "day_wheel", "shape": "group", "pos": [380, 334, 40], "rot": [0, 0, -150]},
+      {"id": "wheel_disc", "shape": "cyl", "parent": "day_wheel", "pos": [0, 0, -3], "size": [48, 48, 8], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "wheel_half_day", "shape": "oval", "parent": "day_wheel", "pos": [0, -18, 2], "size": [36, 22, 4], "mat": "gummy", "color": "#ffeec2"},
+      {"id": "wheel_sun", "shape": "oval", "parent": "day_wheel", "pos": [0, -24, 6], "size": [15, 15, 6], "mat": "glow", "color": "$accent"},
+      {"id": "wheel_star", "shape": "star", "parent": "day_wheel", "pos": [0, 24, 6], "size": [13, 13, 6], "mat": "gold", "color": "#fff2b8"},
+      {"id": "wheel_knob", "shape": "oval", "parent": "day_wheel", "pos": [0, 0, 9], "size": [11, 11, 7], "mat": "gold", "color": "#ffc845"},
+      {"id": "yesterday_card", "shape": "card", "pos": [865, 212, 20], "size": [120, 90], "tex": "illus", "card": 924, "visible": false},
+      {"id": "fence_post_l", "shape": "cyl", "pos": [556, 408, 12], "size": [14, 16, 130], "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "fence_post_r", "shape": "cyl", "pos": [704, 408, 12], "size": [14, 16, 130], "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "gate_arch_beam", "shape": "box", "pos": [630, 356, 6], "size": [168, 18, 26], "bevel": 6, "mat": "wood", "color": "#c98048"},
+      {"id": "porch_lamp", "shape": "oval", "pos": [556, 334, 14], "size": [15, 16, 15], "mat": "glow", "color": "#ffe38c"},
+      {"id": "porch_lamp_r", "shape": "oval", "pos": [704, 334, 14], "size": [15, 16, 15], "mat": "glow", "color": "#ffe38c"},
+      {"id": "garden_gate", "shape": "group", "pos": [630, 424, 36], "shadow": true},
+      {"id": "gate_plank_l", "shape": "box", "parent": "garden_gate", "pos": [-34, 0, 0], "size": [28, 92, 16], "bevel": 6, "mat": "wood", "color": "#e8a86b"},
+      {"id": "gate_plank_m", "shape": "box", "parent": "garden_gate", "pos": [0, -4, 0], "size": [28, 100, 16], "bevel": 6, "mat": "wood", "color": "#f2ba80"},
+      {"id": "gate_plank_r", "shape": "box", "parent": "garden_gate", "pos": [34, 0, 0], "size": [28, 92, 16], "bevel": 6, "mat": "wood", "color": "#e8a86b"},
+      {"id": "gate_bar", "shape": "box", "parent": "garden_gate", "pos": [0, 6, 10], "size": [114, 18, 10], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "bear_toy", "shape": "group", "pos": [630, 426, 50], "visible": false, "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "bear_toy", "pos": [0, 16, 0], "size": [28, 30, 24], "mat": "gummy", "color": "#c97a46"},
+      {"id": "bear_head", "shape": "oval", "face": "eyes", "parent": "bear_toy", "pos": [0, -22, 4], "size": [26, 24, 22], "mat": "gummy", "color": "#d98b54"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_toy", "pos": [-18, -42, 2], "size": [9, 9, 7], "mat": "wood", "color": "#b06535"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_toy", "pos": [18, -42, 2], "size": [9, 9, 7], "mat": "wood", "color": "#b06535"},
+      {"id": "bear_muzzle", "shape": "oval", "parent": "bear_toy", "pos": [0, -16, 23], "size": [11, 8, 6], "mat": "gummy", "color": "#ffe8c7"},
+      {"id": "bear_bowtie", "shape": "heart", "parent": "bear_toy", "pos": [0, -2, 24], "size": [11], "mat": "gummy", "color": "$sky"},
+      {"id": "thought_1", "shape": "heart", "pos": [525, 232, 68], "size": [24], "mat": "gummy", "color": "#f7b5c4", "visible": false},
+      {"id": "thought_2", "shape": "heart", "pos": [630, 198, 68], "size": [26], "mat": "gummy", "color": "#f7b5c4", "visible": false},
+      {"id": "thought_3", "shape": "heart", "pos": [735, 232, 68], "size": [24], "mat": "gummy", "color": "#f7b5c4", "visible": false},
+      {"id": "chair_group", "shape": "group", "pos": [855, 444, 20], "shadow": true},
+      {"id": "chair_leg_l", "shape": "capsule", "parent": "chair_group", "pos": [-28, 8, 0], "size": [9, 44], "rot": [0, 0, 10], "mat": "wood", "color": "#a86436"},
+      {"id": "chair_leg_r", "shape": "capsule", "parent": "chair_group", "pos": [28, 8, 0], "size": [9, 44], "rot": [0, 0, -10], "mat": "wood", "color": "#a86436"},
+      {"id": "chair_base", "shape": "cyl", "parent": "chair_group", "pos": [0, -10, 0], "size": [50, 48, 16], "mat": "wood", "color": "#d48e54"},
+      {"id": "chair_cushion", "shape": "oval", "parent": "chair_group", "pos": [0, -26, 2], "size": [46, 16, 40], "mat": "gummy", "color": "$sky"},
+      {"id": "seat_ring", "shape": "torus", "pos": [855, 414, 50], "size": [14, 46], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "honey_cup", "shape": "cyl", "pos": [926, 456, 36], "size": [16, 14, 32], "mat": "gold", "color": "$accent", "visible": false, "shadow": true}
+    ]
+  },
+  "steps": [
+    {
+      "card": 924,
+      "char": "昨",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把日期轮转到今天",
+      "verb": "dial",
+      "goal": {
+        "node": "day_wheel",
+        "axis": "z",
+        "from_deg": -150,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "porch_lamp", "prop": "glow", "to": 1.1},
+          {"target": "gate_bar", "prop": "glow", "to": 0.6}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "day_wheel", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "yesterday_card", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "wheel_sun", "color": "#ffe266", "glow": 1.15, "dur": 0.35},
+        {"op": "burst", "target": "day_wheel", "style": "star"}
+      ]
+    },
+    {
+      "card": 925,
+      "char": "又",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开木门迎小熊",
+      "verb": "slide",
+      "goal": {
+        "node": "garden_gate",
+        "axis": "left",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "chair_cushion", "prop": "scale", "to": [1.08, 1.12, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "garden_gate", "to": [510, 424, 36], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "bear_toy", "pop": true, "dur": 0.38},
+        {"op": "show", "target": "thought_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "thought_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "thought_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "bear_toy", "style": "heart"}
+      ]
+    },
+    {
+      "card": 926,
+      "char": "才",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮想念的小爱心云",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["thought_1", "thought_2", "thought_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ff859e"
+      },
+      "effects": [
+        {"op": "anim", "target": "thought_2", "loop": "pulse", "amp": 0.16, "speed": 2.6},
+        {"op": "show", "target": "seat_ring", "pop": true, "dur": 0.35},
+        {"op": "rotate", "target": "bear_toy", "to": [0, 0, 8], "dur": 0.28, "ease": "bounce"},
+        {"op": "burst", "target": "thought_2", "style": "heart"}
+      ]
+    },
+    {
+      "card": 927,
+      "char": "了",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "请小熊坐上软垫",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bear_toy", "to": "seat_ring", "snap_r": 105, "drop_offset": [0, -42, 0]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "bear_toy", "to": [855, 372, 50], "arc": 50, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "bear_toy", "to": [0, 0, 0], "dur": 0.3},
+        {"op": "hide", "target": "seat_ring", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "honey_cup", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "bear_toy", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bear_toy", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "wheel_sun", "loop": "pulse", "amp": 0.14, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "chair_cushion", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 270,
+  "title": "你姓什么",
+  "letters": "胡吴孙氏",
+  "backdrop": "land28",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#d9503f",
+    "secondary": "#4e6d82",
+    "accent": "#f7c548",
+    "ground": "#d4b592",
+    "sky": "#f9ecd6"
+  },
+  "summary": "中华小院花窗照壁前理顺橘猫胡须、挂小吴名牌、牵祖孙走院阶并点亮姓氏灯笼。",
+  "stage": {
+    "nodes": [
+      {"id": "gate_wall", "shape": "box", "pos": [640, 339, -68], "size": [584, 300, 22], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "gate_roof", "shape": "box", "pos": [640, 174, -48], "size": [636, 30, 58], "bevel": 10, "mat": "wood", "color": "$secondary"},
+      {"id": "beam_lintel", "shape": "box", "pos": [640, 200, -46], "size": [556, 22, 24], "bevel": 6, "mat": "wood", "color": "$primary"},
+      {"id": "pillar_l", "shape": "cyl", "pos": [374, 348, -44], "size": [16, 18, 280], "mat": "wood", "color": "$primary", "shadow": true},
+      {"id": "pillar_r", "shape": "cyl", "pos": [906, 348, -44], "size": [16, 18, 280], "mat": "wood", "color": "$primary", "shadow": true},
+      {"id": "stone_path", "shape": "box", "pos": [640, 514, -18], "size": [636, 52, 88], "bevel": 12, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "win_glass", "shape": "cyl", "pos": [488, 306, -54], "size": [42, 42, 10], "rot": [90, 0, 0], "mat": "frost", "color": "#a8dfd8"},
+      {"id": "win_frame", "shape": "torus", "pos": [488, 306, -50], "size": [38, 48], "rot": [90, 0, 0], "mat": "wood", "color": "#9e5936"},
+      {"id": "porch_hook", "shape": "box", "pos": [640, 294, -50], "size": [148, 76, 16], "bevel": 6, "mat": "wood", "color": "#a85a3a"},
+      {"id": "plaque_inlay", "shape": "box", "pos": [640, 294, -40], "size": [128, 58, 6], "bevel": 2, "mat": "biscuit", "color": "#f5dfb6"},
+      {"id": "lamp_cap", "shape": "cone", "pos": [838, 215, -34], "size": [22, 12], "mat": "gold", "color": "$accent"},
+      {"id": "door_lamp", "shape": "oval", "pos": [838, 240, -34], "size": [18, 20, 18], "mat": "glow", "color": "#f4a348"},
+      {"id": "bamboo_pot", "shape": "cyl", "pos": [854, 452, -22], "size": [26, 20, 72], "mat": "gummy", "color": "#5ca699", "shadow": true},
+      {"id": "bamboo_leaf", "shape": "oval", "pos": [854, 404, -22], "size": [36, 26, 20], "mat": "leaf", "color": "#5fb55e"},
+      {"id": "cat_cushion", "shape": "oval", "pos": [408, 476, 18], "size": [68, 16, 36], "mat": "biscuit", "color": "#f28d52", "shadow": true},
+      {"id": "cat_pet", "shape": "group", "pos": [408, 434, 30], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "cat_pet", "pos": [0, 18, 0], "size": [48, 36, 26], "mat": "gummy", "color": "#f29c4b"},
+      {"id": "cat_head", "shape": "oval", "parent": "cat_pet", "pos": [0, -24, 10], "size": [58, 46, 28], "face": "muzzle", "mat": "gummy", "color": "#f7b163"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "cat_pet", "pos": [-32, -60, 10], "size": [18, 30], "rot": [0, 0, -24], "mat": "gummy", "color": "#e6833e"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "cat_pet", "pos": [32, -60, 10], "size": [18, 30], "rot": [0, 0, 24], "mat": "gummy", "color": "#e6833e"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "cat_pet", "pos": [-48, 14, -6], "size": [10, 52], "rot": [0, 0, -32], "mat": "gummy", "color": "#e6833e"},
+      {"id": "whisker_l", "shape": "capsule", "parent": "cat_pet", "pos": [-82, -25, 16], "size": [3.5, 68], "rot": [0, 0, 102], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "whisker_l2", "shape": "capsule", "parent": "cat_pet", "pos": [-74, -10, 16], "size": [3.2, 60], "rot": [0, 0, 76], "mat": "biscuit", "color": "#ffe9c7"},
+      {"id": "whisker_r", "shape": "capsule", "parent": "cat_pet", "pos": [82, -25, 16], "size": [3.5, 68], "rot": [0, 0, -102], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "whisker_r2", "shape": "capsule", "parent": "cat_pet", "pos": [74, -10, 16], "size": [3.2, 60], "rot": [0, 0, -76], "mat": "biscuit", "color": "#ffe9c7"},
+      {"id": "name_plaque", "shape": "group", "pos": [764, 455, 22], "visible": false, "shadow": true},
+      {"id": "plaque_board", "shape": "box", "parent": "name_plaque", "pos": [0, 0, 0], "size": [96, 66, 16], "bevel": 6, "mat": "wood", "color": "#b84436"},
+      {"id": "plaque_icon", "shape": "card", "parent": "name_plaque", "pos": [0, 0, 11], "size": [44, 44], "tex": "icon", "card": 1081},
+      {"id": "grand_pair", "shape": "group", "pos": [865, 444, 42], "visible": false, "shadow": true},
+      {"id": "gp_body", "shape": "cyl", "parent": "grand_pair", "pos": [-24, 14, 0], "size": [18, 22, 60], "mat": "gummy", "color": "$secondary"},
+      {"id": "gp_head", "shape": "oval", "parent": "grand_pair", "pos": [-24, -30, 2], "size": [20, 20, 18], "face": "smile", "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "gs_body", "shape": "cyl", "parent": "grand_pair", "pos": [24, 24, 2], "size": [14, 18, 40], "mat": "gummy", "color": "$primary"},
+      {"id": "gs_head", "shape": "oval", "parent": "grand_pair", "pos": [24, -8, 4], "size": [16, 16, 15], "face": "smile", "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "hand_link", "shape": "capsule", "parent": "grand_pair", "pos": [0, 14, 10], "size": [5, 42], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_l", "shape": "oval", "pos": [464, 232, -14], "size": [20, 22, 18], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "lantern_c", "shape": "oval", "pos": [640, 232, -14], "size": [22, 22, 18], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "lantern_r", "shape": "oval", "pos": [774, 232, -14], "size": [20, 22, 18], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "clan_scroll", "shape": "box", "pos": [794, 312, 26], "size": [136, 102, 10], "bevel": 4, "scale": [1.0, 0.28, 1.0], "mat": "biscuit", "color": "#fff4d6", "visible": false},
+      {"id": "clan_card", "shape": "card", "pos": [794, 312, 34], "size": [120, 90], "tex": "illus", "card": 1083, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1080,
+      "char": "胡",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "理顺小猫的胡子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["whisker_l", "cat_head", "whisker_r"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe375"
+      },
+      "effects": [
+        {"op": "rotate", "target": "whisker_l", "to": [0, 0, 96], "dur": 0.25, "ease": "out"},
+        {"op": "rotate", "target": "whisker_l2", "to": [0, 0, 82], "dur": 0.25, "ease": "out"},
+        {"op": "rotate", "target": "whisker_r", "to": [0, 0, -96], "dur": 0.25, "ease": "out"},
+        {"op": "rotate", "target": "whisker_r2", "to": [0, 0, -82], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "cat_pet", "to": [408, 428, 30], "arc": 26, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "cat_tail", "loop": "sway", "amp": 14.0, "speed": 4.2},
+        {"op": "show", "target": "name_plaque", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "tint", "target": "porch_hook", "color": "#e8a556", "glow": 0.65, "dur": 0.3},
+        {"op": "burst", "target": "cat_pet", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1081,
+      "char": "吴",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "挂上小吴的名牌",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "name_plaque", "to": "porch_hook", "snap_r": 108, "drop_offset": [0, 0, 24]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "name_plaque", "to": [640, 294, -26], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "door_lamp", "color": "#ffe57a", "glow": 1.25, "dur": 0.35},
+        {"op": "show", "target": "grand_pair", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "porch_hook", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 1082,
+      "char": "孙",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "牵手走过院门",
+      "verb": "slide",
+      "goal": {
+        "node": "grand_pair",
+        "axis": "left",
+        "dist": 225,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "door_lamp", "prop": "glow", "to": 1.4}]
+      },
+      "effects": [
+        {"op": "move", "target": "grand_pair", "to": [640, 444, 42], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "lantern_l", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "lantern_c", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "lantern_r", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "clan_scroll", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "grand_pair", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1083,
+      "char": "氏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮姓氏灯笼",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lantern_l", "lantern_c", "lantern_r"],
+        "order": "seq",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "lantern_l", "color": "#ff9e44", "glow": 1.3, "dur": 0.3},
+        {"op": "tint", "target": "lantern_c", "color": "#ffb84d", "glow": 1.35, "dur": 0.3},
+        {"op": "tint", "target": "lantern_r", "color": "#ff9e44", "glow": 1.3, "dur": 0.3},
+        {"op": "scale", "target": "clan_scroll", "to": [1.0, 1.0, 1.0], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "clan_card", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "clan_scroll", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lantern_c", "loop": "sway", "amp": 10.0, "speed": 2.4},
+      {"op": "anim", "target": "door_lamp", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "clan_card", "style": "star"}
+    ]
+  }
+}

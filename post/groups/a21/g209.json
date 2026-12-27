@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 209,
+  "title": "书屋小客",
+  "letters": "者的还库",
+  "backdrop": "land21",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ee6e56",
+    "secondary": "#4da38b",
+    "accent": "#ffcb47",
+    "ground": "#d18c52",
+    "sky": "#fffaf0"
+  },
+  "summary": "落地借阅书屋中放读者证入槽、推出故事书、盖印还书并点亮双层书库。",
+  "stage": {
+    "nodes": [
+      {"id": "checkout_desk", "shape": "box", "pos": [640, 514, -10], "size": [638, 52, 114], "bevel": 14, "mat": "wood", "color": "#d99960", "shadow": true},
+      {"id": "lib_col_l", "shape": "box", "pos": [414, 358, -46], "size": [32, 276, 44], "bevel": 7, "mat": "wood", "color": "#c27d46"},
+      {"id": "lib_col_r", "shape": "box", "pos": [866, 358, -46], "size": [32, 276, 44], "bevel": 7, "mat": "wood", "color": "#c27d46"},
+      {"id": "library_body", "shape": "box", "pos": [640, 260, -50], "size": [484, 186, 48], "bevel": 12, "mat": "wood", "color": "$ground"},
+      {"id": "library_roof", "shape": "cone", "pos": [640, 142, -46], "size": [180, 54], "mat": "gummy", "color": "$primary"},
+      {"id": "shelf_upper_cav", "shape": "box", "pos": [640, 224, -29], "size": [428, 56, 14], "bevel": 4, "mat": "gummy", "color": "#f5e3c4"},
+      {"id": "shelf_lower_cav", "shape": "box", "pos": [640, 298, -29], "size": [428, 56, 14], "bevel": 4, "mat": "gummy", "color": "#f5e3c4"},
+      {"id": "decor_book_l", "shape": "box", "pos": [452, 226, -17], "size": [26, 44, 18], "bevel": 4, "mat": "gummy", "color": "#57a68e"},
+      {"id": "decor_book_r", "shape": "box", "pos": [828, 298, -17], "size": [26, 44, 18], "bevel": 4, "mat": "gummy", "color": "#f28466"},
+      {"id": "books_upper", "shape": "group", "pos": [640, 226, -17], "visible": false},
+      {"id": "bk_u1", "shape": "box", "parent": "books_upper", "pos": [-140, 0, 0], "size": [44, 46, 16], "bevel": 4, "mat": "gummy", "color": "#f0815e"},
+      {"id": "bk_u2", "shape": "box", "parent": "books_upper", "pos": [-88, 0, 0], "size": [44, 46, 16], "bevel": 4, "mat": "gummy", "color": "#61a892"},
+      {"id": "bk_u3", "shape": "box", "parent": "books_upper", "pos": [146, 0, 0], "size": [54, 46, 16], "bevel": 4, "mat": "gummy", "color": "#f2c249"},
+      {"id": "books_lower", "shape": "group", "pos": [640, 300, -17], "visible": false},
+      {"id": "bk_l1", "shape": "box", "parent": "books_lower", "pos": [-146, 0, 0], "size": [54, 46, 16], "bevel": 4, "mat": "gummy", "color": "#6a9bd6"},
+      {"id": "bk_l2", "shape": "box", "parent": "books_lower", "pos": [126, 0, 0], "size": [52, 46, 16], "bevel": 4, "mat": "gummy", "color": "#eb899c"},
+      {"id": "lib_lamp_1", "shape": "oval", "pos": [466, 186, -12], "size": [18, 18, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "lib_lamp_2", "shape": "oval", "pos": [814, 186, -12], "size": [18, 18, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "lib_lamp_3", "shape": "oval", "pos": [466, 334, -12], "size": [18, 18, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "lib_lamp_4", "shape": "oval", "pos": [814, 334, -12], "size": [18, 18, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "slot_rim", "shape": "box", "pos": [648, 470, 14], "size": [112, 36, 48], "bevel": 8, "mat": "gummy", "color": "#f5c44c", "shadow": true},
+      {"id": "card_slot", "shape": "box", "pos": [648, 452, 16], "size": [88, 12, 20], "bevel": 3, "mat": "slot", "color": "#4a2c22"},
+      {"id": "reader_card", "shape": "group", "pos": [498, 454, 40], "shadow": true},
+      {"id": "rcard_frame", "shape": "box", "parent": "reader_card", "pos": [0, 0, -2], "size": [104, 68, 10], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "rcard_base", "shape": "box", "parent": "reader_card", "pos": [0, 0, 3], "size": [92, 56, 8], "bevel": 3, "mat": "gummy", "color": "$sky"},
+      {"id": "rcard_star", "shape": "star", "parent": "reader_card", "pos": [-22, 0, 10], "size": [16, 16, 7], "mat": "gold", "color": "$accent"},
+      {"id": "rcard_strip", "shape": "box", "parent": "reader_card", "pos": [18, 0, 9], "size": [34, 14, 6], "bevel": 2, "mat": "gummy", "color": "$primary"},
+      {"id": "book_satchel", "shape": "group", "pos": [374, 454, 18], "shadow": true},
+      {"id": "satchel_body", "shape": "box", "parent": "book_satchel", "pos": [0, 4, 0], "size": [96, 62, 44], "bevel": 10, "mat": "gummy", "color": "$secondary"},
+      {"id": "satchel_flap", "shape": "box", "parent": "book_satchel", "pos": [0, -14, 12], "size": [88, 24, 24], "bevel": 7, "mat": "gummy", "color": "#6ec4aa"},
+      {"id": "satchel_strap", "shape": "torus", "parent": "book_satchel", "pos": [0, -30, -2], "size": [18, 25], "rot": [0, 0, 0], "mat": "wood", "color": "#c7854d"},
+      {"id": "my_book", "shape": "group", "pos": [412, 456, 54], "visible": false, "shadow": true},
+      {"id": "my_book_cover", "shape": "box", "parent": "my_book", "pos": [0, 0, 0], "size": [82, 60, 18], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "my_book_heart", "shape": "heart", "parent": "my_book", "pos": [0, 0, 11], "size": [16], "mat": "gold", "color": "$accent"},
+      {"id": "star_stamp", "shape": "group", "pos": [766, 456, 34], "shadow": true},
+      {"id": "stamp_knob", "shape": "oval", "parent": "star_stamp", "pos": [0, -26, 0], "size": [18, 16, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "stamp_grip", "shape": "cyl", "parent": "star_stamp", "pos": [0, -4, 0], "size": [10, 14, 30], "mat": "wood", "color": "#c27b44"},
+      {"id": "stamp_pad", "shape": "box", "parent": "star_stamp", "pos": [0, 20, 0], "size": [54, 22, 42], "bevel": 6, "mat": "gold", "color": "#f5c247"},
+      {"id": "return_box", "shape": "box", "pos": [898, 448, 22], "size": [110, 80, 74], "bevel": 12, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "return_lid", "shape": "box", "pos": [898, 402, 22], "size": [120, 20, 82], "bevel": 7, "mat": "gummy", "color": "#72c4ad"},
+      {"id": "library_illus", "shape": "card", "pos": [640, 260, -6], "size": [136, 102], "tex": "illus", "card": 839, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 836,
+      "char": "者",
+      "voice": {"intro": "word_line", "hint": "line", "done": "welcome"},
+      "cue": "把读者证放进卡槽",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "reader_card", "to": "card_slot", "snap_r": 102}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "reader_card", "to": [648, 434, 16], "arc": 42, "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "reader_card", "to": [0.82, 0.82, 0.82], "dur": 0.28},
+        {"op": "tint", "target": "slot_rim", "color": "#ffe575", "glow": 1.1, "dur": 0.35},
+        {"op": "show", "target": "my_book", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "card_slot", "style": "star"}
+      ]
+    },
+    {
+      "card": 837,
+      "char": "的",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "从书袋里推出故事书",
+      "verb": "slide",
+      "goal": {
+        "node": "my_book",
+        "axis": "right",
+        "dist": 124,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "stamp_pad", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "my_book", "to": [536, 456, 54], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "my_book", "to": [1.1, 1.1, 1.1], "dur": 0.28, "ease": "bounce"},
+        {"op": "anim", "target": "star_stamp", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "burst", "target": "my_book", "style": "heart"}
+      ]
+    },
+    {
+      "card": 838,
+      "char": "还",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "盖个章，打开还书箱",
+      "verb": "tap",
+      "goal": {
+        "targets": ["star_stamp", "return_lid"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "rotate", "target": "return_lid", "to": [0, 0, 38], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "return_lid", "to": [922, 376, 22], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "my_book", "to": [898, 440, 22], "arc": 110, "dur": 0.48, "ease": "bounce"},
+        {"op": "hide", "target": "my_book", "pop": true, "dur": 0.25, "delay": 0.45},
+        {"op": "show", "target": "lib_lamp_1", "pop": true, "dur": 0.26, "delay": 0.2},
+        {"op": "show", "target": "lib_lamp_2", "pop": true, "dur": 0.26, "delay": 0.28},
+        {"op": "show", "target": "lib_lamp_3", "pop": true, "dur": 0.26, "delay": 0.36},
+        {"op": "show", "target": "lib_lamp_4", "pop": true, "dur": 0.26, "delay": 0.44},
+        {"op": "burst", "target": "return_box", "style": "spark"}
+      ]
+    },
+    {
+      "card": 839,
+      "char": "库",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮书库里的小暖灯",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["lib_lamp_1", "lib_lamp_2", "lib_lamp_3", "lib_lamp_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffec80"
+      },
+      "effects": [
+        {"op": "show", "target": "books_upper", "pop": true, "dur": 0.38},
+        {"op": "show", "target": "books_lower", "pop": true, "dur": 0.38, "delay": 0.12},
+        {"op": "show", "target": "library_illus", "pop": true, "dur": 0.42, "delay": 0.24},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "library_illus", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lib_lamp_1", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "anim", "target": "lib_lamp_4", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "anim", "target": "books_upper", "loop": "bob", "amp": 3.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "library_roof", "style": "flower"}
+    ]
+  }
+}

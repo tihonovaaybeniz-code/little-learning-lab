@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 44,
+  "title": "谁的羽毛",
+  "letters": "爪尾羽翅",
+  "backdrop": "land05",
+  "mood": "sunset",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f29b5c",
+    "secondary": "#66a868",
+    "accent": "#ffd86b",
+    "ground": "#c78a54",
+    "sky": "#f5a87a"
+  },
+  "summary": "暮光花园循爪印发现小猫、拨猫尾拂落羽毛、送羽回鸟巢并划出风轨助小鸟拍翅起飞。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_path", "shape": "box", "pos": [640, 484, -26], "size": [626, 46, 114], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "garden_tree", "shape": "group", "pos": [480, 340, 0]},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "garden_tree", "pos": [-166, 18, -24], "size": [28, 42, 264], "mat": "wood", "color": "#8f5a38"},
+      {"id": "high_bough", "shape": "capsule", "parent": "garden_tree", "pos": [4, -100, -14], "size": [17, 336], "rot": [0, 0, 94], "mat": "wood", "color": "#9c643e"},
+      {"id": "bough_puff_l", "shape": "oval", "parent": "garden_tree", "pos": [-136, -152, -10], "size": [94, 54, 34], "mat": "leaf", "color": "$secondary"},
+      {"id": "bough_puff_r", "shape": "oval", "parent": "garden_tree", "pos": [-22, -154, -16], "size": [78, 44, 28], "mat": "leaf", "color": "#74b872"},
+      {"id": "feather", "shape": "group", "parent": "garden_tree", "pos": [74, -84, 68], "rot": [0, 0, -18]},
+      {"id": "feather_shaft", "shape": "capsule", "parent": "feather", "pos": [0, 0, 0], "size": [4, 62], "rot": [0, 0, 26], "mat": "biscuit", "color": "#fff8e8"},
+      {"id": "feather_plume", "shape": "oval", "parent": "feather", "pos": [4, -6, 2], "size": [16, 30, 6], "rot": [0, 0, 26], "mat": "gummy", "color": "#ff9e7d"},
+      {"id": "feather_tip", "shape": "oval", "parent": "feather", "pos": [12, -22, 4], "size": [11, 14, 6], "rot": [0, 0, 26], "mat": "glow", "color": "$accent"},
+      {"id": "bush_back", "shape": "oval", "pos": [358, 424, 4], "size": [78, 56, 32], "mat": "leaf", "color": "#528f55", "shadow": true},
+      {"id": "bush_mid", "shape": "oval", "pos": [316, 446, 18], "size": [50, 38, 24], "mat": "leaf", "color": "#5ea060"},
+      {"id": "bush_front", "shape": "oval", "pos": [394, 446, 34], "size": [60, 40, 26], "mat": "leaf", "color": "$secondary"},
+      {"id": "nest_stump", "shape": "cyl", "pos": [884, 430, -8], "size": [46, 58, 136], "mat": "wood", "color": "#9e643e", "shadow": true},
+      {"id": "bird_nest", "shape": "torus", "pos": [884, 358, 18], "size": [28, 46], "rot": [72, 0, 0], "mat": "wood", "color": "#c98b4e"},
+      {"id": "nest_bed", "shape": "oval", "pos": [884, 364, 12], "size": [42, 15, 26], "mat": "biscuit", "color": "#e8c88c"},
+      {"id": "paw_print", "shape": "group", "pos": [524, 462, 54]},
+      {"id": "paw_pad", "shape": "oval", "parent": "paw_print", "pos": [0, 8, 0], "size": [25, 18, 9], "mat": "gummy", "color": "#854d32"},
+      {"id": "paw_toe_l", "shape": "oval", "parent": "paw_print", "pos": [-22, -16, 2], "size": [10, 11, 7], "mat": "gummy", "color": "#854d32"},
+      {"id": "paw_toe_m", "shape": "oval", "parent": "paw_print", "pos": [0, -22, 2], "size": [10, 12, 7], "mat": "gummy", "color": "#854d32"},
+      {"id": "paw_toe_r", "shape": "oval", "parent": "paw_print", "pos": [22, -16, 2], "size": [10, 11, 7], "mat": "gummy", "color": "#854d32"},
+      {"id": "garden_cat", "shape": "group", "pos": [376, 424, 68], "visible": false, "shadow": true},
+      {"id": "kcat_body", "shape": "oval", "parent": "garden_cat", "pos": [0, 8, 0], "size": [30, 22, 20], "mat": "biscuit", "color": "#fff3df"},
+      {"id": "kcat_head", "shape": "oval", "face": "muzzle", "parent": "garden_cat", "pos": [-16, -16, 8], "size": [22, 20, 18], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "kcat_ear_l", "shape": "cone", "parent": "garden_cat", "pos": [-26, -34, 8], "size": [8, 16], "rot": [0, 0, -16], "mat": "gummy", "color": "$primary"},
+      {"id": "kcat_ear_r", "shape": "cone", "parent": "garden_cat", "pos": [-4, -34, 8], "size": [8, 16], "rot": [0, 0, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_tail", "shape": "group", "parent": "garden_cat", "pos": [32, -8, 6], "rot": [0, 0, -40]},
+      {"id": "cat_tail_rod", "shape": "capsule", "parent": "cat_tail", "pos": [12, -16, 0], "size": [7, 38], "rot": [0, 0, 32], "mat": "gummy", "color": "$primary"},
+      {"id": "nest_halo", "shape": "torus", "pos": [868, 324, 54], "size": [30, 38], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "nest_bird", "shape": "group", "pos": [884, 320, 66], "shadow": true},
+      {"id": "nbird_body", "shape": "oval", "parent": "nest_bird", "pos": [0, 4, 0], "size": [32, 24, 22], "mat": "gummy", "color": "#ff966e"},
+      {"id": "nbird_head", "shape": "oval", "face": "eyes", "parent": "nest_bird", "pos": [-16, -16, 8], "size": [20, 19, 18], "rot": [0, -18, 0], "mat": "gummy", "color": "#ffb28a"},
+      {"id": "nbird_beak", "shape": "cone", "parent": "nest_bird", "pos": [-36, -14, 10], "size": [6, 16], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+      {"id": "bird_wing_l", "shape": "oval", "parent": "nest_bird", "pos": [-16, 2, 17], "size": [24, 13, 8], "rot": [0, 0, 20], "mat": "gummy", "color": "#f06848"},
+      {"id": "bird_wing_r", "shape": "oval", "parent": "nest_bird", "pos": [22, 2, 13], "size": [24, 13, 8], "rot": [0, 0, -20], "mat": "gummy", "color": "#f06848"},
+      {"id": "wing_arc_1", "shape": "star", "pos": [856, 248, 72], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "wing_arc_2", "shape": "star", "pos": [740, 194, 72], "size": [19, 19, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "wing_arc_3", "shape": "star", "pos": [615, 182, 72], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "twilight_pic", "shape": "card", "pos": [910, 224, -14], "size": [120, 90], "tex": "illus", "card": 179, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 176,
+      "char": "爪",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点地上的爪印",
+      "verb": "tap",
+      "goal": {
+        "targets": ["paw_print"],
+        "taps_each": 1,
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "tint", "target": "paw_pad", "color": "#ffd86b", "glow": 0.7, "dur": 0.3},
+        {"op": "scale", "target": "bush_front", "to": [0.78, 0.78, 0.78], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "garden_cat", "pop": true, "dur": 0.32},
+        {"op": "move", "target": "garden_cat", "to": [398, 418, 68], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "burst", "target": "garden_cat", "style": "spark"}
+      ]
+    },
+    {
+      "card": 177,
+      "char": "尾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨拨小猫摇尾巴",
+      "verb": "dial",
+      "goal": {
+        "node": "cat_tail",
+        "axis": "z",
+        "from_deg": -40,
+        "to_deg": 50,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "high_bough", "prop": "rotate", "to": [0, 0, 102]},
+          {"target": "feather", "prop": "rotate", "to": [0, 0, 24]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cat_tail", "to": [0, 0, 50], "dur": 0.28, "ease": "out"},
+        {"op": "anim", "target": "cat_tail", "loop": "sway", "amp": 22.0, "speed": 4.6},
+        {"op": "move", "target": "feather", "to": [106, 68, 76], "arc": 26, "dur": 0.72, "ease": "in_out"},
+        {"op": "anim", "target": "feather", "loop": "sway", "amp": 10.0, "speed": 2.2},
+        {"op": "show", "target": "nest_halo", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "feather", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 178,
+      "char": "羽",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把羽毛送回鸟巢",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "feather", "to": "nest_halo", "snap_r": 105}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "anim", "target": "feather", "loop": "none"},
+        {"op": "move", "target": "feather", "to": [392, -14, 62], "arc": 42, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "feather", "to": [0.68, 0.68, 0.68], "dur": 0.28},
+        {"op": "hide", "target": "nest_halo", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "nest_bird", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "wing_arc_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "wing_arc_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "wing_arc_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "nest_bird", "style": "star"}
+      ]
+    },
+    {
+      "card": 179,
+      "char": "翅",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划帮小鸟拍翅膀",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wing_arc_1", "wing_arc_2", "wing_arc_3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe47a"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "nest_bird", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "hide", "target": "feather", "pop": false, "dur": 0.2},
+        {"op": "rotate", "target": "bird_wing_l", "to": [0, 0, -38], "dur": 0.25, "ease": "out"},
+        {"op": "rotate", "target": "bird_wing_r", "to": [0, 0, 38], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "nest_bird", "to": [635, 206, 78], "arc": 56, "dur": 0.68, "ease": "in_out"},
+        {"op": "anim", "target": "nest_bird", "loop": "flutter", "amp": 12.0, "speed": 5.0},
+        {"op": "show", "target": "twilight_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "nest_bird", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bough_puff_l", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "anim", "target": "garden_cat", "loop": "bob", "amp": 4.5, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "twilight_pic", "style": "star"}
+    ]
+  }
+}

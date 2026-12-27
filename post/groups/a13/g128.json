@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 128,
+  "title": "装好出发",
+  "letters": "满篮筐箱",
+  "backdrop": "land13",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#eb5058",
+    "secondary": "#69bf63",
+    "accent": "#ffc642",
+    "ground": "#cf8d50",
+    "sky": "#ffeed1"
+  },
+  "summary": "确认满篮搬上出发车，依次将樱桃装篮、白菜推进竹筐、红苹果滚入木箱封箱。",
+  "stage": {
+    "nodes": [
+      {"id": "wagon_shelf", "shape": "box", "pos": [552, 274, -24], "size": [484, 24, 80], "bevel": 8, "mat": "wood", "color": "#c47d42", "shadow": true},
+      {"id": "rack_post_l", "shape": "cyl", "parent": "wagon_shelf", "pos": [-202, 132, -10], "size": [14, 16, 240], "mat": "wood", "color": "#a86636"},
+      {"id": "rack_post_r", "shape": "cyl", "parent": "wagon_shelf", "pos": [202, 132, -10], "size": [14, 16, 240], "mat": "wood", "color": "#a86636"},
+      {"id": "wagon_rail", "shape": "capsule", "parent": "wagon_shelf", "pos": [0, -16, -32], "size": [8, 464], "rot": [0, 0, 90], "mat": "wood", "color": "#df9d5e"},
+      {"id": "wagon_wheel_l", "shape": "cyl", "parent": "wagon_shelf", "pos": [-196, 230, 68], "size": [28, 28, 16], "rot": [90, 0, 0], "mat": "wood", "color": "#8f522c"},
+      {"id": "wagon_wheel_r", "shape": "cyl", "parent": "wagon_shelf", "pos": [196, 230, 68], "size": [28, 28, 16], "rot": [90, 0, 0], "mat": "wood", "color": "#8f522c"},
+      {"id": "pack_table", "shape": "box", "pos": [640, 502, -12], "size": [636, 60, 108], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "full_basket", "shape": "group", "pos": [496, 434, 42], "shadow": true},
+      {"id": "full_body", "shape": "cyl", "parent": "full_basket", "pos": [0, 12, 0], "size": [58, 44, 62], "mat": "wood", "color": "#d48c46"},
+      {"id": "full_handle", "shape": "torus", "parent": "full_basket", "pos": [0, -24, -4], "size": [42, 50], "rot": [0, 0, 0], "mat": "wood", "color": "#b06b36"},
+      {"id": "full_fruit_l", "shape": "oval", "parent": "full_basket", "pos": [-24, -22, 8], "size": [21, 20, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "full_fruit_c", "shape": "oval", "parent": "full_basket", "pos": [2, -32, 12], "size": [22, 22, 20], "mat": "gummy", "color": "#ffa834"},
+      {"id": "full_fruit_r", "shape": "oval", "parent": "full_basket", "pos": [26, -20, 8], "size": [20, 20, 19], "mat": "gummy", "color": "#ffe04a"},
+      {"id": "full_leaf", "shape": "oval", "parent": "full_basket", "pos": [-12, -38, 16], "size": [14, 9, 8], "rot": [0, 0, -24], "mat": "leaf", "color": "$secondary"},
+      {"id": "full_seal", "shape": "heart", "parent": "full_basket", "pos": [0, 12, 44], "size": [20], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "cherry_basket", "shape": "group", "pos": [856, 434, 24], "shadow": true},
+      {"id": "c_bask_body", "shape": "cyl", "parent": "cherry_basket", "pos": [0, 14, 0], "size": [52, 40, 56], "mat": "wood", "color": "#e6a766"},
+      {"id": "c_bask_cavity", "shape": "cyl", "parent": "cherry_basket", "pos": [0, -13, 2], "size": [42, 40, 6], "mat": "slot", "color": "#5c3922"},
+      {"id": "c_bask_handle", "shape": "torus", "parent": "cherry_basket", "pos": [0, -16, -4], "size": [38, 46], "rot": [0, 0, 0], "mat": "wood", "color": "#b06c38"},
+      {"id": "c_bask_fill", "shape": "oval", "parent": "cherry_basket", "pos": [0, -16, 8], "size": [38, 18, 28], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "cherry_slot", "shape": "torus", "pos": [856, 412, 36], "size": [38, 48], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "cherry_1", "shape": "oval", "pos": [370, 444, 54], "size": [24, 22, 22], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "cherry_1_stem", "shape": "capsule", "parent": "cherry_1", "pos": [4, -24, 0], "size": [4, 28], "rot": [0, 0, 18], "mat": "leaf", "color": "#4fa85b"},
+      {"id": "cherry_2", "shape": "oval", "pos": [506, 444, 54], "size": [24, 22, 22], "mat": "gummy", "color": "#e64558", "visible": false},
+      {"id": "cherry_2_stem", "shape": "capsule", "parent": "cherry_2", "pos": [-4, -24, 0], "size": [4, 28], "rot": [0, 0, -18], "mat": "leaf", "color": "#4fa85b"},
+      {"id": "cabbage_head", "shape": "oval", "pos": [368, 438, 54], "size": [36, 38, 34], "mat": "leaf", "color": "#86d668", "visible": false},
+      {"id": "cab_leaf_l", "shape": "oval", "parent": "cabbage_head", "pos": [-16, -6, 14], "size": [22, 26, 18], "rot": [0, 0, -24], "mat": "leaf", "color": "$secondary"},
+      {"id": "cab_core", "shape": "oval", "parent": "cabbage_head", "pos": [8, -14, 16], "size": [18, 18, 16], "mat": "biscuit", "color": "#e2f5bc"},
+      {"id": "bamboo_crate", "shape": "group", "pos": [668, 442, 24], "visible": false, "shadow": true},
+      {"id": "crate_box", "shape": "box", "parent": "bamboo_crate", "pos": [0, 4, 0], "size": [118, 66, 82], "bevel": 10, "mat": "wood", "color": "#d7ab62"},
+      {"id": "crate_fill", "shape": "oval", "parent": "bamboo_crate", "pos": [0, -24, 6], "size": [44, 24, 34], "mat": "leaf", "color": "#7bd16c", "visible": false},
+      {"id": "apple_box", "shape": "group", "pos": [856, 442, 24], "visible": false, "shadow": true},
+      {"id": "abox_body", "shape": "box", "parent": "apple_box", "pos": [0, 4, 0], "size": [116, 66, 84], "bevel": 8, "mat": "wood", "color": "#c98149"},
+      {"id": "abox_lid", "shape": "box", "parent": "apple_box", "pos": [-10, -64, -2], "size": [122, 16, 88], "bevel": 5, "rot": [0, 0, -30], "mat": "wood", "color": "#e3a365"},
+      {"id": "abox_apples", "shape": "oval", "parent": "apple_box", "pos": [0, -18, 6], "size": [44, 18, 34], "mat": "gummy", "color": "#f2554c", "visible": false},
+      {"id": "abox_seal", "shape": "heart", "parent": "apple_box", "pos": [0, 4, 46], "size": [22], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "apple_row", "shape": "group", "pos": [500, 452, 56], "visible": false},
+      {"id": "apple_1", "shape": "oval", "parent": "apple_row", "pos": [-145, -4, 0], "size": [25, 24, 24], "mat": "gummy", "color": "#f2554c"},
+      {"id": "apple_2", "shape": "oval", "parent": "apple_row", "pos": [0, 0, 0], "size": [25, 24, 24], "mat": "gummy", "color": "#fa6857"},
+      {"id": "apple_3", "shape": "oval", "parent": "apple_row", "pos": [145, 4, 0], "size": [25, 24, 24], "mat": "gummy", "color": "#e84848"},
+      {"id": "story_pic", "shape": "card", "pos": [908, 228, 22], "size": [120, 90], "tex": "illus", "card": 515, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 512,
+      "char": "满",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拍拍装满的大篮子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["full_basket"],
+        "taps_each": 2,
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "show", "target": "full_seal", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "full_basket", "to": [388, 232, 16], "arc": 50, "dur": 0.45, "ease": "bounce"},
+        {"op": "scale", "target": "full_basket", "to": [0.74, 0.74, 0.74], "dur": 0.4},
+        {"op": "show", "target": "cherry_1", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "cherry_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "cherry_slot", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "burst", "target": "full_basket", "style": "star"}
+      ]
+    },
+    {
+      "card": 513,
+      "char": "篮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把樱桃放进提篮",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "cherry_1", "to": "cherry_slot", "snap_r": 108, "hide_on_drop": true},
+          {"node": "cherry_2", "to": "cherry_slot", "snap_r": 108, "hide_on_drop": true}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "hide", "target": "cherry_slot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "c_bask_fill", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "cherry_basket", "to": [552, 232, 16], "arc": 50, "dur": 0.45, "delay": 0.1, "ease": "bounce"},
+        {"op": "scale", "target": "cherry_basket", "to": [0.76, 0.76, 0.76], "dur": 0.4, "delay": 0.1},
+        {"op": "show", "target": "bamboo_crate", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "cabbage_head", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "cherry_basket", "style": "heart"}
+      ]
+    },
+    {
+      "card": 514,
+      "char": "筐",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把白菜推进筐里",
+      "verb": "slide",
+      "goal": {
+        "node": "cabbage_head",
+        "axis": "right",
+        "dist": 295,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "bamboo_crate", "prop": "scale", "to": [1.08, 1.08, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "hide", "target": "cabbage_head", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "crate_fill", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "bamboo_crate", "to": [716, 234, 16], "arc": 48, "dur": 0.45, "delay": 0.1, "ease": "bounce"},
+        {"op": "scale", "target": "bamboo_crate", "to": [0.74, 0.74, 0.74], "dur": 0.4, "delay": 0.1},
+        {"op": "show", "target": "apple_box", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "apple_row", "pop": true, "dur": 0.3, "delay": 0.25},
+        {"op": "burst", "target": "bamboo_crate", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 515,
+      "char": "箱",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "让苹果滚进箱子里",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["apple_1", "apple_2", "apple_3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "abox_apples", "pop": true, "dur": 0.3},
+        {"op": "rotate", "target": "abox_lid", "to": [0, 0, 0], "dur": 0.35, "delay": 0.18, "ease": "bounce"},
+        {"op": "move", "target": "abox_lid", "to": [0, -37, 0], "dur": 0.35, "delay": 0.18, "ease": "bounce"},
+        {"op": "show", "target": "abox_seal", "pop": true, "dur": 0.3, "delay": 0.45},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.5},
+        {"op": "burst", "target": "apple_box", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "full_basket", "loop": "bob", "amp": 4.0, "speed": 2.4},
+      {"op": "anim", "target": "apple_box", "loop": "bob", "amp": 4.0, "speed": 2.6},
+      {"op": "burst", "target": "story_pic", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

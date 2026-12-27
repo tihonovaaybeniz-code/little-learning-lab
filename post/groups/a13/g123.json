@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 123,
+  "title": "棉花变身",
+  "letters": "棉布纺织",
+  "backdrop": "land13",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f06f58",
+    "secondary": "#f6a997",
+    "accent": "#ffd04d",
+    "ground": "#c5824a",
+    "sky": "#fffaf0"
+  },
+  "summary": "秋日小院手作桌上采下白云般的棉花，投入纺车纺成线团，再推梭子织出柔软棉布。",
+  "stage": {
+    "nodes": [
+      {"id": "bench_leg_l", "shape": "box", "pos": [356, 536, -8], "size": [44, 28, 118], "bevel": 7, "mat": "wood", "color": "#a66735", "shadow": true},
+      {"id": "bench_leg_r", "shape": "box", "pos": [924, 536, -8], "size": [44, 28, 118], "bevel": 7, "mat": "wood", "color": "#a66735", "shadow": true},
+      {"id": "craft_bench", "shape": "box", "pos": [640, 508, -8], "size": [640, 46, 134], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "cotton_plant", "shape": "group", "pos": [390, 488, 12], "shadow": true},
+      {"id": "cotton_pot", "shape": "cyl", "parent": "cotton_plant", "pos": [0, -32, 0], "size": [46, 36, 64], "mat": "gummy", "color": "#de7750"},
+      {"id": "cotton_stem", "shape": "capsule", "parent": "cotton_plant", "pos": [0, -118, 2], "size": [8, 128], "mat": "leaf", "color": "#649e46"},
+      {"id": "cotton_branch", "shape": "capsule", "parent": "cotton_plant", "pos": [0, -160, 6], "size": [7, 134], "rot": [0, 0, 74], "mat": "leaf", "color": "#649e46"},
+      {"id": "calyx_1", "shape": "cone", "parent": "cotton_plant", "pos": [-58, -134, 18], "size": [26, 26], "rot": [0, 0, 180], "mat": "leaf", "color": "#58943e"},
+      {"id": "calyx_2", "shape": "cone", "parent": "cotton_plant", "pos": [58, -162, 18], "size": [26, 26], "rot": [0, 0, 180], "mat": "leaf", "color": "#58943e"},
+      {"id": "boll_1", "shape": "group", "parent": "cotton_plant", "pos": [-58, -158, 24]},
+      {"id": "boll_1_a", "shape": "oval", "parent": "boll_1", "pos": [-14, 2, 0], "size": [26, 24, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "boll_1_b", "shape": "oval", "parent": "boll_1", "pos": [14, 2, 0], "size": [26, 24, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "boll_1_c", "shape": "oval", "parent": "boll_1", "pos": [0, -12, 4], "size": [28, 24, 22], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "boll_2", "shape": "group", "parent": "cotton_plant", "pos": [58, -186, 24]},
+      {"id": "boll_2_a", "shape": "oval", "parent": "boll_2", "pos": [-14, 2, 0], "size": [26, 24, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "boll_2_b", "shape": "oval", "parent": "boll_2", "pos": [14, 2, 0], "size": [26, 24, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "boll_2_c", "shape": "oval", "parent": "boll_2", "pos": [0, -12, 4], "size": [28, 24, 22], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "cotton_cloud", "shape": "group", "pos": [390, 444, 62], "visible": false, "shadow": true},
+      {"id": "cloud_p1", "shape": "oval", "parent": "cotton_cloud", "pos": [-16, 4, 0], "size": [28, 24, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "cloud_p2", "shape": "oval", "parent": "cotton_cloud", "pos": [16, 4, 0], "size": [28, 24, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "cloud_p3", "shape": "oval", "parent": "cotton_cloud", "pos": [0, -12, 4], "size": [30, 26, 22], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "wheel_base", "shape": "box", "pos": [605, 474, 10], "size": [118, 26, 72], "bevel": 8, "mat": "wood", "color": "#b5713c", "shadow": true},
+      {"id": "wheel_post", "shape": "box", "pos": [605, 404, 10], "size": [44, 130, 32], "bevel": 8, "mat": "wood", "color": "#c9854a"},
+      {"id": "basket_slot", "shape": "torus", "pos": [605, 446, 56], "size": [32, 42], "rot": [74, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "hopper_puff", "shape": "oval", "pos": [605, 442, 52], "size": [34, 26, 22], "mat": "biscuit", "color": "$sky", "visible": false},
+      {"id": "spin_wheel", "shape": "group", "pos": [605, 342, 34]},
+      {"id": "wheel_rim", "shape": "torus", "parent": "spin_wheel", "pos": [0, 0, 0], "size": [52, 64], "rot": [90, 0, 0], "mat": "wood", "color": "#d99455"},
+      {"id": "wheel_spoke_a", "shape": "capsule", "parent": "spin_wheel", "pos": [0, 0, 0], "size": [5, 114], "mat": "gold", "color": "#f2be4c"},
+      {"id": "wheel_spoke_b", "shape": "capsule", "parent": "spin_wheel", "pos": [0, 0, 0], "size": [5, 114], "rot": [0, 0, 90], "mat": "gold", "color": "#f2be4c"},
+      {"id": "wheel_knob", "shape": "oval", "parent": "spin_wheel", "pos": [48, -32, 14], "size": [13, 13, 13], "mat": "gummy", "color": "$primary"},
+      {"id": "yarn_spool", "shape": "cyl", "pos": [722, 462, 36], "size": [20, 20, 48], "scale": [0.65, 0.95, 0.65], "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "loom_frame", "shape": "group", "pos": [862, 486, 16], "shadow": true},
+      {"id": "loom_bot", "shape": "box", "parent": "loom_frame", "pos": [0, -12, 0], "size": [184, 26, 42], "bevel": 9, "mat": "wood", "color": "#d48e52"},
+      {"id": "loom_top", "shape": "box", "parent": "loom_frame", "pos": [0, -226, 0], "size": [184, 26, 42], "bevel": 9, "mat": "wood", "color": "#d48e52"},
+      {"id": "loom_post_l", "shape": "capsule", "parent": "loom_frame", "pos": [-76, -119, 0], "size": [11, 218], "mat": "wood", "color": "#b5713c"},
+      {"id": "loom_post_r", "shape": "capsule", "parent": "loom_frame", "pos": [76, -119, 0], "size": [11, 218], "mat": "wood", "color": "#b5713c"},
+      {"id": "woven_cloth", "shape": "box", "parent": "loom_frame", "pos": [0, -118, 16], "size": [134, 178, 12], "bevel": 4, "scale": [1.0, 0.18, 1.0], "mat": "biscuit", "color": "#ffe3cf"},
+      {"id": "cloth_heart", "shape": "heart", "parent": "loom_frame", "pos": [0, -118, 30], "size": [26], "mat": "gummy", "color": "#f4717a", "visible": false},
+      {"id": "shuttle", "shape": "group", "pos": [772, 368, 68], "visible": false},
+      {"id": "shuttle_body", "shape": "oval", "parent": "shuttle", "pos": [0, 0, 0], "size": [40, 15, 14], "mat": "wood", "color": "#d48544"},
+      {"id": "shuttle_yarn", "shape": "oval", "parent": "shuttle", "pos": [0, 0, 12], "size": [22, 10, 8], "mat": "gummy", "color": "$secondary"},
+      {"id": "cotton_pic", "shape": "card", "pos": [610, 195, -26], "size": [128, 96], "tex": "illus", "card": 495, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 492,
+      "char": "棉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "采下白白的大棉花",
+      "verb": "tap",
+      "goal": {
+        "targets": ["boll_1", "boll_2"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "hide", "target": "boll_1", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "boll_2", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "cotton_cloud", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "show", "target": "basket_slot", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "cotton_cloud", "style": "spark"}
+      ]
+    },
+    {
+      "card": 493,
+      "char": "布",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把棉花送去变棉布",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "cotton_cloud", "to": "basket_slot", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "basket_slot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "hopper_puff", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "tint", "target": "wheel_knob", "color": "#ffd24c", "glow": 0.7, "dur": 0.3},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "hopper_puff", "style": "star"}
+      ]
+    },
+    {
+      "card": 494,
+      "char": "纺",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动纺车纺棉线",
+      "verb": "dial",
+      "goal": {
+        "node": "spin_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "hopper_puff", "prop": "scale", "to": [0.28, 0.28, 0.28]},
+          {"target": "yarn_spool", "prop": "scale", "to": [1.35, 1.05, 1.35]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "spin_wheel", "to": [0, 0, 150], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "hopper_puff", "pop": true, "dur": 0.2},
+        {"op": "scale", "target": "yarn_spool", "to": [1.35, 1.05, 1.35], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "shuttle", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "yarn_spool", "style": "spark"}
+      ]
+    },
+    {
+      "card": 495,
+      "char": "织",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推梭子织出棉布",
+      "verb": "slide",
+      "goal": {
+        "node": "shuttle",
+        "axis": "right",
+        "dist": 180,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "woven_cloth", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "shuttle", "to": [952, 368, 68], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "woven_cloth", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "cloth_heart", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "cotton_pic", "pop": true, "dur": 0.4, "delay": 0.18},
+        {"op": "burst", "target": "cloth_heart", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "spin_wheel", "loop": "spin", "amp": 1.0, "speed": 1.4},
+      {"op": "anim", "target": "cloth_heart", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "cotton_pic", "style": "flower"}
+    ]
+  }
+}

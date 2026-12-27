@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 261,
+  "title": "仙女来信",
+  "letters": "姑娘仙娃",
+  "backdrop": "land27",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#ff7e97",
+    "secondary": "#59bdb8",
+    "accent": "#ffd056",
+    "ground": "#7ec26b",
+    "sky": "#9bd7f5"
+  },
+  "summary": "点信箱拆请柬、挂上城堡路标、推来仙女马车并转门接娃娃上车。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_meadow", "shape": "box", "pos": [640, 538, -28], "size": [640, 44, 144], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "stone_road", "shape": "box", "pos": [640, 514, -4], "size": [610, 10, 92], "bevel": 4, "mat": "biscuit", "color": "#f6e3c6"},
+      {"id": "castle_mound", "shape": "cyl", "pos": [805, 475, -48], "size": [96, 134, 82], "scale": [1.0, 1.0, 0.36], "mat": "leaf", "color": "#6cb85b", "shadow": true},
+      {"id": "castle_hill", "shape": "group", "pos": [805, 366, -48]},
+      {"id": "castle_keep", "shape": "box", "parent": "castle_hill", "pos": [0, 22, 0], "size": [114, 94, 46], "bevel": 8, "mat": "biscuit", "color": "#fff1e0"},
+      {"id": "castle_tower_l", "shape": "cyl", "parent": "castle_hill", "pos": [-52, 8, 6], "size": [18, 20, 120], "mat": "biscuit", "color": "#ffe8d2"},
+      {"id": "castle_spire_l", "shape": "cone", "parent": "castle_hill", "pos": [-52, -72, 6], "size": [24, 44], "mat": "gummy", "color": "$secondary"},
+      {"id": "castle_spire", "shape": "cone", "parent": "castle_hill", "pos": [0, -64, 4], "size": [46, 82], "mat": "gummy", "color": "$primary"},
+      {"id": "castle_win", "shape": "oval", "parent": "castle_hill", "pos": [0, 10, 24], "size": [15, 22, 6], "mat": "glow", "color": "#f5dea0"},
+      {"id": "castle_door", "shape": "box", "parent": "castle_hill", "pos": [0, 50, 23], "size": [28, 36, 8], "bevel": 3, "mat": "wood", "color": "#b87447"},
+      {"id": "box_post", "shape": "cyl", "pos": [338, 466, 22], "size": [12, 16, 100], "mat": "wood", "color": "#b87646", "shadow": true},
+      {"id": "mailbox_unit", "shape": "group", "pos": [338, 386, 26], "shadow": true},
+      {"id": "box_house", "shape": "box", "parent": "mailbox_unit", "pos": [0, 4, 0], "size": [90, 58, 56], "bevel": 14, "mat": "gummy", "color": "$secondary"},
+      {"id": "box_roof", "shape": "cyl", "parent": "mailbox_unit", "pos": [0, -22, 0], "size": [28, 28, 92], "rot": [0, 0, 90], "mat": "gummy", "color": "#43a39e"},
+      {"id": "box_slot", "shape": "box", "parent": "mailbox_unit", "pos": [0, 2, 28], "size": [52, 12, 6], "bevel": 2, "mat": "slot", "color": "#3b2c2a"},
+      {"id": "box_flag", "shape": "capsule", "parent": "mailbox_unit", "pos": [52, -8, 10], "size": [7, 42], "rot": [0, 0, 72], "mat": "gummy", "color": "$primary"},
+      {"id": "invite_letter", "shape": "group", "pos": [338, 336, 62], "visible": false, "shadow": true},
+      {"id": "letter_body", "shape": "box", "parent": "invite_letter", "pos": [0, 0, 0], "size": [84, 56, 12], "bevel": 5, "mat": "biscuit", "color": "#fff7e0"},
+      {"id": "letter_seal", "shape": "heart", "parent": "invite_letter", "pos": [0, 0, 10], "size": [14], "mat": "gummy", "color": "$primary"},
+      {"id": "castle_sign", "shape": "group", "pos": [550, 404, 16], "shadow": true},
+      {"id": "sign_post", "shape": "cyl", "parent": "castle_sign", "pos": [0, 56, 0], "size": [11, 15, 114], "mat": "wood", "color": "#a8693e"},
+      {"id": "sign_board", "shape": "box", "parent": "castle_sign", "pos": [0, -14, 8], "size": [120, 64, 18], "bevel": 7, "mat": "wood", "color": "#d99b5b"},
+      {"id": "sign_inlay", "shape": "box", "parent": "castle_sign", "pos": [0, -14, 15], "size": [96, 44, 8], "bevel": 3, "mat": "biscuit", "color": "#fff2d9"},
+      {"id": "sign_arrow", "shape": "cone", "parent": "castle_sign", "pos": [68, -14, 8], "size": [26, 26], "rot": [0, 0, 90], "mat": "wood", "color": "#d99b5b"},
+      {"id": "invite_slot", "shape": "torus", "parent": "castle_sign", "pos": [0, -14, 28], "size": [10, 32], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "fairy_coach", "shape": "group", "pos": [900, 444, 34], "visible": false, "shadow": true},
+      {"id": "coach_body", "shape": "oval", "parent": "fairy_coach", "pos": [0, -10, 0], "size": [68, 56, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "coach_roof", "shape": "cone", "parent": "fairy_coach", "pos": [0, -74, 0], "size": [30, 38], "mat": "gold", "color": "$accent"},
+      {"id": "coach_win", "shape": "oval", "parent": "fairy_coach", "pos": [0, -12, 30], "size": [28, 28, 8], "mat": "frost", "color": "#dcf5ff"},
+      {"id": "wheel_l", "shape": "torus", "parent": "fairy_coach", "pos": [-42, 42, 22], "size": [12, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_r", "shape": "torus", "parent": "fairy_coach", "pos": [42, 42, 22], "size": [12, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "handle_knob", "shape": "star", "parent": "fairy_coach", "pos": [0, -12, 44], "size": [22, 22, 10], "mat": "gold", "color": "#ffe15e"},
+      {"id": "beloved_doll", "shape": "group", "pos": [436, 464, 22], "shadow": true},
+      {"id": "doll_dress", "shape": "cone", "parent": "beloved_doll", "pos": [0, 20, 0], "size": [30, 56], "mat": "gummy", "color": "#ff7e97"},
+      {"id": "doll_head", "shape": "oval", "face": "smile", "parent": "beloved_doll", "pos": [0, -18, 2], "size": [24, 22, 22], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "doll_hair", "shape": "oval", "parent": "beloved_doll", "pos": [0, -24, -4], "size": [26, 22, 22], "mat": "wood", "color": "#8c5236"},
+      {"id": "doll_bun_l", "shape": "oval", "parent": "beloved_doll", "pos": [-24, -30, 0], "size": [11, 11, 10], "mat": "wood", "color": "#8c5236"},
+      {"id": "doll_bun_r", "shape": "oval", "parent": "beloved_doll", "pos": [24, -30, 0], "size": [11, 11, 10], "mat": "wood", "color": "#8c5236"},
+      {"id": "doll_bow", "shape": "heart", "parent": "beloved_doll", "pos": [0, -45, 6], "size": [10], "mat": "gummy", "color": "$accent"},
+      {"id": "doll_arm_l", "shape": "capsule", "parent": "beloved_doll", "pos": [-14, 12, 4], "size": [7, 26], "rot": [0, 0, 36], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "doll_arm_r", "shape": "capsule", "parent": "beloved_doll", "pos": [14, 12, 4], "size": [7, 26], "rot": [0, 0, -36], "mat": "biscuit", "color": "#ffe2c6"},
+      {"id": "fairy_card", "shape": "card", "pos": [895, 224, 30], "size": [132, 99], "tex": "illus", "card": 1046, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1044,
+      "char": "姑",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点开花园小信箱",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mailbox_unit"],
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "rotate", "target": "box_flag", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "invite_letter", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "invite_letter", "to": [338, 280, 62], "arc": 24, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "invite_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "burst", "target": "invite_letter", "style": "heart"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 1045,
+      "char": "娘",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把邀请信挂上路标",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "invite_letter", "to": "invite_slot", "snap_r": 105}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "invite_letter", "to": [550, 390, 50], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "invite_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "castle_win", "color": "#ffe97a", "glow": 1.2, "dur": 0.4},
+        {"op": "show", "target": "fairy_coach", "pop": true, "dur": 0.45, "delay": 0.15},
+        {"op": "burst", "target": "fairy_coach", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 1046,
+      "char": "仙",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把仙女的马车推过来",
+      "verb": "slide",
+      "goal": {
+        "node": "fairy_coach",
+        "axis": "left",
+        "dist": 148,
+        "threshold": 0.55,
+        "hit_r": 96,
+        "follow": [
+          {"target": "coach_win", "prop": "glow", "to": 0.75},
+          {"target": "coach_roof", "prop": "scale", "to": [1.08, 1.12, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "tint", "target": "coach_win", "color": "#fff7c8", "glow": 0.75, "dur": 0.35},
+        {"op": "anim", "target": "handle_knob", "loop": "pulse", "amp": 0.15, "speed": 2.6},
+        {"op": "scale", "target": "castle_spire", "to": [1.08, 1.12, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "fairy_coach", "style": "flower"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "tap"}
+      ]
+    },
+    {
+      "card": 1047,
+      "char": "娃",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转开车门接娃娃上车",
+      "verb": "dial",
+      "goal": {
+        "node": "handle_knob",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "coach_win", "prop": "scale", "to": [1.22, 1.15, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "handle_knob", "to": [0, 0, 120], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "handle_knob", "pop": true, "dur": 0.25, "delay": 0.15},
+        {"op": "move", "target": "beloved_doll", "to": [752, 434, 62], "arc": 95, "dur": 0.55, "delay": 0.12, "ease": "bounce"},
+        {"op": "anim", "target": "beloved_doll", "loop": "bob", "amp": 4.5, "speed": 2.4},
+        {"op": "show", "target": "fairy_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "beloved_doll", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "fairy_coach", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "fairy_card", "style": "flower"}
+    ]
+  }
+}

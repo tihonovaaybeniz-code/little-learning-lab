@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 79,
+  "title": "收获日",
+  "letters": "园苗鲜熟",
+  "backdrop": "land08",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ef4c3e",
+    "secondary": "#52b858",
+    "accent": "#ffc845",
+    "ground": "#c6814c",
+    "sky": "#ff9654"
+  },
+  "summary": "暖阳果园收获日：推开繁花拱门栅栏门、转暖阳长蓬松树苗、点亮鲜果、划熟绑架番茄。",
+  "stage": {
+    "nodes": [
+      {"id": "orchard_hill", "shape": "box", "pos": [640, 528, -28], "size": [640, 56, 118], "bevel": 16, "mat": "leaf", "color": "#76be5a", "shadow": true},
+      {"id": "orchard_path", "shape": "box", "pos": [596, 514, -10], "size": [196, 24, 88], "bevel": 8, "mat": "wood", "color": "#e0b079"},
+      {"id": "arch_frame", "shape": "group", "pos": [596, 356, 14]},
+      {"id": "gate_post_l", "shape": "cyl", "parent": "arch_frame", "pos": [-146, 16, 0], "size": [15, 18, 288], "mat": "wood", "color": "$ground"},
+      {"id": "gate_post_r", "shape": "cyl", "parent": "arch_frame", "pos": [146, 16, 0], "size": [15, 18, 288], "mat": "wood", "color": "$ground"},
+      {"id": "gate_arch", "shape": "box", "parent": "arch_frame", "pos": [0, -132, 4], "size": [336, 24, 34], "bevel": 8, "mat": "wood", "color": "#b87240"},
+      {"id": "arch_vine_puff_l", "shape": "oval", "parent": "arch_frame", "pos": [-82, -136, 20], "size": [78, 26, 22], "mat": "leaf", "color": "#58b852"},
+      {"id": "arch_vine_puff_r", "shape": "oval", "parent": "arch_frame", "pos": [82, -136, 20], "size": [78, 26, 22], "mat": "leaf", "color": "#64c45c"},
+      {"id": "arch_flower_l", "shape": "star", "parent": "arch_frame", "pos": [-96, -134, 38], "size": [18, 18, 10], "mat": "gummy", "color": "#ff85a2"},
+      {"id": "arch_flower_r", "shape": "star", "parent": "arch_frame", "pos": [96, -134, 38], "size": [18, 18, 10], "mat": "gummy", "color": "#ffd252"},
+      {"id": "gate_door", "shape": "group", "pos": [596, 442, 46], "shadow": true},
+      {"id": "door_frame", "shape": "box", "parent": "gate_door", "pos": [0, 0, 0], "size": [204, 136, 18], "bevel": 7, "mat": "wood", "color": "#e3a366"},
+      {"id": "door_picket_l", "shape": "box", "parent": "gate_door", "pos": [-56, 0, 12], "size": [36, 118, 12], "bevel": 5, "mat": "wood", "color": "#c7824a"},
+      {"id": "door_picket_r", "shape": "box", "parent": "gate_door", "pos": [56, 0, 12], "size": [36, 118, 12], "bevel": 5, "mat": "wood", "color": "#c7824a"},
+      {"id": "door_knob", "shape": "oval", "parent": "gate_door", "pos": [76, 4, 22], "size": [13, 13, 11], "mat": "gold", "color": "$accent"},
+      {"id": "sun_wheel", "shape": "group", "pos": [326, 214, 48], "rot": [0, 0, -40]},
+      {"id": "sun_rays", "shape": "star", "parent": "sun_wheel", "pos": [0, 0, -2], "size": [44, 44, 12], "mat": "glow", "color": "#ffbe3b"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_wheel", "pos": [0, 0, 8], "size": [25, 25, 16], "mat": "gummy", "color": "#ffe16b"},
+      {"id": "sapling_grp", "shape": "group", "pos": [596, 498, 4], "scale": [0.46, 0.46, 0.46], "visible": false},
+      {"id": "sapling_trunk", "shape": "capsule", "parent": "sapling_grp", "pos": [0, -68, 0], "size": [15, 140], "mat": "wood", "color": "#9c6036"},
+      {"id": "sapling_puff_c", "shape": "oval", "parent": "sapling_grp", "pos": [0, -148, 4], "size": [68, 52, 34], "mat": "leaf", "color": "$secondary"},
+      {"id": "sapling_puff_l", "shape": "oval", "parent": "sapling_grp", "pos": [-52, -124, 0], "size": [48, 38, 30], "mat": "leaf", "color": "#64c462"},
+      {"id": "sapling_puff_r", "shape": "oval", "parent": "sapling_grp", "pos": [52, -124, 0], "size": [48, 38, 30], "mat": "leaf", "color": "#64c462"},
+      {"id": "fresh_1", "shape": "oval", "pos": [492, 334, 66], "size": [24, 23, 22], "mat": "gummy", "color": "$sky", "visible": false},
+      {"id": "fresh_2", "shape": "oval", "pos": [596, 280, 68], "size": [25, 24, 22], "mat": "gummy", "color": "$sky", "visible": false},
+      {"id": "dew_2", "shape": "oval", "parent": "fresh_2", "pos": [10, -10, 18], "size": [7, 9, 6], "mat": "frost", "color": "#d9f6ff"},
+      {"id": "fresh_3", "shape": "oval", "pos": [700, 334, 66], "size": [24, 23, 22], "mat": "gummy", "color": "$sky", "visible": false},
+      {"id": "tomato_trellis", "shape": "group", "pos": [896, 388, 12]},
+      {"id": "trellis_l", "shape": "cyl", "parent": "tomato_trellis", "pos": [-64, 0, 0], "size": [9, 11, 250], "mat": "wood", "color": "#b87846"},
+      {"id": "trellis_r", "shape": "cyl", "parent": "tomato_trellis", "pos": [64, 0, 0], "size": [9, 11, 250], "mat": "wood", "color": "#b87846"},
+      {"id": "trellis_bar_t", "shape": "capsule", "parent": "tomato_trellis", "pos": [0, -86, 4], "size": [7, 154], "rot": [0, 0, 90], "mat": "wood", "color": "#c98954"},
+      {"id": "trellis_bar_b", "shape": "capsule", "parent": "tomato_trellis", "pos": [0, 50, 4], "size": [7, 154], "rot": [0, 0, 90], "mat": "wood", "color": "#c98954"},
+      {"id": "vine_puff_top", "shape": "oval", "parent": "tomato_trellis", "pos": [0, -74, 16], "size": [74, 36, 22], "mat": "leaf", "color": "#58b852"},
+      {"id": "vine_puff_bot", "shape": "oval", "parent": "tomato_trellis", "pos": [0, 36, 16], "size": [76, 40, 22], "mat": "leaf", "color": "#4ca84a"},
+      {"id": "tomato_1", "shape": "oval", "pos": [850, 444, 54], "size": [24, 21, 22], "mat": "gummy", "color": "#7ec45e"},
+      {"id": "tomato_1_cap", "shape": "star", "parent": "tomato_1", "pos": [0, -18, 8], "size": [14, 11, 8], "mat": "leaf", "color": "#3e8f42"},
+      {"id": "tomato_2", "shape": "oval", "pos": [938, 376, 56], "size": [24, 21, 22], "mat": "gummy", "color": "#7ec45e"},
+      {"id": "tomato_2_cap", "shape": "star", "parent": "tomato_2", "pos": [0, -18, 8], "size": [14, 11, 8], "mat": "leaf", "color": "#3e8f42"},
+      {"id": "tomato_3", "shape": "oval", "pos": [864, 304, 54], "size": [24, 21, 22], "mat": "gummy", "color": "#7ec45e"},
+      {"id": "tomato_3_cap", "shape": "star", "parent": "tomato_3", "pos": [0, -18, 8], "size": [14, 11, 8], "mat": "leaf", "color": "#3e8f42"},
+      {"id": "harvest_star", "shape": "star", "pos": [596, 168, 70], "size": [24, 24, 12], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 316,
+      "char": "园",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开果园木门",
+      "verb": "slide",
+      "goal": {
+        "node": "gate_door",
+        "axis": "left",
+        "dist": 215,
+        "threshold": 0.52,
+        "hit_r": 90,
+        "follow": [
+          {"target": "sun_rays", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "gate_door", "to": [381, 442, 42], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "sapling_grp", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "sapling_grp", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 317,
+      "char": "苗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转太阳让树苗长大",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_wheel",
+        "axis": "z",
+        "from_deg": -40,
+        "to_deg": 80,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "sapling_grp", "prop": "scale", "to": [1.22, 1.22, 1.22]},
+          {"target": "sun_rays", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_wheel", "to": [0, 0, 80], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "sapling_grp", "to": [1.22, 1.22, 1.22], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "fresh_1", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "fresh_2", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "fresh_3", "pop": true, "dur": 0.3, "delay": 0.3},
+        {"op": "burst", "target": "sapling_grp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 318,
+      "char": "鲜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮新鲜的甜果子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fresh_1", "fresh_2", "fresh_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "burst", "target": "sapling_grp", "style": "drop"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "fresh_1", "to": [1.22, 1.22, 1.22], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "fresh_2", "to": [1.22, 1.22, 1.22], "dur": 0.3, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "fresh_3", "to": [1.22, 1.22, 1.22], "dur": 0.3, "delay": 0.16, "ease": "bounce"},
+        {"op": "tint", "target": "fresh_1", "color": "#ff8752", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "fresh_2", "color": "#ff8752", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "fresh_3", "color": "#ff8752", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "fresh_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 319,
+      "char": "熟",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划让满藤番茄变熟",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["tomato_1", "tomato_2", "tomato_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "tint",
+        "mark_color": "#ef473a"
+      },
+      "effects": [
+        {"op": "tint", "target": "tomato_1", "color": "#ef473a", "glow": 0.45, "dur": 0.35},
+        {"op": "tint", "target": "tomato_2", "color": "#ef473a", "glow": 0.45, "dur": 0.35, "delay": 0.08},
+        {"op": "tint", "target": "tomato_3", "color": "#ef473a", "glow": 0.45, "dur": 0.35, "delay": 0.16},
+        {"op": "scale", "target": "tomato_1", "to": [1.24, 1.2, 1.24], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "tomato_2", "to": [1.24, 1.2, 1.24], "dur": 0.35, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "tomato_3", "to": [1.24, 1.2, 1.24], "dur": 0.35, "delay": 0.16, "ease": "bounce"},
+        {"op": "show", "target": "harvest_star", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "tomato_2", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_wheel", "loop": "spin", "amp": 10.0, "speed": 1.5},
+      {"op": "anim", "target": "harvest_star", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "harvest_star", "style": "flower"}
+    ]
+  }
+}

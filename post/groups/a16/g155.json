@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 155,
+  "title": "找找曲谱",
+  "letters": "调曲谱部",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#e86876",
+    "secondary": "#55a8a3",
+    "accent": "#ffd972",
+    "ground": "#b86d3e",
+    "sky": "#f7e8d0"
+  },
+  "summary": "暖木书桌一体化钢琴音乐盒拨转曲调盘、放上乐曲卷轴、翻开精装厚乐谱并点亮开头音符。",
+  "stage": {
+    "nodes": [
+      {"id": "piano_plinth", "shape": "box", "pos": [604, 488, -16], "size": [636, 36, 118], "bevel": 12, "mat": "wood", "color": "#c8814c", "shadow": true},
+      {"id": "gear_link", "shape": "capsule", "pos": [468, 418, -18], "size": [9, 140], "rot": [0, 0, 90], "mat": "gold", "color": "#efb94f"},
+      {"id": "gear_wheel", "shape": "star", "pos": [478, 418, -4], "size": [22, 22, 9], "mat": "gold", "color": "$accent"},
+      {"id": "dial_arch", "shape": "box", "pos": [368, 442, -26], "size": [124, 58, 46], "bevel": 14, "mat": "wood", "color": "#d68d54"},
+      {"id": "dial_bezel", "shape": "torus", "pos": [368, 356, 10], "size": [54, 68], "rot": [0, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "dial_face", "shape": "cyl", "pos": [368, 356, 6], "size": [56, 56, 14], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff6e5"},
+      {"id": "dial_star", "shape": "star", "pos": [400, 325, 18], "size": [14, 14, 6], "mat": "glow", "color": "$accent"},
+      {"id": "tune_dial", "shape": "group", "pos": [368, 356, 22], "rot": [0, 0, -48]},
+      {"id": "dial_knob", "shape": "cyl", "parent": "tune_dial", "pos": [0, 0, 2], "size": [16, 20, 22], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_pointer", "shape": "cone", "parent": "tune_dial", "pos": [0, -27, 2], "size": [9, 50], "mat": "gummy", "color": "$primary"},
+      {"id": "piano_body", "shape": "box", "pos": [716, 336, -24], "size": [376, 268, 72], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "piano_top_lid", "shape": "box", "pos": [716, 198, -16], "size": [404, 22, 88], "bevel": 8, "mat": "wood", "color": "#d99256"},
+      {"id": "music_ledge", "shape": "box", "pos": [716, 374, 20], "size": [340, 14, 34], "bevel": 5, "mat": "wood", "color": "#e2a262"},
+      {"id": "keybed", "shape": "box", "pos": [716, 444, 18], "size": [392, 52, 34], "bevel": 10, "mat": "wood", "color": "#6b3b24"},
+      {"id": "wkey_1", "shape": "box", "pos": [566, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "wkey_2", "shape": "box", "pos": [616, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "wkey_3", "shape": "box", "pos": [666, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "wkey_4", "shape": "box", "pos": [716, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "wkey_5", "shape": "box", "pos": [766, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "wkey_6", "shape": "box", "pos": [816, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "wkey_7", "shape": "box", "pos": [866, 438, 45], "size": [44, 26, 24], "bevel": 4, "mat": "biscuit", "color": "#fff9ed"},
+      {"id": "bkey_1", "shape": "box", "pos": [591, 424, 52], "size": [20, 18, 22], "bevel": 4, "mat": "gummy", "color": "#52362e"},
+      {"id": "bkey_2", "shape": "box", "pos": [641, 424, 52], "size": [20, 18, 22], "bevel": 4, "mat": "gummy", "color": "#52362e"},
+      {"id": "bkey_3", "shape": "box", "pos": [741, 424, 52], "size": [20, 18, 22], "bevel": 4, "mat": "gummy", "color": "#52362e"},
+      {"id": "bkey_4", "shape": "box", "pos": [791, 424, 52], "size": [20, 18, 22], "bevel": 4, "mat": "gummy", "color": "#52362e"},
+      {"id": "bkey_5", "shape": "box", "pos": [841, 424, 52], "size": [20, 18, 22], "bevel": 4, "mat": "gummy", "color": "#52362e"},
+      {"id": "scroll_slot", "shape": "torus", "pos": [716, 370, 34], "size": [12, 40], "rot": [75, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "melody_scroll", "shape": "group", "pos": [446, 454, 54], "visible": false, "shadow": true},
+      {"id": "scroll_roll", "shape": "cyl", "parent": "melody_scroll", "pos": [0, 0, 0], "size": [14, 14, 92], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "scroll_tie", "shape": "heart", "parent": "melody_scroll", "pos": [0, 0, 15], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "page_left", "shape": "box", "pos": [716, 294, 15], "size": [138, 148, 12], "bevel": 4, "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "score_cover", "shape": "group", "pos": [716, 294, 24]},
+      {"id": "cover_plate", "shape": "box", "parent": "score_cover", "pos": [0, 0, 0], "size": [130, 142, 12], "bevel": 5, "mat": "gummy", "color": "$primary"},
+      {"id": "cover_badge", "shape": "card", "parent": "score_cover", "pos": [0, 0, 8], "size": [68, 68], "tex": "icon", "card": 621},
+      {"id": "page_right", "shape": "box", "pos": [780, 294, 22], "size": [128, 144, 10], "bevel": 4, "mat": "biscuit", "color": "#fff5e2", "visible": false},
+      {"id": "part_start", "shape": "card", "pos": [622, 254, 30], "size": [58, 58], "mat": "glow", "tex": "icon", "card": 623, "visible": false},
+      {"id": "part_mid_stamp", "shape": "oval", "pos": [698, 330, 28], "size": [18, 18, 9], "mat": "leaf", "color": "#6ec295", "visible": false},
+      {"id": "part_end_ribbon", "shape": "heart", "pos": [802, 286, 30], "size": [17], "mat": "gummy", "color": "#eb8f9e", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [958, 232, 36], "size": [136, 102], "tex": "illus", "card": 622, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 620,
+      "char": "调",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转动圆盘，选个曲调",
+      "verb": "dial",
+      "goal": {
+        "node": "tune_dial",
+        "axis": "z",
+        "from_deg": -48,
+        "to_deg": 48,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "dial_star", "prop": "glow", "to": 1.3},
+          {"target": "gear_wheel", "prop": "rotate", "to": [0, 0, 96]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "tune_dial", "to": [0, 0, 48], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "gear_wheel", "to": [0, 0, 96], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "dial_star", "loop": "pulse", "amp": 0.16, "speed": 3.4},
+        {"op": "show", "target": "melody_scroll", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "scroll_slot", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "dial_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 621,
+      "char": "曲",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把乐曲放上谱架",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "melody_scroll", "to": "scroll_slot", "snap_r": 108, "drop_offset": [0, -6, 0]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "melody_scroll", "to": [716, 366, 34], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "scroll_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "cover_plate", "color": "#f27986", "glow": 0.28, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "melody_scroll", "style": "spark"}
+      ]
+    },
+    {
+      "card": 622,
+      "char": "谱",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "向右翻开厚厚的乐谱",
+      "verb": "slide",
+      "goal": {
+        "node": "score_cover",
+        "axis": "right",
+        "dist": 124,
+        "threshold": 0.52,
+        "hit_r": 90,
+        "follow": [
+          {"target": "page_left", "prop": "move", "to": [652, 294, 16]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "page_left", "to": [652, 294, 16], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "score_cover", "to": [780, 294, 12], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "page_right", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "part_start", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "part_mid_stamp", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "part_end_ribbon", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "page_left", "style": "spark"}
+      ]
+    },
+    {
+      "card": 623,
+      "char": "部",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮开头的音符",
+      "verb": "tap",
+      "goal": {
+        "targets": ["part_start"],
+        "decoys": ["part_mid_stamp", "part_end_ribbon"],
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "scale", "target": "part_start", "to": [1.24, 1.24, 1.24], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "part_start", "loop": "pulse", "amp": 0.15, "speed": 3.2},
+        {"op": "tint", "target": "part_start", "color": "#ffe87a", "glow": 1.2, "dur": 0.35},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "part_start", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "melody_scroll", "loop": "bob", "amp": 5.0, "speed": 2.6},
+      {"op": "anim", "target": "dial_star", "loop": "spin", "amp": 12.0, "speed": 2.4},
+      {"op": "anim", "target": "gear_wheel", "loop": "spin", "amp": 10.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 154,
+  "title": "舞台亮啦",
+  "letters": "台表演秀",
+  "backdrop": "land16",
+  "mood": "festival",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f46273",
+    "secondary": "#59b2e8",
+    "accent": "#ffe184",
+    "ground": "#9e6243",
+    "sky": "#5d549c"
+  },
+  "summary": "闪耀聚光大舞台，转亮聚光灯、迎姐姐起舞、请哥哥合唱并点亮彩星才艺秀。",
+  "stage": {
+    "nodes": [
+      {"id": "back_drape", "shape": "box", "pos": [640, 326, -84], "size": [524, 332, 20], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "stage_col_l", "shape": "cyl", "pos": [374, 336, -56], "size": [14, 16, 368], "mat": "wood", "color": "#c98552"},
+      {"id": "stage_col_r", "shape": "cyl", "pos": [906, 336, -56], "size": [14, 16, 368], "mat": "wood", "color": "#c98552"},
+      {"id": "truss_bar", "shape": "capsule", "pos": [640, 152, -30], "size": [11, 566], "rot": [0, 0, 90], "mat": "gold", "color": "#deb568"},
+      {"id": "truss_bulb_l", "shape": "oval", "pos": [464, 158, -14], "size": [16, 16, 14], "mat": "glow", "color": "$secondary"},
+      {"id": "truss_bulb_r", "shape": "oval", "pos": [816, 158, -14], "size": [16, 16, 14], "mat": "glow", "color": "$primary"},
+      {"id": "stage_plinth", "shape": "box", "pos": [640, 514, -10], "size": [624, 26, 128], "bevel": 10, "mat": "wood", "color": "#8c5439", "shadow": true},
+      {"id": "main_stage", "shape": "cyl", "pos": [640, 482, -12], "size": [152, 160, 42], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stage_trim", "shape": "torus", "pos": [640, 462, -10], "size": [146, 156], "rot": [82, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "stage_deck_pad", "shape": "cyl", "pos": [640, 458, -6], "size": [142, 142, 10], "mat": "biscuit", "color": "#7f6899"},
+      {"id": "spot_yoke", "shape": "capsule", "pos": [640, 160, 12], "size": [7, 28], "mat": "gold", "color": "#d9ad54"},
+      {"id": "spotlight", "shape": "group", "pos": [640, 176, 18], "rot": [0, 0, -50]},
+      {"id": "spot_can", "shape": "cyl", "parent": "spotlight", "pos": [0, 4, 0], "size": [26, 36, 52], "mat": "gummy", "color": "$primary"},
+      {"id": "spot_bezel", "shape": "torus", "parent": "spotlight", "pos": [0, 28, 0], "size": [30, 38], "rot": [80, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "spot_lens", "shape": "oval", "parent": "spotlight", "pos": [0, 30, 2], "size": [32, 11, 32], "mat": "frost", "color": "$accent"},
+      {"id": "light_beam", "shape": "cone", "pos": [640, 330, -24], "size": [146, 256], "mat": "glow", "color": "#ffeaa0", "visible": false},
+      {"id": "sister_doll", "shape": "group", "pos": [356, 434, 34], "shadow": true},
+      {"id": "sis_skirt", "shape": "cone", "parent": "sister_doll", "pos": [0, 22, 0], "size": [42, 82], "mat": "gummy", "color": "$primary"},
+      {"id": "sis_hem", "shape": "cyl", "parent": "sister_doll", "pos": [0, 62, 0], "size": [42, 45, 10], "mat": "biscuit", "color": "#fff2dc"},
+      {"id": "sis_arm_l", "shape": "capsule", "parent": "sister_doll", "pos": [-24, 4, 8], "size": [7.5, 32], "rot": [0, 0, -52], "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "sis_arm_r", "shape": "capsule", "parent": "sister_doll", "pos": [24, 4, 8], "size": [7.5, 32], "rot": [0, 0, 52], "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "sis_head", "shape": "oval", "face": "smile", "parent": "sister_doll", "pos": [0, -32, 2], "size": [27, 27, 27], "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "sis_bun", "shape": "oval", "parent": "sister_doll", "pos": [0, -60, 0], "size": [15, 15, 14], "mat": "gold", "color": "$accent"},
+      {"id": "sis_bow", "shape": "heart", "parent": "sister_doll", "pos": [0, -2, 24], "size": [14], "mat": "glow", "color": "$accent"},
+      {"id": "brother_slot", "shape": "torus", "pos": [724, 446, 32], "size": [24, 34], "rot": [78, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "brother_doll", "shape": "group", "pos": [924, 434, 36], "shadow": true},
+      {"id": "bro_body", "shape": "cyl", "parent": "brother_doll", "pos": [0, 28, 0], "size": [26, 33, 76], "mat": "gummy", "color": "$secondary"},
+      {"id": "bro_arm_l", "shape": "capsule", "parent": "brother_doll", "pos": [-32, 0, 12], "size": [8, 32], "rot": [0, 0, -50], "mat": "gummy", "color": "$secondary"},
+      {"id": "bro_arm_r", "shape": "capsule", "parent": "brother_doll", "pos": [30, 16, 8], "size": [8, 32], "rot": [0, 0, -30], "mat": "gummy", "color": "$secondary"},
+      {"id": "bro_head", "shape": "oval", "face": "smile", "parent": "brother_doll", "pos": [0, -28, 2], "size": [27, 27, 27], "mat": "biscuit", "color": "#ffe1c4"},
+      {"id": "bro_cap", "shape": "cyl", "parent": "brother_doll", "pos": [0, -54, 2], "size": [24, 29, 18], "mat": "gummy", "color": "#3e82c4"},
+      {"id": "bro_mic", "shape": "capsule", "parent": "brother_doll", "pos": [-44, -14, 18], "size": [4.5, 26], "rot": [0, 0, -20], "mat": "wood", "color": "#5c484a"},
+      {"id": "bro_mic_head", "shape": "oval", "parent": "brother_doll", "pos": [-49, -27, 20], "size": [9.5, 9.5, 9.5], "mat": "gold", "color": "$accent"},
+      {"id": "show_star_l", "shape": "star", "pos": [474, 514, 52], "size": [28, 28, 12], "mat": "glow", "color": "#ff99ac", "visible": false},
+      {"id": "show_star_m", "shape": "star", "pos": [640, 522, 56], "size": [30, 30, 12], "mat": "glow", "color": "#ffe47a", "visible": false},
+      {"id": "show_star_r", "shape": "star", "pos": [806, 514, 52], "size": [28, 28, 12], "mat": "glow", "color": "#7dd4ff", "visible": false},
+      {"id": "top_star_l", "shape": "star", "pos": [460, 224, -44], "size": [24, 24, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "top_star_r", "shape": "star", "pos": [820, 224, -44], "size": [24, 24, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "show_card", "shape": "card", "pos": [942, 232, -16], "size": [136, 102], "tex": "illus", "card": 619, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 616,
+      "char": "台",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转动大射灯照亮舞台",
+      "verb": "dial",
+      "goal": {
+        "node": "spotlight",
+        "axis": "z",
+        "from_deg": -50,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "stage_deck_pad", "prop": "glow", "to": 0.55},
+          {"target": "spot_lens", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "spotlight", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "light_beam", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "stage_deck_pad", "color": "#ffeeb8", "glow": 0.45, "dur": 0.35},
+        {"op": "scale", "target": "sister_doll", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "spotlight", "style": "spark"}
+      ]
+    },
+    {
+      "card": 617,
+      "char": "表",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推着姐姐上台跳舞",
+      "verb": "slide",
+      "goal": {
+        "node": "sister_doll",
+        "axis": "right",
+        "dist": 200,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "sis_skirt", "prop": "scale", "to": [1.14, 1.04, 1.14]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sister_doll", "to": [556, 390, 34], "arc": 28, "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "sister_doll", "loop": "sway", "amp": 8.0, "speed": 3.0},
+        {"op": "show", "target": "brother_slot", "pop": true, "dur": 0.3},
+        {"op": "scale", "target": "brother_doll", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "sister_doll", "style": "flower"}
+      ]
+    },
+    {
+      "card": 618,
+      "char": "演",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "请拿话筒的哥哥上舞台",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "brother_doll", "to": "brother_slot", "snap_r": 108}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "brother_doll", "to": [724, 392, 36], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "brother_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "brother_doll", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "show", "target": "show_star_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "show_star_m", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "show_star_r", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "brother_doll", "style": "star"}
+      ]
+    },
+    {
+      "card": 619,
+      "char": "秀",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮彩星灯开始才艺秀",
+      "verb": "tap",
+      "goal": {
+        "targets": ["show_star_l", "show_star_m", "show_star_r"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 72
+      },
+      "each_effects": [
+        {"op": "actor", "target": "both", "pose": "nod", "fx": "tap"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "show_star_l", "loop": "pulse", "amp": 0.15, "speed": 3.4},
+        {"op": "anim", "target": "show_star_m", "loop": "pulse", "amp": 0.16, "speed": 3.8},
+        {"op": "anim", "target": "show_star_r", "loop": "pulse", "amp": 0.15, "speed": 3.4},
+        {"op": "show", "target": "top_star_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "top_star_r", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "show_card", "pop": true, "dur": 0.4, "delay": 0.14},
+        {"op": "tint", "target": "back_drape", "color": "#7366bd", "glow": 0.35, "dur": 0.4},
+        {"op": "burst", "target": "main_stage", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "top_star_l", "loop": "spin", "amp": 1.0, "speed": 2.0},
+      {"op": "anim", "target": "top_star_r", "loop": "spin", "amp": 1.0, "speed": 2.0},
+      {"op": "anim", "target": "light_beam", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "show_card", "style": "flower"}
+    ]
+  }
+}

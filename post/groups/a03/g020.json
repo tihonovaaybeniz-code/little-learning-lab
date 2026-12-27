@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 20,
+  "title": "早餐铺子",
+  "letters": "米饭面包",
+  "backdrop": "land03",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26b52",
+    "secondary": "#5b9bd5",
+    "accent": "#ffc847",
+    "ground": "#d48a4f",
+    "sky": "#fff1d6"
+  },
+  "summary": "通透木质早餐摊上转透明米罐倒大米、掀锅盖闻饭香、划热面并捏圆小包子。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_frame", "shape": "group", "pos": [640, 360, -20], "shadow": true},
+      {"id": "counter_main", "shape": "box", "parent": "stall_frame", "pos": [0, 136, 0], "size": [640, 62, 124], "bevel": 14, "mat": "wood", "color": "$ground"},
+      {"id": "stall_post_l", "shape": "cyl", "parent": "stall_frame", "pos": [-310, -32, -28], "size": [11, 13, 306], "mat": "wood", "color": "#b86d3a"},
+      {"id": "stall_post_r", "shape": "cyl", "parent": "stall_frame", "pos": [310, -32, -28], "size": [11, 13, 306], "mat": "wood", "color": "#b86d3a"},
+      {"id": "awning_bar", "shape": "box", "parent": "stall_frame", "pos": [0, -186, -26], "size": [640, 20, 38], "bevel": 7, "mat": "wood", "color": "#c97b42"},
+      {"id": "awning_s1", "shape": "box", "parent": "stall_frame", "pos": [-206, -160, -18], "size": [198, 34, 34], "bevel": 11, "mat": "gummy", "color": "$primary"},
+      {"id": "awning_s2", "shape": "box", "parent": "stall_frame", "pos": [0, -160, -18], "size": [198, 34, 34], "bevel": 11, "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "awning_s3", "shape": "box", "parent": "stall_frame", "pos": [206, -160, -18], "size": [198, 34, 34], "bevel": 11, "mat": "gummy", "color": "$primary"},
+      {"id": "sign_heart", "shape": "heart", "parent": "stall_frame", "pos": [0, -140, 4], "size": [16], "mat": "gold", "color": "$accent"},
+      {"id": "jar_shelf", "shape": "box", "parent": "stall_frame", "pos": [-252, 40, 16], "size": [124, 18, 86], "bevel": 6, "mat": "wood", "color": "#e6b37a"},
+      {"id": "jar_shelf_leg", "shape": "cyl", "parent": "stall_frame", "pos": [-252, 78, 12], "size": [14, 16, 62], "mat": "wood", "color": "#b86d3a"},
+      {"id": "rice_jar", "shape": "group", "pos": [388, 352, 30], "shadow": true},
+      {"id": "jar_body", "shape": "cyl", "parent": "rice_jar", "pos": [0, 4, 0], "size": [30, 35, 68], "mat": "gummy", "color": "#5dc4b2"},
+      {"id": "jar_rice_fill", "shape": "oval", "parent": "rice_jar", "pos": [2, 10, 31], "size": [16, 15, 7], "mat": "biscuit", "color": "#fffdf6"},
+      {"id": "jar_window", "shape": "oval", "parent": "rice_jar", "pos": [2, 8, 35], "size": [19, 20, 6], "mat": "frost", "color": "#e2f5ff"},
+      {"id": "jar_rice_top", "shape": "oval", "parent": "rice_jar", "pos": [0, -30, 2], "size": [27, 12, 24], "mat": "biscuit", "color": "#fffdf6"},
+      {"id": "jar_spout", "shape": "cone", "parent": "rice_jar", "pos": [33, -22, 4], "size": [13, 30], "rot": [0, 0, 68], "mat": "gold", "color": "$accent"},
+      {"id": "jar_handle", "shape": "torus", "parent": "rice_jar", "pos": [-34, 4, 0], "size": [7, 16], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "rice_bowl", "shape": "group", "pos": [486, 444, 28], "shadow": true},
+      {"id": "rbowl_shell", "shape": "cyl", "parent": "rice_bowl", "pos": [0, 4, 0], "size": [42, 26, 36], "mat": "gummy", "color": "$secondary"},
+      {"id": "rbowl_inner", "shape": "oval", "parent": "rice_bowl", "pos": [0, -13, 2], "size": [36, 7, 28], "mat": "biscuit", "color": "#d8eefc"},
+      {"id": "rice_mound", "shape": "oval", "parent": "rice_bowl", "pos": [0, -20, 6], "size": [35, 19, 28], "mat": "biscuit", "color": "#fffcf4", "visible": false},
+      {"id": "stove_glow", "shape": "cyl", "pos": [616, 462, 18], "size": [50, 52, 10], "mat": "glow", "color": "#ffaa44"},
+      {"id": "rice_pot", "shape": "cyl", "pos": [616, 434, 24], "size": [46, 52, 54], "mat": "gummy", "color": "#e26a46", "shadow": true},
+      {"id": "cooked_rice", "shape": "oval", "pos": [616, 408, 28], "size": [40, 22, 34], "mat": "biscuit", "color": "#fffaf0", "visible": false},
+      {"id": "pot_lid", "shape": "group", "pos": [616, 398, 36]},
+      {"id": "lid_dome", "shape": "oval", "parent": "pot_lid", "pos": [0, 4, 0], "size": [48, 20, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "lid_knob", "shape": "torus", "parent": "pot_lid", "pos": [0, -16, 4], "size": [6, 14], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "rice_steam", "shape": "oval", "pos": [616, 350, 44], "size": [26, 18, 16], "mat": "frost", "color": "#fff6e8", "visible": false},
+      {"id": "noodle_bowl", "shape": "group", "pos": [762, 444, 26], "shadow": true},
+      {"id": "nbowl_shell", "shape": "cyl", "parent": "noodle_bowl", "pos": [0, 4, 0], "size": [56, 32, 36], "mat": "gummy", "color": "#e87854"},
+      {"id": "nbowl_broth", "shape": "oval", "parent": "noodle_bowl", "pos": [0, -14, 2], "size": [49, 9, 36], "mat": "glow", "color": "#f7c95c"},
+      {"id": "nbowl_green", "shape": "oval", "parent": "noodle_bowl", "pos": [20, -16, 12], "size": [13, 6, 9], "mat": "leaf", "color": "#5ec468"},
+      {"id": "noodle_1", "shape": "capsule", "pos": [698, 408, 42], "size": [9, 54], "rot": [0, 0, 20], "mat": "gummy", "color": "#ffd866", "visible": false},
+      {"id": "noodle_2", "shape": "capsule", "pos": [762, 356, 44], "size": [9, 68], "rot": [0, 0, -6], "mat": "gummy", "color": "#ffe27a", "visible": false},
+      {"id": "noodle_3", "shape": "capsule", "pos": [826, 408, 42], "size": [9, 54], "rot": [0, 0, -22], "mat": "gummy", "color": "#ffd866", "visible": false},
+      {"id": "steamer_base", "shape": "cyl", "pos": [894, 448, 24], "size": [40, 38, 34], "mat": "wood", "color": "#d99e5b", "shadow": true},
+      {"id": "bao_bun", "shape": "group", "pos": [894, 420, 36], "scale": [0.92, 0.76, 0.92]},
+      {"id": "bao_body", "shape": "oval", "parent": "bao_bun", "pos": [0, 0, 0], "size": [32, 25, 30], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "bao_pleat", "shape": "cone", "parent": "bao_bun", "pos": [0, -22, 4], "size": [13, 16], "mat": "biscuit", "color": "#f5e2c4", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [790, 260, -16], "size": [120, 90], "tex": "illus", "card": 83, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 80,
+      "char": "米",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转米罐倒大米",
+      "verb": "dial",
+      "goal": {
+        "node": "rice_jar",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 62,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [{"target": "stove_glow", "prop": "glow", "to": 1.15}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "rice_jar", "to": [0, 0, 62], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "rice_mound", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "stove_glow", "color": "#ff9e3b", "glow": 1.2, "dur": 0.4},
+        {"op": "anim", "target": "pot_lid", "loop": "bob", "amp": 3.5, "speed": 3.2},
+        {"op": "burst", "target": "rice_bowl", "style": "spark"}
+      ]
+    },
+    {
+      "card": 81,
+      "char": "饭",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开锅盖闻饭香",
+      "verb": "slide",
+      "goal": {
+        "node": "pot_lid",
+        "axis": "up",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "pot_lid", "prop": "rotate", "to": [0, 0, -24]}]
+      },
+      "effects": [
+        {"op": "move", "target": "pot_lid", "to": [616, 278, 36], "dur": 0.28, "ease": "out"},
+        {"op": "hide", "target": "pot_lid", "pop": true, "dur": 0.25, "delay": 0.28},
+        {"op": "show", "target": "cooked_rice", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "rice_steam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "noodle_1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "noodle_2", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "noodle_3", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "rice_steam", "style": "steam"}
+      ]
+    },
+    {
+      "card": 82,
+      "char": "面",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挑起热腾腾的面条",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["noodle_1", "noodle_2", "noodle_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe475"
+      },
+      "effects": [
+        {"op": "move", "target": "noodle_2", "by": [0, -14, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "noodle_2", "loop": "bob", "amp": 4.5, "speed": 2.6},
+        {"op": "scale", "target": "bao_bun", "to": [1.02, 0.88, 1.02], "dur": 0.35, "ease": "out"},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "noodle_2", "style": "steam"}
+      ]
+    },
+    {
+      "card": 83,
+      "char": "包",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点捏圆小包子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bao_bun"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "scale", "target": "bao_bun", "to": [1.14, 1.08, 1.12], "dur": 0.25, "ease": "bounce"},
+        {"op": "burst", "target": "bao_bun", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "bao_bun", "to": [894, 410, 36], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "bao_bun", "to": [1.24, 1.24, 1.2], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "bao_pleat", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "bao_bun", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "rice_steam", "loop": "bob", "amp": 5.5, "speed": 2.0},
+      {"op": "anim", "target": "bao_bun", "loop": "pulse", "amp": 0.08, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

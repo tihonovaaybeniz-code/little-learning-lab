@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 60,
+  "title": "天上朋友",
+  "letters": "日月星空",
+  "backdrop": "land07",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ffd84d",
+    "secondary": "#4a5ea8",
+    "accent": "#ffeb7a",
+    "ground": "#d68e56",
+    "sky": "#364988"
+  },
+  "summary": "暖木烤漆观星剧场：沿滑槽推起亮金太阳、把金弯月藏进奶油云、哄星星入睡并转动星空转盘迎星河。",
+  "stage": {
+    "nodes": [
+      {"id": "win_sill", "shape": "box", "pos": [640, 492, -10], "size": [636, 44, 96], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "win_frame", "shape": "box", "pos": [565, 314, -56], "size": [496, 324, 28], "bevel": 12, "mat": "wood", "color": "#b8703f"},
+      {"id": "sky_board", "shape": "box", "pos": [565, 314, -38], "size": [452, 280, 14], "bevel": 6, "mat": "biscuit", "color": "$sky"},
+      {"id": "win_pillar_l", "shape": "cyl", "pos": [326, 316, -24], "size": [14, 16, 312], "mat": "wood", "color": "#dfa066"},
+      {"id": "win_pillar_r", "shape": "cyl", "pos": [804, 316, -24], "size": [14, 16, 312], "mat": "wood", "color": "#dfa066"},
+      {"id": "win_arch", "shape": "capsule", "pos": [565, 158, -22], "size": [14, 502], "rot": [0, 0, 90], "mat": "wood", "color": "#e8b276"},
+      {"id": "sun_track_bg", "shape": "box", "pos": [385, 326, -24], "size": [28, 224, 18], "bevel": 7, "mat": "wood", "color": "#c98249"},
+      {"id": "sun_rail", "shape": "capsule", "pos": [385, 326, -14], "size": [7, 198], "mat": "slot", "color": "#4c353b"},
+      {"id": "sun_group", "shape": "group", "pos": [385, 412, 16]},
+      {"id": "sun_peg", "shape": "cyl", "parent": "sun_group", "pos": [0, 0, -18], "size": [9, 9, 26], "rot": [90, 0, 0], "mat": "gold", "color": "#f0b64d"},
+      {"id": "sun_rays_a", "shape": "star", "parent": "sun_group", "pos": [0, 0, -2], "size": [48, 48, 10], "mat": "gold", "color": "#ffb83d"},
+      {"id": "sun_rays_b", "shape": "star", "parent": "sun_group", "pos": [0, 0, 0], "size": [46, 46, 10], "rot": [0, 0, 36], "mat": "glow", "color": "$primary"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_group", "pos": [0, 0, 6], "size": [30, 30, 16], "mat": "glow", "color": "#ffea6e"},
+      {"id": "moon_group", "shape": "group", "pos": [555, 228, 22]},
+      {"id": "moon_arc_mid", "shape": "oval", "parent": "moon_group", "pos": [-18, 0, 0], "size": [12, 23, 12], "mat": "glow", "color": "$accent"},
+      {"id": "moon_arc_top", "shape": "oval", "parent": "moon_group", "pos": [-4, -22, 0], "size": [16, 9, 11], "rot": [0, 0, -24], "mat": "glow", "color": "#fff08a"},
+      {"id": "moon_tip_top", "shape": "cone", "parent": "moon_group", "pos": [12, -23, 0], "size": [7.5, 16], "rot": [0, 0, 128], "mat": "glow", "color": "#fff08a"},
+      {"id": "moon_arc_bot", "shape": "oval", "parent": "moon_group", "pos": [-4, 22, 0], "size": [16, 9, 11], "rot": [0, 0, 24], "mat": "glow", "color": "#ffe46b"},
+      {"id": "moon_tip_bot", "shape": "cone", "parent": "moon_group", "pos": [12, 23, 0], "size": [7.5, 16], "rot": [0, 0, 52], "mat": "glow", "color": "#ffe46b"},
+      {"id": "moon_gem", "shape": "star", "parent": "moon_group", "pos": [12, 0, 4], "size": [9, 9, 6], "mat": "gold", "color": "#fff5b8"},
+      {"id": "cloud_pocket", "shape": "group", "pos": [575, 410, 22], "shadow": true},
+      {"id": "cloud_mid", "shape": "oval", "parent": "cloud_pocket", "pos": [-2, -6, 4], "size": [56, 38, 26], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "cloud_l", "shape": "oval", "parent": "cloud_pocket", "pos": [-50, 8, 0], "size": [42, 30, 22], "mat": "biscuit", "color": "#fff4e4"},
+      {"id": "cloud_r", "shape": "oval", "parent": "cloud_pocket", "pos": [48, 6, 2], "size": [44, 32, 22], "mat": "biscuit", "color": "#fff4e4"},
+      {"id": "cloud_ring", "shape": "torus", "pos": [575, 404, 48], "size": [30, 40], "rot": [0, 0, 0], "mat": "gold", "color": "$primary", "visible": false},
+      {"id": "star_1", "shape": "star", "pos": [492, 316, 24], "size": [22, 22, 12], "mat": "glow", "color": "$accent"},
+      {"id": "star_2", "shape": "star", "pos": [668, 222, 24], "size": [25, 25, 13], "mat": "glow", "color": "#fff08a"},
+      {"id": "star_3", "shape": "star", "pos": [734, 348, 24], "size": [22, 22, 12], "mat": "glow", "color": "$accent"},
+      {"id": "sleep_pillow", "shape": "oval", "pos": [620, 300, 8], "size": [72, 26, 14], "mat": "frost", "color": "#c9dcff", "visible": false},
+      {"id": "dial_base", "shape": "cyl", "pos": [896, 452, 8], "size": [42, 54, 40], "scale": [1.0, 1.0, 0.5], "mat": "wood", "color": "#b86d3f", "shadow": true},
+      {"id": "dial_stem", "shape": "cyl", "pos": [896, 398, 8], "size": [14, 18, 72], "mat": "gold", "color": "#ebae4a"},
+      {"id": "astro_wheel", "shape": "group", "pos": [896, 352, 20], "rot": [0, 0, 0]},
+      {"id": "dial_disc", "shape": "cyl", "parent": "astro_wheel", "pos": [0, 0, 0], "size": [60, 60, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "dial_ring", "shape": "torus", "parent": "astro_wheel", "pos": [0, 0, 6], "size": [53, 64], "rot": [0, 0, 0], "mat": "gold", "color": "#f5be52"},
+      {"id": "dial_knob_sun", "shape": "oval", "parent": "astro_wheel", "pos": [0, -35, 11], "size": [15, 15, 9], "mat": "glow", "color": "#ffea6e"},
+      {"id": "dial_knob_star", "shape": "star", "parent": "astro_wheel", "pos": [0, 35, 11], "size": [16, 16, 8], "mat": "glow", "color": "#fff08a"},
+      {"id": "dial_pointer", "shape": "cone", "parent": "astro_wheel", "pos": [0, -64, 8], "size": [11, 22], "mat": "gold", "color": "#ffdf66"},
+      {"id": "milky_way", "shape": "group", "pos": [575, 255, -14], "visible": false},
+      {"id": "mw_band", "shape": "capsule", "parent": "milky_way", "pos": [0, 0, 0], "size": [22, 330], "rot": [0, 0, 68], "mat": "frost", "color": "#92b8ff"},
+      {"id": "mw_s1", "shape": "star", "parent": "milky_way", "pos": [-95, 34, 12], "size": [17, 17, 8], "mat": "glow", "color": "#fff3a8"},
+      {"id": "sky_card", "shape": "card", "pos": [896, 212, -16], "size": [120, 90], "tex": "illus", "card": 243, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 240,
+      "char": "日",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "推起小太阳",
+      "verb": "slide",
+      "goal": {
+        "node": "sun_group",
+        "axis": "up",
+        "dist": 174,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "sky_board", "prop": "glow", "to": 0.45},
+          {"target": "sun_rays_a", "prop": "rotate", "to": [0, 0, 36]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sun_group", "to": [385, 238, 16], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "sky_board", "color": "#73c7f5", "glow": 0.32, "dur": 0.5},
+        {"op": "show", "target": "cloud_ring", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "sun_group", "loop": "pulse", "amp": 0.07, "speed": 2.2},
+        {"op": "burst", "target": "sun_group", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 241,
+      "char": "月",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把月亮藏进云里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "moon_group", "to": "cloud_ring", "snap_r": 105, "drop_offset": [0, -24, -44]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "moon_group", "to": [575, 384, 4], "arc": 26, "dur": 0.35, "ease": "in_out"},
+        {"op": "scale", "target": "moon_group", "to": [0.74, 0.74, 0.74], "dur": 0.3},
+        {"op": "hide", "target": "cloud_ring", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "cloud_pocket", "to": [1.12, 1.08, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "cloud_pocket", "style": "bubble"},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 242,
+      "char": "星",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "哄小星星睡觉",
+      "verb": "tap",
+      "goal": {
+        "targets": ["star_1", "star_2", "star_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "scale", "target": "star_1", "to": [0.62, 0.62, 0.62], "dur": 0.35},
+        {"op": "scale", "target": "star_2", "to": [0.62, 0.62, 0.62], "dur": 0.35, "delay": 0.08},
+        {"op": "scale", "target": "star_3", "to": [0.62, 0.62, 0.62], "dur": 0.35, "delay": 0.16},
+        {"op": "tint", "target": "star_1", "color": "#a8b8e6", "glow": 0.12, "dur": 0.4},
+        {"op": "tint", "target": "star_2", "color": "#a8b8e6", "glow": 0.12, "dur": 0.4},
+        {"op": "tint", "target": "star_3", "color": "#a8b8e6", "glow": 0.12, "dur": 0.4},
+        {"op": "show", "target": "sleep_pillow", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "dial_ring", "color": "#ffe26b", "glow": 0.85, "dur": 0.4},
+        {"op": "burst", "target": "star_2", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 243,
+      "char": "空",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转动转盘看满天星星",
+      "verb": "dial",
+      "goal": {
+        "node": "astro_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "sun_group", "prop": "move", "to": [385, 412, 16]},
+          {"target": "moon_group", "prop": "move", "to": [468, 224, 24]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "astro_wheel", "to": [0, 0, 150], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "sky_board", "color": "#2c3c78", "glow": 0.16, "dur": 0.5},
+        {"op": "move", "target": "sun_group", "to": [385, 412, 16], "dur": 0.35},
+        {"op": "move", "target": "moon_group", "to": [468, 224, 24], "arc": 36, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "moon_group", "to": [1.06, 1.06, 1.06], "dur": 0.35},
+        {"op": "hide", "target": "sleep_pillow", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "star_1", "to": [1.14, 1.14, 1.14], "dur": 0.35},
+        {"op": "scale", "target": "star_2", "to": [1.2, 1.2, 1.2], "dur": 0.35},
+        {"op": "scale", "target": "star_3", "to": [1.14, 1.14, 1.14], "dur": 0.35},
+        {"op": "show", "target": "milky_way", "pop": true, "dur": 0.45},
+        {"op": "show", "target": "sky_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "milky_way", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "tint", "target": "star_1", "color": "#ffe87d", "glow": 1.0, "dur": 0.35},
+      {"op": "tint", "target": "star_2", "color": "#fff2a6", "glow": 1.1, "dur": 0.35},
+      {"op": "tint", "target": "star_3", "color": "#ffe87d", "glow": 1.0, "dur": 0.35},
+      {"op": "anim", "target": "moon_group", "loop": "bob", "amp": 6.0, "speed": 2.0},
+      {"op": "anim", "target": "milky_way", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "sky_card", "style": "star"}
+    ]
+  }
+}

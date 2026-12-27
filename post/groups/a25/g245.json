@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 245,
+  "title": "草原来信",
+  "letters": "原辽阔群",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4fc463",
+    "secondary": "#cde07e",
+    "accent": "#ffbe42",
+    "ground": "#68cf6e",
+    "sky": "#74bec8"
+  },
+  "summary": "划绿分层春草坡、推开蓬松云朵见青绿远山暖阳、带牧童奔向草原并召来绵羊群。",
+  "stage": {
+    "nodes": [
+      {"id": "far_mtn_l", "shape": "oval", "pos": [520, 344, -92], "size": [148, 122, 22], "mat": "biscuit", "color": "#7ec4c8"},
+      {"id": "far_mtn_r", "shape": "oval", "pos": [748, 326, -98], "size": [162, 140, 22], "mat": "biscuit", "color": "#67b2bf"},
+      {"id": "meadow_sun", "shape": "oval", "pos": [640, 228, -56], "size": [36, 36, 14], "scale": [0.68, 0.68, 0.68], "mat": "glow", "color": "$accent"},
+      {"id": "meadow_floor", "shape": "box", "pos": [640, 486, -12], "size": [636, 48, 92], "bevel": 18, "mat": "leaf", "color": "#a8d670", "shadow": true},
+      {"id": "mid_hill_l", "shape": "oval", "pos": [458, 430, -34], "size": [195, 58, 28], "mat": "leaf", "color": "#cce07e"},
+      {"id": "mid_hill_r", "shape": "oval", "pos": [770, 422, -46], "size": [215, 68, 26], "mat": "leaf", "color": "#b8db74"},
+      {"id": "sprout_1", "shape": "oval", "pos": [492, 446, 18], "size": [34, 22, 20], "mat": "leaf", "color": "#3cc45e"},
+      {"id": "sprout_2", "shape": "oval", "pos": [648, 424, 18], "size": [36, 23, 20], "mat": "leaf", "color": "#37bf58"},
+      {"id": "sprout_3", "shape": "oval", "pos": [804, 444, 18], "size": [34, 22, 20], "mat": "leaf", "color": "#3cc45e"},
+      {"id": "cloud_curtain", "shape": "group", "pos": [620, 240, 14]},
+      {"id": "cloud_puff_l", "shape": "oval", "parent": "cloud_curtain", "pos": [-62, 10, 0], "size": [54, 32, 20], "mat": "biscuit", "color": "#f9fcff"},
+      {"id": "cloud_puff_c", "shape": "oval", "parent": "cloud_curtain", "pos": [0, -10, 4], "size": [64, 42, 22], "mat": "biscuit", "color": "#fffefb"},
+      {"id": "cloud_puff_r", "shape": "oval", "parent": "cloud_curtain", "pos": [64, 8, 2], "size": [56, 34, 20], "mat": "biscuit", "color": "#fffcf6"},
+      {"id": "yurt_grp", "shape": "group", "pos": [412, 366, -12], "shadow": true},
+      {"id": "yurt_wall", "shape": "cyl", "parent": "yurt_grp", "pos": [0, 8, 0], "size": [50, 54, 48], "scale": [1.0, 1.0, 0.72], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "yurt_roof", "shape": "cone", "parent": "yurt_grp", "pos": [0, -30, 0], "size": [58, 34], "scale": [1.0, 1.0, 0.72], "mat": "gummy", "color": "#ef7456"},
+      {"id": "yurt_crown", "shape": "cyl", "parent": "yurt_grp", "pos": [0, -48, 0], "size": [14, 18, 10], "scale": [1.0, 1.0, 0.72], "mat": "gold", "color": "$accent"},
+      {"id": "yurt_door", "shape": "box", "parent": "yurt_grp", "pos": [0, 14, 34], "size": [22, 32, 10], "bevel": 4, "mat": "wood", "color": "#b86332"},
+      {"id": "rider_doll", "shape": "group", "pos": [336, 424, 24], "shadow": true},
+      {"id": "rider_body", "shape": "cyl", "parent": "rider_doll", "pos": [0, 18, 0], "size": [19, 28, 48], "scale": [1.0, 1.0, 0.84], "mat": "gummy", "color": "#ef6c52"},
+      {"id": "rider_cape", "shape": "oval", "parent": "rider_doll", "pos": [0, 0, 2], "size": [27, 13, 20], "mat": "gummy", "color": "#ff9e4a"},
+      {"id": "rider_head", "shape": "oval", "face": "smile", "parent": "rider_doll", "pos": [0, -24, 4], "size": [26, 25, 24], "mat": "biscuit", "color": "#ffe2c2"},
+      {"id": "rider_hat", "shape": "cone", "parent": "rider_doll", "pos": [0, -54, 4], "size": [30, 28], "scale": [1.0, 1.0, 0.88], "mat": "gold", "color": "$accent"},
+      {"id": "sheep_1", "shape": "group", "pos": [466, 434, 24], "visible": false, "shadow": true},
+      {"id": "sheep_1_puff", "shape": "oval", "parent": "sheep_1", "pos": [0, 0, 0], "size": [40, 28, 28], "mat": "biscuit", "color": "#fffcf5"},
+      {"id": "sheep_1_hoof_b", "shape": "cyl", "parent": "sheep_1", "pos": [-16, 24, -4], "size": [6, 7, 18], "mat": "wood", "color": "#8c6347"},
+      {"id": "sheep_1_hoof_f", "shape": "cyl", "parent": "sheep_1", "pos": [14, 24, 4], "size": [6, 7, 18], "mat": "wood", "color": "#8c6347"},
+      {"id": "sheep_1_ears", "shape": "oval", "parent": "sheep_1", "pos": [24, -12, 13], "size": [27, 8, 9], "mat": "biscuit", "color": "#e6c39c"},
+      {"id": "sheep_1_head", "shape": "oval", "face": "muzzle", "parent": "sheep_1", "pos": [24, -8, 18], "size": [20, 19, 18], "mat": "biscuit", "color": "#f6dcc2"},
+      {"id": "sheep_2", "shape": "group", "pos": [786, 422, 20], "visible": false, "shadow": true},
+      {"id": "sheep_2_puff", "shape": "oval", "parent": "sheep_2", "pos": [0, 0, 0], "size": [42, 29, 28], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "sheep_2_hoof_b", "shape": "cyl", "parent": "sheep_2", "pos": [16, 25, -4], "size": [6, 7, 18], "mat": "wood", "color": "#8c6347"},
+      {"id": "sheep_2_hoof_f", "shape": "cyl", "parent": "sheep_2", "pos": [-14, 25, 4], "size": [6, 7, 18], "mat": "wood", "color": "#8c6347"},
+      {"id": "sheep_2_ears", "shape": "oval", "parent": "sheep_2", "pos": [-25, -12, 13], "size": [28, 8, 9], "mat": "biscuit", "color": "#e3bf97"},
+      {"id": "sheep_2_head", "shape": "oval", "face": "muzzle", "parent": "sheep_2", "pos": [-25, -8, 18], "size": [21, 20, 18], "mat": "biscuit", "color": "#f3d7ba"},
+      {"id": "sheep_3", "shape": "group", "pos": [916, 436, 28], "visible": false, "shadow": true},
+      {"id": "sheep_3_puff", "shape": "oval", "parent": "sheep_3", "pos": [0, 0, 0], "size": [37, 26, 26], "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "sheep_3_hoof_b", "shape": "cyl", "parent": "sheep_3", "pos": [14, 22, -4], "size": [6, 7, 16], "mat": "wood", "color": "#8c6347"},
+      {"id": "sheep_3_hoof_f", "shape": "cyl", "parent": "sheep_3", "pos": [-13, 22, 4], "size": [6, 7, 16], "mat": "wood", "color": "#8c6347"},
+      {"id": "sheep_3_ears", "shape": "oval", "parent": "sheep_3", "pos": [-22, -11, 13], "size": [25, 8, 9], "mat": "biscuit", "color": "#e6c39c"},
+      {"id": "sheep_3_head", "shape": "oval", "face": "muzzle", "parent": "sheep_3", "pos": [-22, -7, 18], "size": [19, 18, 17], "mat": "biscuit", "color": "#f7dfc6"},
+      {"id": "story_card", "shape": "card", "pos": [358, 206, 72], "size": [132, 99], "tex": "illus", "card": 983, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 980,
+      "char": "原",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划绿大草原",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sprout_1", "sprout_2", "sprout_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "tint",
+        "mark_color": "#38c45c"
+      },
+      "effects": [
+        {"op": "scale", "target": "sprout_1", "to": [1.3, 1.38, 1.25], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_2", "to": [1.34, 1.42, 1.28], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_3", "to": [1.3, 1.38, 1.25], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "mid_hill_l", "color": "$primary", "dur": 0.45},
+        {"op": "tint", "target": "mid_hill_r", "color": "#58c968", "dur": 0.45},
+        {"op": "tint", "target": "meadow_floor", "color": "$ground", "dur": 0.45},
+        {"op": "burst", "target": "sprout_2", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 981,
+      "char": "辽",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开山间云雾",
+      "verb": "slide",
+      "goal": {
+        "node": "cloud_curtain",
+        "axis": "right",
+        "dist": 240,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "meadow_sun", "prop": "move", "to": [640, 206, -56]},
+          {"target": "meadow_sun", "prop": "scale", "to": [1.18, 1.18, 1.18]},
+          {"target": "meadow_sun", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "cloud_curtain", "to": [860, 240, 14], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "cloud_curtain", "to": [0.58, 0.58, 0.58], "dur": 0.4},
+        {"op": "move", "target": "meadow_sun", "to": [640, 206, -56], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "meadow_sun", "to": [1.18, 1.18, 1.18], "dur": 0.4},
+        {"op": "anim", "target": "meadow_sun", "loop": "pulse", "amp": 0.08, "speed": 1.8},
+        {"op": "burst", "target": "meadow_sun", "style": "spark"}
+      ]
+    },
+    {
+      "card": 982,
+      "char": "阔",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "拖到开阔的草地上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "rider_doll", "to": [640, 424, 24], "snap_r": 115}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "rider_doll", "to": [640, 424, 24], "arc": 66, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "rider_doll", "loop": "bob", "amp": 5.0, "speed": 2.6},
+        {"op": "show", "target": "sheep_1", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "show", "target": "sheep_2", "pop": true, "dur": 0.32, "delay": 0.22},
+        {"op": "show", "target": "sheep_3", "pop": true, "dur": 0.32, "delay": 0.32},
+        {"op": "burst", "target": "rider_doll", "style": "flower"}
+      ]
+    },
+    {
+      "card": 983,
+      "char": "群",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点一点叫来一群小白羊",
+      "verb": "tap",
+      "goal": {
+        "targets": ["sheep_1", "sheep_2", "sheep_3"],
+        "order": "any",
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "sheep_1", "to": [520, 434, 28], "arc": 48, "dur": 0.45, "ease": "bounce"},
+        {"op": "move", "target": "sheep_2", "to": [758, 434, 28], "arc": 52, "dur": 0.45, "delay": 0.08, "ease": "bounce"},
+        {"op": "move", "target": "sheep_3", "to": [876, 436, 30], "arc": 46, "dur": 0.45, "delay": 0.16, "ease": "bounce"},
+        {"op": "anim", "target": "sheep_1", "loop": "bob", "amp": 5.5, "speed": 3.4},
+        {"op": "anim", "target": "sheep_2", "loop": "bob", "amp": 6.0, "speed": 3.1},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.28},
+        {"op": "burst", "target": "sheep_2", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sheep_3", "loop": "bob", "amp": 6.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "star"}
+    ]
+  }
+}

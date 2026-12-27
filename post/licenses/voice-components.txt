@@ -1,0 +1,21 @@
+本地跟读组件
+
+跟读只在玩家主动发起并获授权后使用系统麦克风，停止后在设备上核对目标音节。组件不需要联网。模型文件保留上游参数，包内文件采用短名称。
+
+sherpa-onnx 2.0.4
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.4
+使用 Android 静态链接 ONNX Runtime 的版本，保留了两种 ARM 架构。
+Apache License 2.0 详见 Sherpa-ONNX-LICENSE.txt。
+
+中文音节模型
+sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01-mobile
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/kws-models
+上游模型说明注明 Apache License 2.0。原始模型文件名、来源和校验值保留在开发工程里。
+
+ONNX Runtime
+https://github.com/microsoft/onnxruntime
+本目录附 ONNXRuntime-LICENSE.txt 与 ONNXRuntime-ThirdPartyNotices.txt。
+
+游戏圆体
+https://github.com/lxgw/975Yuan/releases/tag/26.07.26
+根据原始 700W 字体制作的游戏内子集另取名 Wish Round，许可及作者信息见 fonts/OFL-975.txt。另行绘制的四个教学大字使用描写板的笔画路径。

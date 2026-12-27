@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 210,
+  "title": "新朋友",
+  "letters": "学校老教",
+  "backdrop": "land22",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f2725b",
+    "secondary": "#4dc2b0",
+    "accent": "#ffcb47",
+    "ground": "#d69258",
+    "sky": "#9ed8f5"
+  },
+  "summary": "晨光校门前挂好立体小书包，推开带窗双扇校门向老师问好，划亮石阶走进教室。",
+  "stage": {
+    "nodes": [
+      {"id": "yard_base", "shape": "box", "pos": [640, 514, -22], "size": [640, 44, 110], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "class_room_bg", "shape": "box", "pos": [678, 372, -38], "size": [248, 232, 20], "bevel": 8, "mat": "biscuit", "color": "#fff6df"},
+      {"id": "pillar_l", "shape": "box", "pos": [528, 372, -14], "size": [54, 242, 54], "bevel": 11, "mat": "biscuit", "color": "#ffe8c8"},
+      {"id": "pillar_r", "shape": "box", "pos": [828, 372, -14], "size": [54, 242, 54], "bevel": 11, "mat": "biscuit", "color": "#ffe8c8"},
+      {"id": "gate_beam", "shape": "box", "pos": [678, 236, -12], "size": [392, 46, 62], "bevel": 12, "mat": "wood", "color": "#de8a56"},
+      {"id": "eave_trim", "shape": "box", "pos": [678, 204, -10], "size": [420, 24, 68], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "roof_cone", "shape": "cone", "pos": [678, 154, -14], "size": [114, 78], "mat": "gummy", "color": "#e8634d"},
+      {"id": "school_bell", "shape": "cyl", "pos": [678, 236, 26], "size": [13, 21, 28], "mat": "gold", "color": "$accent"},
+      {"id": "pot_l", "shape": "cyl", "pos": [462, 478, 20], "size": [22, 16, 30], "mat": "gummy", "color": "#eb8a5b"},
+      {"id": "bush_l", "shape": "oval", "pos": [462, 452, 22], "size": [28, 22, 22], "mat": "leaf", "color": "#5bc47b"},
+      {"id": "pot_r", "shape": "cyl", "pos": [904, 478, 20], "size": [22, 16, 30], "mat": "gummy", "color": "#eb8a5b"},
+      {"id": "bush_r", "shape": "oval", "pos": [904, 452, 22], "size": [28, 22, 22], "mat": "leaf", "color": "#5bc47b"},
+      {"id": "rack_base", "shape": "cyl", "pos": [396, 482, 14], "size": [26, 32, 24], "mat": "wood", "color": "#b8703c"},
+      {"id": "coat_post", "shape": "cyl", "pos": [396, 396, 14], "size": [9, 12, 162], "mat": "wood", "color": "#d18a52"},
+      {"id": "bag_hook", "shape": "capsule", "pos": [382, 336, 18], "size": [7, 38], "rot": [0, 0, -56], "mat": "gold", "color": "$accent"},
+      {"id": "bag_pack", "shape": "group", "pos": [358, 460, 56], "shadow": true},
+      {"id": "bag_body", "shape": "box", "parent": "bag_pack", "pos": [0, 2, 0], "size": [60, 62, 34], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "bag_flap", "shape": "box", "parent": "bag_pack", "pos": [0, -14, 6], "size": [62, 26, 30], "bevel": 10, "mat": "gummy", "color": "#ff9b85"},
+      {"id": "bag_pocket", "shape": "box", "parent": "bag_pack", "pos": [0, 14, 15], "size": [42, 24, 12], "bevel": 5, "mat": "biscuit", "color": "#fff5dc"},
+      {"id": "bag_handle", "shape": "torus", "parent": "bag_pack", "pos": [0, -34, 0], "size": [9, 15], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "gate_door_l", "shape": "group", "pos": [618, 374, 24]},
+      {"id": "door_l_panel", "shape": "box", "parent": "gate_door_l", "pos": [0, 0, 0], "size": [116, 228, 18], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "door_l_win", "shape": "box", "parent": "gate_door_l", "pos": [0, -44, 8], "size": [66, 62, 8], "bevel": 3, "mat": "frost", "color": "#b7ecff"},
+      {"id": "door_l_bar", "shape": "capsule", "parent": "gate_door_l", "pos": [38, 22, 13], "size": [7, 74], "mat": "gold", "color": "$accent"},
+      {"id": "gate_door_r", "shape": "group", "pos": [738, 374, 24]},
+      {"id": "door_r_panel", "shape": "box", "parent": "gate_door_r", "pos": [0, 0, 0], "size": [116, 228, 18], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "door_r_win", "shape": "box", "parent": "gate_door_r", "pos": [0, -44, 8], "size": [66, 62, 8], "bevel": 3, "mat": "frost", "color": "#b7ecff"},
+      {"id": "door_r_bar", "shape": "capsule", "parent": "gate_door_r", "pos": [-38, 22, 13], "size": [7, 74], "mat": "gold", "color": "$accent"},
+      {"id": "class_board", "shape": "box", "pos": [678, 326, -18], "size": [174, 82, 12], "bevel": 5, "mat": "leaf", "color": "#449b76", "visible": false},
+      {"id": "gate_latch", "shape": "group", "pos": [604, 374, 56], "visible": false},
+      {"id": "latch_bar", "shape": "capsule", "parent": "gate_latch", "pos": [0, 0, 0], "size": [12, 86], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "latch_gem", "shape": "heart", "parent": "gate_latch", "pos": [0, 0, 14], "size": [18], "mat": "gummy", "color": "$primary"},
+      {"id": "teacher_doll", "shape": "group", "pos": [678, 412, 44], "visible": false, "shadow": true},
+      {"id": "teacher_gown", "shape": "cone", "parent": "teacher_doll", "pos": [0, 34, 0], "size": [34, 74], "mat": "gummy", "color": "#f58a7a"},
+      {"id": "teacher_head", "shape": "oval", "face": "smile", "parent": "teacher_doll", "pos": [0, -22, 4], "size": [26, 26, 24], "mat": "biscuit", "color": "#ffe4c9"},
+      {"id": "teacher_bun", "shape": "oval", "parent": "teacher_doll", "pos": [0, -48, -4], "size": [15, 13, 13], "mat": "wood", "color": "#8a563b"},
+      {"id": "teacher_book", "shape": "box", "parent": "teacher_doll", "pos": [24, 24, 16], "size": [22, 28, 10], "bevel": 3, "rot": [0, 0, -14], "mat": "gummy", "color": "$accent"},
+      {"id": "step_pad_1", "shape": "oval", "pos": [506, 492, 50], "size": [34, 18, 10], "mat": "glow", "color": "#ffd98a", "visible": false},
+      {"id": "step_pad_2", "shape": "oval", "pos": [632, 476, 50], "size": [34, 18, 10], "mat": "glow", "color": "#ffd98a", "visible": false},
+      {"id": "step_pad_3", "shape": "oval", "pos": [758, 460, 50], "size": [34, 18, 10], "mat": "glow", "color": "#ffd98a", "visible": false},
+      {"id": "class_illus", "shape": "card", "pos": [916, 268, 46], "size": [136, 102], "tex": "illus", "card": 843, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 840,
+      "char": "学",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "挂好小书包去上学",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bag_pack", "to": "bag_hook", "snap_r": 100}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bag_pack", "to": [370, 368, 52], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "bag_hook", "color": "#ffe170", "glow": 0.8, "dur": 0.3},
+        {"op": "show", "target": "gate_latch", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "anim", "target": "school_bell", "loop": "sway", "amp": 12.0, "speed": 3.0},
+        {"op": "burst", "target": "bag_pack", "style": "star"}
+      ]
+    },
+    {
+      "card": 841,
+      "char": "校",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开学校的两扇大门",
+      "verb": "slide",
+      "goal": {
+        "node": "gate_latch",
+        "axis": "right",
+        "dist": 150,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "gate_door_l", "prop": "move", "to": [528, 374, 24]},
+          {"target": "gate_door_r", "prop": "move", "to": [828, 374, 24]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "gate_door_l", "to": [528, 374, 24], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "gate_door_r", "to": [828, 374, 24], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "gate_latch", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "class_board", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "teacher_doll", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "teacher_doll", "style": "flower"}
+      ]
+    },
+    {
+      "card": 842,
+      "char": "老",
+      "voice": {"intro": "word_line", "hint": "line", "done": "hello"},
+      "cue": "轻点老师问声好",
+      "verb": "tap",
+      "goal": {
+        "targets": ["teacher_doll"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "teacher_doll", "to": [736, 404, 44], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "teacher_doll", "loop": "sway", "amp": 7.0, "speed": 2.4},
+        {"op": "show", "target": "step_pad_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "step_pad_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "step_pad_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "teacher_doll", "style": "heart"}
+      ]
+    },
+    {
+      "card": 843,
+      "char": "教",
+      "voice": {"intro": "word_line", "hint": "line", "done": "welcome"},
+      "cue": "划亮脚印走进教室",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["step_pad_1", "step_pad_2", "step_pad_3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "show", "target": "class_illus", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "step_pad_3", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "tint", "target": "class_room_bg", "color": "#fff8d6", "glow": 0.5, "dur": 0.45},
+        {"op": "tint", "target": "class_board", "color": "#55b88d", "glow": 0.35, "dur": 0.4},
+        {"op": "burst", "target": "class_illus", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": ["complete", "far_win"],
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bag_pack", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "class_illus", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "class_board", "style": "flower"}
+    ]
+  }
+}

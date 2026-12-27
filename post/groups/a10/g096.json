@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 96,
+  "title": "随身带好",
+  "letters": "座位袋伞",
+  "backdrop": "land10",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#5cb8b2",
+    "secondary": "#f38b72",
+    "accent": "#ffc952",
+    "ground": "#cf935c",
+    "sky": "#f7ebd4"
+  },
+  "summary": "观光车厢展开双人软座请旅伴入座，稳推爱心袋上行李架并扶正伞桶雨伞。",
+  "stage": {
+    "nodes": [
+      {"id": "cabin_wall", "shape": "box", "pos": [640, 322, -62], "size": [622, 336, 22], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "cabin_dado", "shape": "box", "pos": [640, 452, -48], "size": [614, 76, 14], "bevel": 5, "mat": "wood", "color": "#d89f68"},
+      {"id": "cabin_cornice", "shape": "box", "pos": [640, 156, -42], "size": [636, 24, 42], "bevel": 9, "mat": "wood", "color": "#c88550"},
+      {"id": "win_frame", "shape": "box", "pos": [518, 298, -48], "size": [274, 126, 16], "bevel": 6, "mat": "wood", "color": "#ba7745"},
+      {"id": "cabin_window", "shape": "box", "pos": [518, 298, -40], "size": [248, 102, 8], "bevel": 3, "mat": "frost", "color": "#b2e6ff"},
+      {"id": "cabin_floor", "shape": "box", "pos": [640, 514, -18], "size": [640, 52, 120], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+
+      {"id": "luggage_rack", "shape": "box", "pos": [518, 214, -22], "size": [368, 18, 62], "bevel": 7, "mat": "wood", "color": "#d99b62"},
+      {"id": "rack_rail", "shape": "capsule", "pos": [518, 202, 7], "size": [6, 356], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "rack_star", "shape": "star", "pos": [686, 168, 14], "size": [18, 18, 9], "mat": "glow", "color": "$accent", "visible": false},
+
+      {"id": "seat_left", "shape": "group", "pos": [410, 434, 24], "shadow": true},
+      {"id": "seat_l_frame", "shape": "box", "parent": "seat_left", "pos": [0, -14, -24], "size": [126, 112, 22], "bevel": 9, "mat": "wood", "color": "#c98750"},
+      {"id": "seat_l_back", "shape": "box", "parent": "seat_left", "pos": [0, -24, -14], "size": [110, 90, 24], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "seat_l_head", "shape": "box", "parent": "seat_left", "pos": [0, -62, -10], "size": [86, 24, 22], "bevel": 9, "mat": "biscuit", "color": "#fff5dc"},
+      {"id": "seat_l_pad", "shape": "box", "parent": "seat_left", "pos": [0, 20, 12], "size": [108, 34, 56], "rot": [-36, 0, 0], "scale": [0.96, 0.8, 0.88], "bevel": 13, "mat": "gummy", "color": "#78d2ca"},
+      {"id": "seat_l_base", "shape": "box", "parent": "seat_left", "pos": [0, 46, -2], "size": [86, 22, 48], "bevel": 8, "mat": "wood", "color": "#a8683c"},
+
+      {"id": "seat_right", "shape": "group", "pos": [620, 434, 24], "shadow": true},
+      {"id": "seat_r_frame", "shape": "box", "parent": "seat_right", "pos": [0, -14, -24], "size": [126, 112, 22], "bevel": 9, "mat": "wood", "color": "#c98750"},
+      {"id": "seat_r_back", "shape": "box", "parent": "seat_right", "pos": [0, -24, -14], "size": [110, 90, 24], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "seat_r_head", "shape": "box", "parent": "seat_right", "pos": [0, -62, -10], "size": [86, 24, 22], "bevel": 9, "mat": "biscuit", "color": "#fff5dc"},
+      {"id": "seat_r_pad", "shape": "box", "parent": "seat_right", "pos": [0, 20, 12], "size": [108, 34, 56], "rot": [-36, 0, 0], "scale": [0.96, 0.8, 0.88], "bevel": 13, "mat": "gummy", "color": "#78d2ca"},
+      {"id": "seat_r_base", "shape": "box", "parent": "seat_right", "pos": [0, 46, -2], "size": [86, 22, 48], "bevel": 8, "mat": "wood", "color": "#a8683c"},
+
+      {"id": "spot_l", "shape": "torus", "pos": [410, 422, 44], "size": [16, 40], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "spot_r", "shape": "torus", "pos": [620, 422, 44], "size": [16, 40], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+
+      {"id": "peg_a", "shape": "group", "pos": [345, 294, 48], "visible": false},
+      {"id": "peg_a_body", "shape": "cone", "parent": "peg_a", "pos": [0, 14, 0], "size": [26, 52], "mat": "gummy", "color": "$secondary"},
+      {"id": "peg_a_head", "shape": "oval", "face": "smile", "parent": "peg_a", "pos": [0, -20, 0], "size": [22, 22, 20], "mat": "biscuit", "color": "#ffe6cc"},
+
+      {"id": "peg_b", "shape": "group", "pos": [685, 294, 48], "visible": false},
+      {"id": "peg_b_body", "shape": "cone", "parent": "peg_b", "pos": [0, 14, 0], "size": [26, 52], "mat": "gummy", "color": "#8d92e8"},
+      {"id": "peg_b_head", "shape": "oval", "face": "smile", "parent": "peg_b", "pos": [0, -20, 0], "size": [22, 22, 20], "mat": "biscuit", "color": "#ffe6cc"},
+
+      {"id": "bag_group", "shape": "group", "pos": [368, 178, -18], "rot": [0, 0, -14]},
+      {"id": "bag_body", "shape": "box", "parent": "bag_group", "pos": [0, 6, 0], "size": [82, 54, 30], "bevel": 12, "mat": "gummy", "color": "$secondary"},
+      {"id": "bag_handle", "shape": "torus", "parent": "bag_group", "pos": [0, -22, 0], "size": [14, 22], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bag_heart", "shape": "heart", "parent": "bag_group", "pos": [0, 6, 15], "size": [14], "mat": "biscuit", "color": "#fff5dc"},
+
+      {"id": "umb_stand", "shape": "cyl", "pos": [858, 444, 22], "size": [30, 34, 92], "mat": "wood", "color": "#b87644", "shadow": true},
+      {"id": "umb_stand_rim", "shape": "torus", "pos": [858, 400, 22], "size": [26, 34], "rot": [75, 0, 0], "mat": "gold", "color": "$accent"},
+
+      {"id": "umb_group", "shape": "group", "pos": [852, 354, 22], "rot": [0, 0, -32]},
+      {"id": "umb_handle", "shape": "capsule", "parent": "umb_group", "pos": [10, -78, 0], "size": [6, 26], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "umb_hook_tip", "shape": "capsule", "parent": "umb_group", "pos": [20, -68, 0], "size": [6, 20], "mat": "gold", "color": "$accent"},
+      {"id": "umb_shaft", "shape": "capsule", "parent": "umb_group", "pos": [0, -20, 0], "size": [5, 114], "mat": "wood", "color": "#8e5530"},
+      {"id": "umb_body", "shape": "cone", "parent": "umb_group", "pos": [0, 16, 0], "size": [22, 86], "rot": [0, 0, 180], "mat": "gummy", "color": "#5b9cf2"},
+      {"id": "umb_band", "shape": "cyl", "parent": "umb_group", "pos": [0, 14, 0], "size": [16, 14, 12], "mat": "gold", "color": "$accent"},
+
+      {"id": "trip_card", "shape": "card", "pos": [858, 212, 16], "size": [124, 93], "tex": "illus", "card": 387, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 384,
+      "char": "座",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点开两个软座位",
+      "verb": "tap",
+      "goal": {
+        "targets": ["seat_left", "seat_right"],
+        "order": "any",
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "rotate", "target": "seat_l_pad", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "seat_l_pad", "to": [1.04, 1.0, 1.04], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "seat_r_pad", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "seat_r_pad", "to": [1.04, 1.0, 1.04], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "spot_l", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "spot_r", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "peg_a", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "peg_b", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "seat_left", "style": "star"}
+      ]
+    },
+    {
+      "card": 385,
+      "char": "位",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "请伙伴坐上位置",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "peg_a", "to": "spot_l", "snap_r": 100},
+          {"node": "peg_b", "to": "spot_r", "snap_r": 100}
+        ],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "peg_a", "to": [410, 408, 48], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "peg_b", "to": [620, 408, 48], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "spot_l", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "spot_r", "pop": true, "dur": 0.2},
+        {"op": "anim", "target": "peg_a", "loop": "bob", "amp": 4.0, "speed": 2.4},
+        {"op": "anim", "target": "peg_b", "loop": "bob", "amp": 4.0, "speed": 2.7},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "peg_b", "style": "heart"}
+      ]
+    },
+    {
+      "card": 386,
+      "char": "袋",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把袋子推上行李架",
+      "verb": "slide",
+      "goal": {
+        "node": "bag_group",
+        "axis": "right",
+        "dist": 230,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bag_group", "prop": "rotate", "to": [0, 0, 0]},
+          {"target": "rack_rail", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bag_group", "to": [598, 178, -18], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "bag_group", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "show", "target": "rack_star", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "umb_stand_rim", "color": "#ffe169", "glow": 1.05, "dur": 0.3},
+        {"op": "burst", "target": "bag_group", "style": "spark"}
+      ]
+    },
+    {
+      "card": 387,
+      "char": "伞",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "扶好雨伞别落下",
+      "verb": "dial",
+      "goal": {
+        "node": "umb_group",
+        "axis": "z",
+        "from_deg": -32,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "umb_stand_rim", "prop": "glow", "to": 1.3},
+          {"target": "umb_body", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "umb_group", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "umb_group", "to": [858, 354, 22], "dur": 0.25, "ease": "out"},
+        {"op": "anim", "target": "umb_group", "loop": "sway", "amp": 3.5, "speed": 2.2},
+        {"op": "show", "target": "trip_card", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "umb_group", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "rack_star", "loop": "pulse", "amp": 0.16, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "trip_card", "style": "flower"}
+    ]
+  }
+}

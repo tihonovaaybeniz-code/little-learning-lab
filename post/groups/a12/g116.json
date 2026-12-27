@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 116,
+  "title": "冰凉小店",
+  "letters": "汽棒筒糕",
+  "backdrop": "land12",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f56886",
+    "secondary": "#3ec8b8",
+    "accent": "#ffc64a",
+    "ground": "#d99254",
+    "sky": "#c8f0ff"
+  },
+  "summary": "海滩木质冷饮小摊拧龙头接汽水、拉冰柜取双色冰棒、摆好双球甜筒并为弟弟点亮雪糕杯。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_post_l", "shape": "cyl", "pos": [336, 310, -34], "size": [14, 15, 256], "mat": "wood", "color": "#c67f46"},
+      {"id": "stall_post_r", "shape": "cyl", "pos": [944, 310, -34], "size": [14, 15, 256], "mat": "wood", "color": "#c67f46"},
+      {"id": "awning_bar", "shape": "box", "pos": [640, 174, -22], "size": [640, 42, 62], "bevel": 14, "mat": "gummy", "color": "#fff7e4"},
+      {"id": "awn_l", "shape": "box", "parent": "awning_bar", "pos": [-218, 2, 6], "size": [120, 46, 66], "bevel": 15, "mat": "gummy", "color": "$primary"},
+      {"id": "awn_c", "shape": "box", "parent": "awning_bar", "pos": [0, 2, 6], "size": [124, 46, 66], "bevel": 15, "mat": "gummy", "color": "$primary"},
+      {"id": "awn_r", "shape": "box", "parent": "awning_bar", "pos": [218, 2, 6], "size": [120, 46, 66], "bevel": 15, "mat": "gummy", "color": "$primary"},
+      {"id": "shop_sign", "shape": "star", "parent": "awning_bar", "pos": [0, 2, 44], "size": [26, 26, 12], "mat": "gold", "color": "$accent"},
+      {"id": "counter_base", "shape": "box", "pos": [640, 474, -12], "size": [628, 68, 114], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "counter_top", "shape": "box", "pos": [640, 434, -4], "size": [640, 18, 126], "bevel": 7, "mat": "gummy", "color": "#fff5e0"},
+      {"id": "soda_body", "shape": "box", "pos": [394, 376, -24], "size": [112, 102, 52], "bevel": 16, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "soda_jar", "shape": "cyl", "pos": [394, 290, -24], "size": [36, 36, 74], "mat": "frost", "color": "#d6f6ff"},
+      {"id": "soda_juice", "shape": "cyl", "parent": "soda_jar", "pos": [0, 6, 0], "size": [30, 30, 54], "mat": "gummy", "color": "#ffad3b"},
+      {"id": "soda_cap", "shape": "oval", "parent": "soda_jar", "pos": [0, -40, 0], "size": [38, 14, 36], "mat": "gold", "color": "$accent"},
+      {"id": "soda_tap", "shape": "group", "pos": [394, 336, 16], "rot": [0, 0, -45]},
+      {"id": "tap_hub", "shape": "cyl", "parent": "soda_tap", "pos": [0, 0, -4], "size": [14, 14, 24], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "tap_lever", "shape": "capsule", "parent": "soda_tap", "pos": [0, -24, 14], "size": [8, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "tap_knob", "shape": "oval", "parent": "soda_tap", "pos": [0, -44, 15], "size": [10, 10, 10], "mat": "gold", "color": "$accent"},
+      {"id": "soda_cup", "shape": "cyl", "pos": [394, 398, 36], "size": [25, 20, 56], "mat": "frost", "color": "$sky"},
+      {"id": "soda_fill", "shape": "group", "pos": [394, 422, 36], "scale": [1.0, 0.16, 1.0]},
+      {"id": "soda_liq", "shape": "cyl", "parent": "soda_fill", "pos": [0, -23, 0], "size": [20, 16, 45], "mat": "gummy", "color": "#ffab3d"},
+      {"id": "soda_foam", "shape": "oval", "pos": [394, 369, 36], "size": [23, 11, 20], "mat": "biscuit", "color": "#fff8ea", "visible": false},
+      {"id": "freezer_box", "shape": "box", "pos": [548, 382, 0], "size": [124, 90, 60], "bevel": 11, "mat": "frost", "color": "#94e0f8"},
+      {"id": "freezer_lid", "shape": "group", "pos": [486, 336, 0], "rot": [0, 0, 0]},
+      {"id": "lid_slab", "shape": "box", "parent": "freezer_lid", "pos": [62, 0, 0], "size": [126, 12, 62], "bevel": 5, "mat": "gummy", "color": "#f4fbff"},
+      {"id": "popsicle_grp", "shape": "group", "pos": [548, 388, 6]},
+      {"id": "pop_stick", "shape": "capsule", "parent": "popsicle_grp", "pos": [0, 24, 0], "size": [5.5, 28], "mat": "wood", "color": "#dfb076"},
+      {"id": "pop_body_b", "shape": "box", "parent": "popsicle_grp", "pos": [0, -4, 0], "size": [42, 38, 18], "bevel": 7, "mat": "gummy", "color": "$accent"},
+      {"id": "pop_body_t", "shape": "oval", "parent": "popsicle_grp", "pos": [0, -24, 0], "size": [21, 19, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "ice_chill", "shape": "star", "pos": [548, 326, 24], "size": [20, 20, 10], "mat": "glow", "color": "#9ceeff", "visible": false},
+      {"id": "cone_grp", "shape": "group", "pos": [686, 384, 42]},
+      {"id": "cone_waffle", "shape": "cone", "parent": "cone_grp", "pos": [0, 14, 0], "size": [25, 62], "rot": [0, 0, 180], "mat": "wood", "color": "#e8a852"},
+      {"id": "cone_cream", "shape": "oval", "parent": "cone_grp", "pos": [0, -22, 2], "size": [27, 24, 24], "mat": "gummy", "color": "#fff6dc"},
+      {"id": "cone_berry", "shape": "oval", "parent": "cone_grp", "pos": [0, -46, 4], "size": [18, 16, 16], "mat": "gummy", "color": "#ff7a98"},
+      {"id": "tray_base", "shape": "box", "pos": [852, 418, 16], "size": [196, 16, 78], "bevel": 6, "mat": "wood", "color": "#e5b06e", "shadow": true},
+      {"id": "cone_slot", "shape": "torus", "pos": [794, 396, 26], "size": [20, 30], "rot": [82, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "gelato_cup", "shape": "group", "pos": [902, 384, 44], "visible": false},
+      {"id": "gelato_bowl", "shape": "cyl", "parent": "gelato_cup", "pos": [0, 8, 0], "size": [32, 21, 36], "mat": "gummy", "color": "$secondary"},
+      {"id": "gelato_scoop", "shape": "oval", "parent": "gelato_cup", "pos": [0, -18, 2], "size": [30, 26, 26], "mat": "gummy", "color": "#ff8fa8", "visible": false},
+      {"id": "gelato_heart", "shape": "heart", "parent": "gelato_cup", "pos": [0, -48, 8], "size": [17], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [692, 260, 18], "size": [120, 90], "tex": "illus", "card": 467, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 464,
+      "char": "汽",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧开龙头接汽水",
+      "verb": "dial",
+      "goal": {
+        "node": "soda_tap",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "soda_fill", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "soda_tap", "to": [0, 0, 45], "dur": 0.25, "ease": "out"},
+        {"op": "scale", "target": "soda_fill", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "soda_foam", "pop": true, "dur": 0.28},
+        {"op": "anim", "target": "soda_foam", "loop": "bob", "amp": 4.0, "speed": 3.4},
+        {"op": "burst", "target": "soda_cup", "style": "bubble"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 465,
+      "char": "棒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开冰柜拿冰棒",
+      "verb": "slide",
+      "goal": {
+        "node": "popsicle_grp",
+        "axis": "up",
+        "dist": 116,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "freezer_lid", "prop": "rotate", "to": [0, 0, -48]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "popsicle_grp", "to": [548, 272, 6], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "freezer_lid", "to": [0, 0, -48], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "ice_chill", "pop": true, "dur": 0.28},
+        {"op": "anim", "target": "popsicle_grp", "loop": "sway", "amp": 6.0, "speed": 2.2},
+        {"op": "burst", "target": "popsicle_grp", "style": "snow"}
+      ]
+    },
+    {
+      "card": 466,
+      "char": "筒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把甜筒摆上托盘",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "cone_grp", "to": "cone_slot", "snap_r": 100, "drop_offset": [0, -24, 16]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "cone_grp", "to": [794, 372, 42], "arc": 45, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "cone_slot", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "gelato_cup", "pop": true, "dur": 0.32},
+        {"op": "tint", "target": "tray_base", "color": "#f6ca6e", "glow": 0.32, "dur": 0.35},
+        {"op": "burst", "target": "cone_grp", "style": "star"}
+      ]
+    },
+    {
+      "card": 467,
+      "char": "糕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给弟弟点份雪糕",
+      "verb": "tap",
+      "goal": {
+        "targets": ["gelato_cup"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "burst", "target": "gelato_cup", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "gelato_scoop", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "gelato_heart", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "tint", "target": "shop_sign", "color": "#ffe169", "glow": 1.0, "dur": 0.4},
+        {"op": "anim", "target": "shop_sign", "loop": "pulse", "amp": 0.14, "speed": 3.2},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "gelato_cup", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "cone_grp", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "shop_sign", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 169,
+  "title": "邻里做客",
+  "letters": "邻居招待",
+  "backdrop": "meadow",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb6d5b",
+    "secondary": "#5cbcb3",
+    "accent": "#ffca4b",
+    "ground": "#cf8d56",
+    "sky": "#fff3dc"
+  },
+  "summary": "绘本双层邻里小屋门廊旁摆花盆、拉二楼窗、转招手旗并在花园茶桌点齐饼干。",
+  "stage": {
+    "nodes": [
+      {"id": "house_body", "shape": "box", "pos": [532, 368, -34], "size": [292, 268, 92], "bevel": 16, "mat": "biscuit", "color": "$sky", "shadow": true},
+      {"id": "floor_belt", "shape": "box", "pos": [532, 354, 4], "size": [312, 16, 34], "bevel": 6, "mat": "wood", "color": "#cf8c54", "shadow": false},
+      {"id": "roof_eave", "shape": "box", "pos": [532, 232, -24], "size": [332, 22, 114], "bevel": 9, "mat": "gummy", "color": "#d95b4a", "shadow": false},
+      {"id": "roof_slope", "shape": "cone", "pos": [532, 178, -26], "size": [168, 90], "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "roof_flue", "shape": "cyl", "pos": [634, 180, -32], "size": [16, 19, 54], "mat": "gummy", "color": "#c75243", "shadow": false},
+      {"id": "door_frame", "shape": "box", "pos": [504, 434, 10], "size": [88, 106, 16], "bevel": 6, "mat": "wood", "color": "#9e5f34", "shadow": false},
+      {"id": "front_door", "shape": "box", "pos": [504, 436, 16], "size": [72, 98, 12], "bevel": 5, "mat": "wood", "color": "#cf8648", "shadow": false},
+      {"id": "door_canopy", "shape": "box", "pos": [504, 376, 22], "size": [106, 14, 34], "bevel": 6, "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "door_knob", "shape": "oval", "pos": [528, 440, 25], "size": [6, 6, 5], "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "door_step", "shape": "box", "pos": [558, 494, 40], "size": [196, 16, 46], "bevel": 6, "mat": "wood", "color": "#e2a86b", "shadow": true},
+      {"id": "pot_slot", "shape": "torus", "pos": [616, 484, 48], "size": [21, 28], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "welcome_pot", "shape": "group", "pos": [344, 466, 48], "shadow": true},
+      {"id": "pot_vessel", "shape": "cyl", "parent": "welcome_pot", "pos": [0, 18, 0], "size": [25, 18, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "pot_stem", "shape": "capsule", "parent": "welcome_pot", "pos": [0, -8, 0], "size": [4, 22], "mat": "leaf", "color": "#52ad5c"},
+      {"id": "pot_leaf", "shape": "oval", "parent": "welcome_pot", "pos": [13, -4, 3], "size": [13, 7, 5], "rot": [0, 0, -24], "mat": "leaf", "color": "#6bc46e"},
+      {"id": "pot_bloom", "shape": "oval", "parent": "welcome_pot", "pos": [0, -24, 3], "size": [20, 19, 14], "mat": "gummy", "color": "#ff88a8"},
+      {"id": "win_frame", "shape": "box", "pos": [532, 290, 14], "size": [140, 86, 14], "bevel": 6, "mat": "wood", "color": "#b36f3e", "shadow": false},
+      {"id": "win_sill", "shape": "box", "pos": [532, 336, 22], "size": [154, 12, 24], "bevel": 4, "mat": "wood", "color": "#df9f62", "shadow": false},
+      {"id": "win_glow", "shape": "box", "pos": [532, 290, 19], "size": [120, 68, 8], "bevel": 3, "mat": "glow", "color": "#ffdf7e", "shadow": false},
+      {"id": "up_friend", "shape": "oval", "face": "muzzle", "pos": [532, 298, 28], "size": [24, 22, 18], "mat": "gummy", "color": "#f2b880", "visible": false, "shadow": false},
+      {"id": "friend_ear_l", "shape": "oval", "parent": "up_friend", "pos": [-18, -18, -2], "size": [9, 9, 7], "mat": "gummy", "color": "#d99359"},
+      {"id": "friend_ear_r", "shape": "oval", "parent": "up_friend", "pos": [18, -18, -2], "size": [9, 9, 7], "mat": "gummy", "color": "#d99359"},
+      {"id": "shutter", "shape": "group", "pos": [532, 290, 30], "shadow": false},
+      {"id": "shutter_glass", "shape": "box", "parent": "shutter", "pos": [0, 0, 0], "size": [122, 70, 10], "bevel": 4, "mat": "frost", "color": "$secondary"},
+      {"id": "shutter_handle", "shape": "oval", "parent": "shutter", "pos": [-52, 0, 8], "size": [6, 6, 5], "mat": "gold", "color": "$accent"},
+      {"id": "yard_table", "shape": "group", "pos": [858, 456, 20], "shadow": true},
+      {"id": "ytable_top", "shape": "box", "parent": "yard_table", "pos": [0, 0, 0], "size": [272, 22, 68], "bevel": 8, "mat": "wood", "color": "#d4925a"},
+      {"id": "ytable_cloth", "shape": "box", "parent": "yard_table", "pos": [0, -13, 2], "size": [232, 6, 56], "bevel": 2, "mat": "biscuit", "color": "$sky"},
+      {"id": "ytable_leg_l", "shape": "cyl", "parent": "yard_table", "pos": [-104, 29, 0], "size": [11, 13, 44], "mat": "wood", "color": "#a86b3c"},
+      {"id": "ytable_leg_r", "shape": "cyl", "parent": "yard_table", "pos": [104, 29, 0], "size": [11, 13, 44], "mat": "wood", "color": "#a86b3c"},
+      {"id": "wave_post", "shape": "cyl", "pos": [858, 376, -18], "size": [11, 15, 146], "mat": "wood", "color": "#ba7a45", "shadow": false, "visible": false},
+      {"id": "wave_wheel", "shape": "group", "pos": [858, 304, -4], "rot": [0, 0, -40], "visible": false, "shadow": false},
+      {"id": "wave_bar", "shape": "capsule", "parent": "wave_wheel", "pos": [0, 0, 4], "size": [6.5, 108], "rot": [0, 0, 90], "mat": "wood", "color": "#e6b376"},
+      {"id": "wave_flag_l", "shape": "heart", "parent": "wave_wheel", "pos": [-52, 0, 10], "size": [21], "mat": "gummy", "color": "$primary"},
+      {"id": "wave_flag_r", "shape": "star", "parent": "wave_wheel", "pos": [52, 0, 10], "size": [21, 21, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "cookie_tray", "shape": "box", "pos": [858, 435, 26], "size": [252, 10, 46], "bevel": 4, "mat": "biscuit", "color": "#fff8eb", "visible": false, "shadow": false},
+      {"id": "cookie1", "shape": "oval", "pos": [750, 417, 36], "size": [25, 14, 20], "mat": "gummy", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "cookie2", "shape": "star", "pos": [858, 413, 36], "size": [23, 21, 11], "mat": "gummy", "color": "#f0b44c", "visible": false, "shadow": false},
+      {"id": "cookie3", "shape": "heart", "pos": [966, 413, 36], "size": [21], "mat": "gummy", "color": "#ff88a8", "visible": false, "shadow": false},
+      {"id": "welcome_star", "shape": "star", "pos": [532, 174, 34], "size": [22, 22, 10], "mat": "glow", "color": "#ffe166", "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 676,
+      "char": "邻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把花盆摆在门口",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "welcome_pot", "to": "pot_slot", "snap_r": 108, "drop_offset": [0, -34, 0]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "welcome_pot", "to": [616, 450, 48], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "pot_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "welcome_pot", "loop": "sway", "amp": 5.5, "speed": 2.4},
+        {"op": "tint", "target": "shutter_handle", "color": "#ffe570", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "welcome_pot", "style": "flower"}
+      ]
+    },
+    {
+      "card": 677,
+      "char": "居",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开二楼的窗户",
+      "verb": "slide",
+      "goal": {
+        "node": "shutter",
+        "axis": "right",
+        "dist": 128,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "win_glow", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "shutter", "to": [660, 290, 30], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "up_friend", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "up_friend", "loop": "bob", "amp": 4.5, "speed": 2.6},
+        {"op": "show", "target": "wave_post", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "wave_wheel", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "up_friend", "style": "spark"}
+      ]
+    },
+    {
+      "card": 678,
+      "char": "招",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨转招手旗",
+      "verb": "dial",
+      "goal": {
+        "node": "wave_wheel",
+        "axis": "z",
+        "from_deg": -40,
+        "to_deg": 40,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "up_friend", "prop": "scale", "to": [1.18, 1.18, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wave_wheel", "to": [0, 0, 40], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "wave_wheel", "loop": "sway", "amp": 10.0, "speed": 2.8},
+        {"op": "show", "target": "cookie_tray", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "cookie1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "cookie2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "cookie3", "pop": true, "dur": 0.3, "delay": 0.24},
+        {"op": "actor", "target": "both", "pose": "wave"},
+        {"op": "burst", "target": "wave_wheel", "style": "heart"}
+      ]
+    },
+    {
+      "card": 679,
+      "char": "待",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把香饼干都点一点",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cookie1", "cookie2", "cookie3"],
+        "order": "any",
+        "hit_r": 68
+      },
+      "each_effects": [
+        {"op": "burst", "target": "cookie_tray", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "cookie1", "to": [750, 409, 38], "arc": 24, "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "cookie2", "to": [858, 405, 38], "arc": 28, "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "cookie3", "to": [966, 405, 38], "arc": 24, "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "welcome_star", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "welcome_star", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "burst", "target": "cookie2", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "cookie1", "loop": "bob", "amp": 3.5, "speed": 2.4},
+      {"op": "anim", "target": "cookie3", "loop": "bob", "amp": 3.5, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "welcome_star", "style": "flower"}
+    ]
+  }
+}

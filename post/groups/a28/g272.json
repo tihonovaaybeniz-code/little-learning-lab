@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 272,
+  "title": "池边小鱼",
+  "letters": "锦萍鲤仔",
+  "backdrop": "land28",
+  "mood": "cool",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#ff6642",
+    "secondary": "#46b8b3",
+    "accent": "#ffd15c",
+    "ground": "#9aa9b2",
+    "sky": "#61b567"
+  },
+  "summary": "中华小院青石荷塘推锦鲤游入池水、划开浮萍、转水车看鱼跃并找出三条小鱼。",
+  "stage": {
+    "nodes": [
+      {"id": "pond_base", "shape": "box", "pos": [640, 496, -22], "size": [628, 68, 80], "bevel": 16, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "pond_curb_back", "shape": "box", "pos": [640, 404, -54], "size": [604, 124, 28], "bevel": 11, "mat": "biscuit", "color": "#b0bec6"},
+      {"id": "pond_water", "shape": "box", "pos": [640, 416, -12], "size": [564, 98, 46], "bevel": 16, "mat": "frost", "color": "$secondary"},
+      {"id": "bridge_deck", "shape": "box", "pos": [834, 336, -12], "size": [196, 20, 56], "bevel": 7, "mat": "wood", "color": "#cf884e", "shadow": true},
+      {"id": "bridge_post_l", "shape": "cyl", "pos": [754, 384, -4], "size": [9, 10, 176], "mat": "wood", "color": "#9c5e34", "shadow": true},
+      {"id": "bridge_post_r", "shape": "cyl", "pos": [914, 384, -4], "size": [9, 10, 176], "mat": "wood", "color": "#9c5e34", "shadow": true},
+      {"id": "bridge_rail", "shape": "capsule", "pos": [834, 296, -4], "size": [7, 186], "rot": [0, 0, 90], "mat": "wood", "color": "#e6aa6c"},
+      {"id": "wheel_post", "shape": "cyl", "pos": [358, 422, 0], "size": [13, 16, 152], "mat": "wood", "color": "#965830", "shadow": true},
+      {"id": "lotus_pad_a", "shape": "oval", "pos": [468, 390, 18], "size": [48, 16, 12], "mat": "leaf", "color": "$sky"},
+      {"id": "lotus_flower", "shape": "oval", "pos": [468, 374, 24], "size": [17, 14, 14], "mat": "gummy", "color": "#ff85a1"},
+      {"id": "lotus_pad_b", "shape": "oval", "pos": [788, 444, 18], "size": [46, 15, 12], "mat": "leaf", "color": "#52a85a"},
+      {"id": "koi_fish", "shape": "group", "pos": [845, 404, 38], "shadow": true},
+      {"id": "koi_body", "shape": "oval", "parent": "koi_fish", "pos": [-12, 0, 0], "size": [48, 26, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "koi_spot", "shape": "oval", "parent": "koi_fish", "pos": [2, -9, 14], "size": [18, 12, 8], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "koi_dorsal", "shape": "cone", "parent": "koi_fish", "pos": [-4, -26, 2], "size": [15, 22], "rot": [0, 0, 26], "mat": "gummy", "color": "#ff9b4a"},
+      {"id": "koi_fin", "shape": "oval", "parent": "koi_fish", "pos": [-10, 18, 16], "size": [14, 8, 6], "rot": [0, 0, 24], "mat": "gummy", "color": "#ffb45c"},
+      {"id": "koi_eye_w", "shape": "oval", "parent": "koi_fish", "pos": [-40, -5, 16], "size": [9, 9, 6], "mat": "biscuit", "color": "#fffdf5"},
+      {"id": "koi_eye", "shape": "oval", "parent": "koi_fish", "pos": [-42, -5, 22], "size": [5, 5, 4], "mat": "slot", "color": "#3b221a"},
+      {"id": "koi_tail", "shape": "cone", "parent": "koi_fish", "pos": [42, 0, 0], "size": [26, 38], "rot": [0, 0, -90], "mat": "gummy", "color": "#ff9f4d"},
+      {"id": "duckweed_1", "shape": "oval", "pos": [470, 416, 44], "size": [34, 18, 10], "mat": "leaf", "color": "#8cd468", "visible": false},
+      {"id": "duckweed_2", "shape": "oval", "pos": [610, 434, 44], "size": [34, 18, 10], "mat": "leaf", "color": "#79c75a", "visible": false},
+      {"id": "duckweed_3", "shape": "oval", "pos": [750, 412, 44], "size": [34, 18, 10], "mat": "leaf", "color": "#8cd468", "visible": false},
+      {"id": "waterwheel", "shape": "group", "pos": [358, 362, 16], "rot": [0, 0, 0], "visible": false, "shadow": true},
+      {"id": "wheel_rim", "shape": "torus", "parent": "waterwheel", "pos": [0, 0, 0], "size": [40, 56], "rot": [90, 0, 0], "mat": "wood", "color": "#b87342"},
+      {"id": "wheel_spoke_a", "shape": "capsule", "parent": "waterwheel", "pos": [0, 0, 6], "size": [7, 102], "mat": "wood", "color": "#d99a5e"},
+      {"id": "wheel_spoke_b", "shape": "capsule", "parent": "waterwheel", "pos": [0, 0, 6], "size": [7, 102], "rot": [0, 0, 90], "mat": "wood", "color": "#d99a5e"},
+      {"id": "wheel_hub", "shape": "cyl", "parent": "waterwheel", "pos": [0, 0, 6], "size": [16, 16, 28], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "fry_gold", "shape": "group", "pos": [472, 432, 52], "visible": false},
+      {"id": "fg_body", "shape": "oval", "parent": "fry_gold", "pos": [0, 0, 0], "size": [24, 14, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "fg_eye", "shape": "oval", "parent": "fry_gold", "pos": [-13, -3, 14], "size": [3, 3, 3], "mat": "slot", "color": "#3e221b"},
+      {"id": "fg_tail", "shape": "cone", "parent": "fry_gold", "pos": [26, 0, 0], "size": [13, 20], "rot": [0, 0, -90], "mat": "gummy", "color": "#ffa940"},
+      {"id": "fry_coral", "shape": "group", "pos": [628, 452, 52], "visible": false},
+      {"id": "fc_body", "shape": "oval", "parent": "fry_coral", "pos": [0, 0, 0], "size": [24, 14, 14], "mat": "gummy", "color": "#ff7a8a"},
+      {"id": "fc_eye", "shape": "oval", "parent": "fry_coral", "pos": [-13, -3, 14], "size": [3, 3, 3], "mat": "slot", "color": "#3e221b"},
+      {"id": "fc_tail", "shape": "cone", "parent": "fry_coral", "pos": [26, 0, 0], "size": [13, 20], "rot": [0, 0, -90], "mat": "gummy", "color": "#ff9eb0"},
+      {"id": "fry_sky", "shape": "group", "pos": [828, 434, 52], "visible": false},
+      {"id": "fs_body", "shape": "oval", "parent": "fry_sky", "pos": [0, 0, 0], "size": [24, 14, 14], "mat": "gummy", "color": "#60b8f0"},
+      {"id": "fs_eye", "shape": "oval", "parent": "fry_sky", "pos": [-13, -3, 14], "size": [3, 3, 3], "mat": "slot", "color": "#3e221b"},
+      {"id": "fs_tail", "shape": "cone", "parent": "fry_sky", "pos": [26, 0, 0], "size": [13, 20], "rot": [0, 0, -90], "mat": "gummy", "color": "#8ed3ff"},
+      {"id": "lotus_pod", "shape": "cyl", "pos": [722, 378, 22], "size": [22, 10, 36], "rot": [16, 0, 0], "mat": "leaf", "color": "#559c50", "visible": false},
+      {"id": "pond_card", "shape": "card", "pos": [560, 224, 78], "size": [132, 99], "tex": "illus", "card": 1091, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1088,
+      "char": "锦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "推锦鲤游进池塘",
+      "verb": "slide",
+      "goal": {
+        "node": "koi_fish",
+        "axis": "left",
+        "dist": 230,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "koi_tail", "prop": "rotate", "to": [0, 0, -76]}]
+      },
+      "effects": [
+        {"op": "move", "target": "koi_fish", "to": [615, 404, 38], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "koi_tail", "loop": "sway", "amp": 14.0, "speed": 5.0},
+        {"op": "show", "target": "duckweed_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "duckweed_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "duckweed_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "burst", "target": "koi_fish", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 1089,
+      "char": "萍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划开水面的绿浮萍",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["duckweed_1", "duckweed_2", "duckweed_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "waterwheel", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "koi_fish", "to": [575, 404, 36], "arc": 24, "dur": 0.35, "ease": "in_out"},
+        {"op": "tint", "target": "pond_water", "color": "#5ad1cc", "glow": 0.28, "dur": 0.35},
+        {"op": "burst", "target": "waterwheel", "style": "drop"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1090,
+      "char": "鲤",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "转水车看鱼摆尾",
+      "verb": "dial",
+      "goal": {
+        "node": "waterwheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [{"target": "koi_fish", "prop": "rotate", "to": [0, 0, 22]}]
+      },
+      "effects": [
+        {"op": "anim", "target": "waterwheel", "loop": "spin", "amp": 1.0, "speed": 1.4},
+        {"op": "move", "target": "koi_fish", "to": [575, 388, 38], "arc": 76, "dur": 0.55, "ease": "bounce"},
+        {"op": "rotate", "target": "koi_fish", "to": [0, 0, 0], "dur": 0.35, "delay": 0.25, "ease": "out"},
+        {"op": "show", "target": "fry_gold", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "fry_coral", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "fry_sky", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "show", "target": "lotus_pod", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "burst", "target": "koi_fish", "style": "drop"}
+      ]
+    },
+    {
+      "card": 1091,
+      "char": "仔",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "仔细点出三条鱼",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fry_gold", "fry_coral", "fry_sky"],
+        "decoys": ["lotus_pod"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "each_effects": [
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "fry_gold", "to": [520, 422, 56], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "fry_coral", "to": [600, 432, 56], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "fry_sky", "to": [680, 422, 56], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "pond_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "koi_fish", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "koi_fish", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "lotus_flower", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "pond_card", "style": "bubble"}
+    ]
+  }
+}

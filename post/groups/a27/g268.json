@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 268,
+  "title": "一起想办法",
+  "letters": "助得怎够",
+  "backdrop": "desk",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#54be8b",
+    "secondary": "#f28466",
+    "accent": "#ffd04d",
+    "ground": "#d49b63",
+    "sky": "#fff5dc"
+  },
+  "summary": "制帽工坊量尺台：按金铃帮小龙试礼帽，转放大镜找原因再划量尺加宽帽圈。",
+  "stage": {
+    "nodes": [
+      {"id": "bench_top", "shape": "box", "pos": [610, 480, -12], "size": [640, 52, 128], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bench_back", "shape": "box", "pos": [610, 434, -68], "size": [616, 44, 16], "bevel": 6, "mat": "wood", "color": "#c78d56"},
+      {"id": "help_bell", "shape": "group", "pos": [332, 430, 24], "shadow": true},
+      {"id": "bell_base", "shape": "cyl", "parent": "help_bell", "pos": [0, 18, 0], "size": [30, 34, 12], "mat": "wood", "color": "#8f5732"},
+      {"id": "bell_dome", "shape": "oval", "parent": "help_bell", "pos": [0, 0, 0], "size": [28, 22, 26], "mat": "gummy", "color": "#ffe04d"},
+      {"id": "bell_btn", "shape": "cyl", "parent": "help_bell", "pos": [0, -24, 0], "size": [10, 11, 10], "mat": "gummy", "color": "#ff5757"},
+      {"id": "little_dragon", "shape": "group", "pos": [458, 404, 22], "shadow": true},
+      {"id": "ld_body", "shape": "oval", "parent": "little_dragon", "pos": [0, 16, 0], "size": [38, 34, 32], "mat": "gummy", "color": "$primary"},
+      {"id": "ld_belly", "shape": "oval", "parent": "little_dragon", "pos": [0, 19, 23], "size": [23, 21, 12], "mat": "biscuit", "color": "#fff0c2"},
+      {"id": "ld_head", "shape": "oval", "face": "eyes", "parent": "little_dragon", "pos": [0, -28, 6], "size": [35, 29, 30], "mat": "gummy", "color": "$primary"},
+      {"id": "ld_cheek", "shape": "oval", "parent": "little_dragon", "pos": [0, -17, 32], "size": [17, 10, 8], "mat": "biscuit", "color": "#fff0c4"},
+      {"id": "ld_horn_l", "shape": "cone", "parent": "little_dragon", "pos": [-16, -56, 4], "size": [8, 19], "rot": [0, 0, -18], "mat": "gold", "color": "$accent"},
+      {"id": "ld_horn_r", "shape": "cone", "parent": "little_dragon", "pos": [16, -56, 4], "size": [8, 19], "rot": [0, 0, 18], "mat": "gold", "color": "$accent"},
+      {"id": "ld_wing_l", "shape": "oval", "parent": "little_dragon", "pos": [-38, 4, -10], "size": [22, 14, 8], "rot": [0, 0, 22], "mat": "gummy", "color": "#ff9b66"},
+      {"id": "ld_wing_r", "shape": "oval", "parent": "little_dragon", "pos": [38, 4, -10], "size": [22, 14, 8], "rot": [0, 0, -22], "mat": "gummy", "color": "#ff9b66"},
+      {"id": "ld_tail", "shape": "capsule", "parent": "little_dragon", "pos": [-32, 28, -14], "size": [8, 36], "rot": [0, 0, -56], "mat": "gummy", "color": "#43ad78"},
+      {"id": "ld_arm_l", "shape": "oval", "parent": "little_dragon", "pos": [-28, 12, 16], "size": [9, 12, 9], "rot": [0, 0, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "ld_arm_r", "shape": "oval", "parent": "little_dragon", "pos": [28, 12, 16], "size": [9, 12, 9], "rot": [0, 0, -24], "mat": "gummy", "color": "$primary"},
+      {"id": "ld_foot_l", "shape": "oval", "parent": "little_dragon", "pos": [-18, 42, 12], "size": [12, 9, 14], "mat": "gummy", "color": "#44ad7a"},
+      {"id": "ld_foot_r", "shape": "oval", "parent": "little_dragon", "pos": [18, 42, 12], "size": [12, 9, 14], "mat": "gummy", "color": "#44ad7a"},
+      {"id": "sample_stand", "shape": "cyl", "pos": [638, 428, -4], "size": [14, 28, 52], "mat": "wood", "color": "#b97d48"},
+      {"id": "sample_brim", "shape": "cyl", "pos": [638, 398, -4], "size": [46, 48, 10], "mat": "gummy", "color": "#6cb8ef"},
+      {"id": "sample_crown", "shape": "cyl", "pos": [638, 374, -4], "size": [26, 30, 38], "mat": "gummy", "color": "#6cb8ef"},
+      {"id": "sample_band", "shape": "cyl", "pos": [638, 389, -4], "size": [32, 32, 10], "mat": "gold", "color": "$accent"},
+      {"id": "hat_stand", "shape": "cyl", "pos": [838, 395, 14], "size": [10, 32, 118], "mat": "wood", "color": "#b97d48", "shadow": true},
+      {"id": "craft_hat", "shape": "group", "pos": [838, 324, 16], "scale": [0.8, 0.8, 0.8]},
+      {"id": "hat_brim", "shape": "cyl", "parent": "craft_hat", "pos": [0, 16, 0], "size": [54, 56, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "hat_crown", "shape": "cyl", "parent": "craft_hat", "pos": [0, -10, 0], "size": [28, 35, 44], "mat": "gummy", "color": "$secondary"},
+      {"id": "hat_band", "shape": "cyl", "parent": "craft_hat", "pos": [0, 6, 0], "size": [37, 38, 12], "mat": "gold", "color": "$accent"},
+      {"id": "hat_star", "shape": "star", "parent": "craft_hat", "pos": [0, 2, 38], "size": [13, 13, 6], "mat": "gold", "color": "#fff099"},
+      {"id": "hat_slot", "shape": "torus", "pos": [458, 326, 48], "size": [14, 38], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "loupe_dial", "shape": "group", "pos": [638, 224, 66], "rot": [0, 0, -45], "visible": false},
+      {"id": "loupe_rim", "shape": "torus", "parent": "loupe_dial", "pos": [0, -14, 0], "size": [26, 36], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "loupe_glass", "shape": "oval", "parent": "loupe_dial", "pos": [0, -14, 0], "size": [26, 26, 5], "mat": "frost", "color": "#b5ecff"},
+      {"id": "loupe_handle", "shape": "capsule", "parent": "loupe_dial", "pos": [0, 42, 0], "size": [8, 52], "mat": "wood", "color": "#b56c3b"},
+      {"id": "ruler_strip", "shape": "box", "pos": [610, 480, 56], "size": [430, 26, 12], "bevel": 4, "mat": "wood", "color": "#f4cb5d"},
+      {"id": "measure_1", "shape": "star", "pos": [465, 480, 68], "size": [18, 18, 10], "mat": "glow", "color": "#ffe77a", "visible": false},
+      {"id": "measure_2", "shape": "star", "pos": [610, 480, 68], "size": [18, 18, 10], "mat": "glow", "color": "#ffe77a", "visible": false},
+      {"id": "measure_3", "shape": "star", "pos": [755, 480, 68], "size": [18, 18, 10], "mat": "glow", "color": "#ffe77a", "visible": false},
+      {"id": "fit_story_card", "shape": "card", "pos": [650, 232, 34], "size": [132, 99], "tex": "illus", "card": 1075, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1072,
+      "char": "助",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "按响小金铃来求助",
+      "verb": "tap",
+      "goal": {
+        "targets": ["help_bell"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "scale", "target": "help_bell", "to": [1.14, 0.88, 1.14], "dur": 0.25, "ease": "bounce"},
+        {"op": "move", "target": "little_dragon", "to": [458, 400, 26], "arc": 22, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hat_slot", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "help_bell", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1073,
+      "char": "得",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "送小礼帽来试戴",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "craft_hat", "to": "hat_slot", "snap_r": 110}],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "craft_hat", "to": [458, 326, 36], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "craft_hat", "to": [0, 0, 16], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "hat_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "loupe_dial", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "right", "pose": "look"},
+        {"op": "burst", "target": "craft_hat", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1074,
+      "char": "怎",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转放大镜看仔细",
+      "verb": "dial",
+      "goal": {
+        "node": "loupe_dial",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 55,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "craft_hat", "prop": "rotate", "to": [0, 0, -14]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "loupe_dial", "to": [0, 0, 55], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "craft_hat", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "measure_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "measure_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "measure_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "tint", "target": "ruler_strip", "color": "#ffd95e", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "loupe_dial", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1075,
+      "char": "够",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划动量尺把帽子变宽",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["measure_1", "measure_2", "measure_3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ff9b54"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "craft_hat", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "craft_hat", "to": [1.3, 1.22, 1.3], "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "craft_hat", "to": [458, 336, 34], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "hat_crown", "color": "#ff9a52", "glow": 0.35, "dur": 0.35},
+        {"op": "hide", "target": "loupe_dial", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "fit_story_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "anim", "target": "little_dragon", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "burst", "target": "craft_hat", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "craft_hat", "loop": "sway", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "fit_story_card", "style": "heart"},
+      {"op": "burst", "target": "little_dragon", "style": "flower"}
+    ]
+  }
+}

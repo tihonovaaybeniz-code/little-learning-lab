@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 258,
+  "title": "生日快乐",
+  "letters": "庆祝贺寿",
+  "backdrop": "desk",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f27488",
+    "secondary": "#6dc4b0",
+    "accent": "#ffd24c",
+    "ground": "#cf8d59",
+    "sky": "#f4c2b8"
+  },
+  "summary": "暖灯生日长桌拉起彩旗、转亮奶油蛋糕、划心愿贺卡再端长寿面。",
+  "stage": {
+    "nodes": [
+      {"id": "party_wall", "shape": "box", "pos": [640, 326, -64], "size": [620, 342, 20], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "wall_frame_top", "shape": "box", "pos": [640, 154, -52], "size": [640, 22, 34], "bevel": 8, "mat": "wood", "color": "#b86b42"},
+      {"id": "banquet_desk", "shape": "box", "pos": [640, 524, 12], "size": [640, 56, 140], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "hook_left", "shape": "cyl", "pos": [366, 176, 12], "size": [11, 11, 18], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "hook_right", "shape": "cyl", "pos": [854, 176, 12], "size": [11, 11, 18], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bunting_line", "shape": "group", "pos": [366, 176, 20], "scale": [0.38, 1, 1]},
+      {"id": "flag_cord", "shape": "capsule", "parent": "bunting_line", "pos": [244, 0, 0], "size": [5, 488], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "flag_1", "shape": "cone", "parent": "bunting_line", "pos": [122, 24, 4], "size": [36, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "$primary"},
+      {"id": "flag_2", "shape": "cone", "parent": "bunting_line", "pos": [244, 26, 4], "size": [36, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "$secondary"},
+      {"id": "flag_3", "shape": "cone", "parent": "bunting_line", "pos": [366, 24, 4], "size": [36, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "#ffae4c"},
+      {"id": "pull_tassel", "shape": "group", "pos": [551, 176, 36]},
+      {"id": "tassel_ring", "shape": "torus", "parent": "pull_tassel", "pos": [0, 0, 0], "size": [14, 22], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "tassel_star", "shape": "star", "parent": "pull_tassel", "pos": [0, 0, 6], "size": [14, 14, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "cake_base_ring", "shape": "cyl", "pos": [404, 484, 18], "size": [84, 52, 24], "mat": "gold", "color": "$accent", "shadow": true},
+      {"id": "cake_stand", "shape": "group", "pos": [404, 434, 24], "rot": [0, -45, 0]},
+      {"id": "cake_tier_bot", "shape": "cyl", "parent": "cake_stand", "pos": [0, 18, 0], "size": [68, 70, 42], "mat": "biscuit", "color": "#fff5e0"},
+      {"id": "cake_cream_ring", "shape": "torus", "parent": "cake_stand", "pos": [0, -2, 0], "size": [62, 72], "rot": [-90, 0, 0], "mat": "gummy", "color": "#fff9ec"},
+      {"id": "cake_tier_top", "shape": "cyl", "parent": "cake_stand", "pos": [0, -22, 0], "size": [48, 50, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "cake_berry_l", "shape": "oval", "parent": "cake_stand", "pos": [-24, -44, 16], "size": [9, 10, 9], "mat": "gummy", "color": "#ff4769"},
+      {"id": "cake_berry_r", "shape": "oval", "parent": "cake_stand", "pos": [24, -44, 16], "size": [9, 10, 9], "mat": "gummy", "color": "#52c4a8"},
+      {"id": "cake_candle_l", "shape": "cyl", "parent": "cake_stand", "pos": [-22, -52, 0], "size": [5, 5, 24], "mat": "gummy", "color": "#ffd059"},
+      {"id": "cake_candle_r", "shape": "cyl", "parent": "cake_stand", "pos": [22, -52, 0], "size": [5, 5, 24], "mat": "gummy", "color": "#6ec7b5"},
+      {"id": "cake_bow", "shape": "heart", "parent": "cake_stand", "pos": [0, 16, 68], "size": [16], "mat": "gold", "color": "$accent"},
+      {"id": "candle_star_l", "shape": "star", "parent": "cake_stand", "pos": [-22, -70, 0], "size": [13, 13, 8], "mat": "glow", "color": "#ffe15c", "visible": false},
+      {"id": "candle_star_r", "shape": "star", "parent": "cake_stand", "pos": [22, -70, 0], "size": [13, 13, 8], "mat": "glow", "color": "#ffe15c", "visible": false},
+      {"id": "card_easel", "shape": "box", "pos": [640, 436, -34], "size": [48, 122, 18], "bevel": 5, "mat": "wood", "color": "#a85c34", "shadow": true},
+      {"id": "card_frame", "shape": "box", "pos": [640, 306, -18], "size": [212, 138, 14], "bevel": 6, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "card_board", "shape": "box", "pos": [640, 306, -8], "size": [192, 118, 8], "bevel": 3, "mat": "biscuit", "color": "#fffbf0"},
+      {"id": "draw_dot_1", "shape": "heart", "pos": [576, 326, 8], "size": [15], "mat": "gummy", "color": "#f2a0b2"},
+      {"id": "draw_dot_2", "shape": "star", "pos": [640, 268, 8], "size": [16, 16, 10], "mat": "gold", "color": "#f5cb73"},
+      {"id": "draw_dot_3", "shape": "heart", "pos": [704, 326, 8], "size": [15], "mat": "gummy", "color": "#8cd4c3"},
+      {"id": "card_art", "shape": "card", "pos": [640, 306, 4], "size": [120, 90], "tex": "illus", "card": 1034, "visible": false},
+      {"id": "noodle_mat", "shape": "cyl", "pos": [640, 492, 46], "size": [56, 60, 8], "rot": [10, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "noodle_bowl", "shape": "group", "pos": [880, 464, 50], "shadow": true},
+      {"id": "bowl_cup", "shape": "cyl", "parent": "noodle_bowl", "pos": [0, 12, 0], "size": [60, 36, 40], "mat": "gummy", "color": "#e65245"},
+      {"id": "noodle_mound", "shape": "oval", "parent": "noodle_bowl", "pos": [0, -8, 2], "size": [50, 18, 46], "mat": "biscuit", "color": "#ffefa8"},
+      {"id": "noodle_egg", "shape": "oval", "parent": "noodle_bowl", "pos": [-14, -18, 18], "size": [16, 9, 14], "mat": "gold", "color": "$accent"},
+      {"id": "noodle_veggie", "shape": "oval", "parent": "noodle_bowl", "pos": [18, -17, 18], "size": [15, 8, 12], "rot": [0, 0, 18], "mat": "leaf", "color": "#52bd68"},
+      {"id": "chopsticks", "shape": "capsule", "parent": "noodle_bowl", "pos": [28, -24, 18], "size": [4, 78], "rot": [0, 0, 68], "mat": "wood", "color": "#9c522c"},
+      {"id": "steam_puff", "shape": "oval", "pos": [640, 412, 54], "size": [18, 14, 12], "mat": "frost", "color": "#fff9ed", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1032,
+      "char": "庆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉起彩色拉花",
+      "verb": "slide",
+      "goal": {
+        "node": "pull_tassel",
+        "axis": "right",
+        "dist": 303,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "bunting_line", "prop": "scale", "to": [1, 1, 1]}]
+      },
+      "effects": [
+        {"op": "move", "target": "pull_tassel", "to": [854, 176, 36], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "bunting_line", "to": [1, 1, 1], "dur": 0.25},
+        {"op": "anim", "target": "flag_2", "loop": "sway", "amp": 6.0, "speed": 2.4},
+        {"op": "tint", "target": "cake_base_ring", "color": "#ffe169", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "pull_tassel", "style": "flower"}
+      ]
+    },
+    {
+      "card": 1033,
+      "char": "祝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一转，点亮八音盒蛋糕",
+      "verb": "dial",
+      "goal": {
+        "node": "cake_stand",
+        "axis": "y",
+        "from_deg": -45,
+        "to_deg": 30,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [{"target": "cake_bow", "prop": "glow", "to": 1.2}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cake_stand", "to": [0, 30, 0], "dur": 0.38, "ease": "bounce"},
+        {"op": "show", "target": "candle_star_l", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "candle_star_r", "pop": true, "dur": 0.32, "delay": 0.1},
+        {"op": "anim", "target": "candle_star_l", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+        {"op": "anim", "target": "candle_star_r", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+        {"op": "scale", "target": "card_frame", "to": [1.04, 1.04, 1.04], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "cake_stand", "style": "star"}
+      ]
+    },
+    {
+      "card": 1034,
+      "char": "贺",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出心愿贺卡",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["draw_dot_1", "draw_dot_2", "draw_dot_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ff7391"
+      },
+      "effects": [
+        {"op": "hide", "target": "draw_dot_1", "pop": true, "dur": 0.22},
+        {"op": "hide", "target": "draw_dot_3", "pop": true, "dur": 0.22},
+        {"op": "move", "target": "draw_dot_2", "to": [640, 228, 8], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "card_art", "pop": true, "dur": 0.38, "delay": 0.08},
+        {"op": "tint", "target": "noodle_mat", "color": "#ffe275", "glow": 0.95, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "card_art", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1035,
+      "char": "寿",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "端上暖暖的寿面",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "noodle_bowl", "to": "noodle_mat", "snap_r": 108}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "noodle_bowl", "to": [640, 464, 50], "arc": 54, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "noodle_mat", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "steam_puff", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "steam_puff", "loop": "bob", "amp": 7.0, "speed": 2.2},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "noodle_bowl", "style": "steam"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "cake_stand", "loop": "sway", "amp": 4.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "card_art", "style": "flower"}
+    ]
+  }
+}

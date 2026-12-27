@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 34,
+  "title": "搭座高塔",
+  "letters": "高低长短",
+  "backdrop": "land04",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f06c5b",
+    "secondary": "#4c8fd6",
+    "accent": "#ffcb57",
+    "ground": "#d9a973",
+    "sky": "#62ba8c"
+  },
+  "summary": "暖木沙盘叠上高塔尖顶，点亮低矮小屋冒炊烟，推开长长蒸汽小火车并接长木头短轨道。",
+  "stage": {
+    "nodes": [
+      {"id": "play_board", "shape": "box", "pos": [640, 502, -6], "size": [638, 32, 168], "bevel": 10, "mat": "wood", "color": "#e2b480", "shadow": true},
+      {"id": "town_terrace", "shape": "box", "pos": [570, 444, -44], "size": [500, 86, 86], "bevel": 10, "mat": "wood", "color": "#d6a06c", "shadow": true},
+      {"id": "tower_tier1", "shape": "box", "pos": [368, 372, -26], "size": [98, 58, 68], "bevel": 9, "mat": "gummy", "color": "#3e82cc", "shadow": true},
+      {"id": "tower_tier2", "shape": "box", "pos": [368, 316, -26], "size": [78, 54, 58], "bevel": 8, "mat": "gummy", "color": "#599ce0"},
+      {"id": "tower_win", "shape": "oval", "pos": [368, 316, 5], "size": [14, 16, 6], "mat": "glow", "color": "#ffe07a"},
+      {"id": "tower_tier3", "shape": "cyl", "pos": [368, 266, -26], "size": [30, 32, 48], "mat": "gummy", "color": "#7bb8f2"},
+      {"id": "tower_slot", "shape": "torus", "pos": [368, 240, -24], "size": [20, 30], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "spire_stand", "shape": "cyl", "pos": [758, 376, -22], "size": [36, 42, 50], "mat": "wood", "color": "#c88a52", "shadow": true},
+      {"id": "tower_spire", "shape": "group", "pos": [758, 308, -18], "shadow": true},
+      {"id": "spire_brim", "shape": "cyl", "parent": "tower_spire", "pos": [0, 36, 0], "size": [36, 38, 10], "mat": "gold", "color": "#f5be4e"},
+      {"id": "spire_cone", "shape": "cone", "parent": "tower_spire", "pos": [0, 4, 0], "size": [33, 60], "mat": "gummy", "color": "$primary"},
+      {"id": "spire_star", "shape": "star", "parent": "tower_spire", "pos": [0, -32, 4], "size": [18, 18, 11], "mat": "gold", "color": "$accent"},
+      {"id": "house_grp", "shape": "group", "pos": [564, 368, -22], "shadow": true},
+      {"id": "house_wall", "shape": "box", "parent": "house_grp", "pos": [0, 6, 0], "size": [92, 54, 58], "bevel": 9, "mat": "biscuit", "color": "#fff3dc"},
+      {"id": "house_roof", "shape": "cone", "parent": "house_grp", "pos": [0, -34, 0], "size": [64, 40], "mat": "gummy", "color": "#e3744b"},
+      {"id": "house_chimney", "shape": "cyl", "parent": "house_grp", "pos": [24, -40, -6], "size": [8, 9, 22], "mat": "gummy", "color": "#c95944"},
+      {"id": "chimney_smoke", "shape": "oval", "parent": "house_grp", "pos": [26, -58, -4], "size": [14, 11, 12], "mat": "biscuit", "color": "#eef7fc", "visible": false},
+      {"id": "house_win", "shape": "box", "parent": "house_grp", "pos": [-18, 6, 31], "size": [24, 24, 6], "bevel": 2, "mat": "frost", "color": "#779ac4"},
+      {"id": "house_shutter", "shape": "box", "parent": "house_grp", "pos": [-18, 6, 36], "size": [26, 26, 6], "bevel": 2, "mat": "wood", "color": "#d67a42"},
+      {"id": "house_door", "shape": "box", "parent": "house_grp", "pos": [20, 14, 31], "size": [22, 36, 6], "bevel": 2, "mat": "wood", "color": "#a66339"},
+      {"id": "house_bush", "shape": "oval", "parent": "house_grp", "pos": [56, 20, 8], "size": [18, 13, 14], "mat": "leaf", "color": "$sky"},
+      {"id": "track_left", "shape": "box", "pos": [456, 480, 38], "size": [296, 12, 46], "bevel": 4, "mat": "wood", "color": "#b36a36"},
+      {"id": "rail_signal", "shape": "cyl", "pos": [618, 452, 16], "size": [5, 7, 68], "mat": "wood", "color": "#9e653a"},
+      {"id": "signal_lamp", "shape": "oval", "pos": [618, 412, 18], "size": [11, 11, 11], "mat": "glow", "color": "#e86e54"},
+      {"id": "train_grp", "shape": "group", "pos": [434, 446, 42], "shadow": true},
+      {"id": "loco_boiler", "shape": "cyl", "parent": "train_grp", "pos": [72, -2, 0], "size": [19, 19, 54], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "loco_front", "shape": "oval", "parent": "train_grp", "pos": [99, -2, 0], "size": [10, 17, 17], "mat": "gold", "color": "$accent"},
+      {"id": "loco_cab", "shape": "box", "parent": "train_grp", "pos": [32, -10, 0], "size": [36, 44, 40], "bevel": 8, "mat": "gold", "color": "$accent"},
+      {"id": "loco_chimney", "shape": "cyl", "parent": "train_grp", "pos": [84, -28, 0], "size": [10, 7, 22], "mat": "gummy", "color": "#d45242"},
+      {"id": "car_1", "shape": "box", "parent": "train_grp", "pos": [-26, -4, 0], "size": [54, 34, 38], "bevel": 8, "mat": "gummy", "color": "$secondary"},
+      {"id": "car_2", "shape": "box", "parent": "train_grp", "pos": [-94, -4, 0], "size": [54, 34, 38], "bevel": 8, "mat": "gummy", "color": "$sky"},
+      {"id": "wheel_1", "shape": "cyl", "parent": "train_grp", "pos": [82, 17, 20], "size": [12, 12, 12], "rot": [90, 0, 0], "mat": "gummy", "color": "#613e2a"},
+      {"id": "wheel_2", "shape": "cyl", "parent": "train_grp", "pos": [34, 17, 20], "size": [12, 12, 12], "rot": [90, 0, 0], "mat": "gummy", "color": "#613e2a"},
+      {"id": "wheel_3", "shape": "cyl", "parent": "train_grp", "pos": [-26, 17, 20], "size": [12, 12, 12], "rot": [90, 0, 0], "mat": "gummy", "color": "#613e2a"},
+      {"id": "wheel_4", "shape": "cyl", "parent": "train_grp", "pos": [-94, 17, 20], "size": [12, 12, 12], "rot": [90, 0, 0], "mat": "gummy", "color": "#613e2a"},
+      {"id": "gap_tracks", "shape": "group", "pos": [776, 480, 38], "visible": false},
+      {"id": "trk_1", "shape": "box", "parent": "gap_tracks", "pos": [-110, 0, 0], "size": [104, 12, 46], "bevel": 4, "mat": "wood", "color": "#7f94ad"},
+      {"id": "trk_2", "shape": "box", "parent": "gap_tracks", "pos": [0, 0, 0], "size": [104, 12, 46], "bevel": 4, "mat": "wood", "color": "#7f94ad"},
+      {"id": "trk_3", "shape": "box", "parent": "gap_tracks", "pos": [110, 0, 0], "size": [104, 12, 46], "bevel": 4, "mat": "wood", "color": "#7f94ad"},
+      {"id": "story_pic", "shape": "card", "pos": [852, 220, 18], "size": [136, 102], "tex": "illus", "card": 139, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 136,
+      "char": "高",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "叠上塔顶让塔变高",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "tower_spire", "to": "tower_slot", "snap_r": 108, "drop_offset": [0, -39, 0]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "tower_spire", "to": [368, 201, -24], "arc": 72, "dur": 0.42, "ease": "bounce"},
+        {"op": "hide", "target": "tower_slot", "pop": true, "dur": 0.22},
+        {"op": "anim", "target": "spire_star", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "tint", "target": "house_shutter", "color": "#e88b4f", "glow": 0.3, "dur": 0.35},
+        {"op": "burst", "target": "tower_spire", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 137,
+      "char": "低",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮低矮的小屋",
+      "verb": "tap",
+      "goal": {
+        "targets": ["house_grp"],
+        "decoys": ["tower_spire"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "house_shutter", "to": [-34, 6, 41], "dur": 0.36, "ease": "out"},
+        {"op": "rotate", "target": "house_shutter", "to": [0, 66, 0], "dur": 0.36, "ease": "out"},
+        {"op": "tint", "target": "house_win", "color": "#ffcf4a", "glow": 1.2, "dur": 0.38},
+        {"op": "show", "target": "chimney_smoke", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "move", "target": "chimney_smoke", "to": [28, -74, -4], "dur": 0.4, "delay": 0.12, "ease": "out"},
+        {"op": "anim", "target": "chimney_smoke", "loop": "bob", "amp": 4.5, "speed": 2.2},
+        {"op": "scale", "target": "house_bush", "to": [1.22, 1.18, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "signal_lamp", "color": "#45cf7d", "glow": 1.1, "dur": 0.35},
+        {"op": "scale", "target": "signal_lamp", "to": [1.28, 1.28, 1.28], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "signal_lamp", "loop": "pulse", "amp": 0.16, "speed": 3.2},
+        {"op": "burst", "target": "house_grp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 138,
+      "char": "长",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推着长长的火车开来",
+      "verb": "slide",
+      "goal": {
+        "node": "train_grp",
+        "axis": "right",
+        "dist": 96,
+        "threshold": 0.52,
+        "hit_r": 92,
+        "follow": [{"target": "loco_chimney", "prop": "scale", "to": [1.14, 1.24, 1.14]}]
+      },
+      "effects": [
+        {"op": "move", "target": "train_grp", "to": [530, 446, 42], "dur": 0.38, "ease": "out"},
+        {"op": "show", "target": "gap_tracks", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "burst", "target": "loco_chimney", "style": "steam"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 139,
+      "char": "短",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划一划，接长木头轨道",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["trk_1", "trk_2", "trk_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "tint", "target": "trk_1", "color": "#b36a36", "glow": 0.32, "dur": 0.3},
+        {"op": "tint", "target": "trk_2", "color": "#b36a36", "glow": 0.32, "dur": 0.3},
+        {"op": "tint", "target": "trk_3", "color": "#b36a36", "glow": 0.32, "dur": 0.3},
+        {"op": "scale", "target": "gap_tracks", "to": [1.03, 1.14, 1.03], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "train_grp", "to": [818, 446, 42], "dur": 0.95, "delay": 0.12, "ease": "in_out"},
+        {"op": "burst", "target": "loco_chimney", "style": "steam", "delay": 0.3},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.42, "delay": 0.35},
+        {"op": "burst", "target": "trk_2", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "spire_star", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "anim", "target": "train_grp", "loop": "bob", "amp": 3.5, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

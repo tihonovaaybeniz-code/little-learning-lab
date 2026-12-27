@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 94,
+  "title": "旅行日记",
+  "letters": "旅行回到",
+  "backdrop": "land10",
+  "mood": "sunset",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb6d54",
+    "secondary": "#5b8ec9",
+    "accent": "#ffc64a",
+    "ground": "#c88a55",
+    "sky": "#f7b88b"
+  },
+  "summary": "点亮木架旅行图启程、把水壶相机装进小背包、拨钟傍晚亮灯，再推小车准时到家。",
+  "stage": {
+    "nodes": [
+      {"id": "driveway_base", "shape": "box", "pos": [640, 486, -8], "size": [636, 40, 96], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "road_stripe_l", "shape": "box", "pos": [485, 480, 40], "size": [68, 8, 6], "bevel": 2, "mat": "biscuit", "color": "#fff2d6"},
+      {"id": "road_stripe_r", "shape": "box", "pos": [665, 480, 40], "size": [68, 8, 6], "bevel": 2, "mat": "biscuit", "color": "#fff2d6"},
+      {"id": "yard_lawn", "shape": "box", "pos": [640, 444, -22], "size": [610, 48, 48], "bevel": 12, "mat": "leaf", "color": "#77bf68"},
+
+      {"id": "map_board", "shape": "group", "pos": [400, 276, -12], "shadow": true},
+      {"id": "map_leg_l", "shape": "capsule", "parent": "map_board", "pos": [-78, 106, -4], "size": [8, 114], "rot": [0, 0, 6], "mat": "wood", "color": "#a36136"},
+      {"id": "map_leg_r", "shape": "capsule", "parent": "map_board", "pos": [78, 106, -4], "size": [8, 114], "rot": [0, 0, -6], "mat": "wood", "color": "#a36136"},
+      {"id": "map_frame", "shape": "box", "parent": "map_board", "pos": [0, 0, 0], "size": [216, 134, 18], "bevel": 7, "mat": "wood", "color": "#be7742"},
+      {"id": "map_illus", "shape": "card", "parent": "map_board", "pos": [0, 0, 12], "size": [148, 111], "tex": "illus", "card": 376},
+      {"id": "trip_pin_1", "shape": "star", "pos": [338, 286, 30], "size": [21, 21, 11], "mat": "gummy", "color": "$primary"},
+      {"id": "trip_pin_2", "shape": "star", "pos": [462, 246, 30], "size": [21, 21, 11], "mat": "gummy", "color": "$secondary"},
+
+      {"id": "pack_bag", "shape": "group", "pos": [648, 398, 22], "shadow": true},
+      {"id": "bag_body", "shape": "box", "parent": "pack_bag", "pos": [0, 4, 0], "size": [74, 72, 38], "bevel": 16, "mat": "gummy", "color": "#4bc0ae"},
+      {"id": "bag_flap", "shape": "oval", "parent": "pack_bag", "pos": [0, -24, 6], "size": [36, 18, 20], "mat": "biscuit", "color": "#fff3d6"},
+      {"id": "bag_handle", "shape": "torus", "parent": "pack_bag", "pos": [0, -40, 0], "size": [7, 13], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bag_pocket", "shape": "box", "parent": "pack_bag", "pos": [0, 18, 20], "size": [48, 26, 12], "bevel": 5, "mat": "gold", "color": "$accent"},
+
+      {"id": "item_bottle", "shape": "cyl", "pos": [442, 412, 38], "size": [13, 16, 48], "mat": "gummy", "color": "#5cb8ff", "shadow": true, "visible": false},
+      {"id": "item_cam", "shape": "group", "pos": [538, 418, 38], "shadow": true, "visible": false},
+      {"id": "cam_body", "shape": "box", "parent": "item_cam", "pos": [0, 0, 0], "size": [48, 34, 22], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "cam_lens", "shape": "cyl", "parent": "item_cam", "pos": [4, 2, 12], "size": [11, 11, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+
+      {"id": "clock_post", "shape": "cyl", "pos": [734, 382, -4], "size": [9, 13, 134], "mat": "wood", "color": "#a86438", "shadow": true},
+      {"id": "clock_face", "shape": "cyl", "parent": "clock_post", "pos": [0, -96, 10], "size": [48, 48, 14], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff7e2"},
+      {"id": "clock_rim", "shape": "torus", "parent": "clock_post", "pos": [0, -96, 16], "size": [44, 54], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "clock_hand", "shape": "group", "pos": [734, 286, 26], "rot": [0, 0, -30]},
+      {"id": "hand_bar", "shape": "capsule", "parent": "clock_hand", "pos": [0, -16, 0], "size": [5, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "hand_pin", "shape": "oval", "parent": "clock_hand", "pos": [0, 0, 4], "size": [9, 9, 7], "mat": "gold", "color": "#d98d2b"},
+
+      {"id": "home_house", "shape": "group", "pos": [892, 392, -6], "shadow": true},
+      {"id": "home_base", "shape": "box", "parent": "home_house", "pos": [0, 56, 4], "size": [148, 18, 68], "bevel": 6, "mat": "wood", "color": "#ba7948"},
+      {"id": "home_wall", "shape": "box", "parent": "home_house", "pos": [0, 8, 0], "size": [134, 84, 58], "bevel": 10, "mat": "biscuit", "color": "#ffeed1"},
+      {"id": "home_roof", "shape": "cone", "parent": "home_house", "pos": [0, -60, 0], "size": [96, 62], "scale": [1.0, 1.0, 0.5], "mat": "gummy", "color": "$primary"},
+      {"id": "home_door", "shape": "box", "parent": "home_house", "pos": [-28, 24, 30], "size": [34, 52, 8], "bevel": 3, "mat": "wood", "color": "#b36938"},
+      {"id": "home_win", "shape": "box", "parent": "home_house", "pos": [28, 6, 30], "size": [38, 34, 8], "bevel": 3, "mat": "frost", "color": "#8fc6eb"},
+      {"id": "home_heart", "shape": "heart", "parent": "home_house", "pos": [0, -98, 24], "size": [20], "mat": "gummy", "color": "#ff7386", "visible": false},
+      {"id": "home_lamp", "shape": "oval", "pos": [842, 392, 34], "size": [14, 14, 10], "mat": "glow", "color": "#ffe675", "visible": false},
+
+      {"id": "home_car", "shape": "group", "pos": [340, 456, 44], "shadow": true},
+      {"id": "car_body", "shape": "box", "parent": "home_car", "pos": [0, 4, 0], "size": [118, 34, 46], "bevel": 13, "mat": "gummy", "color": "$primary"},
+      {"id": "car_top", "shape": "box", "parent": "home_car", "pos": [-6, -20, -2], "size": [68, 26, 40], "bevel": 11, "mat": "gummy", "color": "#ff8c70"},
+      {"id": "car_win", "shape": "box", "parent": "home_car", "pos": [-4, -19, 19], "size": [52, 16, 6], "bevel": 2, "mat": "frost", "color": "#b8ebff"},
+      {"id": "car_wheel_l", "shape": "cyl", "parent": "home_car", "pos": [-34, 20, 22], "size": [15, 15, 12], "rot": [90, 0, 0], "mat": "slot", "color": "#47322d"},
+      {"id": "car_wheel_r", "shape": "cyl", "parent": "home_car", "pos": [34, 20, 22], "size": [15, 15, 12], "rot": [90, 0, 0], "mat": "slot", "color": "#47322d"},
+      {"id": "car_light", "shape": "oval", "parent": "home_car", "pos": [57, 4, 10], "size": [9, 9, 8], "mat": "glow", "color": "#ffe875"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 376,
+      "char": "旅",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮地图去旅行",
+      "verb": "tap",
+      "goal": {
+        "targets": ["trip_pin_1", "trip_pin_2"],
+        "order": "any",
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "scale", "target": "trip_pin_1", "to": [1.26, 1.26, 1.26], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "trip_pin_2", "to": [1.26, 1.26, 1.26], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "trip_pin_1", "color": "#ffe15c", "glow": 1.0, "dur": 0.35},
+        {"op": "tint", "target": "trip_pin_2", "color": "#ffe15c", "glow": 1.0, "dur": 0.35},
+        {"op": "scale", "target": "pack_bag", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "item_bottle", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "item_cam", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "map_board", "style": "star"}
+      ]
+    },
+    {
+      "card": 377,
+      "char": "行",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "装好小小行李包",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "item_bottle", "to": "pack_bag", "snap_r": 105, "hide_on_drop": true},
+          {"node": "item_cam", "to": "pack_bag", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "pack_bag", "to": [334, 400, 44], "arc": 56, "dur": 0.45, "ease": "bounce"},
+        {"op": "scale", "target": "pack_bag", "to": [0.54, 0.54, 0.54], "dur": 0.4, "ease": "out"},
+        {"op": "tint", "target": "clock_rim", "color": "#ffe05c", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "pack_bag", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 378,
+      "char": "回",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "把时钟拨到傍晚回家",
+      "verb": "dial",
+      "goal": {
+        "node": "clock_hand",
+        "axis": "z",
+        "from_deg": -30,
+        "to_deg": 135,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "home_win", "prop": "glow", "to": 1.15},
+          {"target": "clock_rim", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "clock_hand", "to": [0, 0, 135], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "home_win", "color": "#ffe169", "glow": 1.15, "dur": 0.35},
+        {"op": "tint", "target": "car_light", "color": "#fff08a", "glow": 1.25, "dur": 0.35},
+        {"op": "show", "target": "home_lamp", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "home_lamp", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 379,
+      "char": "到",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "推小车准时到家",
+      "verb": "slide",
+      "goal": {
+        "node": "home_car",
+        "axis": "right",
+        "dist": 360,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "pack_bag", "prop": "move", "to": [694, 400, 44]},
+          {"target": "car_light", "prop": "glow", "to": 1.35},
+          {"target": "home_lamp", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "home_car", "to": [700, 456, 44], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "pack_bag", "to": [694, 400, 44], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "home_heart", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "anim", "target": "home_heart", "loop": "bob", "amp": 6.0, "speed": 2.4},
+        {"op": "burst", "target": "home_house", "style": "heart"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "home_lamp", "loop": "pulse", "amp": 0.15, "speed": 2.4},
+      {"op": "anim", "target": "trip_pin_2", "loop": "spin", "amp": 12.0, "speed": 1.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "home_heart", "style": "flower"}
+    ]
+  }
+}

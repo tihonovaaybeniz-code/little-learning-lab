@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 255,
+  "title": "上门拜年",
+  "letters": "团聚拜访",
+  "backdrop": "land26",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e5453c",
+    "secondary": "#de9552",
+    "accent": "#ffd14d",
+    "ground": "#b86d3e",
+    "sky": "#fff0d6"
+  },
+  "summary": "灯会小院摆团圆果盘、点亮围坐灯凳、转福娃木偶拜年再推门访邻。",
+  "stage": {
+    "nodes": [
+      {"id": "side_stand", "shape": "cyl", "pos": [305, 466, -4], "size": [54, 46, 72], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "fruit_tray", "shape": "group", "pos": [305, 396, 16], "shadow": true},
+      {"id": "tray_foot", "shape": "cyl", "parent": "fruit_tray", "pos": [0, 26, 0], "size": [24, 34, 16], "mat": "gold", "color": "$accent"},
+      {"id": "tray_bowl", "shape": "cyl", "parent": "fruit_tray", "pos": [0, 12, 2], "size": [58, 36, 20], "rot": [14, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "tray_rim", "shape": "torus", "parent": "fruit_tray", "pos": [0, 2, 4], "size": [50, 58], "rot": [-76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "fruit_orange", "shape": "oval", "parent": "fruit_tray", "pos": [-24, -10, 12], "size": [21, 15, 20], "mat": "gummy", "color": "#ff851b"},
+      {"id": "orange_leaf", "shape": "oval", "parent": "fruit_tray", "pos": [-22, -26, 14], "size": [12, 5, 4], "rot": [0, 0, -28], "mat": "leaf", "color": "#43b856"},
+      {"id": "fruit_apple", "shape": "oval", "parent": "fruit_tray", "pos": [24, -12, 12], "size": [19, 20, 19], "mat": "gummy", "color": "#e84848"},
+      {"id": "apple_stem", "shape": "capsule", "parent": "fruit_tray", "pos": [24, -33, 12], "size": [3, 12], "rot": [0, 0, 14], "mat": "wood", "color": "#7a4424"},
+      {"id": "fruit_peach", "shape": "oval", "parent": "fruit_tray", "pos": [0, -22, 18], "size": [18, 22, 18], "mat": "gummy", "color": "#ff7e9d"},
+      {"id": "peach_leaf", "shape": "oval", "parent": "fruit_tray", "pos": [12, -37, 20], "size": [13, 6, 4], "rot": [0, 0, 28], "mat": "leaf", "color": "#4bc25c"},
+      {"id": "round_table", "shape": "group", "pos": [540, 444, -12], "shadow": true},
+      {"id": "table_top", "shape": "cyl", "parent": "round_table", "pos": [0, -22, 0], "size": [106, 102, 18], "rot": [14, 0, 0], "mat": "wood", "color": "$secondary"},
+      {"id": "table_apron", "shape": "cyl", "parent": "round_table", "pos": [0, -6, 0], "size": [74, 62, 16], "rot": [14, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "table_leg", "shape": "cyl", "parent": "round_table", "pos": [0, 24, -4], "size": [26, 56, 68], "mat": "wood", "color": "#a85c34"},
+      {"id": "platter_slot", "shape": "cyl", "pos": [540, 409, -6], "size": [46, 48, 5], "rot": [14, 0, 0], "mat": "glow", "color": "#ffe27a"},
+      {"id": "stool_left", "shape": "group", "pos": [422, 480, 42], "shadow": true},
+      {"id": "stool_l_seat", "shape": "cyl", "parent": "stool_left", "pos": [0, -14, 0], "size": [36, 36, 14], "rot": [14, 0, 0], "mat": "gummy", "color": "#f26b54"},
+      {"id": "stool_l_base", "shape": "cyl", "parent": "stool_left", "pos": [0, 6, -2], "size": [28, 34, 32], "mat": "wood", "color": "#a85c34"},
+      {"id": "stool_right", "shape": "group", "pos": [658, 480, 42], "shadow": true},
+      {"id": "stool_r_seat", "shape": "cyl", "parent": "stool_right", "pos": [0, -14, 0], "size": [36, 36, 14], "rot": [14, 0, 0], "mat": "gummy", "color": "#f26b54"},
+      {"id": "stool_r_base", "shape": "cyl", "parent": "stool_right", "pos": [0, 6, -2], "size": [28, 34, 32], "mat": "wood", "color": "#a85c34"},
+      {"id": "lantern_stand", "shape": "group", "pos": [895, 344, -22], "shadow": true},
+      {"id": "lantern_base", "shape": "cyl", "parent": "lantern_stand", "pos": [35, 148, -4], "size": [24, 34, 20], "mat": "wood", "color": "#7a3b24"},
+      {"id": "lantern_post", "shape": "cyl", "parent": "lantern_stand", "pos": [35, 10, -4], "size": [11, 14, 276], "mat": "wood", "color": "#9c5232"},
+      {"id": "lantern_arm", "shape": "capsule", "parent": "lantern_stand", "pos": [0, -126, 0], "size": [8, 86], "rot": [0, 0, 90], "mat": "wood", "color": "#b06038"},
+      {"id": "yard_lantern", "shape": "group", "parent": "lantern_stand", "pos": [-35, -126, 6]},
+      {"id": "lantern_cap", "shape": "cyl", "parent": "yard_lantern", "pos": [0, 12, 0], "size": [16, 22, 8], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_body", "shape": "oval", "parent": "yard_lantern", "pos": [0, 38, 0], "size": [30, 25, 28], "mat": "glow", "color": "#f25840"},
+      {"id": "lantern_tassel", "shape": "cone", "parent": "yard_lantern", "pos": [0, 74, 0], "size": [11, 26], "mat": "gummy", "color": "$accent"},
+      {"id": "bow_puppet", "shape": "group", "pos": [730, 462, 46], "rot": [0, 0, 0], "shadow": true, "visible": false},
+      {"id": "puppet_robe", "shape": "cyl", "parent": "bow_puppet", "pos": [0, 14, 0], "size": [20, 30, 52], "mat": "gummy", "color": "$primary"},
+      {"id": "puppet_head", "shape": "oval", "face": "smile", "parent": "bow_puppet", "pos": [0, -28, 2], "size": [23, 22, 22], "mat": "biscuit", "color": "#ffe2c4"},
+      {"id": "puppet_hat", "shape": "oval", "parent": "bow_puppet", "pos": [0, -46, 0], "size": [21, 10, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "puppet_hands", "shape": "oval", "parent": "bow_puppet", "pos": [0, 10, 24], "size": [18, 12, 12], "mat": "gold", "color": "$accent"},
+      {"id": "greet_star", "shape": "star", "pos": [718, 368, 52], "size": [22, 22, 12], "mat": "glow", "color": "#ffe168", "visible": false},
+      {"id": "gate_frame", "shape": "box", "pos": [832, 414, -10], "size": [140, 176, 22], "bevel": 9, "mat": "wood", "color": "#8f452c", "shadow": true, "visible": false},
+      {"id": "door_inner", "shape": "box", "pos": [832, 420, 4], "size": [114, 156, 10], "bevel": 4, "mat": "glow", "color": "#ffe7a8", "visible": false},
+      {"id": "red_door", "shape": "group", "pos": [832, 420, 22], "shadow": true, "visible": false},
+      {"id": "door_slab", "shape": "box", "parent": "red_door", "pos": [0, 0, 0], "size": [118, 158, 16], "bevel": 6, "mat": "wood", "color": "#cf3d32"},
+      {"id": "door_ring", "shape": "torus", "parent": "red_door", "pos": [-24, 6, 12], "size": [10, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "neighbor_pic", "shape": "card", "pos": [832, 414, 34], "size": [116, 87], "tex": "illus", "card": 1023, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1020,
+      "char": "团",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "摆好团圆果盘",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "fruit_tray", "to": "platter_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "fruit_tray", "to": [540, 384, 10], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "platter_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "round_table", "to": [1.04, 1.04, 1.04], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "lantern_body", "color": "#ff9648", "glow": 1.0, "dur": 0.35},
+        {"op": "burst", "target": "fruit_tray", "style": "star"}
+      ]
+    },
+    {
+      "card": 1021,
+      "char": "聚",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮小凳子来围坐",
+      "verb": "tap",
+      "goal": {
+        "targets": ["stool_left", "stool_right"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "move", "target": "stool_left", "to": [440, 476, 42], "arc": 24, "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "stool_right", "to": [640, 476, 42], "arc": 24, "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "stool_l_seat", "color": "#ffd15c", "glow": 0.78, "dur": 0.35},
+        {"op": "tint", "target": "stool_r_seat", "color": "#ffd15c", "glow": 0.78, "dur": 0.35},
+        {"op": "show", "target": "bow_puppet", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "round_table", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1022,
+      "char": "拜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转木偶拜年",
+      "verb": "dial",
+      "goal": {
+        "node": "bow_puppet",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -38,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [{"target": "lantern_body", "prop": "glow", "to": 1.3}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "bow_puppet", "to": [0, 0, -38], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "greet_star", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "yard_lantern", "loop": "sway", "amp": 5.0, "speed": 2.2},
+        {"op": "show", "target": "gate_frame", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "door_inner", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "red_door", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "greet_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 1023,
+      "char": "访",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开邻居的红木门",
+      "verb": "slide",
+      "goal": {
+        "node": "red_door",
+        "axis": "right",
+        "dist": 132,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "door_inner", "prop": "glow", "to": 1.25},
+          {"target": "door_ring", "prop": "rotate", "to": [0, 0, 26]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "red_door", "to": [964, 420, 22], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "neighbor_pic", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "greet_star", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "neighbor_pic", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "fruit_tray", "loop": "bob", "amp": 4.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "round_table", "style": "flower"}
+    ]
+  }
+}

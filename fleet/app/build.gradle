@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'cn.windfleet.island'
+    compileSdk 36
+    defaultConfig {
+        // 开源版使用独立应用标识，已有的家庭存档仍由原应用管理。
+        applicationId 'org.littlelearninglab.fleet'
+        minSdk 24
+        targetSdk 36
+        versionCode 1
+        versionName '1.0.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    androidResources { noCompress 'ogg', 'webp' }
+}
+dependencies { testImplementation 'junit:junit:4.13.2' }

@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 144,
+  "title": "彩笔排队",
+  "letters": "铅蜡支张",
+  "backdrop": "land15",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26f4c",
+    "secondary": "#52c4b4",
+    "accent": "#ffd24a",
+    "ground": "#c98c54",
+    "sky": "#fffcf5"
+  },
+  "summary": "推开木铅笔盒盖唤出黄铅笔、排好胖蜡笔、欢快挑彩笔并划开一张新画纸。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_table", "shape": "box", "pos": [640, 424, -14], "size": [636, 26, 98], "bevel": 7, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "paper_board", "shape": "box", "pos": [640, 480, 26], "size": [612, 88, 20], "bevel": 6, "mat": "wood", "color": "#e6b984", "shadow": true},
+      {"id": "desk_leg_l", "shape": "capsule", "pos": [364, 550, 20], "size": [15, 68], "mat": "wood", "color": "#9f6234", "shadow": true},
+      {"id": "desk_leg_r", "shape": "capsule", "pos": [916, 550, 20], "size": [15, 68], "mat": "wood", "color": "#9f6234", "shadow": true},
+      {"id": "left_stand", "shape": "box", "pos": [408, 358, -14], "size": [172, 106, 56], "bevel": 8, "mat": "wood", "color": "#ba7d48", "shadow": true},
+      {"id": "pbox_body", "shape": "box", "pos": [408, 268, -12], "size": [168, 74, 52], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pbox_tray", "shape": "box", "pos": [408, 268, 12], "size": [146, 54, 6], "bevel": 2, "mat": "slot", "color": "#6b4831"},
+      {"id": "yellow_pencil", "shape": "group", "pos": [408, 268, 20], "rot": [0, 0, 90], "scale": [0.76, 0.76, 0.76]},
+      {"id": "pencil_body", "shape": "cyl", "parent": "yellow_pencil", "pos": [0, 6, 0], "size": [10, 10, 88], "mat": "gummy", "color": "$accent"},
+      {"id": "pencil_ferrule", "shape": "cyl", "parent": "yellow_pencil", "pos": [0, 54, 0], "size": [10.5, 10.5, 12], "mat": "gold", "color": "#f2c14e"},
+      {"id": "pencil_eraser", "shape": "cyl", "parent": "yellow_pencil", "pos": [0, 66, 0], "size": [10, 10, 14], "mat": "gummy", "color": "#ff9bb2"},
+      {"id": "pencil_wood", "shape": "cone", "parent": "yellow_pencil", "pos": [0, -52, 0], "size": [10, 28], "mat": "gummy", "color": "#f5d6a7"},
+      {"id": "pencil_lead", "shape": "cone", "parent": "yellow_pencil", "pos": [0, -64, 0], "size": [4, 11], "mat": "slot", "color": "#4a4340"},
+      {"id": "pbox_lid", "shape": "group", "pos": [408, 268, 28]},
+      {"id": "lid_plank", "shape": "box", "parent": "pbox_lid", "pos": [0, 0, 0], "size": [168, 72, 10], "bevel": 4, "mat": "wood", "color": "#e6b073"},
+      {"id": "lid_knob", "shape": "oval", "parent": "pbox_lid", "pos": [52, 0, 8], "size": [12, 16, 8], "mat": "gummy", "color": "$secondary"},
+      {"id": "crayon_tray", "shape": "box", "pos": [572, 403, -6], "size": [110, 16, 46], "bevel": 5, "mat": "wood", "color": "#e0a56a"},
+      {"id": "orange_crayon", "shape": "group", "pos": [572, 381, 4], "rot": [0, 0, 90]},
+      {"id": "crayon_body", "shape": "cyl", "parent": "orange_crayon", "pos": [0, 10, 0], "size": [14, 14, 78], "mat": "gummy", "color": "$primary"},
+      {"id": "crayon_wrap", "shape": "cyl", "parent": "orange_crayon", "pos": [0, 12, 0], "size": [15, 15, 42], "mat": "gummy", "color": "#fff3d6"},
+      {"id": "crayon_tip", "shape": "cone", "parent": "orange_crayon", "pos": [0, -40, 0], "size": [13, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "stand_base", "shape": "box", "pos": [804, 388, -10], "size": [306, 46, 68], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_step_1", "shape": "box", "pos": [696, 342, -6], "size": [84, 48, 52], "bevel": 7, "mat": "gummy", "color": "#f7c77c"},
+      {"id": "stand_step_2", "shape": "box", "pos": [804, 348, -6], "size": [84, 36, 52], "bevel": 6, "mat": "gummy", "color": "#f59d7a"},
+      {"id": "stand_step_3", "shape": "box", "pos": [912, 352, -6], "size": [84, 28, 52], "bevel": 5, "mat": "gummy", "color": "#89dcd0"},
+      {"id": "crayon_slot", "shape": "torus", "pos": [804, 288, 6], "size": [22, 32], "rot": [0, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "mint_brush", "shape": "group", "pos": [912, 282, 4]},
+      {"id": "mint_body", "shape": "cyl", "parent": "mint_brush", "pos": [0, 18, 0], "size": [11, 11, 86], "mat": "gummy", "color": "$secondary"},
+      {"id": "mint_ferrule", "shape": "cyl", "parent": "mint_brush", "pos": [0, -29, 0], "size": [11.5, 11.5, 14], "mat": "gold", "color": "$accent"},
+      {"id": "mint_belly", "shape": "oval", "parent": "mint_brush", "pos": [0, -45, 0], "size": [12, 15, 12], "mat": "gummy", "color": "#ff88a2"},
+      {"id": "mint_tip", "shape": "cone", "parent": "mint_brush", "pos": [0, -58, 0], "size": [8.5, 18], "mat": "gummy", "color": "#ff88a2"},
+      {"id": "folded_page", "shape": "box", "pos": [492, 480, 40], "size": [204, 68, 6], "bevel": 2, "mat": "gummy", "color": "$sky"},
+      {"id": "fold_flap", "shape": "box", "pos": [524, 478, 46], "size": [142, 64, 6], "bevel": 2, "rot": [0, 14, 0], "mat": "gummy", "color": "#f7efdf"},
+      {"id": "fresh_sheet", "shape": "box", "pos": [640, 480, 41], "size": [528, 70, 6], "bevel": 2, "mat": "gummy", "color": "$sky", "visible": false},
+      {"id": "paper_heart", "shape": "heart", "pos": [856, 480, 48], "size": [16], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "fold_dot_1", "shape": "star", "pos": [500, 480, 56], "size": [20, 20, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "fold_dot_2", "shape": "star", "pos": [640, 480, 56], "size": [20, 20, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "fold_dot_3", "shape": "star", "pos": [780, 480, 56], "size": [22, 22, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "parade_card", "shape": "card", "pos": [572, 326, 36], "size": [112, 84], "tex": "illus", "card": 579, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 576,
+      "char": "铅",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "推开盖子叫出铅笔",
+      "verb": "slide",
+      "goal": {
+        "node": "pbox_lid",
+        "axis": "right",
+        "dist": 136,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "yellow_pencil", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "yellow_pencil", "prop": "rotate", "to": [0, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "hide", "target": "pbox_lid", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "yellow_pencil", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "rotate", "target": "yellow_pencil", "to": [0, 0, 0], "dur": 0.2},
+        {"op": "move", "target": "yellow_pencil", "to": [696, 250, 4], "arc": 68, "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "crayon_slot", "pop": true, "delay": 0.2},
+        {"op": "burst", "target": "yellow_pencil", "style": "star"}
+      ]
+    },
+    {
+      "card": 577,
+      "char": "蜡",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "请蜡笔排好",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "orange_crayon", "to": "crayon_slot", "snap_r": 104, "drop_offset": [0, 0, 4]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "orange_crayon", "to": [804, 284, 4], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "orange_crayon", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "hide", "target": "crayon_slot", "pop": true, "dur": 0.2},
+        {"op": "anim", "target": "mint_brush", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "burst", "target": "orange_crayon", "style": "spark"}
+      ]
+    },
+    {
+      "card": 578,
+      "char": "支",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "挑挑喜欢的笔",
+      "verb": "tap",
+      "goal": {
+        "targets": ["yellow_pencil", "orange_crayon", "mint_brush"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "each_effects": [
+        {"op": "burst", "target": "orange_crayon", "style": "star"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "yellow_pencil", "loop": "bob", "amp": 8.0, "speed": 3.6},
+        {"op": "anim", "target": "orange_crayon", "loop": "bob", "amp": 8.0, "speed": 4.0},
+        {"op": "anim", "target": "mint_brush", "loop": "bob", "amp": 8.0, "speed": 3.4},
+        {"op": "show", "target": "fold_dot_1", "pop": true, "delay": 0.1},
+        {"op": "show", "target": "fold_dot_2", "pop": true, "delay": 0.16},
+        {"op": "show", "target": "fold_dot_3", "pop": true, "delay": 0.22},
+        {"op": "burst", "target": "yellow_pencil", "style": "heart"}
+      ]
+    },
+    {
+      "card": 579,
+      "char": "张",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划一划铺开一张白纸",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["fold_dot_1", "fold_dot_2", "fold_dot_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "fold_flap", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "folded_page", "pop": false, "dur": 0.2},
+        {"op": "show", "target": "fresh_sheet", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "paper_heart", "pop": true, "delay": 0.15},
+        {"op": "show", "target": "parade_card", "pop": true, "delay": 0.2},
+        {"op": "burst", "target": "fresh_sheet", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "paper_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "parade_card", "style": "star"}
+    ]
+  }
+}

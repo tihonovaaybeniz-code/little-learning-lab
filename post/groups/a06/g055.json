@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 55,
+  "title": "小小客人",
+  "letters": "蜂蝶蜗蝉",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f7ba36",
+    "secondary": "#f57c9c",
+    "accent": "#5ec972",
+    "ground": "#c9884e",
+    "sky": "#8cd8f5"
+  },
+  "summary": "夏日花圃送蜜蜂采蜜、划亮蝴蝶舞道、推蜗牛爬木桥并点树冠听蝉鸣。",
+  "stage": {
+    "nodes": [
+      {"id": "meadow_base", "shape": "box", "pos": [640, 512, -36], "size": [636, 48, 86], "bevel": 16, "mat": "leaf", "color": "#6bc265", "shadow": true},
+      {"id": "moss_bridge", "shape": "box", "pos": [628, 492, 16], "size": [460, 22, 48], "bevel": 8, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bush_base", "shape": "oval", "pos": [332, 474, 8], "size": [56, 36, 32], "mat": "leaf", "color": "#52b866", "shadow": true},
+      {"id": "bush_bud", "shape": "oval", "parent": "bush_base", "pos": [0, -48, 6], "size": [26, 18, 20], "mat": "gummy", "color": "#ffe07d"},
+      {"id": "flower_stem", "shape": "capsule", "pos": [502, 430, 4], "size": [7, 140], "mat": "leaf", "color": "#4ab360"},
+      {"id": "stem_leaf_l", "shape": "oval", "parent": "flower_stem", "pos": [-24, 24, 4], "size": [24, 11, 8], "rot": [0, 0, 26], "mat": "leaf", "color": "$accent"},
+      {"id": "stem_leaf_r", "shape": "oval", "parent": "flower_stem", "pos": [24, 10, 4], "size": [24, 11, 8], "rot": [0, 0, -24], "mat": "leaf", "color": "#72db7e"},
+      {"id": "big_flower", "shape": "group", "pos": [502, 336, 18], "shadow": true},
+      {"id": "petal_1", "shape": "oval", "parent": "big_flower", "pos": [0, -32, 0], "size": [22, 26, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "petal_2", "shape": "oval", "parent": "big_flower", "pos": [30, -10, 1], "size": [22, 26, 12], "rot": [0, 0, 72], "mat": "gummy", "color": "#ff94ad"},
+      {"id": "petal_3", "shape": "oval", "parent": "big_flower", "pos": [19, 26, 2], "size": [22, 26, 12], "rot": [0, 0, 144], "mat": "gummy", "color": "$secondary"},
+      {"id": "petal_4", "shape": "oval", "parent": "big_flower", "pos": [-19, 26, 2], "size": [22, 26, 12], "rot": [0, 0, -144], "mat": "gummy", "color": "#ff94ad"},
+      {"id": "petal_5", "shape": "oval", "parent": "big_flower", "pos": [-30, -10, 1], "size": [22, 26, 12], "rot": [0, 0, -72], "mat": "gummy", "color": "$secondary"},
+      {"id": "flower_core", "shape": "oval", "parent": "big_flower", "pos": [0, 0, 14], "size": [22, 22, 14], "mat": "gold", "color": "$primary"},
+      {"id": "bee", "shape": "group", "pos": [332, 374, 52]},
+      {"id": "bee_body", "shape": "oval", "parent": "bee", "pos": [-8, 4, 0], "size": [22, 16, 17], "mat": "gummy", "color": "$primary"},
+      {"id": "bee_stripe", "shape": "cyl", "parent": "bee", "pos": [-8, 4, 0], "size": [17.5, 17.5, 10], "rot": [0, 0, 90], "mat": "slot", "color": "#4a2e20"},
+      {"id": "bee_head", "shape": "oval", "face": "smile", "parent": "bee", "pos": [14, -2, 6], "size": [14, 14, 14], "mat": "gummy", "color": "#ffd65c"},
+      {"id": "bee_wing_l", "shape": "oval", "parent": "bee", "pos": [-12, -14, -4], "size": [15, 10, 5], "rot": [0, 0, -28], "mat": "frost", "color": "#e8f8ff"},
+      {"id": "bee_wing_r", "shape": "oval", "parent": "bee", "pos": [0, -16, 6], "size": [15, 10, 5], "rot": [0, 0, 22], "mat": "frost", "color": "#f2fbff"},
+      {"id": "butterfly", "shape": "group", "pos": [525, 212, 54], "visible": false},
+      {"id": "bf_body", "shape": "capsule", "parent": "butterfly", "pos": [0, 0, 4], "size": [5, 32], "mat": "wood", "color": "#7a4a34"},
+      {"id": "bf_wing_l", "shape": "oval", "parent": "butterfly", "pos": [-22, -4, 0], "size": [24, 22, 7], "rot": [0, 0, -12], "mat": "gummy", "color": "#ff7d9e"},
+      {"id": "bf_wing_r", "shape": "oval", "parent": "butterfly", "pos": [22, -4, 0], "size": [24, 22, 7], "rot": [0, 0, 12], "mat": "gummy", "color": "#ffaa4f"},
+      {"id": "dance_s1", "shape": "star", "pos": [590, 225, 42], "size": [20, 20, 10], "mat": "glow", "color": "#f5a6c0", "visible": false},
+      {"id": "dance_s2", "shape": "star", "pos": [680, 182, 42], "size": [20, 20, 10], "mat": "glow", "color": "#ffd275", "visible": false},
+      {"id": "dance_s3", "shape": "star", "pos": [772, 232, 42], "size": [22, 22, 10], "mat": "glow", "color": "#9be3ff", "visible": false},
+      {"id": "snail", "shape": "group", "pos": [456, 464, 44], "shadow": true},
+      {"id": "snail_body", "shape": "oval", "parent": "snail", "pos": [2, 12, 0], "size": [30, 12, 14], "mat": "gummy", "color": "#f5d49c"},
+      {"id": "snail_head", "shape": "oval", "face": "smile", "parent": "snail", "pos": [28, -2, 6], "size": [13, 13, 13], "mat": "gummy", "color": "#fae0ad"},
+      {"id": "snail_ant_l", "shape": "capsule", "parent": "snail", "pos": [24, -18, 4], "size": [3, 18], "rot": [0, 0, -18], "mat": "gummy", "color": "#e8bc79"},
+      {"id": "snail_ant_r", "shape": "capsule", "parent": "snail", "pos": [34, -18, 6], "size": [3, 18], "rot": [0, 0, 16], "mat": "gummy", "color": "#e8bc79"},
+      {"id": "snail_shell", "shape": "oval", "parent": "snail", "pos": [-8, -6, 2], "size": [22, 21, 18], "mat": "gummy", "color": "#e07b48"},
+      {"id": "snail_spiral", "shape": "torus", "parent": "snail", "pos": [-8, -6, 19], "size": [7, 14], "rot": [0, 0, 0], "mat": "biscuit", "color": "#f8c982"},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [882, 398, -22], "size": [28, 42, 214], "mat": "wood", "color": "#b36f3e", "shadow": true},
+      {"id": "tree_crown", "shape": "group", "pos": [882, 240, 2]},
+      {"id": "crown_main", "shape": "oval", "parent": "tree_crown", "pos": [0, -12, 0], "size": [84, 62, 34], "mat": "leaf", "color": "$accent"},
+      {"id": "crown_l", "shape": "oval", "parent": "tree_crown", "pos": [-64, 24, 6], "size": [58, 46, 28], "mat": "leaf", "color": "#4eb868"},
+      {"id": "crown_r", "shape": "oval", "parent": "tree_crown", "pos": [52, 26, -4], "size": [52, 42, 26], "mat": "leaf", "color": "#74d980"},
+      {"id": "cicada_bug", "shape": "oval", "face": "eyes", "parent": "tree_crown", "pos": [-24, 22, 32], "size": [14, 20, 12], "rot": [0, 0, -16], "mat": "gummy", "color": "#8cd656", "visible": false},
+      {"id": "chirp_ring1", "shape": "torus", "pos": [858, 254, 48], "size": [36, 44], "rot": [0, 0, 0], "mat": "glow", "color": "#ffe570", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 220,
+      "char": "蜂",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "送蜜蜂采花蜜",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bee", "to": "flower_core", "snap_r": 108, "drop_offset": [0, -18, 24]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bee", "to": [502, 318, 56], "arc": 45, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "bee", "loop": "bob", "amp": 5.0, "speed": 4.2},
+        {"op": "tint", "target": "flower_core", "color": "#ffe46b", "glow": 0.9, "dur": 0.3},
+        {"op": "show", "target": "butterfly", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "dance_s1", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "dance_s2", "pop": true, "dur": 0.25, "delay": 0.22},
+        {"op": "show", "target": "dance_s3", "pop": true, "dur": 0.25, "delay": 0.3},
+        {"op": "burst", "target": "big_flower", "style": "flower"}
+      ]
+    },
+    {
+      "card": 221,
+      "char": "蝶",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮蝴蝶跳舞的路",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dance_s1", "dance_s2", "dance_s3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe269"
+      },
+      "effects": [
+        {"op": "move", "target": "butterfly", "to": [725, 210, 54], "arc": 56, "dur": 0.5, "ease": "in_out"},
+        {"op": "anim", "target": "butterfly", "loop": "flutter", "amp": 8.0, "speed": 4.8},
+        {"op": "tint", "target": "moss_bridge", "color": "#deb071", "glow": 0.25, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "butterfly", "style": "spark"}
+      ]
+    },
+    {
+      "card": 222,
+      "char": "蜗",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推蜗牛慢慢爬",
+      "verb": "slide",
+      "goal": {
+        "node": "snail",
+        "axis": "right",
+        "dist": 265,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [{"target": "tree_crown", "prop": "rotate", "to": [0, 0, 5]}]
+      },
+      "effects": [
+        {"op": "move", "target": "snail", "to": [721, 464, 44], "dur": 0.4, "ease": "out"},
+        {"op": "rotate", "target": "tree_crown", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "cicada_bug", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "crown_main", "color": "#7ede8c", "glow": 0.3, "dur": 0.35},
+        {"op": "burst", "target": "snail", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 223,
+      "char": "蝉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点点树顶听蝉鸣",
+      "verb": "tap",
+      "goal": {
+        "targets": ["tree_crown"],
+        "taps_each": 2,
+        "hit_r": 96
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "tree_crown", "by": [0, 0, 4], "dur": 0.2, "ease": "bounce"},
+        {"op": "burst", "target": "tree_crown", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "tree_crown", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "anim", "target": "cicada_bug", "loop": "bob", "amp": 4.0, "speed": 5.5},
+        {"op": "show", "target": "chirp_ring1", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "chirp_ring1", "loop": "pulse", "amp": 0.2, "speed": 3.4},
+        {"op": "burst", "target": "tree_crown", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "big_flower", "loop": "sway", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tree_crown", "style": "flower"}
+    ]
+  }
+}

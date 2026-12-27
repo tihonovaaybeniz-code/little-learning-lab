@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 130,
+  "title": "风来了",
+  "letters": "霜降呼冻",
+  "backdrop": "land14",
+  "mood": "cool",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#7ebce8",
+    "secondary": "#b86d3c",
+    "accent": "#ffd25a",
+    "ground": "#eef6fd",
+    "sky": "#5f8fc2"
+  },
+  "summary": "冬风来袭：暖木雪屋窗划出白霜、寒暑表降温、风车吹风、雪岸小湖结冻。",
+  "stage": {
+    "nodes": [
+      {"id": "cabin_group", "shape": "group", "pos": [508, 354, -44], "shadow": true},
+      {"id": "cabin_wall", "shape": "box", "parent": "cabin_group", "pos": [0, 2, 0], "size": [436, 290, 36], "bevel": 10, "mat": "wood", "color": "#cf8b52"},
+      {"id": "eave_beam", "shape": "box", "parent": "cabin_group", "pos": [0, -148, 22], "size": [468, 24, 58], "bevel": 7, "mat": "wood", "color": "#9a5a32"},
+      {"id": "snow_eave", "shape": "box", "parent": "cabin_group", "pos": [0, -168, 28], "size": [474, 26, 66], "bevel": 11, "mat": "gummy", "color": "#f2f8ff"},
+      {"id": "snow_puff_l", "shape": "oval", "parent": "cabin_group", "pos": [-112, -176, 34], "size": [134, 24, 26], "mat": "gummy", "color": "#f7fbff"},
+      {"id": "snow_puff_r", "shape": "oval", "parent": "cabin_group", "pos": [112, -176, 34], "size": [134, 24, 26], "mat": "gummy", "color": "#f7fbff"},
+      {"id": "win_frame", "shape": "box", "parent": "cabin_group", "pos": [-34, -12, 22], "size": [292, 232, 26], "bevel": 9, "mat": "wood", "color": "$secondary"},
+      {"id": "win_back", "shape": "box", "parent": "cabin_group", "pos": [-34, -12, 32], "size": [252, 196, 10], "bevel": 4, "mat": "gummy", "color": "#2d6496"},
+      {"id": "win_glass", "shape": "box", "parent": "cabin_group", "pos": [-34, -12, 39], "size": [250, 194, 6], "bevel": 2, "mat": "frost", "color": "#64ace0"},
+      {"id": "mullion_v", "shape": "box", "parent": "cabin_group", "pos": [-34, -12, 37.5], "size": [7, 194, 7], "bevel": 2, "mat": "wood", "color": "#f0d9b8"},
+      {"id": "mullion_h", "shape": "box", "parent": "cabin_group", "pos": [-34, -12, 36.5], "size": [250, 7, 7], "bevel": 2, "mat": "wood", "color": "#f0d9b8"},
+      {"id": "win_sill", "shape": "box", "parent": "cabin_group", "pos": [-34, 106, 38], "size": [314, 24, 48], "bevel": 8, "mat": "wood", "color": "#dc9358"},
+      {"id": "sill_snow", "shape": "oval", "parent": "cabin_group", "pos": [-34, 94, 54], "size": [126, 11, 14], "mat": "gummy", "color": "#f4faff"},
+      {"id": "frost_1", "shape": "star", "pos": [414, 294, 6], "size": [26, 26, 9], "mat": "glow", "color": "#e8f8ff"},
+      {"id": "frost_2", "shape": "star", "pos": [534, 294, 6], "size": [26, 26, 9], "mat": "glow", "color": "#e8f8ff"},
+      {"id": "frost_3", "shape": "star", "pos": [414, 390, 6], "size": [26, 26, 9], "mat": "glow", "color": "#e8f8ff"},
+      {"id": "frost_4", "shape": "star", "pos": [534, 390, 6], "size": [26, 26, 9], "mat": "glow", "color": "#e8f8ff"},
+      {"id": "roof_icicle", "shape": "cone", "pos": [676, 226, 14], "size": [11, 42], "rot": [0, 0, 180], "mat": "frost", "color": "#daf6ff", "visible": false},
+      {"id": "thermo_board", "shape": "box", "pos": [676, 344, -14], "size": [60, 214, 18], "bevel": 7, "mat": "wood", "color": "#e8bd88", "visible": false},
+      {"id": "thermo_slot", "shape": "capsule", "parent": "thermo_board", "pos": [0, -12, 10], "size": [10, 152], "mat": "slot", "color": "#4a3533"},
+      {"id": "thermo_mercury", "shape": "capsule", "parent": "thermo_board", "pos": [0, -6, 15], "size": [8, 128], "mat": "gummy", "color": "#f26659"},
+      {"id": "thermo_bulb", "shape": "oval", "parent": "thermo_board", "pos": [0, 78, 18], "size": [19, 19, 13], "mat": "gummy", "color": "#f26659"},
+      {"id": "temp_slider", "shape": "torus", "pos": [676, 272, 16], "size": [10, 22], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "wind_post", "shape": "cyl", "pos": [886, 384, -22], "size": [9, 13, 168], "mat": "wood", "color": "#b87344", "shadow": true, "visible": false},
+      {"id": "wind_wheel", "shape": "group", "pos": [886, 304, 2], "rot": [0, 0, 16], "visible": false},
+      {"id": "blade_1", "shape": "oval", "parent": "wind_wheel", "pos": [6, -34, 0], "size": [16, 32, 6], "rot": [0, 0, 12], "mat": "gummy", "color": "#64bae8"},
+      {"id": "blade_2", "shape": "oval", "parent": "wind_wheel", "pos": [26, 22, 0], "size": [16, 32, 6], "rot": [0, 0, 132], "mat": "gummy", "color": "#f58468"},
+      {"id": "blade_3", "shape": "oval", "parent": "wind_wheel", "pos": [-32, 12, 0], "size": [16, 32, 6], "rot": [0, 0, -108], "mat": "gummy", "color": "$accent"},
+      {"id": "wind_hub", "shape": "oval", "parent": "wind_wheel", "pos": [0, 0, 6], "size": [14, 14, 10], "mat": "gold", "color": "$accent"},
+      {"id": "wind_puff", "shape": "oval", "pos": [778, 312, 26], "size": [36, 18, 12], "mat": "biscuit", "color": "#f2f9ff", "visible": false},
+      {"id": "pond_shore", "shape": "group", "pos": [876, 474, -10], "shadow": true},
+      {"id": "snow_bank_base", "shape": "box", "parent": "pond_shore", "pos": [0, 14, -22], "size": [292, 32, 68], "bevel": 13, "mat": "gummy", "color": "$ground"},
+      {"id": "snow_drift_l", "shape": "oval", "parent": "pond_shore", "pos": [-106, -12, -16], "size": [60, 30, 28], "mat": "gummy", "color": "#f5faff"},
+      {"id": "snow_drift_r", "shape": "oval", "parent": "pond_shore", "pos": [106, -16, -16], "size": [62, 36, 28], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "pond_bed", "shape": "oval", "parent": "pond_shore", "pos": [0, -2, 16], "size": [118, 22, 10], "mat": "gummy", "color": "#3c83bc"},
+      {"id": "pond_water", "shape": "oval", "pos": [876, 470, 18], "size": [112, 18, 8], "mat": "frost", "color": "#6cc0eb"},
+      {"id": "ice_1", "shape": "box", "pos": [816, 470, 34], "size": [72, 24, 12], "bevel": 5, "rot": [0, 0, -4], "mat": "gummy", "color": "#bdeaff", "visible": false},
+      {"id": "ice_2", "shape": "box", "pos": [936, 470, 34], "size": [72, 24, 12], "bevel": 5, "rot": [0, 0, 4], "mat": "gummy", "color": "#ccefff", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [880, 184, 42], "size": [104, 78], "tex": "illus", "card": 523, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 520,
+      "char": "霜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出窗上小白霜",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["frost_1", "frost_2", "frost_3", "frost_4"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#f5fcff"
+      },
+      "effects": [
+        {"op": "scale", "target": "frost_1", "to": [1.24, 1.24, 1.15], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "frost_2", "to": [1.24, 1.24, 1.15], "dur": 0.3, "delay": 0.06, "ease": "bounce"},
+        {"op": "scale", "target": "frost_3", "to": [1.24, 1.24, 1.15], "dur": 0.3, "delay": 0.12, "ease": "bounce"},
+        {"op": "scale", "target": "frost_4", "to": [1.24, 1.24, 1.15], "dur": 0.3, "delay": 0.18, "ease": "bounce"},
+        {"op": "tint", "target": "win_glass", "color": "#c0e8ff", "glow": 0.42, "dur": 0.45},
+        {"op": "show", "target": "thermo_board", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "show", "target": "temp_slider", "pop": true, "dur": 0.35, "delay": 0.22},
+        {"op": "burst", "target": "win_glass", "style": "snow"}
+      ]
+    },
+    {
+      "card": 521,
+      "char": "降",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉下红柱子让气温下降",
+      "verb": "slide",
+      "goal": {
+        "node": "temp_slider",
+        "axis": "down",
+        "dist": 112,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "thermo_mercury", "prop": "scale", "to": [1.0, 0.34, 1.0]},
+          {"target": "thermo_mercury", "prop": "move", "to": [0, 52, 15]},
+          {"target": "thermo_bulb", "prop": "glow", "to": 0.85}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "temp_slider", "to": [676, 384, 16], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "thermo_mercury", "to": [0, 52, 15], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "thermo_mercury", "to": [1.0, 0.34, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "thermo_mercury", "color": "#78c4f2", "dur": 0.35},
+        {"op": "show", "target": "roof_icicle", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "wind_post", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "wind_wheel", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "burst", "target": "roof_icicle", "style": "snow"}
+      ]
+    },
+    {
+      "card": 522,
+      "char": "呼",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动风车吹北风",
+      "verb": "dial",
+      "goal": {
+        "node": "wind_wheel",
+        "axis": "z",
+        "from_deg": 16,
+        "to_deg": 166,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "pond_water", "prop": "glow", "to": 0.55}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "wind_wheel", "loop": "spin", "amp": 12.0, "speed": 3.2},
+        {"op": "show", "target": "wind_puff", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "wind_puff", "loop": "sway", "amp": 14.0, "speed": 2.4},
+        {"op": "show", "target": "ice_1", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "ice_2", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "wind_puff", "style": "snow"}
+      ]
+    },
+    {
+      "card": 523,
+      "char": "冻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点冻住小湖面",
+      "verb": "tap",
+      "goal": {
+        "targets": ["ice_1", "ice_2"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "scale", "target": "ice_1", "to": [1.32, 1.28, 1.15], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "ice_2", "to": [1.32, 1.28, 1.15], "dur": 0.35, "delay": 0.08, "ease": "bounce"},
+        {"op": "tint", "target": "pond_water", "color": "#dcf4ff", "glow": 0.72, "dur": 0.45},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "pond_water", "style": "snow"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "frost_2", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

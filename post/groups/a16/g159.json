@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 159,
+  "title": "谢幕啦",
+  "letters": "从始完束",
+  "backdrop": "land16",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#d94b63",
+    "secondary": "#f59b56",
+    "accent": "#ffe184",
+    "ground": "#9c5646",
+    "sky": "#534278"
+  },
+  "summary": "大剧场轻点童年发条八音盒、拉流苏绳揭开垂褶红幕、划亮合唱星灯并献上谢幕鲜花束圆满落幕。",
+  "stage": {
+    "nodes": [
+      {"id": "grand_stage", "shape": "box", "pos": [640, 486, -24], "size": [640, 44, 128], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "choir_back", "shape": "box", "pos": [640, 326, -64], "size": [472, 280, 16], "bevel": 6, "mat": "biscuit", "color": "$sky"},
+      {"id": "choir_step", "shape": "box", "pos": [640, 442, -44], "size": [440, 44, 48], "bevel": 8, "mat": "wood", "color": "#b06a56"},
+      {"id": "proscenium_l", "shape": "cyl", "pos": [398, 326, 22], "size": [18, 22, 280], "mat": "biscuit", "color": "#ffe8c8"},
+      {"id": "proscenium_r", "shape": "cyl", "pos": [882, 326, 22], "size": [18, 22, 280], "mat": "biscuit", "color": "#ffe8c8"},
+      {"id": "top_valance", "shape": "box", "pos": [640, 174, 24], "size": [540, 40, 46], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "valance_trim", "shape": "capsule", "pos": [640, 194, 46], "size": [7, 516], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "top_crest", "shape": "star", "pos": [640, 162, 46], "size": [22, 22, 10], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_l", "shape": "group", "pos": [410, 330, 8]},
+      {"id": "drape_l", "shape": "box", "parent": "curtain_l", "pos": [115, 0, 0], "size": [230, 272, 18], "bevel": 7, "mat": "biscuit", "color": "$primary"},
+      {"id": "pleat_l1", "shape": "cyl", "parent": "curtain_l", "pos": [60, 0, 9], "size": [20, 22, 266], "scale": [1.4, 1.0, 0.5], "mat": "gummy", "color": "#c93e56"},
+      {"id": "pleat_l2", "shape": "cyl", "parent": "curtain_l", "pos": [162, 0, 9], "size": [20, 22, 266], "scale": [1.4, 1.0, 0.5], "mat": "gummy", "color": "#e65b73"},
+      {"id": "curtain_r", "shape": "group", "pos": [870, 330, 8]},
+      {"id": "drape_r", "shape": "box", "parent": "curtain_r", "pos": [-115, 0, 0], "size": [230, 272, 18], "bevel": 7, "mat": "biscuit", "color": "$primary"},
+      {"id": "pleat_r1", "shape": "cyl", "parent": "curtain_r", "pos": [-60, 0, 9], "size": [20, 22, 266], "scale": [1.4, 1.0, 0.5], "mat": "gummy", "color": "#c93e56"},
+      {"id": "pleat_r2", "shape": "cyl", "parent": "curtain_r", "pos": [-162, 0, 9], "size": [20, 22, 266], "scale": [1.4, 1.0, 0.5], "mat": "gummy", "color": "#e65b73"},
+      {"id": "memory_box", "shape": "group", "pos": [370, 430, 48], "shadow": true},
+      {"id": "mem_base", "shape": "box", "parent": "memory_box", "pos": [0, 20, -2], "size": [84, 30, 44], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "mem_frame", "shape": "box", "parent": "memory_box", "pos": [0, -14, -4], "size": [78, 58, 16], "bevel": 7, "mat": "gold", "color": "$accent"},
+      {"id": "mem_photo", "shape": "card", "parent": "memory_box", "pos": [0, -14, 8], "size": [52, 52], "tex": "icon", "card": 636},
+      {"id": "mem_key", "shape": "torus", "parent": "memory_box", "pos": [46, 20, 4], "size": [7, 13], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cord_rope", "shape": "capsule", "pos": [640, 306, 38], "size": [5, 224], "mat": "gold", "color": "#e8c060", "visible": false},
+      {"id": "cord_tassel", "shape": "group", "pos": [640, 422, 54], "visible": false},
+      {"id": "cord_knob", "shape": "oval", "parent": "cord_tassel", "pos": [0, 0, 4], "size": [24, 28, 22], "mat": "gold", "color": "$accent"},
+      {"id": "cord_fringe", "shape": "cone", "parent": "cord_tassel", "pos": [0, 26, 4], "size": [18, 30], "mat": "gummy", "color": "$secondary"},
+      {"id": "choir_s1", "shape": "star", "pos": [492, 294, 44], "size": [22, 22, 10], "mat": "glow", "color": "#9d8cc7", "visible": false},
+      {"id": "choir_s2", "shape": "star", "pos": [590, 250, 44], "size": [22, 22, 10], "mat": "glow", "color": "#9d8cc7", "visible": false},
+      {"id": "choir_s3", "shape": "star", "pos": [690, 250, 44], "size": [22, 22, 10], "mat": "glow", "color": "#9d8cc7", "visible": false},
+      {"id": "choir_s4", "shape": "star", "pos": [788, 294, 44], "size": [22, 22, 10], "mat": "glow", "color": "#9d8cc7", "visible": false},
+      {"id": "done_badge", "shape": "card", "pos": [640, 214, 44], "size": [52, 52], "tex": "icon", "card": 638, "visible": false},
+      {"id": "floral_dais", "shape": "torus", "pos": [640, 458, 44], "size": [14, 46], "rot": [75, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "bq_stand", "shape": "cyl", "pos": [914, 456, 36], "size": [28, 34, 22], "mat": "wood", "color": "#b87654", "shadow": true},
+      {"id": "finale_bouquet", "shape": "group", "pos": [914, 408, 54], "shadow": true},
+      {"id": "bq_wrap", "shape": "cyl", "parent": "finale_bouquet", "pos": [0, 14, 0], "size": [26, 12, 46], "mat": "biscuit", "color": "#f7c2cc"},
+      {"id": "bq_leaf_l", "shape": "oval", "parent": "finale_bouquet", "pos": [-24, -14, -6], "size": [22, 11, 12], "rot": [0, 0, -28], "mat": "leaf", "color": "#52b878"},
+      {"id": "bq_leaf_r", "shape": "oval", "parent": "finale_bouquet", "pos": [24, -14, -6], "size": [22, 11, 12], "rot": [0, 0, 28], "mat": "leaf", "color": "#52b878"},
+      {"id": "bq_rose_l", "shape": "oval", "parent": "finale_bouquet", "pos": [-19, -20, 6], "size": [15, 13, 14], "rot": [0, 0, -15], "mat": "gummy", "color": "#e85472"},
+      {"id": "bq_rose_c", "shape": "heart", "parent": "finale_bouquet", "pos": [0, -28, 10], "size": [14], "mat": "gummy", "color": "#ff728c"},
+      {"id": "bq_rose_r", "shape": "oval", "parent": "finale_bouquet", "pos": [19, -20, 6], "size": [15, 13, 14], "rot": [0, 0, 15], "mat": "gummy", "color": "#ffd15c"},
+      {"id": "bq_ribbon", "shape": "heart", "parent": "finale_bouquet", "pos": [0, 8, 16], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_pic", "shape": "card", "pos": [640, 316, 26], "size": [128, 96], "tex": "illus", "card": 639, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 636,
+      "char": "从",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "轻点童年八音盒",
+      "verb": "tap",
+      "goal": {
+        "targets": ["memory_box"],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "scale", "target": "memory_box", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "memory_box", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "tint", "target": "mem_frame", "color": "#ffea8a", "glow": 0.8, "dur": 0.35},
+        {"op": "show", "target": "cord_rope", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "show", "target": "cord_tassel", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "memory_box", "style": "heart"}
+      ]
+    },
+    {
+      "card": 637,
+      "char": "始",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "向上拉开红幕布",
+      "verb": "slide",
+      "goal": {
+        "node": "cord_tassel",
+        "axis": "up",
+        "dist": 162,
+        "threshold": 0.52,
+        "hit_r": 88,
+        "follow": [
+          {"target": "curtain_l", "prop": "scale", "to": [0.24, 1.0, 1.0]},
+          {"target": "curtain_r", "prop": "scale", "to": [0.24, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "scale", "target": "curtain_l", "to": [0.24, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "curtain_r", "to": [0.24, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "cord_tassel", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "cord_rope", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "choir_s1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "choir_s2", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "choir_s3", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "show", "target": "choir_s4", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "burst", "at": [640, 290, 30], "style": "star"}
+      ]
+    },
+    {
+      "card": 638,
+      "char": "完",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划亮四盏合唱星灯",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["choir_s1", "choir_s2", "choir_s3", "choir_s4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe478"
+      },
+      "effects": [
+        {"op": "show", "target": "done_badge", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "choir_s2", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "anim", "target": "choir_s3", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "show", "target": "floral_dais", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "choir_back", "color": "#695694", "glow": 0.3, "dur": 0.4},
+        {"op": "burst", "target": "done_badge", "style": "star"}
+      ]
+    },
+    {
+      "card": 639,
+      "char": "束",
+      "voice": {"intro": "word_line", "hint": "line", "done": "complete"},
+      "cue": "把谢幕花束放上台",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "finale_bouquet", "to": "floral_dais", "snap_r": 110, "drop_offset": [0, -24, 10]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "finale_bouquet", "to": [640, 434, 54], "arc": 54, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "finale_bouquet", "loop": "bob", "amp": 4.5, "speed": 2.5},
+        {"op": "show", "target": "curtain_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "finale_bouquet", "style": "flower"},
+        {"op": "burst", "at": [520, 240, 40], "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "done_badge", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "curtain_pic", "style": "flower"},
+      {"op": "burst", "at": [760, 240, 40], "style": "heart"}
+    ]
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 156,
+  "title": "吹响小号",
+  "letters": "喇叭号哨",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f26b5e",
+    "secondary": "#4da8c9",
+    "accent": "#ffd24c",
+    "ground": "#d89a5b",
+    "sky": "#fff2cf"
+  },
+  "summary": "晴天草坪乐队台按响大喇叭、朝天空拨高小喇叭、搬小号上乐队台并划亮树梢小鸟口哨泡泡。",
+  "stage": {
+    "nodes": [
+      {"id": "parade_deck", "shape": "box", "pos": [640, 488, -20], "size": [636, 40, 114], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "band_tier_1", "shape": "box", "pos": [824, 454, -18], "size": [248, 36, 94], "bevel": 10, "mat": "wood", "color": "#c8864b"},
+      {"id": "band_tier_2", "shape": "box", "pos": [876, 418, -20], "size": [144, 38, 82], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "tier_trim", "shape": "capsule", "pos": [876, 401, 20], "size": [5, 134], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "tree_stand", "shape": "group", "pos": [338, 484, -28]},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "tree_stand", "pos": [0, -116, 0], "size": [14, 24, 232], "mat": "wood", "color": "#9e6238"},
+      {"id": "branch_limb", "shape": "capsule", "parent": "tree_stand", "pos": [46, -214, 10], "size": [9, 114], "rot": [0, 0, 80], "mat": "wood", "color": "#a86b3e"},
+      {"id": "canopy_main", "shape": "oval", "parent": "tree_stand", "pos": [-8, -244, -4], "size": [56, 42, 34], "mat": "leaf", "color": "#57c278"},
+      {"id": "canopy_sub", "shape": "oval", "parent": "tree_stand", "pos": [36, -258, -10], "size": [36, 28, 26], "mat": "leaf", "color": "#72d68b"},
+      {"id": "bird_rig", "shape": "group", "pos": [392, 244, 4]},
+      {"id": "bird_body", "shape": "oval", "parent": "bird_rig", "pos": [0, 8, -2], "size": [26, 22, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "bird_head", "shape": "oval", "face": "beak", "parent": "bird_rig", "pos": [4, -14, 6], "size": [21, 20, 20], "mat": "gummy", "color": "#5bbce0"},
+      {"id": "bird_wing", "shape": "oval", "parent": "bird_rig", "pos": [-16, 8, 12], "size": [16, 10, 8], "rot": [0, 0, -18], "mat": "gummy", "color": "#82d4f0"},
+      {"id": "horn_post", "shape": "cyl", "pos": [442, 434, 14], "size": [14, 24, 72], "mat": "wood", "color": "#a8693c", "shadow": true},
+      {"id": "horn_tube", "shape": "cyl", "pos": [442, 396, 26], "size": [11, 11, 56], "rot": [0, 0, -90], "mat": "gold", "color": "#f0b443"},
+      {"id": "horn_bell", "shape": "cone", "pos": [492, 396, 26], "size": [36, 70], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+      {"id": "horn_bulb", "shape": "oval", "pos": [392, 396, 32], "size": [32, 28, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "blast_star", "shape": "star", "pos": [546, 378, 36], "size": [22, 22, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "pivot_stand", "shape": "cyl", "pos": [622, 424, 14], "size": [16, 26, 92], "mat": "wood", "color": "#a8693c", "shadow": true},
+      {"id": "pivot_hub", "shape": "oval", "pos": [622, 380, 26], "size": [18, 18, 16], "mat": "gold", "color": "#e8a838"},
+      {"id": "sky_bugle", "shape": "group", "pos": [622, 380, 32], "rot": [0, 0, 12]},
+      {"id": "bugle_pipe", "shape": "cyl", "parent": "sky_bugle", "pos": [28, 0, 0], "size": [10, 12, 76], "rot": [0, 0, -90], "mat": "gold", "color": "#f2b84b"},
+      {"id": "bugle_bell", "shape": "cone", "parent": "sky_bugle", "pos": [80, 0, 0], "size": [34, 56], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+      {"id": "bugle_ring", "shape": "cyl", "parent": "sky_bugle", "pos": [106, 0, 0], "size": [35, 35, 9], "rot": [0, 0, -90], "mat": "gummy", "color": "$primary"},
+      {"id": "sky_wave", "shape": "oval", "pos": [686, 262, 18], "size": [46, 26, 14], "mat": "glow", "color": "$sky", "visible": false},
+      {"id": "band_slot_1", "shape": "torus", "pos": [770, 428, 36], "size": [10, 38], "rot": [75, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "band_slot_2", "shape": "torus", "pos": [880, 390, 36], "size": [10, 38], "rot": [75, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "trumpet_a", "shape": "group", "pos": [454, 464, 52], "visible": false, "shadow": true},
+      {"id": "tr_a_tube", "shape": "cyl", "parent": "trumpet_a", "pos": [-12, 0, 0], "size": [10, 11, 74], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+      {"id": "tr_a_valve", "shape": "box", "parent": "trumpet_a", "pos": [-10, -14, 2], "size": [26, 16, 14], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "tr_a_bell", "shape": "cone", "parent": "trumpet_a", "pos": [34, 0, 0], "size": [26, 44], "rot": [0, 0, -90], "mat": "gold", "color": "#f2b84b"},
+      {"id": "trumpet_b", "shape": "group", "pos": [636, 464, 52], "visible": false, "shadow": true},
+      {"id": "tr_b_tube", "shape": "cyl", "parent": "trumpet_b", "pos": [-12, 0, 0], "size": [10, 11, 74], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+      {"id": "tr_b_valve", "shape": "box", "parent": "trumpet_b", "pos": [-10, -14, 2], "size": [26, 16, 14], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "tr_b_bell", "shape": "cone", "parent": "trumpet_b", "pos": [34, 0, 0], "size": [26, 44], "rot": [0, 0, -90], "mat": "gummy", "color": "$secondary"},
+      {"id": "whistle_b1", "shape": "oval", "pos": [482, 224, 46], "size": [24, 24, 18], "mat": "frost", "color": "#9fdcf7", "visible": false},
+      {"id": "whistle_b2", "shape": "oval", "pos": [596, 186, 46], "size": [26, 26, 18], "mat": "frost", "color": "#a8e6e2", "visible": false},
+      {"id": "whistle_b3", "shape": "oval", "pos": [722, 186, 46], "size": [26, 26, 18], "mat": "frost", "color": "#ffe494", "visible": false},
+      {"id": "whistle_b4", "shape": "oval", "pos": [842, 220, 46], "size": [24, 24, 18], "mat": "frost", "color": "#ffb4c2", "visible": false},
+      {"id": "parade_card", "shape": "card", "pos": [940, 294, 30], "size": [136, 102], "tex": "illus", "card": 627, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 624,
+      "char": "喇",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "按响大喇叭",
+      "verb": "tap",
+      "goal": {
+        "targets": ["horn_bulb"],
+        "taps_each": 2,
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "burst", "target": "horn_bell", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "horn_bulb", "to": [1.14, 0.92, 1.1], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "horn_bell", "loop": "pulse", "amp": 0.08, "speed": 3.4},
+        {"op": "show", "target": "blast_star", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "bugle_bell", "color": "#ffe478", "glow": 0.45, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "blast_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 625,
+      "char": "叭",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "把小喇叭朝上转",
+      "verb": "dial",
+      "goal": {
+        "node": "sky_bugle",
+        "axis": "z",
+        "from_deg": 12,
+        "to_deg": -56,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "bugle_bell", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sky_bugle", "to": [0, 0, -56], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "sky_wave", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "sky_wave", "loop": "bob", "amp": 6.0, "speed": 2.4},
+        {"op": "show", "target": "band_slot_1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "band_slot_2", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "trumpet_a", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "trumpet_b", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "burst", "target": "sky_wave", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 626,
+      "char": "号",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把小号搬上乐队台",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "trumpet_a", "to": "band_slot_1", "snap_r": 106, "drop_offset": [0, -8, 6]},
+          {"node": "trumpet_b", "to": "band_slot_2", "snap_r": 106, "drop_offset": [0, -8, 8]}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "band_slot_1", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "band_slot_2", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "trumpet_a", "loop": "bob", "amp": 6.0, "speed": 3.4},
+        {"op": "anim", "target": "trumpet_b", "loop": "bob", "amp": 6.0, "speed": 3.8},
+        {"op": "rotate", "target": "bird_wing", "to": [0, 0, -48], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "whistle_b1", "pop": true, "dur": 0.28, "delay": 0.05},
+        {"op": "show", "target": "whistle_b2", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "whistle_b3", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "show", "target": "whistle_b4", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "burst", "target": "bird_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 627,
+      "char": "哨",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮小鸟的口哨泡泡",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["whistle_b1", "whistle_b2", "whistle_b3", "whistle_b4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "anim", "target": "bird_rig", "loop": "bob", "amp": 8.0, "speed": 3.6},
+        {"op": "anim", "target": "bird_wing", "loop": "flutter", "amp": 18.0, "speed": 5.2},
+        {"op": "show", "target": "parade_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "whistle_b2", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "blast_star", "loop": "spin", "amp": 14.0, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "parade_card", "style": "star"}
+    ]
+  }
+}

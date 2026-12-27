@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 20,
+  "group": 199,
+  "title": "运送礼物",
+  "letters": "速度运载",
+  "backdrop": "land20",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f48c42",
+    "secondary": "#4ea8de",
+    "accent": "#ffd166",
+    "ground": "#b89b86",
+    "sky": "#89d6c2"
+  },
+  "summary": "双层心愿货运站划亮圆润快车加速轨、调稳落地温控主机、装礼盒纸箱并推卡车出发。",
+  "stage": {
+    "nodes": [
+      {"id": "upper_track", "shape": "box", "pos": [586, 268, -10], "size": [576, 26, 62], "bevel": 9, "mat": "wood", "color": "#c29268"},
+      {"id": "track_pillar_l", "shape": "cyl", "pos": [368, 374, -34], "size": [18, 22, 192], "mat": "wood", "color": "#a37b5c"},
+      {"id": "track_pillar_r", "shape": "cyl", "pos": [792, 374, -34], "size": [18, 22, 192], "mat": "wood", "color": "#a37b5c"},
+      {"id": "cargo_deck", "shape": "box", "pos": [640, 488, -16], "size": [640, 56, 120], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "express_train", "shape": "group", "pos": [370, 228, -4], "shadow": true},
+      {"id": "train_hull", "shape": "box", "parent": "express_train", "pos": [-16, 4, 0], "size": [110, 44, 42], "bevel": 16, "mat": "gummy", "color": "$secondary"},
+      {"id": "train_nose", "shape": "oval", "parent": "express_train", "pos": [38, 6, 0], "size": [34, 21, 20], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "train_stripe", "shape": "box", "parent": "express_train", "pos": [-8, 12, 21], "size": [118, 8, 6], "bevel": 2, "mat": "gold", "color": "$accent"},
+      {"id": "train_glass", "shape": "box", "parent": "express_train", "pos": [8, -6, 19], "size": [74, 16, 10], "bevel": 4, "mat": "frost", "color": "#d6f4ff"},
+      {"id": "train_lamp", "shape": "oval", "parent": "express_train", "pos": [66, 10, 10], "size": [7, 7, 7], "mat": "glow", "color": "#ffe169"},
+      {"id": "speed_n1", "shape": "star", "pos": [485, 226, 22], "size": [24, 24, 12], "mat": "glow", "color": "#7ec8f2"},
+      {"id": "speed_n2", "shape": "star", "pos": [585, 226, 22], "size": [24, 24, 12], "mat": "glow", "color": "#89d6c2"},
+      {"id": "speed_n3", "shape": "star", "pos": [685, 226, 22], "size": [24, 24, 12], "mat": "glow", "color": "#ffd166"},
+      {"id": "speed_n4", "shape": "star", "pos": [785, 226, 22], "size": [25, 25, 12], "mat": "glow", "color": "#ff9f6b"},
+      {"id": "thermo_cabinet", "shape": "group", "pos": [894, 386, -54], "shadow": true},
+      {"id": "thermo_body", "shape": "box", "parent": "thermo_cabinet", "pos": [0, 8, 0], "size": [112, 166, 38], "bevel": 14, "mat": "biscuit", "color": "#fff4e2"},
+      {"id": "thermo_cap", "shape": "box", "parent": "thermo_cabinet", "pos": [0, -78, 0], "size": [120, 20, 42], "bevel": 8, "mat": "gummy", "color": "$secondary"},
+      {"id": "thermo_panel", "shape": "cyl", "parent": "thermo_cabinet", "pos": [12, -26, 20], "size": [35, 35, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fffbf4"},
+      {"id": "thermo_rim", "shape": "torus", "parent": "thermo_cabinet", "pos": [12, -26, 24], "size": [34, 42], "rot": [0, 0, 0], "mat": "gummy", "color": "#6ec4e8"},
+      {"id": "temp_slot", "shape": "box", "parent": "thermo_cabinet", "pos": [-36, -6, 20], "size": [18, 92, 8], "bevel": 3, "mat": "slot", "color": "#3d2c28"},
+      {"id": "temp_bar", "shape": "capsule", "pos": [858, 380, -24], "size": [7, 66], "scale": [1.0, 0.65, 1.0], "mat": "glow", "color": "#7ec8f2"},
+      {"id": "temp_knob", "shape": "group", "pos": [906, 360, -22], "rot": [0, 0, -60]},
+      {"id": "knob_disc", "shape": "cyl", "parent": "temp_knob", "pos": [0, 0, 0], "size": [20, 22, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "knob_ptr", "shape": "capsule", "parent": "temp_knob", "pos": [0, -16, 6], "size": [5.5, 28], "mat": "gummy", "color": "#e86348"},
+      {"id": "cargo_truck", "shape": "group", "pos": [648, 412, 14], "shadow": true},
+      {"id": "truck_bed", "shape": "box", "parent": "cargo_truck", "pos": [-28, 18, 0], "size": [174, 28, 54], "bevel": 9, "mat": "gummy", "color": "$primary"},
+      {"id": "truck_rail", "shape": "box", "parent": "cargo_truck", "pos": [-32, -2, -22], "size": [164, 22, 10], "bevel": 4, "mat": "biscuit", "color": "#fff4df"},
+      {"id": "truck_cab", "shape": "box", "parent": "cargo_truck", "pos": [86, -2, 0], "size": [74, 68, 52], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "truck_win", "shape": "box", "parent": "cargo_truck", "pos": [96, -12, 24], "size": [38, 26, 8], "bevel": 3, "mat": "frost", "color": "#d6f3ff"},
+      {"id": "truck_lamp", "shape": "oval", "parent": "cargo_truck", "pos": [122, 14, 14], "size": [10, 10, 10], "mat": "glow", "color": "#ffe066"},
+      {"id": "truck_wl", "shape": "cyl", "parent": "cargo_truck", "pos": [-72, 32, 22], "size": [20, 20, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#544038"},
+      {"id": "truck_wr", "shape": "cyl", "parent": "cargo_truck", "pos": [78, 32, 22], "size": [20, 20, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#544038"},
+      {"id": "load_slot_1", "shape": "torus", "pos": [582, 396, 18], "size": [10, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "load_slot_2", "shape": "torus", "pos": [662, 396, 18], "size": [10, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "gift_box", "shape": "group", "pos": [356, 434, 18], "shadow": true},
+      {"id": "gift_cube", "shape": "box", "parent": "gift_box", "pos": [0, 0, 0], "size": [58, 52, 46], "bevel": 9, "mat": "gummy", "color": "#f06578"},
+      {"id": "gift_ribbon", "shape": "box", "parent": "gift_box", "pos": [0, 0, 23], "size": [12, 52, 6], "bevel": 2, "mat": "gold", "color": "$accent"},
+      {"id": "gift_heart", "shape": "heart", "parent": "gift_box", "pos": [0, -32, 4], "size": [15], "mat": "gold", "color": "$accent"},
+      {"id": "cargo_box", "shape": "group", "pos": [452, 435, 18], "shadow": true},
+      {"id": "cargo_cube", "shape": "box", "parent": "cargo_box", "pos": [0, 0, 0], "size": [62, 50, 46], "bevel": 7, "mat": "wood", "color": "#d89f64"},
+      {"id": "cargo_tape", "shape": "box", "parent": "cargo_box", "pos": [0, -12, 23], "size": [60, 11, 6], "bevel": 2, "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "delivery_pic", "shape": "card", "pos": [435, 368, 34], "size": [132, 99], "tex": "illus", "card": 798, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 796,
+      "char": "速",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮快车的加速轨道",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["speed_n1", "speed_n2", "speed_n3", "speed_n4"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "move", "target": "express_train", "to": [770, 228, -4], "dur": 0.52, "ease": "in_out"},
+        {"op": "hide", "target": "speed_n1", "pop": true, "dur": 0.22},
+        {"op": "hide", "target": "speed_n2", "pop": true, "dur": 0.22, "delay": 0.08},
+        {"op": "hide", "target": "speed_n3", "pop": true, "dur": 0.22, "delay": 0.16},
+        {"op": "hide", "target": "speed_n4", "pop": true, "dur": 0.22, "delay": 0.24},
+        {"op": "burst", "target": "express_train", "style": "spark"}
+      ]
+    },
+    {
+      "card": 797,
+      "char": "度",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧好车厢的温度旋钮",
+      "verb": "dial",
+      "goal": {
+        "node": "temp_knob",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 30,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "temp_bar", "prop": "scale", "to": [1.0, 1.28, 1.0]},
+          {"target": "thermo_rim", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "temp_knob", "to": [0, 0, 30], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "temp_bar", "to": [1.0, 1.28, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "temp_bar", "color": "#7be3b2", "glow": 1.0, "dur": 0.3},
+        {"op": "tint", "target": "thermo_rim", "color": "$sky", "glow": 0.85, "dur": 0.3},
+        {"op": "show", "target": "load_slot_1", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "load_slot_2", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "burst", "target": "thermo_panel", "style": "star"}
+      ]
+    },
+    {
+      "card": 798,
+      "char": "运",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把礼物纸箱装车",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "gift_box", "to": "load_slot_1", "snap_r": 100},
+          {"node": "cargo_box", "to": "load_slot_2", "snap_r": 100}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "gift_box", "to": [582, 390, 18], "arc": 56, "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "cargo_box", "to": [662, 391, 18], "arc": 56, "dur": 0.34, "ease": "bounce"},
+        {"op": "hide", "target": "load_slot_1", "pop": true, "dur": 0.24},
+        {"op": "hide", "target": "load_slot_2", "pop": true, "dur": 0.24},
+        {"op": "tint", "target": "truck_lamp", "color": "#fff08a", "glow": 1.2, "dur": 0.3},
+        {"op": "burst", "target": "cargo_truck", "style": "heart"}
+      ]
+    },
+    {
+      "card": 799,
+      "char": "载",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推着满载的卡车出发",
+      "verb": "slide",
+      "goal": {
+        "node": "cargo_truck",
+        "axis": "right",
+        "dist": 155,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "gift_box", "prop": "move", "to": [737, 390, 18]},
+          {"target": "cargo_box", "prop": "move", "to": [817, 391, 18]},
+          {"target": "truck_wr", "prop": "rotate", "to": [90, 0, 160]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "cargo_truck", "to": [803, 412, 14], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "gift_box", "to": [737, 390, 18], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "cargo_box", "to": [817, 391, 18], "dur": 0.34, "ease": "bounce"},
+        {"op": "show", "target": "delivery_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "gift_box", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "express_train", "loop": "bob", "amp": 4.0, "speed": 2.6},
+      {"op": "anim", "target": "gift_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "delivery_pic", "style": "star"}
+    ]
+  }
+}

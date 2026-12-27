@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 82,
+  "title": "风车转转",
+  "letters": "拉推摇摆",
+  "backdrop": "land09",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f56a79",
+    "secondary": "#4dc8d6",
+    "accent": "#ffd452",
+    "ground": "#6ac480",
+    "sky": "#fff5de"
+  },
+  "summary": "操场风车轨道舞台：向后拉绳解锁小车、推动风车小车、摇响铃铛唤来风筝摆动。",
+  "stage": {
+    "nodes": [
+      {"id": "track_base", "shape": "box", "pos": [640, 488, -18], "size": [634, 36, 106], "bevel": 12, "mat": "wood", "color": "#de975b", "shadow": true},
+      {"id": "track_rail", "shape": "box", "pos": [640, 468, -6], "size": [590, 12, 38], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "pull_peg", "shape": "group", "pos": [322, 422, 20], "shadow": false},
+      {"id": "peg_base", "shape": "box", "parent": "pull_peg", "pos": [0, 40, -4], "size": [48, 22, 48], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "peg_post", "shape": "cyl", "parent": "pull_peg", "pos": [0, 12, -4], "size": [14, 17, 58], "mat": "wood", "color": "#be743c"},
+      {"id": "peg_ring", "shape": "torus", "parent": "pull_peg", "pos": [0, -14, 2], "size": [18, 26], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "pull_cord", "shape": "capsule", "pos": [464, 420, 28], "size": [6, 72], "rot": [0, 0, 90], "mat": "gummy", "color": "#ff9b54", "shadow": false},
+      {"id": "rope_knob", "shape": "torus", "pos": [430, 420, 38], "size": [15, 24], "rot": [0, 0, 0], "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "knob_gem", "shape": "oval", "parent": "rope_knob", "pos": [0, 0, 6], "size": [10, 10, 10], "mat": "gold", "color": "$accent"},
+      {"id": "toy_cart", "shape": "group", "pos": [556, 396, 20], "shadow": true},
+      {"id": "cart_body", "shape": "box", "parent": "toy_cart", "pos": [0, 6, 0], "size": [154, 62, 68], "bevel": 16, "mat": "gummy", "color": "$secondary"},
+      {"id": "cart_trim", "shape": "box", "parent": "toy_cart", "pos": [0, -28, 2], "size": [138, 16, 60], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "cart_hook", "shape": "torus", "parent": "toy_cart", "pos": [-78, 24, 8], "size": [8, 14], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_l", "shape": "cyl", "parent": "toy_cart", "pos": [-46, 46, 26], "size": [26, 26, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "hub_l", "shape": "cyl", "parent": "toy_cart", "pos": [-46, 46, 35], "size": [13, 13, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_r", "shape": "cyl", "parent": "toy_cart", "pos": [46, 46, 26], "size": [26, 26, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "hub_r", "shape": "cyl", "parent": "toy_cart", "pos": [46, 46, 35], "size": [13, 13, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "mast_rod", "shape": "cyl", "parent": "toy_cart", "pos": [8, -84, -2], "size": [8, 11, 102], "mat": "wood", "color": "#cf8144"},
+      {"id": "pinwheel_hub", "shape": "group", "parent": "toy_cart", "pos": [8, -138, 16]},
+      {"id": "blade_1", "shape": "oval", "parent": "pinwheel_hub", "pos": [0, -34, 0], "size": [21, 36, 9], "rot": [0, 0, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "blade_2", "shape": "oval", "parent": "pinwheel_hub", "pos": [34, 0, 0], "size": [21, 36, 9], "rot": [0, 0, 104], "mat": "gold", "color": "$accent"},
+      {"id": "blade_3", "shape": "oval", "parent": "pinwheel_hub", "pos": [0, 34, 0], "size": [21, 36, 9], "rot": [0, 0, -166], "mat": "gummy", "color": "$secondary"},
+      {"id": "blade_4", "shape": "oval", "parent": "pinwheel_hub", "pos": [-34, 0, 0], "size": [21, 36, 9], "rot": [0, 0, -76], "mat": "gummy", "color": "#ff9b54"},
+      {"id": "hub_pin", "shape": "oval", "parent": "pinwheel_hub", "pos": [0, 0, 12], "size": [15, 15, 12], "mat": "biscuit", "color": "$sky"},
+      {"id": "cart_heart", "shape": "heart", "parent": "toy_cart", "pos": [0, 6, 36], "size": [16], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "bell_stand", "shape": "group", "pos": [912, 368, 12], "shadow": true},
+      {"id": "stand_base", "shape": "box", "parent": "bell_stand", "pos": [24, 96, -6], "size": [58, 22, 54], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "stand_pillar", "shape": "cyl", "parent": "bell_stand", "pos": [24, 2, -6], "size": [12, 15, 184], "mat": "wood", "color": "#c27740"},
+      {"id": "stand_arm", "shape": "capsule", "parent": "bell_stand", "pos": [-12, -88, 2], "size": [9, 92], "rot": [0, 0, 90], "mat": "wood", "color": "#e29e60"},
+      {"id": "jingle_bell", "shape": "group", "parent": "bell_stand", "pos": [-36, -84, 18], "rot": [0, 0, -32]},
+      {"id": "bell_hook", "shape": "torus", "parent": "jingle_bell", "pos": [0, 6, 0], "size": [7, 12], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bell_cup", "shape": "cone", "parent": "jingle_bell", "pos": [0, 42, 0], "size": [32, 56], "mat": "gold", "color": "$accent"},
+      {"id": "bell_rim", "shape": "torus", "parent": "jingle_bell", "pos": [0, 68, 0], "size": [26, 34], "rot": [76, 0, 0], "mat": "gold", "color": "#f2ae3d"},
+      {"id": "bell_clapper", "shape": "oval", "parent": "jingle_bell", "pos": [0, 74, 2], "size": [11, 11, 11], "mat": "glow", "color": "#fff0a0"},
+      {"id": "bell_star", "shape": "star", "pos": [876, 218, 28], "size": [22, 22, 12], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "kite_grp", "shape": "box", "pos": [356, 186, 30], "size": [66, 66, 14], "bevel": 6, "rot": [0, 0, 45], "mat": "gummy", "color": "$primary", "visible": false, "shadow": false},
+      {"id": "kite_inner", "shape": "box", "parent": "kite_grp", "pos": [0, 0, 8], "size": [36, 36, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "tail_b1", "shape": "oval", "pos": [424, 246, 48], "size": [22, 16, 12], "rot": [0, 0, -20], "mat": "gummy", "color": "#ff85a1", "visible": false, "shadow": false},
+      {"id": "tail_b2", "shape": "oval", "pos": [524, 222, 48], "size": [22, 16, 12], "rot": [0, 0, 15], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "tail_b3", "shape": "oval", "pos": [624, 246, 48], "size": [22, 16, 12], "rot": [0, 0, -18], "mat": "gummy", "color": "$secondary", "visible": false, "shadow": false},
+      {"id": "tail_b4", "shape": "oval", "pos": [724, 214, 48], "size": [22, 16, 12], "rot": [0, 0, 16], "mat": "gummy", "color": "#ff9b54", "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 328,
+      "char": "拉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向后拉紧绳环",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "rope_knob", "to": "pull_peg", "snap_r": 110}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "rope_knob", "to": [322, 412, 34], "arc": 24, "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "pull_cord", "to": [400, 416, 26], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "pull_cord", "to": [1.0, 2.2, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "cart_heart", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "anim", "target": "pinwheel_hub", "loop": "spin", "speed": 1.8},
+        {"op": "burst", "target": "pull_peg", "style": "spark"}
+      ]
+    },
+    {
+      "card": 329,
+      "char": "推",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向前推走小车",
+      "verb": "slide",
+      "goal": {
+        "node": "toy_cart",
+        "axis": "right",
+        "dist": 174,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "pinwheel_hub", "prop": "rotate", "to": [0, 0, 270]},
+          {"target": "bell_clapper", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "toy_cart", "to": [730, 396, 20], "dur": 0.34, "ease": "bounce"},
+        {"op": "hide", "target": "pull_cord", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "pinwheel_hub", "loop": "spin", "speed": 3.8},
+        {"op": "show", "target": "bell_star", "pop": true, "dur": 0.32, "delay": 0.14},
+        {"op": "burst", "target": "toy_cart", "style": "star"}
+      ]
+    },
+    {
+      "card": 330,
+      "char": "摇",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "左右摇响铃铛",
+      "verb": "dial",
+      "goal": {
+        "node": "jingle_bell",
+        "axis": "z",
+        "from_deg": -32,
+        "to_deg": 32,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bell_star", "prop": "scale", "to": [1.28, 1.28, 1.28]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "jingle_bell", "to": [0, 0, 0], "dur": 0.28, "ease": "out"},
+        {"op": "anim", "target": "jingle_bell", "loop": "sway", "amp": 18.0, "speed": 4.2},
+        {"op": "show", "target": "kite_grp", "pop": true, "dur": 0.36, "delay": 0.12},
+        {"op": "show", "target": "tail_b1", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "tail_b2", "pop": true, "dur": 0.28, "delay": 0.26},
+        {"op": "show", "target": "tail_b3", "pop": true, "dur": 0.28, "delay": 0.32},
+        {"op": "show", "target": "tail_b4", "pop": true, "dur": 0.28, "delay": 0.38},
+        {"op": "burst", "target": "jingle_bell", "style": "spark"}
+      ]
+    },
+    {
+      "card": 331,
+      "char": "摆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划动风筝的彩色尾巴",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["tail_b1", "tail_b2", "tail_b3", "tail_b4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe066"
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "kite_grp", "by": [0, 0, 8], "dur": 0.18, "ease": "out"},
+        {"op": "burst", "target": "kite_grp", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "move", "target": "kite_grp", "to": [416, 178, 34], "arc": 28, "dur": 0.45, "ease": "in_out"},
+        {"op": "rotate", "target": "kite_grp", "to": [0, 0, 45], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "kite_grp", "loop": "sway", "amp": 12.0, "speed": 2.6},
+        {"op": "anim", "target": "tail_b2", "loop": "flutter", "amp": 8.0, "speed": 3.4},
+        {"op": "burst", "target": "kite_grp", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bell_star", "loop": "spin", "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "pinwheel_hub", "style": "star"}
+    ]
+  }
+}

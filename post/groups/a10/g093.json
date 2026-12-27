@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 93,
+  "title": "登船啦",
+  "letters": "乘船机舱",
+  "backdrop": "land10",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f26a57",
+    "secondary": "#43afe8",
+    "accent": "#ffd447",
+    "ground": "#c98950",
+    "sky": "#bfeaff"
+  },
+  "summary": "搬行李与救生圈登船、推可爱游船离码头、划白云迎飞机，再点开船舱看浪花。",
+  "stage": {
+    "nodes": [
+      {"id": "harbor_frame", "shape": "box", "pos": [640, 492, -26], "size": [638, 28, 102], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "harbor_sea", "shape": "box", "pos": [640, 444, -22], "size": [616, 84, 72], "bevel": 14, "mat": "frost", "color": "$secondary"},
+      {"id": "wave_ripple_l", "shape": "capsule", "pos": [520, 474, 18], "size": [5, 58], "rot": [0, 0, 90], "mat": "gummy", "color": "#bceeff"},
+      {"id": "wave_ripple_r", "shape": "capsule", "pos": [838, 474, 18], "size": [5, 68], "rot": [0, 0, 90], "mat": "gummy", "color": "#bceeff"},
+
+      {"id": "pier_group", "shape": "group", "pos": [338, 434, 8], "shadow": true},
+      {"id": "pier_deck", "shape": "box", "parent": "pier_group", "pos": [0, -14, 0], "size": [192, 20, 64], "bevel": 7, "mat": "wood", "color": "#d49154"},
+      {"id": "pier_step", "shape": "box", "parent": "pier_group", "pos": [-72, 4, 8], "size": [58, 16, 48], "bevel": 5, "mat": "wood", "color": "#be7a42"},
+      {"id": "pier_piling_l", "shape": "cyl", "parent": "pier_group", "pos": [-70, 22, 16], "size": [11, 12, 68], "mat": "wood", "color": "#8f542c"},
+      {"id": "pier_piling_m", "shape": "cyl", "parent": "pier_group", "pos": [0, 22, 16], "size": [11, 12, 68], "mat": "wood", "color": "#8f542c"},
+      {"id": "pier_piling_r", "shape": "cyl", "parent": "pier_group", "pos": [76, 22, 16], "size": [11, 12, 68], "mat": "wood", "color": "#8f542c"},
+      {"id": "mooring_post", "shape": "cyl", "parent": "pier_group", "pos": [80, -34, 20], "size": [9, 11, 24], "mat": "gold", "color": "#e6ab3c"},
+
+      {"id": "pier_case", "shape": "group", "pos": [384, 384, 38], "shadow": true},
+      {"id": "case_body", "shape": "box", "parent": "pier_case", "pos": [0, 4, 0], "size": [56, 42, 26], "bevel": 8, "mat": "gummy", "color": "#ff9540"},
+      {"id": "case_handle", "shape": "torus", "parent": "pier_case", "pos": [0, -20, 0], "size": [7, 13], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "pier_buoy", "shape": "torus", "pos": [282, 384, 38], "size": [13, 26], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff6661", "shadow": true},
+
+      {"id": "boat_rig", "shape": "group", "pos": [585, 422, 28], "shadow": true},
+      {"id": "boat_hull", "shape": "box", "parent": "boat_rig", "pos": [0, 12, 0], "size": [224, 54, 58], "bevel": 22, "mat": "gummy", "color": "$primary"},
+      {"id": "boat_stripe", "shape": "box", "parent": "boat_rig", "pos": [0, -14, 4], "size": [232, 15, 58], "bevel": 6, "mat": "biscuit", "color": "#fff8e8"},
+      {"id": "boat_cabin", "shape": "box", "parent": "boat_rig", "pos": [-36, -44, -2], "size": [108, 52, 48], "bevel": 12, "mat": "biscuit", "color": "#fff3d8"},
+      {"id": "boat_canopy", "shape": "box", "parent": "boat_rig", "pos": [-36, -72, 0], "size": [118, 16, 54], "bevel": 6, "mat": "gummy", "color": "#4daae6"},
+      {"id": "boat_mast", "shape": "capsule", "parent": "boat_rig", "pos": [-36, -98, -2], "size": [5, 44], "mat": "wood", "color": "#b56e3a"},
+      {"id": "boat_sail", "shape": "cone", "parent": "boat_rig", "pos": [-16, -108, -2], "size": [16, 36], "rot": [0, 0, 90], "scale": [1.0, 1.0, 0.35], "mat": "gold", "color": "#ffd64d"},
+      {"id": "porthole_ring", "shape": "torus", "parent": "boat_rig", "pos": [-36, -44, 24], "size": [16, 25], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "porthole_glass", "shape": "cyl", "parent": "boat_rig", "pos": [-36, -44, 22], "size": [17, 17, 6], "rot": [90, 0, 0], "mat": "frost", "color": "#7ecdf7"},
+      {"id": "cabin_light", "shape": "oval", "parent": "boat_rig", "pos": [-36, -44, 28], "size": [15, 15, 6], "mat": "glow", "color": "#ffe675", "visible": false},
+      {"id": "deck_slot", "shape": "torus", "parent": "boat_rig", "pos": [66, -24, 18], "size": [14, 32], "rot": [75, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "deck_case", "shape": "box", "parent": "boat_rig", "pos": [66, -38, 12], "size": [46, 34, 24], "bevel": 7, "mat": "gummy", "color": "#ff9540", "visible": false},
+      {"id": "deck_buoy", "shape": "torus", "parent": "boat_rig", "pos": [56, 12, 32], "size": [10, 21], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff6661", "visible": false},
+
+      {"id": "plane_rig", "shape": "group", "pos": [315, 206, 40], "rot": [14, -10, -4], "visible": false},
+      {"id": "plane_body", "shape": "capsule", "parent": "plane_rig", "pos": [0, 0, 0], "size": [15, 78], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "plane_wing", "shape": "box", "parent": "plane_rig", "pos": [4, 2, 0], "size": [28, 10, 78], "bevel": 4, "mat": "biscuit", "color": "#fff6e2"},
+      {"id": "plane_tail", "shape": "cone", "parent": "plane_rig", "pos": [-34, -15, 0], "size": [12, 24], "mat": "gummy", "color": "$accent"},
+      {"id": "plane_prop", "shape": "star", "parent": "plane_rig", "pos": [42, 0, 2], "size": [12, 12, 6], "mat": "gold", "color": "$accent"},
+
+      {"id": "cloud_trail_1", "shape": "oval", "pos": [475, 214, 26], "size": [36, 22, 18], "mat": "biscuit", "color": "#fff9ee", "visible": false},
+      {"id": "cloud_trail_2", "shape": "oval", "pos": [640, 188, 26], "size": [40, 24, 18], "mat": "biscuit", "color": "#fff9ee", "visible": false},
+      {"id": "cloud_trail_3", "shape": "oval", "pos": [805, 214, 26], "size": [38, 22, 18], "mat": "biscuit", "color": "#fff9ee", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [495, 294, 28], "size": [128, 96], "tex": "illus", "card": 375, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 372,
+      "char": "乘",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "搬好行李来登船",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "pier_case", "to": "deck_slot", "snap_r": 105, "hide_on_drop": true},
+          {"node": "pier_buoy", "to": "deck_slot", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "deck_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "deck_case", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "deck_buoy", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "boat_rig", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 373,
+      "char": "船",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "推开小船离开码头",
+      "verb": "slide",
+      "goal": {
+        "node": "boat_rig",
+        "axis": "right",
+        "dist": 205,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "boat_sail", "prop": "scale", "to": [1.18, 1.14, 0.4]},
+          {"target": "wave_ripple_r", "prop": "scale", "to": [1.22, 1.18, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "boat_rig", "to": [790, 422, 28], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "boat_sail", "to": [1.18, 1.14, 0.4], "dur": 0.3},
+        {"op": "anim", "target": "boat_rig", "loop": "bob", "amp": 5.0, "speed": 2.0},
+        {"op": "show", "target": "plane_rig", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "cloud_trail_1", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "cloud_trail_2", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "cloud_trail_3", "pop": true, "dur": 0.25, "delay": 0.28},
+        {"op": "burst", "target": "boat_rig", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 374,
+      "char": "机",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划出白云迎飞机",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["cloud_trail_1", "cloud_trail_2", "cloud_trail_3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe880"
+      },
+      "effects": [
+        {"op": "move", "target": "plane_rig", "to": [915, 184, 40], "arc": 36, "dur": 0.7, "ease": "in_out"},
+        {"op": "anim", "target": "plane_rig", "loop": "bob", "amp": 4.0, "speed": 2.6, "delay": 0.7},
+        {"op": "tint", "target": "porthole_ring", "color": "#ffe05c", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "plane_rig", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 375,
+      "char": "舱",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "点开船舱看海浪",
+      "verb": "tap",
+      "goal": {
+        "targets": ["porthole_glass"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "show", "target": "cabin_light", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "porthole_glass", "color": "#ffe896", "glow": 0.9, "dur": 0.35},
+        {"op": "scale", "target": "wave_ripple_r", "to": [1.34, 1.28, 1.0], "dur": 0.35},
+        {"op": "anim", "target": "wave_ripple_r", "loop": "sway", "amp": 6.0, "speed": 2.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "porthole_glass", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wave_ripple_l", "loop": "sway", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

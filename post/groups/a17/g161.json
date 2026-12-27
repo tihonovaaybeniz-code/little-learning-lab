@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 161,
+  "title": "送到门口",
+  "letters": "谢见呀临",
+  "backdrop": "land17",
+  "mood": "sunset",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f28472",
+    "secondary": "#72b886",
+    "accent": "#ffd369",
+    "ground": "#d49b6c",
+    "sky": "#fff0d6"
+  },
+  "summary": "傍晚庭院花拱前送手捧花给小兔、拨响铜风铃、划亮石道圆灯并点亮迎客暖灯笼。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_path", "shape": "box", "pos": [640, 520, -32], "size": [620, 44, 112], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bush_left", "shape": "oval", "pos": [306, 482, -22], "size": [56, 36, 32], "mat": "leaf", "color": "$secondary", "shadow": false},
+      {"id": "bush_right", "shape": "oval", "pos": [974, 482, -22], "size": [58, 36, 32], "mat": "leaf", "color": "#63a877", "shadow": false},
+      {"id": "garden_arch", "shape": "group", "pos": [640, 354, -18], "shadow": false},
+      {"id": "arch_pillar_l", "shape": "cyl", "parent": "garden_arch", "pos": [-215, 2, -10], "size": [18, 22, 280], "mat": "wood", "color": "#cfa074"},
+      {"id": "arch_pillar_r", "shape": "cyl", "parent": "garden_arch", "pos": [215, 2, -10], "size": [18, 22, 280], "mat": "wood", "color": "#cfa074"},
+      {"id": "arch_beam", "shape": "box", "parent": "garden_arch", "pos": [0, -142, -6], "size": [476, 26, 44], "bevel": 10, "mat": "wood", "color": "#be7a4c"},
+      {"id": "arch_leaf_l", "shape": "oval", "parent": "garden_arch", "pos": [-168, -148, 12], "size": [42, 20, 18], "rot": [0, 0, -14], "mat": "leaf", "color": "$secondary"},
+      {"id": "arch_leaf_r", "shape": "oval", "parent": "garden_arch", "pos": [168, -148, 12], "size": [42, 20, 18], "rot": [0, 0, 14], "mat": "leaf", "color": "$secondary"},
+      {"id": "arch_bloom_l", "shape": "oval", "parent": "garden_arch", "pos": [-194, -134, 20], "size": [14, 14, 12], "mat": "gummy", "color": "#ff9eb0"},
+      {"id": "arch_bloom_r", "shape": "oval", "parent": "garden_arch", "pos": [194, -134, 20], "size": [14, 14, 12], "mat": "gummy", "color": "#ff9eb0"},
+      {"id": "bye_chime", "shape": "group", "parent": "garden_arch", "pos": [-132, -100, 34], "rot": [0, 0, -18]},
+      {"id": "chime_bell", "shape": "cone", "parent": "bye_chime", "pos": [0, -14, 0], "size": [18, 26], "mat": "gold", "color": "$accent"},
+      {"id": "chime_tag", "shape": "box", "parent": "bye_chime", "pos": [0, 20, 4], "size": [18, 42, 6], "bevel": 2, "mat": "biscuit", "color": "#ffd6dc"},
+      {"id": "welcome_lantern", "shape": "group", "parent": "garden_arch", "pos": [0, -92, 34]},
+      {"id": "lantern_cap", "shape": "cyl", "parent": "welcome_lantern", "pos": [0, -30, 0], "size": [14, 20, 14], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_orb", "shape": "oval", "parent": "welcome_lantern", "pos": [0, 0, 0], "size": [30, 28, 26], "mat": "glow", "color": "#ffe4a3"},
+      {"id": "lantern_tassel", "shape": "capsule", "parent": "welcome_lantern", "pos": [0, 36, 0], "size": [6, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "bunny_host", "shape": "group", "pos": [764, 444, 26], "shadow": false},
+      {"id": "bunny_body", "shape": "oval", "parent": "bunny_host", "pos": [0, 22, 0], "size": [28, 32, 26], "mat": "biscuit", "color": "#fff7ec"},
+      {"id": "bunny_head", "shape": "oval", "face": "muzzle", "parent": "bunny_host", "pos": [0, -22, 6], "size": [28, 25, 25], "mat": "biscuit", "color": "#fffaf2"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "bunny_host", "pos": [-13, -58, 2], "size": [8, 44], "rot": [0, 0, -14], "mat": "biscuit", "color": "#ffdbe2"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "bunny_host", "pos": [13, -58, 2], "size": [8, 44], "rot": [0, 0, 14], "mat": "biscuit", "color": "#ffdbe2"},
+      {"id": "bunny_bow", "shape": "heart", "parent": "bunny_host", "pos": [0, 2, 24], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "bunny_paw_l", "shape": "oval", "parent": "bunny_host", "pos": [-24, 16, 16], "size": [10, 9, 10], "mat": "biscuit", "color": "#fff5e8"},
+      {"id": "bunny_paw_r", "shape": "oval", "parent": "bunny_host", "pos": [24, 16, 16], "size": [10, 9, 10], "mat": "biscuit", "color": "#fff5e8"},
+      {"id": "bunny_foot_l", "shape": "oval", "parent": "bunny_host", "pos": [-15, 48, 16], "size": [12, 8, 13], "mat": "biscuit", "color": "#ffe4e6"},
+      {"id": "bunny_foot_r", "shape": "oval", "parent": "bunny_host", "pos": [15, 48, 16], "size": [12, 8, 13], "mat": "biscuit", "color": "#ffe4e6"},
+      {"id": "gift_slot", "shape": "torus", "pos": [686, 494, 56], "size": [23, 33], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "shadow": false},
+      {"id": "bouquet", "shape": "group", "pos": [370, 452, 52], "shadow": false},
+      {"id": "bouquet_wrap", "shape": "cone", "parent": "bouquet", "pos": [0, 18, 0], "size": [26, 48], "rot": [0, 0, 180], "mat": "biscuit", "color": "#ffe7c2"},
+      {"id": "bouquet_ribbon", "shape": "heart", "parent": "bouquet", "pos": [0, 18, 16], "size": [11], "mat": "gummy", "color": "#f26b7a"},
+      {"id": "bouquet_leaf_l", "shape": "oval", "parent": "bouquet", "pos": [-22, -12, -2], "size": [15, 10, 8], "rot": [0, 0, 32], "mat": "leaf", "color": "$secondary"},
+      {"id": "bouquet_leaf_r", "shape": "oval", "parent": "bouquet", "pos": [22, -12, -2], "size": [15, 10, 8], "rot": [0, 0, -32], "mat": "leaf", "color": "$secondary"},
+      {"id": "bouquet_rose_c", "shape": "oval", "parent": "bouquet", "pos": [0, -22, 10], "size": [15, 14, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "bouquet_rose_l", "shape": "oval", "parent": "bouquet", "pos": [-16, -12, 8], "size": [13, 12, 12], "mat": "gummy", "color": "#ff9cb8"},
+      {"id": "bouquet_rose_r", "shape": "oval", "parent": "bouquet", "pos": [16, -12, 8], "size": [13, 12, 12], "mat": "gummy", "color": "#ffd966"},
+      {"id": "lamp_1", "shape": "oval", "pos": [468, 492, 58], "size": [18, 17, 16], "mat": "glow", "color": "#f5d490", "visible": false, "shadow": false},
+      {"id": "lamp_2", "shape": "oval", "pos": [586, 496, 62], "size": [18, 17, 16], "mat": "glow", "color": "#f5d490", "visible": false, "shadow": false},
+      {"id": "lamp_3", "shape": "oval", "pos": [704, 492, 58], "size": [18, 17, 16], "mat": "glow", "color": "#f5d490", "visible": false, "shadow": false},
+      {"id": "sunset_card", "shape": "card", "pos": [892, 188, 16], "size": [120, 90], "tex": "illus", "card": 647, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 644,
+      "char": "谢",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把花束送给小兔",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bouquet", "to": "gift_slot", "snap_r": 106}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bouquet", "to": [714, 446, 52], "arc": 48, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "gift_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "bunny_host", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "bunny_host", "style": "heart"}
+      ]
+    },
+    {
+      "card": 645,
+      "char": "见",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨响告别风铃",
+      "verb": "dial",
+      "goal": {
+        "node": "bye_chime",
+        "axis": "z",
+        "from_deg": -18,
+        "to_deg": 28,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bunny_ear_r", "prop": "rotate", "to": [0, 0, 38]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "bye_chime", "to": [0, 0, 28], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "bye_chime", "loop": "sway", "amp": 10.0, "speed": 2.2},
+        {"op": "anim", "target": "bunny_host", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "show", "target": "lamp_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "lamp_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "lamp_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "bye_chime", "style": "spark"}
+      ]
+    },
+    {
+      "card": 646,
+      "char": "呀",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮石头路上的地灯",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["lamp_1", "lamp_2", "lamp_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe074"
+      },
+      "effects": [
+        {"op": "scale", "target": "lamp_1", "to": [1.16, 1.16, 1.16], "dur": 0.25, "ease": "bounce"},
+        {"op": "scale", "target": "lamp_2", "to": [1.18, 1.18, 1.18], "dur": 0.25, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "lamp_3", "to": [1.16, 1.16, 1.16], "dur": 0.25, "delay": 0.16, "ease": "bounce"},
+        {"op": "tint", "target": "lantern_orb", "color": "#ffdf85", "glow": 0.85, "dur": 0.4},
+        {"op": "burst", "target": "lamp_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 647,
+      "char": "临",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮灯笼欢迎光临",
+      "verb": "tap",
+      "goal": {
+        "targets": ["welcome_lantern"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "tint", "target": "lantern_orb", "color": "#fff0a8", "glow": 1.3, "dur": 0.35},
+        {"op": "scale", "target": "welcome_lantern", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "welcome_lantern", "loop": "sway", "amp": 8.0, "speed": 1.8},
+        {"op": "show", "target": "sunset_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "welcome_lantern", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bouquet", "loop": "bob", "amp": 4.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "sunset_card", "style": "star"}
+    ]
+  }
+}

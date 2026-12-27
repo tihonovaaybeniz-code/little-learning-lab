@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 175,
+  "title": "第一次上台",
+  "letters": "勇敢真诚",
+  "backdrop": "land18",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#df4855",
+    "secondary": "#364a82",
+    "accent": "#ffc947",
+    "ground": "#c97b42",
+    "sky": "#2f4073"
+  },
+  "summary": "红绒褶皱微缩木剧场：拉幕让立体小狮子勇敢登场、拨麦发言、划亮歌声并献花致谢。",
+  "stage": {
+    "nodes": [
+      {"id": "back_drop", "shape": "box", "pos": [640, 318, -66], "size": [548, 254, 18], "bevel": 6, "mat": "biscuit", "color": "$sky"},
+      {"id": "stage_deck", "shape": "box", "pos": [640, 476, -8], "size": [610, 64, 118], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pillar_l", "shape": "cyl", "pos": [354, 318, -14], "size": [19, 23, 256], "mat": "wood", "color": "#b6523e", "shadow": true},
+      {"id": "pillar_r", "shape": "cyl", "pos": [926, 318, -14], "size": [19, 23, 256], "mat": "wood", "color": "#b6523e", "shadow": true},
+      {"id": "arch_beam", "shape": "box", "pos": [640, 174, -12], "size": [616, 36, 52], "bevel": 10, "mat": "wood", "color": "#cf6246"},
+      {"id": "crown_star", "shape": "star", "pos": [640, 172, 20], "size": [24, 24, 12], "mat": "gold", "color": "$accent"},
+      {"id": "valance_puff", "shape": "oval", "pos": [640, 198, 72], "size": [220, 24, 18], "scale": [1.26, 1.0, 1.0], "mat": "biscuit", "color": "#c43542"},
+      {"id": "footlight_l", "shape": "oval", "pos": [440, 440, 52], "size": [18, 12, 14], "mat": "glow", "color": "#ffe084"},
+      {"id": "footlight_r", "shape": "oval", "pos": [840, 440, 52], "size": [18, 12, 14], "mat": "glow", "color": "#ffe084"},
+      {"id": "curtain_rig", "shape": "group", "pos": [500, 334, 46], "shadow": true},
+      {"id": "curtain_pleat_1", "shape": "cyl", "parent": "curtain_rig", "pos": [-62, 0, 0], "size": [36, 44, 224], "scale": [1.0, 1.0, 0.52], "mat": "biscuit", "color": "#d63f4c"},
+      {"id": "curtain_pleat_2", "shape": "cyl", "parent": "curtain_rig", "pos": [0, 0, 3], "size": [36, 44, 224], "scale": [1.0, 1.0, 0.52], "mat": "biscuit", "color": "#ea5461"},
+      {"id": "curtain_pleat_3", "shape": "cyl", "parent": "curtain_rig", "pos": [62, 0, 0], "size": [36, 44, 224], "scale": [1.0, 1.0, 0.52], "mat": "biscuit", "color": "#d63f4c"},
+      {"id": "curtain_tie", "shape": "capsule", "parent": "curtain_rig", "pos": [48, 22, 24], "size": [7, 74], "rot": [0, 0, 78], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_tassel", "shape": "cone", "parent": "curtain_rig", "pos": [82, 42, 26], "size": [11, 26], "mat": "gold", "color": "#f4ba3e"},
+      {"id": "lion_pup", "shape": "group", "pos": [485, 390, -14], "scale": [0.92, 0.92, 0.92], "shadow": true},
+      {"id": "lion_mane_puff", "shape": "oval", "parent": "lion_pup", "pos": [0, -24, -4], "size": [44, 42, 22], "mat": "gummy", "color": "#e37b29"},
+      {"id": "lion_ear_l", "shape": "oval", "parent": "lion_pup", "pos": [-26, -50, 2], "size": [11, 11, 9], "mat": "gummy", "color": "#ffb94d"},
+      {"id": "lion_ear_r", "shape": "oval", "parent": "lion_pup", "pos": [26, -50, 2], "size": [11, 11, 9], "mat": "gummy", "color": "#ffb94d"},
+      {"id": "lion_head", "shape": "oval", "face": "muzzle", "parent": "lion_pup", "pos": [0, -24, 14], "size": [29, 27, 25], "mat": "gummy", "color": "#ffd06b"},
+      {"id": "lion_body", "shape": "oval", "parent": "lion_pup", "pos": [0, 22, 0], "size": [26, 28, 22], "mat": "gummy", "color": "#ffbe55"},
+      {"id": "lion_paw_l", "shape": "capsule", "parent": "lion_pup", "pos": [-22, 20, 12], "size": [8, 24], "rot": [0, 0, 28], "mat": "gummy", "color": "#ffd06b"},
+      {"id": "lion_paw_r", "shape": "capsule", "parent": "lion_pup", "pos": [22, 20, 12], "size": [8, 24], "rot": [0, 0, -28], "mat": "gummy", "color": "#ffd06b"},
+      {"id": "lion_foot_l", "shape": "oval", "parent": "lion_pup", "pos": [-14, 48, 8], "size": [12, 10, 14], "mat": "gummy", "color": "#f2a842"},
+      {"id": "lion_foot_r", "shape": "oval", "parent": "lion_pup", "pos": [14, 48, 8], "size": [12, 10, 14], "mat": "gummy", "color": "#f2a842"},
+      {"id": "lion_tail", "shape": "capsule", "parent": "lion_pup", "pos": [-32, 24, -8], "size": [5, 34], "rot": [0, 0, -46], "mat": "gummy", "color": "#e37b29"},
+      {"id": "mic_stand", "shape": "group", "pos": [698, 386, 30], "shadow": true},
+      {"id": "mic_base", "shape": "cyl", "parent": "mic_stand", "pos": [0, 50, 0], "size": [30, 38, 18], "mat": "wood", "color": "#9a5d3b"},
+      {"id": "mic_pole", "shape": "cyl", "parent": "mic_stand", "pos": [0, 0, 0], "size": [6, 8, 84], "mat": "gold", "color": "#ebc267"},
+      {"id": "mic_pivot", "shape": "group", "parent": "mic_stand", "pos": [0, -48, 8], "rot": [0, 0, 42]},
+      {"id": "mic_arm", "shape": "capsule", "parent": "mic_pivot", "pos": [0, -24, 0], "size": [7, 50], "mat": "gummy", "color": "#48bacd"},
+      {"id": "mic_head", "shape": "oval", "parent": "mic_pivot", "pos": [0, -56, 2], "size": [22, 24, 22], "mat": "glow", "color": "#ffe184"},
+      {"id": "spot_cone", "shape": "cone", "pos": [565, 315, -6], "size": [112, 210], "rot": [0, 0, -14], "scale": [1.0, 1.0, 0.12], "mat": "frost", "color": "#fff099", "visible": false},
+      {"id": "note_1", "shape": "star", "pos": [468, 258, 44], "size": [22, 22, 12], "mat": "glow", "color": "#ff9eb5", "visible": false},
+      {"id": "note_2", "shape": "star", "pos": [602, 224, 44], "size": [24, 24, 12], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "note_3", "shape": "star", "pos": [736, 250, 44], "size": [22, 22, 12], "mat": "glow", "color": "#7ce0c3", "visible": false},
+      {"id": "thanks_bouquet", "shape": "group", "pos": [835, 408, 40], "visible": false, "shadow": true},
+      {"id": "bouquet_wrap", "shape": "cone", "parent": "thanks_bouquet", "pos": [0, 12, 0], "size": [26, 48], "rot": [0, 0, 180], "mat": "biscuit", "color": "#fff0d4"},
+      {"id": "bouquet_leaf", "shape": "oval", "parent": "thanks_bouquet", "pos": [0, -10, -4], "size": [32, 17, 15], "mat": "leaf", "color": "#62b86d"},
+      {"id": "bouquet_heart", "shape": "heart", "parent": "thanks_bouquet", "pos": [0, -18, 12], "size": [26], "mat": "gummy", "color": "#ff5b77"},
+      {"id": "story_card", "shape": "card", "pos": [835, 294, 18], "size": [128, 96], "tex": "illus", "card": 703, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 700,
+      "char": "勇",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "拉开红幕布",
+      "verb": "slide",
+      "goal": {
+        "node": "curtain_rig",
+        "axis": "left",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "lion_pup", "prop": "move", "to": [548, 388, 28]}
+        ]
+      },
+      "effects": [
+        {"op": "scale", "target": "curtain_rig", "to": [0.42, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "lion_pup", "to": [548, 388, 28], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "lion_pup", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "lion_pup", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 701,
+      "char": "敢",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "转好小话筒",
+      "verb": "dial",
+      "goal": {
+        "node": "mic_pivot",
+        "axis": "z",
+        "from_deg": 42,
+        "to_deg": -28,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "mic_head", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "mic_pivot", "to": [0, 0, -28], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "spot_cone", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "note_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "note_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "note_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "mic_pivot", "style": "spark"}
+      ]
+    },
+    {
+      "card": 702,
+      "char": "真",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮好听的歌声",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["note_1", "note_2", "note_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe36b"
+      },
+      "effects": [
+        {"op": "anim", "target": "note_1", "loop": "bob", "amp": 7.0, "speed": 2.6},
+        {"op": "anim", "target": "note_2", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "anim", "target": "note_3", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "show", "target": "thanks_bouquet", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "note_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 703,
+      "char": "诚",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点点花束说谢谢",
+      "verb": "tap",
+      "goal": {
+        "targets": ["thanks_bouquet"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "thanks_bouquet", "to": [620, 412, 46], "arc": 52, "dur": 0.45, "ease": "bounce"},
+        {"op": "rotate", "target": "lion_pup", "to": [0, 0, 12], "dur": 0.35, "ease": "in_out"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "tint", "target": "back_drop", "color": "#455b99", "glow": 0.25, "dur": 0.5},
+        {"op": "burst", "target": "thanks_bouquet", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "rotate", "target": "lion_pup", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+      {"op": "anim", "target": "lion_pup", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

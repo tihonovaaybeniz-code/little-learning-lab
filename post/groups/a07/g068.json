@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 68,
+  "title": "弯弯小船",
+  "letters": "亮闪弯直",
+  "backdrop": "land07",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ff8773",
+    "secondary": "#5c6bc2",
+    "accent": "#ffe05c",
+    "ground": "#c68854",
+    "sky": "#38488a"
+  },
+  "summary": "星河云海舞台上点亮双星、连划闪耀星弧、把弯弯月牙小船送入星河并拨直船桅扬帆。",
+  "stage": {
+    "nodes": [
+      {"id": "cloud_sea_back", "shape": "box", "pos": [640, 508, -6], "size": [616, 52, 136], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "river_water", "shape": "box", "pos": [640, 476, 8], "size": [576, 18, 92], "bevel": 7, "mat": "frost", "color": "#6ec3f7"},
+      {"id": "star_frame", "shape": "box", "pos": [640, 326, -64], "size": [584, 320, 16], "bevel": 7, "mat": "wood", "color": "#9e6d4d"},
+      {"id": "star_backdrop", "shape": "box", "pos": [640, 326, -54], "size": [552, 294, 10], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "dock_cloud_m", "shape": "oval", "pos": [852, 468, 12], "size": [58, 16, 24], "mat": "biscuit", "color": "#edf3ff", "shadow": true},
+      {"id": "dock_cloud_l", "shape": "oval", "pos": [804, 472, 10], "size": [32, 13, 20], "mat": "biscuit", "color": "#dfe9fc"},
+      {"id": "dock_cloud_r", "shape": "oval", "pos": [898, 472, 10], "size": [32, 13, 20], "mat": "biscuit", "color": "#dfe9fc"},
+      {"id": "pier_base", "shape": "cyl", "pos": [374, 464, 14], "size": [25, 30, 38], "mat": "wood", "color": "#d69358", "shadow": true},
+      {"id": "lantern_buoy", "shape": "cyl", "pos": [374, 430, 14], "size": [15, 16, 30], "mat": "glow", "color": "#ffe082"},
+      {"id": "lantern_cap", "shape": "cone", "pos": [374, 405, 14], "size": [23, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "star_l", "shape": "star", "pos": [496, 238, -30], "size": [38, 38, 16], "mat": "glow", "color": "#c7d5ff"},
+      {"id": "star_r", "shape": "star", "pos": [784, 238, -30], "size": [38, 38, 16], "mat": "glow", "color": "#c7d5ff"},
+      {"id": "twinkle_1", "shape": "star", "pos": [382, 286, -32], "size": [20, 20, 10], "mat": "glow", "color": "#d4e0ff", "visible": false},
+      {"id": "twinkle_2", "shape": "star", "pos": [640, 200, -32], "size": [22, 22, 10], "mat": "glow", "color": "#d4e0ff", "visible": false},
+      {"id": "twinkle_3", "shape": "star", "pos": [898, 286, -32], "size": [20, 20, 10], "mat": "glow", "color": "#d4e0ff", "visible": false},
+      {"id": "boat_slot", "shape": "torus", "pos": [562, 456, 16], "size": [34, 44], "rot": [74, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "moon_boat", "shape": "group", "pos": [852, 430, 16], "shadow": true},
+      {"id": "boat_hull", "shape": "oval", "parent": "moon_boat", "pos": [0, 22, 0], "size": [60, 20, 24], "mat": "gold", "color": "#ffd452"},
+      {"id": "boat_bow_l", "shape": "capsule", "parent": "moon_boat", "pos": [-54, 4, 0], "size": [14, 54], "rot": [0, 0, -40], "mat": "gold", "color": "#ffde66"},
+      {"id": "boat_bow_r", "shape": "capsule", "parent": "moon_boat", "pos": [54, 4, 0], "size": [14, 54], "rot": [0, 0, 40], "mat": "gold", "color": "#ffde66"},
+      {"id": "boat_deck", "shape": "box", "parent": "moon_boat", "pos": [0, 12, 5], "size": [76, 13, 24], "bevel": 5, "mat": "wood", "color": "#d98e52"},
+      {"id": "boat_gem", "shape": "heart", "parent": "moon_boat", "pos": [0, 22, 23], "size": [13], "mat": "gummy", "color": "$primary"},
+      {"id": "mast_rig", "shape": "group", "parent": "moon_boat", "pos": [0, 6, 6], "rot": [0, 0, -54]},
+      {"id": "mast_pole", "shape": "capsule", "parent": "mast_rig", "pos": [0, -48, 0], "size": [6, 98], "mat": "wood", "color": "#e8ba7d"},
+      {"id": "sail_cloth", "shape": "box", "parent": "mast_rig", "pos": [24, -50, 4], "size": [54, 68, 8], "bevel": 3, "scale": [0.72, 0.78, 1.0], "mat": "biscuit", "color": "#fff6df"},
+      {"id": "sail_flag", "shape": "cone", "parent": "mast_rig", "pos": [14, -92, 4], "size": [11, 28], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "mast_star", "shape": "star", "parent": "mast_rig", "pos": [0, -104, 8], "size": [15, 15, 9], "mat": "glow", "color": "$accent"},
+      {"id": "sail_pic", "shape": "card", "pos": [366, 344, 24], "size": [108, 80], "tex": "illus", "card": 274, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 272,
+      "char": "亮",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点亮两颗星",
+      "verb": "tap",
+      "goal": {
+        "targets": ["star_l", "star_r"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "each_effects": [
+        {"op": "burst", "target": "star_l", "style": "star"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "star_l", "color": "#ffe35e", "glow": 1.25, "dur": 0.35},
+        {"op": "tint", "target": "star_r", "color": "#ffe35e", "glow": 1.25, "dur": 0.35},
+        {"op": "scale", "target": "star_l", "to": [1.22, 1.22, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "star_r", "to": [1.22, 1.22, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "twinkle_1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "twinkle_2", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "twinkle_3", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "star_r", "style": "spark"}
+      ]
+    },
+    {
+      "card": 273,
+      "char": "闪",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划亮星星河",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["twinkle_1", "star_l", "twinkle_2", "star_r", "twinkle_3"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#fff08a"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "twinkle_2", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "star_l", "loop": "pulse", "amp": 0.18, "speed": 3.4},
+        {"op": "anim", "target": "star_r", "loop": "pulse", "amp": 0.18, "speed": 3.8},
+        {"op": "anim", "target": "twinkle_2", "loop": "spin", "amp": 18.0, "speed": 2.6},
+        {"op": "show", "target": "boat_slot", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "star_backdrop", "color": "#4559a3", "glow": 0.3, "dur": 0.45},
+        {"op": "burst", "target": "boat_slot", "style": "star"}
+      ]
+    },
+    {
+      "card": 274,
+      "char": "弯",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把月亮船送进河里",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "moon_boat", "to": "boat_slot", "snap_r": 110, "drop_offset": [0, -26, 0]}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "moon_boat", "to": [562, 430, 16], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "boat_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "moon_boat", "loop": "bob", "amp": 6.0, "speed": 2.0},
+        {"op": "tint", "target": "lantern_buoy", "color": "#ffed94", "glow": 1.15, "dur": 0.35},
+        {"op": "burst", "target": "moon_boat", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 275,
+      "char": "直",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把小船的桅杆转直",
+      "verb": "dial",
+      "goal": {
+        "node": "mast_rig",
+        "axis": "z",
+        "from_deg": -54,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "sail_cloth", "prop": "scale", "to": [1.06, 1.04, 1.0]},
+          {"target": "mast_star", "prop": "glow", "to": 1.35}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "mast_rig", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sail_cloth", "to": [1.08, 1.06, 1.0], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "sail_flag", "loop": "flutter", "amp": 8.0, "speed": 4.0},
+        {"op": "show", "target": "sail_pic", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "mast_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "twinkle_1", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "anim", "target": "twinkle_3", "loop": "pulse", "amp": 0.16, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "moon_boat", "style": "flower"}
+    ]
+  }
+}

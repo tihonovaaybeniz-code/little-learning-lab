@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 124,
+  "title": "工具小屋",
+  "letters": "耕锄割锤",
+  "backdrop": "land13",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#4c9fe0",
+    "secondary": "#4fa69e",
+    "accent": "#ffd24c",
+    "ground": "#c48248",
+    "sky": "#f8e8cc"
+  },
+  "summary": "工具小屋旁开拖拉机耕地、扫除野草、摇动收割机收稻子，再把铁锤子放回工具箱。",
+  "stage": {
+    "nodes": [
+      {"id": "porch_base", "shape": "box", "pos": [358, 514, -8], "size": [240, 72, 134], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "shed_wall", "shape": "box", "pos": [358, 378, -32], "size": [192, 206, 84], "bevel": 12, "mat": "biscuit", "color": "$sky", "shadow": true},
+      {"id": "shed_eave", "shape": "box", "pos": [358, 274, -30], "size": [224, 18, 98], "bevel": 7, "mat": "wood", "color": "#b6713d"},
+      {"id": "shed_roof", "shape": "cone", "pos": [358, 224, -32], "size": [132, 86], "mat": "gummy", "color": "$secondary"},
+      {"id": "shed_win_frame", "shape": "box", "pos": [358, 338, 12], "size": [68, 58, 14], "bevel": 6, "mat": "wood", "color": "#c78146"},
+      {"id": "shed_window", "shape": "box", "pos": [358, 338, 18], "size": [52, 42, 10], "bevel": 4, "mat": "frost", "color": "#bce4f7"},
+      {"id": "shed_star", "shape": "star", "pos": [358, 174, -26], "size": [22, 22, 12], "mat": "gold", "color": "$accent"},
+      {"id": "toolbox_body", "shape": "box", "pos": [358, 452, 34], "size": [124, 54, 58], "bevel": 10, "mat": "gummy", "color": "#e85d4a", "shadow": true},
+      {"id": "toolbox_latch", "shape": "box", "pos": [358, 444, 64], "size": [24, 16, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "toolbox_slot", "shape": "box", "pos": [358, 428, 38], "size": [104, 14, 42], "bevel": 4, "mat": "slot", "color": "#4a2920"},
+      {"id": "toolbox_lid", "shape": "group", "pos": [298, 424, 34], "rot": [0, 0, -24]},
+      {"id": "lid_panel", "shape": "box", "parent": "toolbox_lid", "pos": [60, -8, 0], "size": [126, 16, 56], "bevel": 6, "mat": "gummy", "color": "#f27c63"},
+      {"id": "box_ring", "shape": "torus", "pos": [358, 412, 66], "size": [30, 40], "rot": [74, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "field_base", "shape": "box", "pos": [748, 514, -8], "size": [484, 72, 134], "bevel": 14, "mat": "wood", "color": "#bd7c44", "shadow": true},
+      {"id": "field_soil", "shape": "box", "pos": [748, 470, -4], "size": [458, 24, 114], "bevel": 9, "mat": "biscuit", "color": "#9b633c"},
+      {"id": "field_ridge_back", "shape": "box", "pos": [748, 446, -42], "size": [466, 26, 28], "bevel": 10, "mat": "leaf", "color": "#7ab34b"},
+      {"id": "furrow_bar", "shape": "box", "pos": [705, 454, 14], "size": [320, 14, 24], "bevel": 5, "scale": [0.14, 1.0, 1.0], "mat": "biscuit", "color": "#6e4226"},
+      {"id": "tractor", "shape": "group", "pos": [555, 404, 24], "shadow": true},
+      {"id": "trac_hood", "shape": "box", "parent": "tractor", "pos": [14, 4, 0], "size": [98, 44, 50], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "trac_cab", "shape": "box", "parent": "tractor", "pos": [-18, -28, 0], "size": [50, 38, 46], "bevel": 10, "mat": "biscuit", "color": "#fff2d4"},
+      {"id": "trac_roof", "shape": "box", "parent": "tractor", "pos": [-18, -48, 0], "size": [56, 10, 50], "bevel": 4, "mat": "gummy", "color": "#e86248"},
+      {"id": "trac_pipe", "shape": "cyl", "parent": "tractor", "pos": [42, -24, 6], "size": [6, 7, 28], "mat": "gold", "color": "#f2b944"},
+      {"id": "trac_wheel_b", "shape": "cyl", "parent": "tractor", "pos": [-24, 26, 26], "size": [26, 26, 16], "rot": [90, 0, 0], "mat": "slot", "color": "#4a2f26"},
+      {"id": "trac_hub_b", "shape": "cyl", "parent": "tractor", "pos": [-24, 26, 35], "size": [12, 12, 6], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "trac_wheel_f", "shape": "cyl", "parent": "tractor", "pos": [34, 34, 26], "size": [18, 18, 14], "rot": [90, 0, 0], "mat": "slot", "color": "#4a2f26"},
+      {"id": "trac_hub_f", "shape": "cyl", "parent": "tractor", "pos": [34, 34, 34], "size": [8, 8, 6], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "weed_1", "shape": "cone", "pos": [555, 434, 48], "size": [24, 52], "mat": "leaf", "color": "#58a040", "visible": false, "shadow": true},
+      {"id": "weed_2", "shape": "cone", "pos": [665, 432, 48], "size": [26, 56], "mat": "leaf", "color": "#68b54c", "visible": false, "shadow": true},
+      {"id": "weed_3", "shape": "cone", "pos": [775, 434, 48], "size": [24, 52], "mat": "leaf", "color": "#58a040", "visible": false, "shadow": true},
+      {"id": "crop_row", "shape": "box", "pos": [670, 430, 34], "size": [230, 56, 36], "bevel": 12, "mat": "gold", "color": "#f2be3e", "visible": false, "shadow": true},
+      {"id": "sheaf_pile", "shape": "oval", "pos": [725, 438, 44], "size": [62, 34, 28], "mat": "gold", "color": "#f7c948", "visible": false, "shadow": true},
+      {"id": "reaper_base", "shape": "box", "pos": [935, 444, 34], "size": [68, 42, 46], "bevel": 10, "mat": "gummy", "color": "#d96b38", "visible": false, "shadow": true},
+      {"id": "reaper_wheel", "shape": "group", "pos": [935, 398, 66], "visible": false, "shadow": true},
+      {"id": "reaper_rim", "shape": "torus", "parent": "reaper_wheel", "pos": [0, 0, 0], "size": [42, 52], "rot": [90, 0, 0], "mat": "gummy", "color": "#e87d3e"},
+      {"id": "reaper_bar_a", "shape": "capsule", "parent": "reaper_wheel", "pos": [0, 0, 0], "size": [6, 94], "mat": "gold", "color": "$accent"},
+      {"id": "reaper_bar_b", "shape": "capsule", "parent": "reaper_wheel", "pos": [0, 0, 0], "size": [6, 94], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "hammer", "shape": "group", "pos": [615, 418, 72], "rot": [0, 0, -24], "visible": false, "shadow": true},
+      {"id": "hammer_handle", "shape": "capsule", "parent": "hammer", "pos": [0, 14, 0], "size": [9, 76], "mat": "wood", "color": "#cf8c4e"},
+      {"id": "hammer_head", "shape": "box", "parent": "hammer", "pos": [0, -26, 4], "size": [58, 24, 24], "bevel": 7, "mat": "gummy", "color": "#6e8299"},
+      {"id": "tools_pic", "shape": "card", "pos": [560, 195, -28], "size": [128, 96], "tex": "illus", "card": 499, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 496,
+      "char": "耕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "开拖拉机去耕地",
+      "verb": "slide",
+      "goal": {
+        "node": "tractor",
+        "axis": "right",
+        "dist": 250,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "furrow_bar", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "tractor", "to": [805, 396, -10], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "furrow_bar", "to": [1.0, 1.0, 1.0], "dur": 0.25},
+        {"op": "show", "target": "weed_1", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "show", "target": "weed_2", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "show", "target": "weed_3", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "tractor", "style": "spark"}
+      ]
+    },
+    {
+      "card": 497,
+      "char": "锄",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "用小锄头去锄草",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["weed_1", "weed_2", "weed_3"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "crop_row", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "reaper_base", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "reaper_wheel", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "crop_row", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 498,
+      "char": "割",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "摇动机器收稻子",
+      "verb": "dial",
+      "goal": {
+        "node": "reaper_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -140,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "crop_row", "prop": "scale", "to": [1.0, 0.25, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "reaper_wheel", "to": [0, 0, -140], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "crop_row", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "sheaf_pile", "pop": true, "dur": 0.32, "delay": 0.1},
+        {"op": "show", "target": "hammer", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "show", "target": "box_ring", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "burst", "target": "sheaf_pile", "style": "star"}
+      ]
+    },
+    {
+      "card": 499,
+      "char": "锤",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把锤子放回工具箱",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "hammer", "to": "box_ring", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "box_ring", "pop": true, "dur": 0.2},
+        {"op": "rotate", "target": "toolbox_lid", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "shed_star", "color": "#ffe566", "glow": 1.1, "dur": 0.35},
+        {"op": "show", "target": "tools_pic", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "burst", "target": "toolbox_body", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "tractor", "loop": "bob", "amp": 4.5, "speed": 2.2},
+      {"op": "anim", "target": "shed_star", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tools_pic", "style": "spark"}
+    ]
+  }
+}

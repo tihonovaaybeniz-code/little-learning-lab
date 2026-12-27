@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 27,
+  "title": "等等再吃",
+  "letters": "香热凉冰",
+  "backdrop": "land03",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f05a74",
+    "secondary": "#66c7eb",
+    "accent": "#ffd059",
+    "ground": "#dda066",
+    "sky": "#e6f7ff"
+  },
+  "summary": "烘焙木餐桌上打开晶莹蛋糕穹顶闻香、拉出散热架、划走热气变凉并给果汁加冰。",
+  "stage": {
+    "nodes": [
+      {"id": "bakery_table", "shape": "box", "pos": [640, 474, -18], "size": [640, 32, 134], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_apron", "shape": "box", "pos": [640, 496, -24], "size": [556, 20, 96], "bevel": 6, "mat": "wood", "color": "#c4844e"},
+      {"id": "table_leg_l", "shape": "box", "pos": [374, 524, -24], "size": [38, 66, 72], "bevel": 9, "mat": "wood", "color": "#b87846"},
+      {"id": "table_leg_r", "shape": "box", "pos": [906, 524, -24], "size": [38, 66, 72], "bevel": 9, "mat": "wood", "color": "#b87846"},
+      {"id": "table_runner", "shape": "box", "pos": [640, 455, -10], "size": [548, 8, 114], "bevel": 3, "mat": "biscuit", "color": "#fff4e2"},
+      {"id": "juice_coaster", "shape": "cyl", "pos": [868, 450, 24], "size": [48, 50, 10], "mat": "wood", "color": "#e6b278"},
+      {"id": "cool_rack", "shape": "group", "pos": [640, 394, 16], "shadow": true},
+      {"id": "rack_board", "shape": "box", "parent": "cool_rack", "pos": [0, 42, 0], "size": [228, 16, 128], "bevel": 6, "mat": "wood", "color": "#d69558"},
+      {"id": "rack_base", "shape": "box", "parent": "cool_rack", "pos": [0, 53, 0], "size": [188, 10, 96], "bevel": 3, "mat": "wood", "color": "#b57440"},
+      {"id": "rack_handle", "shape": "box", "parent": "cool_rack", "pos": [0, 42, 66], "size": [54, 8, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "cake_plate", "shape": "cyl", "parent": "cool_rack", "pos": [0, 26, 0], "size": [114, 104, 18], "mat": "biscuit", "color": "#fff9ef"},
+      {"id": "cake_sponge_bot", "shape": "cyl", "parent": "cool_rack", "pos": [0, 2, 0], "size": [62, 52, 32], "mat": "gummy", "color": "#f2a84b"},
+      {"id": "cake_jam_band", "shape": "cyl", "parent": "cool_rack", "pos": [0, -15, 0], "size": [66, 65, 10], "mat": "gummy", "color": "#ff6b8b"},
+      {"id": "cake_sponge_top", "shape": "cyl", "parent": "cool_rack", "pos": [0, -28, 0], "size": [63, 66, 18], "mat": "gummy", "color": "#ffcb5e"},
+      {"id": "cake_cream_top", "shape": "oval", "parent": "cool_rack", "pos": [0, -39, 0], "size": [68, 19, 64], "mat": "biscuit", "color": "#fffdf6"},
+      {"id": "cream_swirl_l", "shape": "oval", "parent": "cool_rack", "pos": [-34, -54, 24], "size": [17, 14, 16], "mat": "biscuit", "color": "#fffdf8"},
+      {"id": "cream_swirl_r", "shape": "oval", "parent": "cool_rack", "pos": [34, -54, 24], "size": [17, 14, 16], "mat": "biscuit", "color": "#fffdf8"},
+      {"id": "berry_l", "shape": "oval", "parent": "cool_rack", "pos": [-34, -67, 28], "size": [12, 14, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "berry_r", "shape": "oval", "parent": "cool_rack", "pos": [34, -67, 28], "size": [12, 14, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "cake_top_heart", "shape": "heart", "parent": "cool_rack", "pos": [0, -74, 22], "size": [21], "mat": "gummy", "color": "$primary"},
+      {"id": "cake_mint", "shape": "oval", "parent": "cool_rack", "pos": [18, -65, 32], "size": [14, 7, 7], "rot": [0, 0, -26], "mat": "leaf", "color": "#54c474"},
+      {"id": "aroma_star", "shape": "star", "parent": "cool_rack", "pos": [0, -134, 24], "size": [19, 19, 10], "mat": "glow", "color": "#ffe46b", "visible": false},
+      {"id": "cake_dome", "shape": "group", "pos": [640, 358, 16]},
+      {"id": "dome_glass", "shape": "oval", "parent": "cake_dome", "pos": [0, 0, 0], "size": [110, 65, 96], "mat": "frost", "color": "#eefaff"},
+      {"id": "dome_cap", "shape": "cyl", "parent": "cake_dome", "pos": [0, -66, 0], "size": [14, 24, 8], "mat": "gold", "color": "#f5bd48"},
+      {"id": "dome_knob", "shape": "oval", "parent": "cake_dome", "pos": [0, -76, 0], "size": [13, 13, 13], "mat": "gold", "color": "#ffe066"},
+      {"id": "steam_puff_1", "shape": "oval", "pos": [396, 260, 48], "size": [26, 22, 16], "mat": "glow", "color": "#ffe8cc", "visible": false},
+      {"id": "steam_puff_2", "shape": "oval", "pos": [490, 218, 50], "size": [30, 25, 18], "mat": "glow", "color": "#fff2de", "visible": false},
+      {"id": "steam_puff_3", "shape": "oval", "pos": [584, 260, 48], "size": [26, 22, 16], "mat": "glow", "color": "#ffe8cc", "visible": false},
+      {"id": "breeze_star", "shape": "star", "pos": [490, 230, 52], "size": [20, 20, 11], "mat": "glow", "color": "#7ce0ff", "visible": false},
+      {"id": "ice_dish", "shape": "cyl", "pos": [715, 446, 26], "size": [38, 30, 14], "mat": "biscuit", "color": "#e8f6ff", "visible": false},
+      {"id": "ice_cube", "shape": "box", "pos": [715, 418, 30], "size": [42, 42, 42], "bevel": 10, "mat": "frost", "color": "#b8edff", "shadow": true, "visible": false},
+      {"id": "juice_cup", "shape": "group", "pos": [868, 404, 24], "shadow": true, "visible": false},
+      {"id": "juice_glass", "shape": "cyl", "parent": "juice_cup", "pos": [0, 0, 0], "size": [44, 34, 86], "mat": "frost", "color": "#e8f8ff"},
+      {"id": "juice_fill", "shape": "cyl", "parent": "juice_cup", "pos": [0, 10, 0], "size": [37, 29, 62], "mat": "gummy", "color": "#ff9b38"},
+      {"id": "orange_slice", "shape": "oval", "parent": "juice_cup", "pos": [-38, -43, 8], "size": [17, 17, 7], "mat": "gummy", "color": "#ffb436"},
+      {"id": "juice_straw", "shape": "capsule", "parent": "juice_cup", "pos": [22, -55, 4], "size": [5, 64], "rot": [0, 0, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "juice_bub_1", "shape": "oval", "pos": [850, 330, 48], "size": [11, 11, 9], "mat": "glow", "color": "#ccf4ff", "visible": false},
+      {"id": "juice_bub_2", "shape": "oval", "pos": [890, 306, 48], "size": [14, 14, 10], "mat": "glow", "color": "#ccf4ff", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 108,
+      "char": "香",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "轻点打开蛋糕罩",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cake_dome"],
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "move", "target": "cake_dome", "to": [640, 248, 16], "arc": 14, "dur": 0.4, "ease": "out"},
+        {"op": "hide", "target": "cake_dome", "pop": true, "delay": 0.34, "dur": 0.24},
+        {"op": "show", "target": "aroma_star", "pop": true, "delay": 0.16, "dur": 0.35},
+        {"op": "anim", "target": "aroma_star", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "scale", "target": "cake_top_heart", "to": [1.14, 1.14, 1.14], "delay": 0.18, "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "rack_handle", "color": "#ffe066", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "cake_top_heart", "style": "flower"}
+      ]
+    },
+    {
+      "card": 109,
+      "char": "热",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "拉出散热架散散热",
+      "verb": "slide",
+      "goal": {
+        "node": "cool_rack",
+        "axis": "left",
+        "dist": 150,
+        "threshold": 0.55,
+        "hit_r": 96,
+        "follow": [{"target": "rack_handle", "prop": "glow", "to": 1.2}]
+      },
+      "effects": [
+        {"op": "move", "target": "cool_rack", "to": [490, 394, 16], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "aroma_star", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "steam_puff_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "steam_puff_2", "pop": true, "delay": 0.08, "dur": 0.3},
+        {"op": "show", "target": "steam_puff_3", "pop": true, "delay": 0.16, "dur": 0.3},
+        {"op": "anim", "target": "steam_puff_2", "loop": "bob", "amp": 8.0, "speed": 2.8},
+        {"op": "burst", "target": "cool_rack", "style": "steam"},
+        {"op": "actor", "target": "left", "pose": "look"}
+      ]
+    },
+    {
+      "card": 110,
+      "char": "凉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划走热气让它变凉",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["steam_puff_1", "steam_puff_2", "steam_puff_3"],
+        "order": "any",
+        "hit_r": 80,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "breeze_star", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "breeze_star", "loop": "spin", "amp": 12.0, "speed": 2.2},
+        {"op": "scale", "target": "cake_cream_top", "to": [1.06, 1.08, 1.06], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "ice_dish", "pop": true, "delay": 0.1, "dur": 0.3},
+        {"op": "show", "target": "ice_cube", "pop": true, "delay": 0.16, "dur": 0.32},
+        {"op": "show", "target": "juice_cup", "pop": true, "delay": 0.22, "dur": 0.35},
+        {"op": "tint", "target": "ice_cube", "color": "#cff5ff", "glow": 0.75, "delay": 0.25, "dur": 0.35},
+        {"op": "burst", "target": "cool_rack", "style": "snow"}
+      ]
+    },
+    {
+      "card": 111,
+      "char": "冰",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把冰块放进果汁",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "ice_cube", "to": "juice_cup", "snap_r": 112, "drop_offset": [0, -24, 16]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "ice_cube", "to": [868, 380, 40], "arc": 52, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "ice_cube", "to": [0.84, 0.84, 0.84], "dur": 0.32, "ease": "out"},
+        {"op": "rotate", "target": "ice_cube", "to": [0, 0, 18], "dur": 0.35},
+        {"op": "anim", "target": "ice_cube", "loop": "bob", "amp": 5.0, "speed": 2.5},
+        {"op": "show", "target": "juice_bub_1", "pop": true, "delay": 0.12, "dur": 0.3},
+        {"op": "show", "target": "juice_bub_2", "pop": true, "delay": 0.2, "dur": 0.3},
+        {"op": "burst", "target": "juice_cup", "style": "bubble"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "juice_bub_1", "loop": "bob", "amp": 8.0, "speed": 2.8},
+      {"op": "anim", "target": "juice_bub_2", "loop": "bob", "amp": 10.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "breeze_star", "style": "star"}
+    ]
+  }
+}

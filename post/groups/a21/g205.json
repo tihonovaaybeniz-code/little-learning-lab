@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 205,
+  "title": "问号来了",
+  "letters": "知识问题",
+  "backdrop": "land21",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff725e",
+    "secondary": "#3d8272",
+    "accent": "#f7c548",
+    "ground": "#d9975a",
+    "sky": "#fff8e8"
+  },
+  "summary": "点开蝴蝶结礼盒亮起灵光宝物、转放大镜认识它、放提问旗并划亮黑板火花。",
+  "stage": {
+    "nodes": [
+      {"id": "board_col_l", "shape": "box", "pos": [430, 354, -48], "size": [24, 290, 26], "bevel": 6, "mat": "wood", "color": "#c27b44"},
+      {"id": "board_col_r", "shape": "box", "pos": [850, 354, -48], "size": [24, 290, 26], "bevel": 6, "mat": "wood", "color": "#c27b44"},
+      {"id": "board_frame", "shape": "box", "pos": [640, 240, -40], "size": [476, 174, 20], "bevel": 8, "mat": "wood", "color": "#c98349"},
+      {"id": "board_tray", "shape": "box", "pos": [640, 330, -24], "size": [490, 20, 34], "bevel": 6, "mat": "wood", "color": "#e3ab72"},
+      {"id": "board_face", "shape": "box", "pos": [640, 240, -29], "size": [442, 142, 8], "bevel": 3, "mat": "biscuit", "color": "$secondary"},
+      {"id": "board_star", "shape": "star", "pos": [778, 218, -18], "size": [20, 20, 9], "mat": "gold", "color": "#f5cd64"},
+      {"id": "qmark_sculpture", "shape": "group", "pos": [508, 232, -18]},
+      {"id": "qmark_arch", "shape": "torus", "parent": "qmark_sculpture", "pos": [0, -14, 0], "size": [14, 22], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "qmark_stem", "shape": "capsule", "parent": "qmark_sculpture", "pos": [0, 13, 0], "size": [4.5, 20], "mat": "gold", "color": "$accent"},
+      {"id": "qmark_dot", "shape": "oval", "parent": "qmark_sculpture", "pos": [0, 34, 0], "size": [7.5, 7.5, 7.5], "mat": "glow", "color": "#ffe57f"},
+      {"id": "obs_desk", "shape": "box", "pos": [640, 514, -14], "size": [640, 52, 118], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "podium_box", "shape": "box", "pos": [856, 444, 16], "size": [116, 88, 72], "bevel": 10, "mat": "wood", "color": "#d49055", "shadow": true},
+      {"id": "podium_panel", "shape": "box", "pos": [856, 448, 52], "size": [88, 56, 10], "bevel": 4, "mat": "gummy", "color": "#4fa694"},
+      {"id": "podium_slot", "shape": "cyl", "pos": [856, 392, 18], "size": [34, 42, 16], "mat": "gold", "color": "$accent"},
+      {"id": "mystery_box", "shape": "group", "pos": [418, 444, 34], "shadow": true},
+      {"id": "mbox_base", "shape": "box", "parent": "mystery_box", "pos": [0, 8, 0], "size": [104, 74, 78], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "mbox_ribbon", "shape": "box", "parent": "mystery_box", "pos": [0, 8, 2], "size": [22, 76, 82], "bevel": 4, "mat": "gold", "color": "#ffd048"},
+      {"id": "mbox_ribbon_h", "shape": "box", "parent": "mystery_box", "pos": [0, 8, 2], "size": [108, 18, 80], "bevel": 4, "mat": "gold", "color": "#ffd048"},
+      {"id": "mbox_lid", "shape": "group", "pos": [418, 404, 34]},
+      {"id": "lid_cap", "shape": "box", "parent": "mbox_lid", "pos": [0, 0, 0], "size": [114, 24, 86], "bevel": 8, "mat": "gummy", "color": "#ff9b70"},
+      {"id": "lid_bow_l", "shape": "oval", "parent": "mbox_lid", "pos": [-20, -18, 2], "size": [22, 13, 14], "rot": [0, 0, 22], "mat": "gold", "color": "#ffd654"},
+      {"id": "lid_bow_r", "shape": "oval", "parent": "mbox_lid", "pos": [20, -18, 2], "size": [22, 13, 14], "rot": [0, 0, -22], "mat": "gold", "color": "#ffd654"},
+      {"id": "lid_bow_knot", "shape": "heart", "parent": "mbox_lid", "pos": [0, -15, 8], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "bulb_treasure", "shape": "group", "pos": [418, 434, 30], "visible": false},
+      {"id": "bulb_glass", "shape": "oval", "parent": "bulb_treasure", "pos": [0, -14, 0], "size": [25, 28, 25], "mat": "glow", "color": "#ffe570"},
+      {"id": "bulb_base", "shape": "cyl", "parent": "bulb_treasure", "pos": [0, 14, 0], "size": [12, 14, 18], "mat": "gold", "color": "#d69b3c"},
+      {"id": "loupe_base", "shape": "cyl", "pos": [616, 474, 24], "size": [30, 38, 28], "mat": "wood", "color": "#be7b46", "shadow": true},
+      {"id": "loupe_post", "shape": "cyl", "pos": [616, 424, 24], "size": [8, 10, 74], "mat": "gold", "color": "#e6b042"},
+      {"id": "loupe_joint", "shape": "oval", "pos": [616, 388, 30], "size": [14, 14, 14], "mat": "gummy", "color": "#4da896"},
+      {"id": "loupe_arm", "shape": "group", "pos": [616, 388, 36], "rot": [0, 0, -30]},
+      {"id": "loupe_handle", "shape": "capsule", "parent": "loupe_arm", "pos": [-28, 0, 0], "size": [7, 56], "rot": [0, 0, 90], "mat": "wood", "color": "#a86234"},
+      {"id": "loupe_rim", "shape": "torus", "parent": "loupe_arm", "pos": [-82, 0, 2], "size": [28, 36], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "loupe_lens", "shape": "oval", "parent": "loupe_arm", "pos": [-82, 0, 2], "size": [29, 29, 7], "mat": "frost", "color": "#bfeaff"},
+      {"id": "lens_beam", "shape": "cone", "pos": [478, 356, 22], "size": [36, 98], "rot": [0, 0, 90], "mat": "glow", "color": "#fff099", "visible": false},
+      {"id": "ask_flag", "shape": "group", "pos": [726, 438, 44], "visible": false, "shadow": true},
+      {"id": "flag_pole", "shape": "capsule", "parent": "ask_flag", "pos": [0, 12, 0], "size": [5, 76], "mat": "wood", "color": "#c97e46"},
+      {"id": "flag_cloth", "shape": "box", "parent": "ask_flag", "pos": [24, -12, 2], "size": [50, 34, 10], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "spark_1", "shape": "star", "pos": [555, 250, -14], "size": [20, 20, 10], "mat": "glow", "color": "#ffe272", "visible": false},
+      {"id": "spark_2", "shape": "star", "pos": [668, 198, -14], "size": [21, 21, 10], "mat": "glow", "color": "#ffd25a", "visible": false},
+      {"id": "spark_3", "shape": "star", "pos": [778, 250, -14], "size": [20, 20, 10], "mat": "glow", "color": "#ffe272", "visible": false},
+      {"id": "topic_illus", "shape": "card", "pos": [668, 238, -6], "size": [132, 99], "tex": "illus", "card": 823, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 820,
+      "char": "知",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "点开神秘小礼盒",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mystery_box"],
+        "taps_each": 1,
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "mbox_lid", "to": [346, 434, 30], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "mbox_lid", "to": [0, 0, -78], "dur": 0.38, "ease": "out"},
+        {"op": "show", "target": "bulb_treasure", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "bulb_treasure", "to": [418, 356, 30], "arc": 32, "dur": 0.45, "ease": "bounce"},
+        {"op": "burst", "target": "bulb_treasure", "style": "spark"}
+      ]
+    },
+    {
+      "card": 821,
+      "char": "识",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转转放大镜瞧瞧",
+      "verb": "dial",
+      "goal": {
+        "node": "loupe_arm",
+        "axis": "z",
+        "from_deg": -30,
+        "to_deg": 22,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "bulb_glass", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "loupe_arm", "to": [0, 0, 22], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "lens_beam", "pop": true, "dur": 0.3},
+        {"op": "scale", "target": "bulb_treasure", "to": [1.2, 1.2, 1.2], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "ask_flag", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "bulb_treasure", "style": "star"}
+      ]
+    },
+    {
+      "card": 822,
+      "char": "问",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pinned"},
+      "cue": "把提问小旗放到讲台上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "ask_flag", "to": "podium_slot", "snap_r": 104}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "ask_flag", "to": [856, 350, 24], "arc": 52, "dur": 0.38, "ease": "bounce"},
+        {"op": "tint", "target": "qmark_dot", "color": "#fff199", "glow": 1.2, "dur": 0.3},
+        {"op": "hide", "target": "board_star", "dur": 0.2},
+        {"op": "show", "target": "spark_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "spark_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "spark_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "podium_slot", "style": "spark"}
+      ]
+    },
+    {
+      "card": 823,
+      "char": "题",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮黑板上的小火花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["spark_1", "spark_2", "spark_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffeb78"
+      },
+      "effects": [
+        {"op": "show", "target": "topic_illus", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "qmark_sculpture", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "tint", "target": "board_face", "color": "#4c9483", "glow": 0.25, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "topic_illus", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bulb_treasure", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "spark_2", "style": "flower"}
+    ]
+  }
+}

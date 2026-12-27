@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 118,
+  "title": "沙包游戏",
+  "letters": "抛接扔放",
+  "backdrop": "land12",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f5863c",
+    "secondary": "#5ec074",
+    "accent": "#ffcf56",
+    "ground": "#dfb67e",
+    "sky": "#74bfe8"
+  },
+  "summary": "海边沙坪高高抛出沙包、点亮哥哥手举圆环稳稳接住、收净地面纸屑扶正标牌并把沙包放回竹篮。",
+  "stage": {
+    "nodes": [
+      {"id": "court_floor", "shape": "box", "pos": [640, 488, -22], "size": [632, 42, 120], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "grass_patch", "shape": "box", "pos": [590, 464, -10], "size": [368, 12, 86], "bevel": 5, "mat": "leaf", "color": "$secondary"},
+      {"id": "launch_pad", "shape": "cyl", "pos": [376, 460, 12], "size": [54, 58, 16], "mat": "gummy", "color": "#4ac8b8", "shadow": true},
+      {"id": "beanbag_grp", "shape": "group", "pos": [376, 426, 42]},
+      {"id": "bag_body", "shape": "box", "parent": "beanbag_grp", "pos": [0, 0, 0], "size": [66, 54, 30], "bevel": 13, "mat": "gummy", "color": "$primary"},
+      {"id": "bag_band_h", "shape": "capsule", "parent": "beanbag_grp", "pos": [0, 0, 14], "size": [4.5, 62], "rot": [0, 0, 90], "mat": "gummy", "color": "#fff6dc"},
+      {"id": "bag_band_v", "shape": "capsule", "parent": "beanbag_grp", "pos": [0, 0, 14], "size": [4.5, 50], "mat": "gummy", "color": "#fff6dc"},
+      {"id": "bag_patch", "shape": "heart", "parent": "beanbag_grp", "pos": [0, 0, 19], "size": [15], "mat": "gold", "color": "$accent"},
+      {"id": "boy_grp", "shape": "group", "pos": [770, 398, 6], "shadow": true},
+      {"id": "boy_leg_l", "shape": "capsule", "parent": "boy_grp", "pos": [-11, 53, 0], "size": [8.5, 36], "mat": "gummy", "color": "#4688d4"},
+      {"id": "boy_leg_r", "shape": "capsule", "parent": "boy_grp", "pos": [11, 53, 0], "size": [8.5, 36], "mat": "gummy", "color": "#4688d4"},
+      {"id": "boy_torso", "shape": "oval", "parent": "boy_grp", "pos": [0, 22, 0], "size": [27, 25, 22], "mat": "gummy", "color": "#52b6e8"},
+      {"id": "boy_head", "shape": "oval", "parent": "boy_grp", "pos": [0, -20, 2], "size": [22, 21, 20], "face": "smile", "mat": "gummy", "color": "#ffdfc0"},
+      {"id": "boy_cap", "shape": "oval", "parent": "boy_grp", "pos": [0, -39, 2], "size": [22, 9, 19], "mat": "gummy", "color": "#ffd24c"},
+      {"id": "boy_arm_l", "shape": "capsule", "parent": "boy_grp", "pos": [-33, -35, 12], "size": [6.5, 86], "rot": [0, 0, -10], "mat": "gummy", "color": "#52b6e8"},
+      {"id": "boy_arm_r", "shape": "capsule", "parent": "boy_grp", "pos": [33, -35, 12], "size": [6.5, 86], "rot": [0, 0, 10], "mat": "gummy", "color": "#52b6e8"},
+      {"id": "catch_hoop", "shape": "torus", "pos": [770, 292, 20], "size": [28, 42], "rot": [0, 0, 0], "mat": "gummy", "color": "#f4665c"},
+      {"id": "tidy_bin", "shape": "group", "pos": [576, 412, -8], "shadow": true},
+      {"id": "bin_body", "shape": "cyl", "parent": "tidy_bin", "pos": [0, 22, 0], "size": [34, 26, 66], "mat": "leaf", "color": "#4ac07a"},
+      {"id": "bin_rim", "shape": "cyl", "parent": "tidy_bin", "pos": [0, -11, 0], "size": [37, 37, 10], "mat": "gummy", "color": "#fff6df"},
+      {"id": "tidy_sign", "shape": "group", "pos": [576, 354, -4], "rot": [0, 0, -24]},
+      {"id": "sign_post", "shape": "capsule", "parent": "tidy_sign", "pos": [0, 24, 0], "size": [5, 48], "mat": "wood", "color": "#c48850"},
+      {"id": "sign_star", "shape": "star", "parent": "tidy_sign", "pos": [0, -8, 4], "size": [22, 22, 10], "mat": "gold", "color": "$accent"},
+      {"id": "scrap_1", "shape": "oval", "pos": [472, 448, 42], "size": [18, 13, 14], "rot": [0, 0, 18], "mat": "gummy", "color": "#fff0cf"},
+      {"id": "scrap_2", "shape": "oval", "pos": [584, 452, 42], "size": [19, 13, 14], "rot": [0, 0, -16], "mat": "gummy", "color": "#ffd2c8"},
+      {"id": "scrap_3", "shape": "oval", "pos": [692, 448, 42], "size": [18, 13, 14], "rot": [0, 0, 22], "mat": "gummy", "color": "#d8f0ff"},
+      {"id": "basket_grp", "shape": "group", "pos": [894, 434, 14], "shadow": true},
+      {"id": "basket_body", "shape": "cyl", "parent": "basket_grp", "pos": [0, 6, 0], "size": [50, 38, 56], "mat": "wood", "color": "#d8964e"},
+      {"id": "basket_rim", "shape": "torus", "parent": "basket_grp", "pos": [0, -22, 0], "size": [42, 54], "rot": [82, 0, 0], "mat": "wood", "color": "#f2c472"},
+      {"id": "basket_band", "shape": "cyl", "parent": "basket_grp", "pos": [0, 6, 0], "size": [47, 44, 12], "mat": "gummy", "color": "#f5a852"},
+      {"id": "basket_slot", "shape": "torus", "pos": [894, 396, 34], "size": [22, 32], "rot": [82, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [375, 224, 16], "size": [120, 90], "tex": "illus", "card": 475, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 472,
+      "char": "抛",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把沙包高高抛起",
+      "verb": "slide",
+      "goal": {
+        "node": "beanbag_grp",
+        "axis": "up",
+        "dist": 220,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "beanbag_grp", "prop": "rotate", "to": [0, 0, 28]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "beanbag_grp", "to": [560, 210, 44], "arc": 48, "dur": 0.4, "ease": "out"},
+        {"op": "rotate", "target": "beanbag_grp", "to": [0, 0, 28], "dur": 0.3},
+        {"op": "anim", "target": "beanbag_grp", "loop": "bob", "amp": 7.0, "speed": 3.0},
+        {"op": "tint", "target": "catch_hoop", "color": "#ffd65c", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "launch_pad", "style": "star"}
+      ]
+    },
+    {
+      "card": 473,
+      "char": "接",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点圆环接住沙包",
+      "verb": "tap",
+      "goal": {
+        "targets": ["catch_hoop"],
+        "taps_each": 1,
+        "hit_r": 94
+      },
+      "effects": [
+        {"op": "anim", "target": "beanbag_grp", "loop": "none"},
+        {"op": "move", "target": "beanbag_grp", "to": [770, 292, 38], "arc": 52, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "beanbag_grp", "to": [0, 0, 0], "dur": 0.3},
+        {"op": "scale", "target": "catch_hoop", "to": [1.14, 1.14, 1.14], "dur": 0.25, "ease": "bounce"},
+        {"op": "burst", "target": "catch_hoop", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 474,
+      "char": "扔",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "收走地上小纸屑",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["scrap_1", "scrap_2", "scrap_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "rotate", "target": "tidy_sign", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "sign_star", "color": "#58cc84", "glow": 0.85, "dur": 0.35},
+        {"op": "show", "target": "basket_slot", "pop": true, "dur": 0.3},
+        {"op": "scale", "target": "tidy_bin", "to": [1.08, 1.08, 1.08], "dur": 0.25, "ease": "bounce"},
+        {"op": "burst", "target": "tidy_bin", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 475,
+      "char": "放",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把沙包放回竹篮",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "beanbag_grp", "to": "basket_slot", "snap_r": 105, "drop_offset": [0, 0, 10]}
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "beanbag_grp", "to": [894, 396, 44], "arc": 38, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "basket_slot", "pop": true, "dur": 0.22},
+        {"op": "scale", "target": "basket_grp", "to": [1.08, 1.08, 1.08], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "basket_grp", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sign_star", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

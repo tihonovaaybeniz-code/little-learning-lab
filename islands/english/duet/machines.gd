@@ -1,0 +1,363 @@
+extends "res://english/duet/products.gd"
+## 各店使用能被手直接驱动的小机关。动件标注真实支点，转轴和压杆分组，不移动整张道具图。
+func _foot(width:float,tint:int=SEA) -> void:
+	box(v(0,-40),width,6,27,mix_color(tint,COAL,.30))
+	box(v(0,-34),width+2,5,28,tint)
+	box(v(0,-30),width-1,2.6,26,mix_color(tint,FROST,.24))
+	for s in [-1,1]:fastener(v(s*(width-9),-36,28),3.4)
+
+func _knob(p:Vector3,r:float,tint:int=ROUGE) -> void:
+	egg(p,r,r*.82,r,tint)
+	egg(p+v(-r*.3,r*.36,r*.66),r*.34,r*.16,r*.19,mix_color(tint,FROST,.7),roll(.32))
+
+func _press_handle(x:float,y:float,w:float) -> void:
+	rod(v(x,y-18),v(x,y),5.5,METAL)
+	disk(v(x,y-4),11,4,11,GOLD)
+	egg(v(x,y),w,8,w*.72,ROUGE)
+	egg(v(x-2,y+3),w*.73,6,w*.55,CORAL)
+	egg(v(x-8,y+6,4),w*.31,2.3,w*.21,MELON)
+
+func _mail_press() -> void:
+	_foot(46)
+	for s in [-1,1]:
+		rod(v(s*32,-27,-5),v(s*32,26,-5),4.2,BRASS,true)
+		disk(v(s*32,-23,-5),7.8,6,8,LINEN)
+		disk(v(s*32,14,-5),7.8,4,8,GOLD)
+	box(v(0,22,-5),39,7,16,SEA)
+	box(v(0,22,8),32,5,5,PINE)
+	star(v(0,22,13),6,GOLD,Basis.IDENTITY)
+	begin(v(0,-24,8),tilt(-PI/2),.68)
+	envelope()
+	end()
+	joint("piston")
+	_press_handle(0,43,24)
+	disk(v(0,4),5,13,5,ZINC)
+	disk(v(0,-6),21,4,20,BRASS)
+	disk(v(0,-10),19,3,18,JAM)
+	fixed()
+	coin(v(0,-36,30),10,3,FROST)
+	heart(v(0,-35,33),7,ROUGE)
+
+func _camera() -> void:
+	for s in [-1,1]:
+		rod(v(0,-12,-7),v(s*28,-43,7),4.5,WALNUT,true)
+		rod(v(s*26,-40,7),v(s*30,-45,7),5,SEA,true)
+	rod(v(0,-13),v(0,-42,-20),4,BRASS,true)
+	box(v(0,3),48,25,17,METAL)
+	box(v(0,6,1),48,22,18,TAN)
+	box(v(0,5,3),49,13.5,18,SEA)
+	box(v(-17,30),19,7,11,PINE)
+	box(v(-17,31,10),14,4,4,FROST)
+	coin(v(-10,5,21),24,7,NIGHT)
+	coin(v(-10,5,28),22,6,BRASS)
+	joint("lens",v(-10,5,32))
+	coin(v(-10,5,34),19,5,NIGHT)
+	coin(v(-10,5,39),14,3,SKY_BLUE)
+	coin(v(-10,5,42),11,2,COAL)
+	egg(v(-14,10,44),5,3.2,1.8,FROST,roll(.48),.97)
+	bead(v(-4,1,44),2.7,ICE)
+	fixed()
+	fastener(v(31,7,21),6.6)
+	heart(v(-38,14,22),5.7,ROUGE)
+	for i in 3:box(v(22+i*7,-10,21),1.5,5,1,PINE)
+	joint("shutter")
+	disk(v(29,29),12,4,12,BRASS)
+	_knob(v(29,36),12)
+	fixed()
+	joint("flash",v(-17,36,16))
+	star(v(-17,36,16),18,BUTTER,Basis.IDENTITY,.98)
+	star(v(-17,36,19),12,FROST,Basis.IDENTITY,.99)
+	fixed()
+
+func _juicer() -> void:
+	_foot(49,ROUGE)
+	for s in [-1,1]:
+		rod(v(34*s,-25,-8),v(34*s,30,-8),4,SEA,true)
+		disk(v(s*34,6,-8),6,13,6,CLOVER)
+		disk(v(34*s,27,-8),7,4,8,GOLD)
+	box(v(0,24,-8),35,5,8,SEA)
+	disk(v(0,-17,6),18,9,15,ICE)
+	disk(v(0,-8,6),20,3,17,FROST)
+	egg(v(0,1),31,9,21,BRASS)
+	disk(v(0,4),32,4,21,LEMON)
+	joint("fruit_flat",v(0,6))
+	var fruit:String=item.goods
+	small(fruit,v(0,13,6),.29)
+	fixed()
+	joint("piston")
+	_press_handle(0,44,26)
+	disk(v(0,29),5,9,5,ZINC)
+	disk(v(0,23),24,4,18,PINE)
+	disk(v(0,20),22,2,17,CLOVER)
+	fixed()
+	joint("spout",v(0,0,18))
+	rod(v(0,1,18),v(0,-9,19),3.5,FRUIT,true)
+	fixed()
+	small("orange",v(-27,-16,14),.34)
+
+func _umbrella_rack() -> void:
+	_foot(40)
+	begin(v(0,4),Basis.IDENTITY,.93)
+	parasol(HUES.get(item.goods,SKY_BLUE),-1,true)
+	end()
+	joint("parasol_grip")
+	disk(v(0,-17),10,8,10,ROUGE)
+	disk(v(0,-10),13,3,13,DUCK)
+	rod(v(0,-17,4),v(15,-16,20),3.5,ROUGE,true)
+	_knob(v(15,-16,20),7)
+	fixed()
+
+func _ribbon_spool() -> void:
+	_foot(49)
+	var side:=-inward
+	var center:=v(-17*side,5,3)
+	rod(center-v(0,29),center+v(0,25),4,WALNUT)
+	joint("reel",center)
+	for s in [-1,1]:disk(center+v(0,s*21),26,4.5,25,BRASS)
+	for i in 6:disk(center+v(0,-15+i*6),21,4,21,ROUGE)
+	disk(center+v(0,25),14,4,14,BUTTER)
+	star(center+v(0,30),9.6,SEA,tilt(-1.46))
+	heart(center+v(0,0,22),7,FROST)
+	fixed()
+	joint("unspool",center+v(0,0,21))
+	box(center+v(15*side,0,22),17,6,1.8,ROUGE)
+	rod(center+v(0,3,24),center+v(32*side,3,24),1.2,BUTTER)
+	fixed()
+	joint("outward")
+	hoop(center+v(39*side,0,24),11,14,GOLD,Basis.IDENTITY)
+	bead(center+v(32*side,0,24),6,MARMALADE)
+	fixed()
+
+func _wicker() -> void:
+	joint("lift_case")
+	hoop(v(0,3,-6),43,40,BRASS,Basis.IDENTITY)
+	hoop(v(0,3,-4),41,38,GOLD,Basis.IDENTITY)
+	rod(v(-19,39,-4),v(19,39,-4),6,ROUGE,true)
+	egg(v(0,-18,-11),45,21,25,TOAST)
+	if detail>=0:small(["apple","grapes"][detail],v(18,0,-6),.48)
+	small(item.goods,v(-15,1,-5),.52,roll(.16))
+	box(v(0,-23),43,18,25,BRASS)
+	for j in 7:
+		var x:=(j-3)*12
+		box(v(x,-21,24),5.3,17,3,HONEY)
+	for i in 3:rod(v(-40,-31+i*11,26),v(40,-31+i*11,26),4.2,BISCUIT,true)
+	box(v(0,-6),46,5,25,BUTTER)
+	little_bow(v(-22,-5,29),12,ROUGE)
+	fixed()
+
+func _mask_jig() -> void:
+	_foot(58)
+	rod(v(16*inward,-28,-7),v(16*inward,22,-7),4.1,SEA)
+	begin(v(20*inward,5),Basis.IDENTITY,.73)
+	_mask(item.id if item.id in PARTS else "nose",-1,true)
+	end()
+	joint("inward")
+	rod(v(-46*inward,-10,27),v(-29*inward,4,29),5.1,BRASS,true)
+	_knob(v(-47*inward,-12,27),10)
+	fixed()
+
+func _sewing() -> void:
+	_foot(57,BRASS)
+	box(v(24,-6,-3),16,27,15,SEA)
+	box(v(0,19,-3),39,13,16,SEA)
+	egg(v(-34,19,-3),12,15,16,SEA)
+	box(v(-31,8,-3),13,13,14,CLOVER)
+	box(v(10,19,12),23,7,3,PINE)
+	stripe(v(-9,19,16),v(29,19,16),1.9,BUTTER,6)
+	rod(v(-16,30),v(-16,45),2.5,METAL,true)
+	for j in 4:disk(v(-16,33+j*3),11,2,10,MELON if j%2 else ROUGE)
+	joint("needle")
+	rod(v(-31,-1,5),v(-31,-22,6),2.1,ZINC)
+	rod(v(-31,-8,8),v(-31,-22,12),.84,FROST)
+	fixed()
+	joint("fabric")
+	box(v(-25,-25,8),21,2.6,24,MELON)
+	stripe(v(-41,-22,22),v(-9,-22,22),1.4,FROST,6)
+	fixed()
+	var center:=v(29,2,20)
+	joint("spin_wheel",center)
+	hoop(center,22,22,ROUGE,Basis.IDENTITY)
+	for i in 3:
+		var a:=roll(TAU*i/3.0)
+		rod(center,center+a.y*20,2.8,FRUIT)
+	fastener(center+v(0,0,4),8)
+	_knob(center+v(0,20,6),7.4)
+	fixed()
+
+func _snow_shaker() -> void:
+	_weather_globe(item.goods,detail,true)
+
+func _watering() -> void:
+	# 喷头朝着中央的花。翻转座位时重新布置喷嘴和手柄，不镜像字形或法线。
+	var s:=inward
+	joint("pour_can",v(-17*s,2))
+	hoop(v(-29*s,3),17,21,SEA,Basis.IDENTITY)
+	hoop(v(-6*s,17),21,20,PINE,Basis.IDENTITY)
+	disk(v(-7*s,-5),27,22,26,CLOVER)
+	disk(v(-7*s,15),29,5,27,SEA)
+	disk(v(-7*s,19),22,1.5,20,PINE)
+	disk(v(-7*s,-26),27,3,25,SEA)
+	rod(v(9*s,-15),v(41*s,14),6,SEA,true)
+	disk(v(42*s,14),11,6,10,DUCK,roll(-.81*s))
+	flower(v(-7*s,-4,26),14,LINEN,Basis.IDENTITY,HONEY)
+	for i in 3:
+		var p:=v((47+i*4)*s,14-4*i,4)
+		joint("drip",p,i)
+		egg(p,2.9,5.4,2.9,SKY,roll(-.42*s))
+		fixed()
+	fixed()
+
+func _loom() -> void:
+	_foot(55)
+	var s:=-inward
+	for side in [-1,1]:
+		rod(v(side*37,-28),v(side*37,18),4.8,SEA,true)
+		bead(v(side*37,18),6,DUCK)
+	rod(v(-37,9,-5),v(37,9,-5),2,IVORY)
+	# 台上的贝壳和项链上的颗数始终相同，避免孩子同时看见两个不同的数。
+	var count:=QUANTITIES.find(item.id)+1
+	var spacing:=minf(23.0,69.0/count)
+	for i in count:
+		var deviation:=i-(count-1)*.5
+		var p:=v(deviation*spacing,7,6)
+		joint("loom_bead",p,deviation)
+		begin(p,roll(.09*deviation),spacing/99.0)
+		_shell_piece([CANDY,SKY,LEMON,MINT,APRICOT][i],false)
+		end()
+		fixed()
+	joint("stretch",v(-34*s,-9,13))
+	rod(v(-34*s,-9,13),v(24*s,-9,13),2.5,ROUGE)
+	fixed()
+	joint("outward")
+	hoop(v(27*s,-9,13),11,12,GOLD,Basis.IDENTITY)
+	fixed()
+
+func _puncher() -> void:
+	_foot(51)
+	box(v(30,-6,-9),9,24,12,METAL)
+	box(v(-6,-21,5),39,3,21,FROST)
+	box(v(-24,-18,5),6,1,20,DUCK)
+	stripe(v(-34,-17,24),v(21,-17,24),1.8,ROUGE,8)
+	coin(v(30,12,8),12,6,BRASS)
+	fastener(v(30,12,14),7.6)
+	joint("punch_arm",v(30,13,1))
+	rod(v(30,13,1),v(-37,28,2),8,WALNUT,true)
+	box(v(-18,26,2),27,8,17,ROUGE,roll(-.2))
+	disk(v(-23,7),8,13,9,METAL)
+	disk(v(-23,-4),6,4,6,ZINC)
+	fixed()
+
+func _magic_wand() -> void:
+	var s:=inward
+	joint("wand_tip",v(-16*s,-27))
+	rod(v(-20*s,-35),v(10*s,23),5,PINE,true)
+	stripe(v(-18*s,-31,1),v(9*s,22,1),5.6,BUTTER,5)
+	star(v(14*s,28),22,BRASS,Basis.IDENTITY)
+	star(v(14*s,28,4),20,LEMON,Basis.IDENTITY,.96)
+	merry(v(14*s,30,10),5)
+	_knob(v(-21*s,-38),7)
+	joint("twinkle",v(14*s,27,6))
+	for i in 5:
+		var p:=v(14*s,27,6)+roll(TAU*(i+.5)/5).y*28
+		star(p,4.8,MELON if i%2 else DUCK,Basis.IDENTITY,.99)
+	fixed()
+	fixed()
+
+func _zip_pack() -> void:
+	box(v(0,-4),40,35,18,PINE)
+	hoop(v(0,30),20,14,ROUGE,Basis.IDENTITY)
+	for s in [-1,1]:
+		joint("seam",v(0,-32),s)
+		box(v(19*s,-4,9),18,33,14,CLOVER)
+		stripe(v(4*s,-31,25),v(4*s,22,25),1.9,BUTTER,9)
+		fixed()
+	star(v(-20,-12,24),10,LINEN,Basis.IDENTITY)
+	joint("zipper",v(0,23,29))
+	box(v(0,21,28),6.8,4.3,4.8,BRASS)
+	hoop(v(0,13,32),8,11,DUCK,Basis.IDENTITY)
+	_knob(v(0,6,33),5)
+	fixed()
+
+func _wind_up() -> void:
+	disk(v(0,-32),44,8,30,SEA)
+	disk(v(0,-25),45,4,31,BUTTER)
+	coin(v(0,2,-7),36,14,SEA)
+	coin(v(0,2,6),31,4,PINE)
+	for i in 8:bead(v(0,2,10)+roll(i*TAU/8).y*25,2.1,FRUIT)
+	joint("spin_wheel",v(0,2,20))
+	coin(v(0,2,16),12,8,GOLD)
+	rod(v(-24,2,27),v(24,2,27),5.4,DUCK,true)
+	for s in [-1,1]:
+		hoop(v(24*s,2,28),16,16,BRASS,Basis.IDENTITY)
+		hoop(v(24*s,2,32),15.5,15.5,DUCK,Basis.IDENTITY)
+	fastener(v(0,2,32),7)
+	fixed()
+
+func _letter_press() -> void:
+	_foot(46,BRASS)
+	box(v(0,-24),39,3.6,21,FROST)
+	joint("die")
+	disk(v(0,-2),33,5.5,22,JAM)
+	disk(v(0,5),34,6.5,23,BRASS)
+	disk(v(0,16),14,9,14,BRASS)
+	egg(v(0,32),24,16,20,SEA)
+	coin(v(0,32,16),14,3,BUTTER)
+	thin_letter(item.letter,v(0,32,20),.31,PINE)
+	fixed()
+
+func _rigging() -> void:
+	_foot(46,SEA)
+	var s:=inward
+	rod(v(0,-26),v(0,42),5,BRASS,true)
+	hoop(v(0,38,5),11,11,WALNUT,Basis.IDENTITY)
+	joint("ship_rope")
+	rod(v(-10*s,36,9),v(-10*s,-7,9),2.4,LINEN)
+	_knob(v(-10*s,-11,9),8)
+	fixed()
+	joint("ship_flag")
+	rod(v(8*s,28,6),v(8*s,-4,6),2.4,CLOVER)
+	var cloth:int=RED_BLUE[detail] if detail>=0 else ROUGE
+	for j in 5:
+		box(v((13+j*7)*s,14,6+2*sin(j)),4.1,13-j*1.2,3,cloth)
+	star(v(23*s,14,10),7.5,LINEN,Basis.IDENTITY)
+	fixed()
+
+func _cord_lamp() -> void:
+	disk(v(0,-38),30,6,23,NIGHT)
+	disk(v(0,-32),28,4,20,GOLD)
+	rod(v(0,-33),v(0,19),5,BRASS)
+	joint("bulb",v(0,12,1))
+	bead(v(0,9,1),17,LEMON,.97)
+	fixed()
+	cone(v(0,30),41,19,34,SEA)
+	disk(v(0,36),25,7,20,SEA)
+	disk(v(0,11),42,4,35,BUTTER)
+	bead(v(0,46),5.8,ROUGE)
+	for i in 3:star(v(-16+i*16,20,29),5.7,FROST,Basis.IDENTITY)
+	joint("pull_cord",v(-26*inward,11))
+	rod(v(-26*inward,11),v(-26*inward,-11),1.8,ROUGE)
+	fixed()
+	joint("switch_bead")
+	_knob(v(-26*inward,-12),7.8)
+	fixed()
+
+func machine() -> void:
+	match world:
+		0:_mail_press()
+		1:_camera()
+		2:_juicer()
+		3:_umbrella_rack()
+		4:_ribbon_spool()
+		5:_wicker()
+		6:_mask_jig()
+		7:_sewing()
+		8:_snow_shaker()
+		9:_watering()
+		10:_loom()
+		11:_puncher()
+		12:_magic_wand()
+		13:_zip_pack()
+		14:_wind_up()
+		15:_letter_press()
+		16:_rigging()
+		17:_cord_lamp()

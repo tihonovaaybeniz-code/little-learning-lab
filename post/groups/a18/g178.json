@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 178,
+  "title": "花丛秘密",
+  "letters": "发现秘密",
+  "backdrop": "meadow",
+  "mood": "cool",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f08cae",
+    "secondary": "#4e9e7e",
+    "accent": "#ffd35c",
+    "ground": "#7ec06a",
+    "sky": "#cdece8"
+  },
+  "summary": "清晨立体花丛林地：划开三簇繁花露树洞、唤出笑脸蜗牛、转开秘密石门并种出茂密树林。",
+  "stage": {
+    "nodes": [
+      {"id": "meadow_base", "shape": "box", "pos": [640, 480, -16], "size": [630, 56, 128], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "hill_r", "shape": "oval", "pos": [848, 448, -32], "size": [146, 36, 46], "mat": "leaf", "color": "#69b25a"},
+      {"id": "step_stone_1", "shape": "cyl", "pos": [668, 450, 18], "size": [32, 36, 10], "mat": "biscuit", "color": "#eadec6"},
+      {"id": "sapling_top", "shape": "cone", "pos": [922, 408, -34], "size": [38, 74], "mat": "leaf", "color": "#52a86b", "shadow": true},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [448, 352, -34], "size": [44, 62, 212], "mat": "wood", "color": "#a6653b", "shadow": true},
+      {"id": "canopy_puff_m", "shape": "oval", "pos": [448, 214, -30], "size": [94, 64, 54], "mat": "leaf", "color": "#479c68"},
+      {"id": "canopy_puff_l", "shape": "oval", "pos": [368, 246, -24], "size": [66, 50, 44], "mat": "leaf", "color": "#5db472"},
+      {"id": "canopy_puff_r", "shape": "oval", "pos": [526, 242, -22], "size": [68, 48, 44], "mat": "leaf", "color": "#6ac478"},
+      {"id": "tree_hole_rim", "shape": "torus", "pos": [448, 404, 26], "size": [28, 38], "rot": [90, 0, 0], "mat": "wood", "color": "#824927"},
+      {"id": "tree_hole", "shape": "oval", "pos": [448, 404, 26], "size": [30, 30, 8], "mat": "slot", "color": "#3a2019"},
+      {"id": "hole_glow", "shape": "star", "pos": [448, 404, 36], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "bush_puff_1", "shape": "oval", "pos": [350, 426, 46], "size": [44, 30, 24], "mat": "leaf", "color": "#5cb86e", "shadow": true},
+      {"id": "b1_petal", "shape": "star", "parent": "bush_puff_1", "pos": [0, -14, 18], "size": [24, 24, 10], "mat": "gummy", "color": "#ff8db3"},
+      {"id": "b1_core", "shape": "oval", "parent": "bush_puff_1", "pos": [0, -14, 26], "size": [9, 9, 8], "mat": "glow", "color": "#ffe066"},
+      {"id": "bush_puff_2", "shape": "oval", "pos": [448, 428, 52], "size": [46, 30, 24], "mat": "leaf", "color": "#68c476", "shadow": true},
+      {"id": "b2_petal", "shape": "star", "parent": "bush_puff_2", "pos": [0, -14, 18], "size": [26, 26, 10], "mat": "gummy", "color": "#ff6f96"},
+      {"id": "b2_core", "shape": "oval", "parent": "bush_puff_2", "pos": [0, -14, 26], "size": [10, 10, 8], "mat": "glow", "color": "#ffe066"},
+      {"id": "bush_puff_3", "shape": "oval", "pos": [546, 426, 46], "size": [44, 30, 24], "mat": "leaf", "color": "#58b46a", "shadow": true},
+      {"id": "b3_petal", "shape": "star", "parent": "bush_puff_3", "pos": [0, -14, 18], "size": [24, 24, 10], "mat": "gummy", "color": "#b58df5"},
+      {"id": "b3_core", "shape": "oval", "parent": "bush_puff_3", "pos": [0, -14, 26], "size": [9, 9, 8], "mat": "glow", "color": "#ffe066"},
+      {"id": "snail_rig", "shape": "group", "pos": [448, 412, 36], "visible": false, "shadow": true},
+      {"id": "snail_body", "shape": "capsule", "parent": "snail_rig", "pos": [0, 8, 0], "size": [13, 52], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffe082"},
+      {"id": "snail_head", "shape": "oval", "face": "smile", "parent": "snail_rig", "pos": [24, -2, 6], "size": [16, 16, 15], "mat": "gummy", "color": "#ffea9c"},
+      {"id": "snail_shell", "shape": "oval", "parent": "snail_rig", "pos": [-10, -10, 2], "size": [23, 23, 18], "mat": "gummy", "color": "#e87d56"},
+      {"id": "snail_spiral", "shape": "torus", "parent": "snail_rig", "pos": [-10, -10, 19], "size": [8, 15], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "snail_horn_l", "shape": "capsule", "parent": "snail_rig", "pos": [19, -20, 4], "size": [3, 16], "rot": [0, 0, -14], "mat": "gummy", "color": "#f2b652"},
+      {"id": "snail_horn_r", "shape": "capsule", "parent": "snail_rig", "pos": [29, -20, 4], "size": [3, 16], "rot": [0, 0, 14], "mat": "gummy", "color": "#f2b652"},
+      {"id": "secret_stone", "shape": "group", "pos": [678, 368, 32], "visible": false, "shadow": true},
+      {"id": "stone_ring", "shape": "torus", "parent": "secret_stone", "pos": [0, 0, -4], "size": [42, 56], "rot": [90, 0, 0], "mat": "biscuit", "color": "#d4cbb8"},
+      {"id": "secret_dial", "shape": "group", "parent": "secret_stone", "pos": [0, 0, 8], "rot": [0, 0, -35]},
+      {"id": "dial_disc", "shape": "cyl", "parent": "secret_dial", "pos": [0, 0, -2], "size": [40, 40, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_knob", "shape": "capsule", "parent": "secret_dial", "pos": [0, -22, 8], "size": [8, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "glow_seed", "shape": "oval", "pos": [678, 412, 48], "size": [18, 24, 18], "mat": "glow", "color": "$accent", "visible": false, "shadow": true},
+      {"id": "seed_sprout", "shape": "cone", "parent": "glow_seed", "pos": [0, -26, 0], "size": [10, 22], "mat": "leaf", "color": "#62c97a"},
+      {"id": "forest_plot", "shape": "cyl", "pos": [840, 420, 20], "size": [34, 40, 12], "mat": "wood", "color": "#8f5c3a", "visible": false},
+      {"id": "deep_woods", "shape": "group", "pos": [840, 366, 12], "scale": [0.78, 0.78, 0.78], "visible": false, "shadow": true},
+      {"id": "woods_trunk_l", "shape": "cyl", "parent": "deep_woods", "pos": [-22, 40, -4], "size": [14, 18, 96], "mat": "wood", "color": "#a86a3e"},
+      {"id": "woods_canopy_puff", "shape": "oval", "parent": "deep_woods", "pos": [-18, -28, 4], "size": [68, 54, 46], "mat": "leaf", "color": "#48a66e"},
+      {"id": "woods_pine_r", "shape": "cone", "parent": "deep_woods", "pos": [44, 16, 4], "size": [44, 96], "mat": "leaf", "color": "#5ebf7a"},
+      {"id": "story_card", "shape": "card", "pos": [668, 206, 30], "size": [128, 96], "tex": "illus", "card": 715, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 712,
+      "char": "发",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划开花丛找小洞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bush_puff_1", "bush_puff_2", "bush_puff_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "hole_glow", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "canopy_puff_m", "to": [1.06, 1.05, 1.04], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "tree_hole_rim", "color": "#c98548", "glow": 0.4, "dur": 0.35},
+        {"op": "burst", "target": "tree_hole", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 713,
+      "char": "现",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "轻轻敲开小树洞",
+      "verb": "tap",
+      "goal": {
+        "targets": ["tree_hole"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "hide", "target": "hole_glow", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "snail_rig", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "snail_rig", "to": [562, 434, 42], "arc": 24, "dur": 0.45, "ease": "out"},
+        {"op": "show", "target": "secret_stone", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "snail_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 714,
+      "char": "秘",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "转开秘密小石门",
+      "verb": "dial",
+      "goal": {
+        "node": "secret_dial",
+        "axis": "z",
+        "from_deg": -35,
+        "to_deg": 110,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "stone_ring", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "secret_dial", "to": [0, 0, 110], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "secret_stone", "to": [678, 316, 10], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "secret_stone", "to": [0.65, 0.65, 0.65], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "glow_seed", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "forest_plot", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "burst", "target": "glow_seed", "style": "star"}
+      ]
+    },
+    {
+      "card": 715,
+      "char": "密",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "种出茂密大树林",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "glow_seed", "to": "forest_plot", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "scale", "target": "forest_plot", "to": [1.15, 1.0, 1.15], "dur": 0.25},
+        {"op": "show", "target": "deep_woods", "pop": true, "dur": 0.45},
+        {"op": "scale", "target": "deep_woods", "to": [1.14, 1.16, 1.1], "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "deep_woods", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "snail_rig", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "anim", "target": "deep_woods", "loop": "sway", "amp": 5.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

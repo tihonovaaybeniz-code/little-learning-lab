@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 114,
+  "title": "小小水坑",
+  "letters": "深浅湿干",
+  "backdrop": "land12",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ff646e",
+    "secondary": "#52c6f0",
+    "accent": "#ffe25a",
+    "ground": "#e8c488",
+    "sky": "#a8e2fa"
+  },
+  "summary": "沙滩浅水坑木尺探深、湿沙踩出浅脚印、湿拖鞋放上暖晒石台由明亮小太阳晒干。",
+  "stage": {
+    "nodes": [
+      {"id": "shore_ground", "shape": "box", "pos": [640, 488, -46], "size": [636, 38, 110], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "wet_sand_strip", "shape": "box", "pos": [648, 466, -26], "size": [320, 14, 74], "bevel": 6, "mat": "gummy", "color": "#e2b878"},
+      {"id": "puddle_rim_sand", "shape": "oval", "pos": [376, 468, -18], "size": [110, 18, 48], "mat": "wood", "color": "#d4a464"},
+      {"id": "puddle_pool", "shape": "oval", "pos": [376, 462, -6], "size": [92, 12, 40], "mat": "frost", "color": "$secondary"},
+      {"id": "puddle_ripple", "shape": "oval", "pos": [376, 456, 4], "size": [62, 7, 26], "mat": "gummy", "color": "#b4eeff"},
+      {"id": "warm_rock", "shape": "box", "pos": [880, 444, -12], "size": [164, 54, 82], "bevel": 18, "mat": "wood", "color": "#d49862", "shadow": true},
+      {"id": "warm_rock_top", "shape": "box", "pos": [880, 412, -8], "size": [148, 18, 74], "bevel": 7, "mat": "gummy", "color": "#f6cf92"},
+      {"id": "depth_ruler", "shape": "group", "pos": [376, 396, 24], "shadow": true},
+      {"id": "ruler_stick", "shape": "box", "parent": "depth_ruler", "pos": [0, 4, 0], "size": [18, 120, 10], "bevel": 4, "mat": "wood", "color": "#d99754"},
+      {"id": "ruler_knob", "shape": "oval", "parent": "depth_ruler", "pos": [0, -60, 0], "size": [15, 13, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "ruler_mark1", "shape": "box", "parent": "depth_ruler", "pos": [0, 26, 6], "size": [22, 7, 6], "bevel": 2, "mat": "gummy", "color": "#44c2e8"},
+      {"id": "ruler_mark2", "shape": "box", "parent": "depth_ruler", "pos": [0, -6, 6], "size": [22, 7, 6], "bevel": 2, "mat": "gummy", "color": "$accent"},
+      {"id": "ruler_star", "shape": "star", "parent": "depth_ruler", "pos": [0, -60, 14], "size": [20, 20, 10], "mat": "glow", "color": "#6ee68c", "visible": false},
+      {"id": "step_spot1", "shape": "oval", "pos": [592, 464, 38], "size": [24, 14, 10], "mat": "gold", "color": "#ffe184", "visible": false},
+      {"id": "step_spot2", "shape": "oval", "pos": [676, 450, 36], "size": [24, 14, 10], "mat": "gold", "color": "#ffe184", "visible": false},
+      {"id": "step_spot3", "shape": "oval", "pos": [760, 464, 38], "size": [24, 14, 10], "mat": "gold", "color": "#ffe184", "visible": false},
+      {"id": "print_1", "shape": "group", "pos": [592, 464, 34], "rot": [0, 0, 14], "visible": false},
+      {"id": "p1_sole", "shape": "oval", "parent": "print_1", "pos": [0, -6, 0], "size": [15, 11, 8], "mat": "wood", "color": "#bc8c52"},
+      {"id": "p1_heel", "shape": "oval", "parent": "print_1", "pos": [0, 9, 0], "size": [11, 9, 8], "mat": "wood", "color": "#bc8c52"},
+      {"id": "print_2", "shape": "group", "pos": [676, 450, 34], "rot": [0, 0, -14], "visible": false},
+      {"id": "p2_sole", "shape": "oval", "parent": "print_2", "pos": [0, -6, 0], "size": [15, 11, 8], "mat": "wood", "color": "#bc8c52"},
+      {"id": "p2_heel", "shape": "oval", "parent": "print_2", "pos": [0, 9, 0], "size": [11, 9, 8], "mat": "wood", "color": "#bc8c52"},
+      {"id": "print_3", "shape": "group", "pos": [760, 464, 34], "rot": [0, 0, 14], "visible": false},
+      {"id": "p3_sole", "shape": "oval", "parent": "print_3", "pos": [0, -6, 0], "size": [15, 11, 8], "mat": "wood", "color": "#bc8c52"},
+      {"id": "p3_heel", "shape": "oval", "parent": "print_3", "pos": [0, 9, 0], "size": [11, 9, 8], "mat": "wood", "color": "#bc8c52"},
+      {"id": "slipper_rig", "shape": "group", "pos": [484, 428, 42], "shadow": true},
+      {"id": "slip_sole", "shape": "box", "parent": "slipper_rig", "pos": [0, 14, 0], "size": [92, 20, 44], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "slip_insole", "shape": "box", "parent": "slipper_rig", "pos": [0, 2, 2], "size": [80, 8, 36], "bevel": 3, "mat": "gummy", "color": "#fff4e2"},
+      {"id": "slip_strap", "shape": "torus", "parent": "slipper_rig", "pos": [-4, -6, 2], "size": [16, 25], "rot": [0, 0, 0], "scale": [1.15, 0.85, 1.0], "mat": "gummy", "color": "#ff9ca6"},
+      {"id": "slip_heart", "shape": "heart", "parent": "slipper_rig", "pos": [-4, -22, 16], "size": [13], "mat": "gummy", "color": "$accent"},
+      {"id": "wet_drop1", "shape": "oval", "parent": "slipper_rig", "pos": [-30, -10, 20], "size": [10, 14, 10], "mat": "frost", "color": "#6ad8ff"},
+      {"id": "wet_drop2", "shape": "oval", "parent": "slipper_rig", "pos": [30, -8, 20], "size": [9, 13, 9], "mat": "frost", "color": "#6ad8ff"},
+      {"id": "dry_slot", "shape": "torus", "pos": [880, 392, 26], "size": [30, 40], "rot": [80, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "warm_sun", "shape": "group", "pos": [848, 198, 20], "rot": [0, 0, 40]},
+      {"id": "wsun_rays_a", "shape": "star", "parent": "warm_sun", "pos": [0, 0, -4], "size": [36, 36, 10], "mat": "gummy", "color": "#ffbc38"},
+      {"id": "wsun_rays_b", "shape": "star", "parent": "warm_sun", "pos": [0, 0, -2], "size": [34, 34, 10], "rot": [0, 0, 36], "mat": "gummy", "color": "$accent"},
+      {"id": "wsun_body", "shape": "oval", "parent": "warm_sun", "pos": [0, 0, 4], "size": [24, 24, 15], "mat": "gummy", "color": "#ffe86e"},
+      {"id": "wsun_core", "shape": "oval", "parent": "warm_sun", "pos": [0, 0, 12], "size": [15, 15, 10], "mat": "glow", "color": "#fff5ab"},
+      {"id": "dry_beam", "shape": "cone", "pos": [864, 304, -10], "size": [74, 168], "rot": [0, 0, -10], "mat": "glow", "color": "#ffe888", "visible": false},
+      {"id": "puddle_card", "shape": "card", "pos": [416, 214, -18], "size": [120, 90], "tex": "illus", "card": 459, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 456,
+      "char": "深",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "探探水坑有多深",
+      "verb": "tap",
+      "goal": {
+        "targets": ["depth_ruler"],
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "move", "target": "depth_ruler", "to": [376, 414, 24], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "puddle_ripple", "to": [1.22, 1.22, 1.22], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "ruler_star", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "step_spot1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "step_spot2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "step_spot3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "puddle_pool", "style": "drop"}
+      ]
+    },
+    {
+      "card": 457,
+      "char": "浅",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "踩出浅浅的小脚印",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["step_spot1", "step_spot2", "step_spot3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "print_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "print_2", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "print_3", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "dry_slot", "pop": true, "dur": 0.3, "delay": 0.25},
+        {"op": "rotate", "target": "slipper_rig", "to": [0, 0, -10], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "print_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 458,
+      "char": "湿",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "把湿拖鞋放到暖石头上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "slipper_rig", "to": "dry_slot", "snap_r": 108}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "slipper_rig", "to": [880, 384, 42], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "slipper_rig", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "dry_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "warm_sun", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "slipper_rig", "style": "drop"}
+      ]
+    },
+    {
+      "card": 459,
+      "char": "干",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转出太阳把鞋晒干",
+      "verb": "dial",
+      "goal": {
+        "node": "warm_sun",
+        "axis": "z",
+        "from_deg": 40,
+        "to_deg": -50,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "wsun_core", "prop": "glow", "to": 1.35},
+          {"target": "warm_rock_top", "prop": "glow", "to": 0.55}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "warm_sun", "to": [0, 0, -50], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "dry_beam", "pop": true, "dur": 0.35},
+        {"op": "hide", "target": "wet_drop1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "hide", "target": "wet_drop2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "tint", "target": "slip_sole", "color": "#ff786e", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "puddle_card", "pop": true, "dur": 0.4, "delay": 0.25},
+        {"op": "burst", "target": "slipper_rig", "style": "steam"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "warm_sun", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "slipper_rig", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "puddle_card", "style": "flower"}
+    ]
+  }
+}

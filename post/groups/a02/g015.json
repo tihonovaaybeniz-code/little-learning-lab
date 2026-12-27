@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 15,
+  "title": "小床换装",
+  "letters": "被枕单席",
+  "backdrop": "land02",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff99ac",
+    "secondary": "#7cc97e",
+    "accent": "#ffc94d",
+    "ground": "#f3e0c2",
+    "sky": "#a5d8ff"
+  },
+  "summary": "暖暖小屋立体原木小床依次摊开蓬松折叠被、放稳云朵枕、划开床单小花并铺展清凉竹席。",
+  "stage": {
+    "nodes": [
+      {"id": "bed_frame", "shape": "group", "pos": [640, 410, 0], "shadow": true},
+      {"id": "head_post_b", "shape": "cyl", "parent": "bed_frame", "pos": [-212, -46, -34], "size": [11, 12, 236], "mat": "wood", "color": "#a66437"},
+      {"id": "foot_post_b", "shape": "cyl", "parent": "bed_frame", "pos": [212, -16, -34], "size": [10, 11, 176], "mat": "wood", "color": "#a66437"},
+      {"id": "bed_back_board", "shape": "box", "parent": "bed_frame", "pos": [0, -60, -34], "size": [428, 108, 18], "bevel": 7, "mat": "wood", "color": "#d48c52"},
+      {"id": "bed_head_board", "shape": "box", "parent": "bed_frame", "pos": [-220, -48, -6], "size": [20, 168, 72], "bevel": 7, "rot": [0, -24, 0], "mat": "wood", "color": "#d99358"},
+      {"id": "bed_foot_board", "shape": "box", "parent": "bed_frame", "pos": [220, -12, -6], "size": [18, 96, 72], "bevel": 6, "rot": [0, 24, 0], "mat": "wood", "color": "#d99358"},
+      {"id": "bed_front_rail", "shape": "box", "parent": "bed_frame", "pos": [0, 48, 22], "size": [460, 38, 36], "bevel": 10, "mat": "wood", "color": "#cf844a"},
+      {"id": "bed_arch_gem", "shape": "heart", "parent": "bed_frame", "pos": [0, 48, 42], "size": [14], "mat": "gold", "color": "$accent"},
+      {"id": "head_post_f", "shape": "cyl", "parent": "bed_frame", "pos": [-232, -26, 22], "size": [14, 16, 236], "mat": "wood", "color": "#be733c"},
+      {"id": "head_cap_f", "shape": "oval", "parent": "bed_frame", "pos": [-232, -152, 22], "size": [18, 18, 18], "mat": "gold", "color": "$accent"},
+      {"id": "foot_post_f", "shape": "cyl", "parent": "bed_frame", "pos": [232, 10, 22], "size": [13, 15, 164], "mat": "wood", "color": "#be733c"},
+      {"id": "foot_cap_f", "shape": "oval", "parent": "bed_frame", "pos": [232, -78, 22], "size": [16, 16, 16], "mat": "gold", "color": "$accent"},
+      {"id": "bed_sheet", "shape": "box", "pos": [640, 376, -2], "size": [414, 78, 44], "bevel": 14, "rot": [20, 0, 0], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "bed_mattress", "shape": "box", "pos": [640, 422, 14], "size": [430, 38, 40], "bevel": 13, "mat": "biscuit", "color": "#f4e1c2"},
+      {"id": "quilt_body", "shape": "group", "pos": [536, 382, 34], "scale": [0.3, 0.82, 0.82]},
+      {"id": "quilt_pad", "shape": "box", "parent": "quilt_body", "pos": [0, -6, 0], "size": [308, 68, 20], "bevel": 8, "rot": [20, 0, 0], "mat": "biscuit", "color": "$primary"},
+      {"id": "quilt_cuff", "shape": "box", "parent": "quilt_body", "pos": [-138, -6, 6], "size": [32, 68, 22], "bevel": 8, "rot": [20, 0, 0], "mat": "biscuit", "color": "#fff5e4"},
+      {"id": "quilt_drape", "shape": "box", "parent": "quilt_body", "pos": [0, 26, 14], "size": [308, 26, 20], "bevel": 8, "mat": "biscuit", "color": "#ef7e96"},
+      {"id": "quilt_fold", "shape": "group", "pos": [536, 382, 54]},
+      {"id": "qfold_base", "shape": "box", "parent": "quilt_fold", "pos": [0, 12, -2], "size": [104, 42, 28], "bevel": 12, "rot": [18, 0, 0], "mat": "biscuit", "color": "#f2869f"},
+      {"id": "qfold_lining", "shape": "box", "parent": "quilt_fold", "pos": [0, 0, 4], "size": [100, 14, 24], "bevel": 6, "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "qfold_top", "shape": "box", "parent": "quilt_fold", "pos": [0, -14, 6], "size": [102, 36, 26], "bevel": 11, "rot": [18, 0, 0], "mat": "biscuit", "color": "#ff9eb6"},
+      {"id": "qfold_roll_l", "shape": "capsule", "parent": "quilt_fold", "pos": [-48, 0, 5], "size": [10, 66], "rot": [18, 0, 0], "mat": "biscuit", "color": "#ffb4c6"},
+      {"id": "qfold_roll_r", "shape": "capsule", "parent": "quilt_fold", "pos": [48, 0, 6], "size": [10, 66], "rot": [18, 0, 0], "mat": "biscuit", "color": "#ffeef2"},
+      {"id": "qfold_heart", "shape": "heart", "parent": "quilt_fold", "pos": [0, -10, 22], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "pillow_slot", "shape": "torus", "pos": [484, 348, 56], "size": [26, 36], "rot": [68, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "pillow", "shape": "group", "pos": [766, 348, 66], "visible": false, "shadow": true},
+      {"id": "pillow_cloud_c", "shape": "oval", "parent": "pillow", "pos": [0, -4, 0], "size": [42, 28, 22], "mat": "biscuit", "color": "#eef8ff"},
+      {"id": "pillow_cloud_l", "shape": "oval", "parent": "pillow", "pos": [-24, 4, -2], "size": [24, 19, 16], "mat": "biscuit", "color": "$sky"},
+      {"id": "pillow_cloud_r", "shape": "oval", "parent": "pillow", "pos": [24, 4, -2], "size": [24, 19, 16], "mat": "biscuit", "color": "$sky"},
+      {"id": "bud_1", "shape": "star", "pos": [534, 418, 70], "size": [22, 22, 10], "scale": [0.56, 0.56, 0.56], "mat": "gummy", "color": "#ff7fa8", "visible": false},
+      {"id": "bud_2", "shape": "star", "pos": [616, 366, 70], "size": [22, 22, 10], "scale": [0.56, 0.56, 0.56], "mat": "gummy", "color": "#ffd24d", "visible": false},
+      {"id": "bud_3", "shape": "star", "pos": [698, 418, 70], "size": [22, 22, 10], "scale": [0.56, 0.56, 0.56], "mat": "gummy", "color": "#ff9e64", "visible": false},
+      {"id": "bud_4", "shape": "star", "pos": [774, 364, 70], "size": [22, 22, 10], "scale": [0.56, 0.56, 0.56], "mat": "gummy", "color": "#a892ff", "visible": false},
+      {"id": "summer_sun", "shape": "star", "pos": [896, 198, 22], "size": [26, 26, 12], "mat": "glow", "color": "#ffcf4d", "visible": false},
+      {"id": "cool_mat", "shape": "group", "pos": [792, 378, 54], "scale": [0.14, 1.0, 1.0], "visible": false},
+      {"id": "cool_mat_body", "shape": "box", "parent": "cool_mat", "pos": [0, -4, 0], "size": [294, 64, 12], "bevel": 5, "rot": [20, 0, 0], "mat": "leaf", "color": "$secondary"},
+      {"id": "cool_mat_trim", "shape": "box", "parent": "cool_mat", "pos": [0, 24, 10], "size": [296, 14, 14], "bevel": 5, "mat": "wood", "color": "#e6c483"},
+      {"id": "mat_roll", "shape": "group", "pos": [810, 384, 82], "rot": [0, 0, 0], "visible": false, "shadow": true},
+      {"id": "mat_roll_core", "shape": "cyl", "parent": "mat_roll", "pos": [0, 0, 0], "size": [30, 30, 26], "rot": [90, 0, 0], "mat": "leaf", "color": "$secondary"},
+      {"id": "mat_roll_handle", "shape": "capsule", "parent": "mat_roll", "pos": [0, -28, 14], "size": [8, 24], "mat": "gold", "color": "$accent"},
+      {"id": "story_card", "shape": "card", "pos": [326, 224, 24], "size": [120, 90], "tex": "illus", "card": 63, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 60,
+      "char": "被",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把叠好的小被子摊开",
+      "verb": "slide",
+      "goal": {
+        "node": "quilt_fold",
+        "axis": "right",
+        "dist": 204,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "quilt_body", "prop": "move", "to": [666, 382, 40]},
+          {"target": "quilt_body", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "quilt_fold", "to": [740, 382, 54], "dur": 0.24, "ease": "out"},
+        {"op": "hide", "target": "quilt_fold", "pop": true, "dur": 0.22, "delay": 0.1},
+        {"op": "move", "target": "quilt_body", "to": [666, 382, 40], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "quilt_body", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "pillow_slot", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "pillow", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "burst", "target": "quilt_body", "style": "heart"}
+      ]
+    },
+    {
+      "card": 61,
+      "char": "枕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把云朵枕头放到床头",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "pillow", "to": "pillow_slot", "snap_r": 112, "drop_offset": [0, -4, 10]}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "pillow", "to": [484, 344, 66], "arc": 52, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "pillow_slot", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "bud_1", "pop": true, "dur": 0.26},
+        {"op": "show", "target": "bud_2", "pop": true, "dur": 0.26, "delay": 0.06},
+        {"op": "show", "target": "bud_3", "pop": true, "dur": 0.26, "delay": 0.12},
+        {"op": "show", "target": "bud_4", "pop": true, "dur": 0.26, "delay": 0.18},
+        {"op": "burst", "target": "pillow", "style": "star"}
+      ]
+    },
+    {
+      "card": 62,
+      "char": "单",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过床单开满小花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bud_1", "bud_2", "bud_3", "bud_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe87a"
+      },
+      "effects": [
+        {"op": "scale", "target": "bud_1", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "bud_2", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "bud_3", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "bud_4", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "summer_sun", "pop": true, "dur": 0.34},
+        {"op": "anim", "target": "summer_sun", "loop": "spin", "amp": 10.0, "speed": 1.4},
+        {"op": "show", "target": "cool_mat", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "mat_roll", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "burst", "target": "bed_sheet", "style": "flower"}
+      ]
+    },
+    {
+      "card": 63,
+      "char": "席",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一转，把凉席铺好",
+      "verb": "dial",
+      "goal": {
+        "node": "mat_roll",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -140,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "cool_mat", "prop": "move", "to": [668, 378, 54]},
+          {"target": "cool_mat", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "quilt_body", "prop": "scale", "to": [0.16, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "mat_roll", "to": [0, 0, -140], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "cool_mat", "to": [668, 378, 54], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "cool_mat", "to": [1.0, 1.0, 1.0], "dur": 0.32, "ease": "bounce"},
+        {"op": "hide", "target": "quilt_body", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.36},
+        {"op": "burst", "target": "cool_mat", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "pillow", "loop": "bob", "amp": 4.0, "speed": 2.2},
+      {"op": "anim", "target": "bed_arch_gem", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

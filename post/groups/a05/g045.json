@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 45,
+  "title": "草丛探险",
+  "letters": "蛇虫蚂蚁",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#5ec26f",
+    "secondary": "#f3b15c",
+    "accent": "#ff8a65",
+    "ground": "#b98352",
+    "sky": "#8fd68c"
+  },
+  "summary": "微距圆润草丛中推萌蛇钻灌木拱道、点阔叶胖虫、划香气唤蚁群、合力搬面包入温润蚁丘。",
+  "stage": {
+    "nodes": [
+      {"id": "soil_base", "shape": "box", "pos": [640, 524, -24], "size": [636, 70, 112], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "moss_pad_l", "shape": "oval", "pos": [415, 488, -10], "size": [148, 28, 48], "mat": "leaf", "color": "#67c46a"},
+      {"id": "moss_pad_r", "shape": "oval", "pos": [855, 490, -10], "size": [152, 28, 48], "mat": "leaf", "color": "#58b860"},
+
+      {"id": "grass_arch", "shape": "group", "pos": [535, 448, 12], "shadow": true},
+      {"id": "bush_l", "shape": "oval", "parent": "grass_arch", "pos": [-58, 14, 2], "size": [40, 42, 26], "mat": "leaf", "color": "#4db85c"},
+      {"id": "bush_r", "shape": "oval", "parent": "grass_arch", "pos": [58, 14, 2], "size": [40, 42, 26], "mat": "leaf", "color": "#58c464"},
+      {"id": "bush_top", "shape": "oval", "parent": "grass_arch", "pos": [0, -28, 4], "size": [62, 34, 26], "mat": "leaf", "color": "#6ad070"},
+      {"id": "arch_hole", "shape": "oval", "parent": "grass_arch", "pos": [0, 18, 6], "size": [36, 36, 10], "mat": "slot", "color": "#385233"},
+      {"id": "bush_bloom", "shape": "heart", "parent": "grass_arch", "pos": [-46, -14, 26], "size": [13], "mat": "gummy", "color": "#ffd859"},
+
+      {"id": "baby_snake", "shape": "group", "pos": [336, 464, 44], "shadow": true},
+      {"id": "snake_tail", "shape": "oval", "parent": "baby_snake", "pos": [-46, 10, -2], "size": [20, 13, 14], "rot": [0, 0, -14], "mat": "gummy", "color": "#7ee088"},
+      {"id": "snake_mid", "shape": "oval", "parent": "baby_snake", "pos": [-22, 4, 2], "size": [24, 17, 17], "rot": [0, 0, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "snake_neck", "shape": "oval", "parent": "baby_snake", "pos": [6, 8, 4], "size": [22, 16, 17], "rot": [0, 0, -16], "mat": "gummy", "color": "#66cf78"},
+      {"id": "snake_head", "shape": "oval", "face": "smile", "parent": "baby_snake", "pos": [30, -4, 10], "size": [24, 21, 21], "rot": [0, 14, 0], "mat": "gummy", "color": "#7be08b"},
+
+      {"id": "big_leaf", "shape": "group", "pos": [630, 316, 18], "rot": [0, 0, -6], "shadow": true},
+      {"id": "leaf_stem", "shape": "capsule", "parent": "big_leaf", "pos": [-44, 92, -10], "size": [11, 188], "rot": [0, 0, 16], "mat": "leaf", "color": "#429e52"},
+      {"id": "leaf_blade", "shape": "oval", "parent": "big_leaf", "pos": [10, 0, 0], "size": [112, 42, 22], "mat": "leaf", "color": "#62cc68"},
+      {"id": "leaf_vein", "shape": "capsule", "parent": "big_leaf", "pos": [4, 2, 16], "size": [5, 148], "rot": [0, 0, 88], "mat": "leaf", "color": "#8ce386"},
+      {"id": "dew_drop", "shape": "oval", "parent": "big_leaf", "pos": [76, -18, 24], "size": [14, 17, 14], "mat": "frost", "color": "#a8e4ff"},
+
+      {"id": "plump_bug", "shape": "group", "pos": [612, 272, 48]},
+      {"id": "bug_seg1", "shape": "oval", "parent": "plump_bug", "pos": [-26, 4, 0], "size": [16, 15, 15], "mat": "gummy", "color": "#ffd257"},
+      {"id": "bug_seg2", "shape": "oval", "parent": "plump_bug", "pos": [-2, -2, 4], "size": [18, 17, 17], "mat": "gummy", "color": "#ffa854"},
+      {"id": "bug_head", "shape": "oval", "face": "smile", "parent": "plump_bug", "pos": [22, -2, 8], "size": [20, 19, 19], "mat": "gummy", "color": "$accent"},
+      {"id": "bug_ant_l", "shape": "capsule", "parent": "plump_bug", "pos": [16, -24, 10], "size": [3.5, 18], "rot": [0, 0, -24], "mat": "gold", "color": "#ffcf5c"},
+      {"id": "bug_ant_r", "shape": "capsule", "parent": "plump_bug", "pos": [30, -24, 10], "size": [3.5, 18], "rot": [0, 0, 24], "mat": "gold", "color": "#ffcf5c"},
+
+      {"id": "bread_crumb", "shape": "box", "pos": [392, 464, 58], "size": [62, 38, 34], "bevel": 13, "mat": "biscuit", "color": "#fae0a8", "visible": false, "shadow": true},
+      {"id": "bread_crust", "shape": "oval", "parent": "bread_crumb", "pos": [0, -14, 2], "size": [32, 13, 18], "mat": "wood", "color": "#cf803c"},
+
+      {"id": "scout_ant", "shape": "group", "pos": [318, 468, 58], "visible": false},
+      {"id": "ant_s_tail", "shape": "oval", "parent": "scout_ant", "pos": [-18, 4, 0], "size": [14, 11, 11], "mat": "gummy", "color": "#8f4e38"},
+      {"id": "ant_s_head", "shape": "oval", "face": "smile", "parent": "scout_ant", "pos": [6, -2, 6], "size": [15, 14, 14], "mat": "gummy", "color": "#b56548"},
+
+      {"id": "scent_1", "shape": "star", "pos": [490, 412, 64], "size": [19, 19, 12], "mat": "glow", "color": "#ffe178", "visible": false},
+      {"id": "scent_2", "shape": "star", "pos": [630, 386, 64], "size": [19, 19, 12], "mat": "glow", "color": "#ffe178", "visible": false},
+      {"id": "scent_3", "shape": "star", "pos": [770, 408, 64], "size": [19, 19, 12], "mat": "glow", "color": "#ffe178", "visible": false},
+
+      {"id": "nest_mound", "shape": "oval", "pos": [868, 460, 14], "size": [84, 56, 32], "mat": "wood", "color": "#cf9159", "shadow": true},
+      {"id": "nest_cap", "shape": "oval", "parent": "nest_mound", "pos": [6, -38, -2], "size": [48, 22, 22], "mat": "leaf", "color": "#6ac768"},
+      {"id": "nest_door", "shape": "oval", "parent": "nest_mound", "pos": [-20, 16, 30], "size": [26, 30, 12], "mat": "slot", "color": "#4d2c1e"},
+      {"id": "nest_ring", "shape": "torus", "parent": "nest_mound", "pos": [-20, 16, 38], "size": [24, 32], "rot": [90, 0, 0], "mat": "gold", "color": "#ffcf5c", "visible": false},
+
+      {"id": "ant_team", "shape": "group", "pos": [760, 470, 58], "visible": false},
+      {"id": "ant_m1", "shape": "oval", "face": "smile", "parent": "ant_team", "pos": [-18, 0, 4], "size": [15, 13, 13], "mat": "gummy", "color": "#a3583e"},
+      {"id": "ant_m2", "shape": "oval", "face": "smile", "parent": "ant_team", "pos": [18, -3, 6], "size": [15, 13, 13], "mat": "gummy", "color": "#ba684a"},
+
+      {"id": "story_card", "shape": "card", "pos": [870, 232, -26], "size": [120, 90], "tex": "illus", "card": 183, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 180,
+      "char": "蛇",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推小蛇钻草丛",
+      "verb": "slide",
+      "goal": {
+        "node": "baby_snake",
+        "axis": "right",
+        "dist": 195,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "big_leaf", "prop": "rotate", "to": [0, 0, 2]},
+          {"target": "bush_bloom", "prop": "scale", "to": [1.3, 1.3, 1.3]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "baby_snake", "to": [535, 456, 20], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "baby_snake", "to": [0.86, 0.86, 0.86], "dur": 0.3},
+        {"op": "anim", "target": "baby_snake", "loop": "sway", "amp": 5.0, "speed": 2.2},
+        {"op": "anim", "target": "plump_bug", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "burst", "target": "grass_arch", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 181,
+      "char": "虫",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点叶子上的小虫",
+      "verb": "tap",
+      "goal": {
+        "targets": ["plump_bug"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "scale", "target": "plump_bug", "to": [1.16, 0.88, 1.12], "dur": 0.16}
+      ],
+      "effects": [
+        {"op": "move", "target": "plump_bug", "to": [638, 268, 52], "arc": 34, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "plump_bug", "to": [1.08, 1.08, 1.08], "dur": 0.25},
+        {"op": "rotate", "target": "big_leaf", "to": [0, 0, 5], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "dew_drop", "to": [78, 152, 22], "arc": 22, "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "bread_crumb", "pop": true, "delay": 0.2, "dur": 0.35},
+        {"op": "show", "target": "scout_ant", "pop": true, "delay": 0.25, "dur": 0.3},
+        {"op": "show", "target": "scent_1", "pop": true, "delay": 0.32, "dur": 0.25},
+        {"op": "show", "target": "scent_2", "pop": true, "delay": 0.4, "dur": 0.25},
+        {"op": "show", "target": "scent_3", "pop": true, "delay": 0.48, "dur": 0.25},
+        {"op": "burst", "target": "plump_bug", "style": "drop"}
+      ]
+    },
+    {
+      "card": 182,
+      "char": "蚂",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出面包的香气",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["scent_1", "scent_2", "scent_3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffd95e"
+      },
+      "effects": [
+        {"op": "move", "target": "scout_ant", "to": [344, 466, 58], "arc": 24, "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "ant_team", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "ant_team", "to": [468, 468, 58], "arc": 18, "delay": 0.25, "dur": 0.55, "ease": "in_out"},
+        {"op": "anim", "target": "ant_team", "loop": "bob", "amp": 4.5, "speed": 4.2},
+        {"op": "show", "target": "nest_ring", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "nest_ring", "color": "#ffe675", "glow": 1.0, "dur": 0.4},
+        {"op": "burst", "target": "scent_2", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 183,
+      "char": "蚁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "搬面包回蚁窝",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bread_crumb", "to": "nest_ring", "snap_r": 108}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "bread_crumb", "to": [848, 468, 56], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "bread_crumb", "to": [0.82, 0.82, 0.82], "dur": 0.35},
+        {"op": "hide", "target": "nest_ring", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "ant_team", "to": [782, 470, 56], "arc": 22, "dur": 0.45, "ease": "in_out"},
+        {"op": "move", "target": "scout_ant", "to": [730, 468, 56], "arc": 26, "dur": 0.45, "ease": "in_out"},
+        {"op": "hide", "target": "scent_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "scent_2", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "scent_3", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "story_card", "pop": true, "delay": 0.25, "dur": 0.4},
+        {"op": "burst", "target": "nest_mound", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "scout_ant", "loop": "bob", "amp": 7.0, "speed": 3.6},
+      {"op": "anim", "target": "story_card", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

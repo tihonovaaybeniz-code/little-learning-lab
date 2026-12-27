@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 26,
+  "title": "味道猜猜",
+  "letters": "甜酸苦辣",
+  "backdrop": "land03",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ffaa2b",
+    "secondary": "#4dbd74",
+    "accent": "#f0564a",
+    "ground": "#e6b984",
+    "sky": "#fff0c4"
+  },
+  "summary": "一体暖木试味吧台依次体验蜂蜜甜、柠檬酸、苦瓜苦与红辣椒暖辣。",
+  "stage": {
+    "nodes": [
+      {"id": "bar_counter", "shape": "box", "pos": [640, 466, -18], "size": [640, 34, 128], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bar_leg_l", "shape": "box", "pos": [358, 510, -22], "size": [36, 56, 86], "bevel": 8, "mat": "wood", "color": "#b87846"},
+      {"id": "bar_leg_r", "shape": "box", "pos": [922, 510, -22], "size": [36, 56, 86], "bevel": 8, "mat": "wood", "color": "#b87846"},
+      {"id": "sweet_riser", "shape": "box", "pos": [386, 424, -12], "size": [132, 50, 96], "bevel": 8, "mat": "wood", "color": "#e8ba82"},
+      {"id": "bitter_riser", "shape": "box", "pos": [732, 416, -14], "size": [122, 66, 86], "bevel": 8, "mat": "wood", "color": "#d4a26e"},
+      {"id": "honey_saucer", "shape": "cyl", "pos": [426, 392, 24], "size": [26, 20, 14], "mat": "biscuit", "color": "$sky"},
+      {"id": "honey_jar", "shape": "group", "pos": [354, 354, 28], "shadow": true},
+      {"id": "jar_belly", "shape": "oval", "parent": "honey_jar", "pos": [0, 10, 0], "size": [34, 34, 32], "mat": "gummy", "color": "$primary"},
+      {"id": "jar_collar", "shape": "cyl", "parent": "honey_jar", "pos": [0, -24, 0], "size": [22, 24, 14], "mat": "wood", "color": "#b56e3a"},
+      {"id": "jar_dipper", "shape": "capsule", "parent": "honey_jar", "pos": [28, -32, 6], "size": [6, 58], "rot": [0, 0, 42], "mat": "wood", "color": "#d99252"},
+      {"id": "dipper_tip", "shape": "oval", "parent": "honey_jar", "pos": [46, -50, 8], "size": [11, 11, 11], "mat": "gold", "color": "#ffd042"},
+      {"id": "honey_drop", "shape": "oval", "pos": [416, 368, 36], "size": [12, 17, 11], "mat": "gummy", "color": "#ffca3a", "visible": false},
+      {"id": "sweet_heart", "shape": "heart", "pos": [386, 272, 42], "size": [18], "mat": "glow", "color": "#ffd25a", "visible": false},
+      {"id": "lemon_bowl", "shape": "cyl", "pos": [522, 434, 18], "size": [48, 34, 30], "mat": "gummy", "color": "#5ec4cf"},
+      {"id": "lemon_fruit", "shape": "group", "pos": [522, 404, 28]},
+      {"id": "lemon_body", "shape": "oval", "parent": "lemon_fruit", "pos": [0, 0, 0], "size": [36, 24, 24], "rot": [0, 0, -12], "mat": "gummy", "color": "#ffe347"},
+      {"id": "lemon_leaf", "shape": "oval", "parent": "lemon_fruit", "pos": [28, -14, 4], "size": [15, 8, 6], "rot": [0, 0, -30], "mat": "leaf", "color": "#52c268"},
+      {"id": "sour_drop_l", "shape": "oval", "pos": [482, 356, 44], "size": [10, 14, 10], "mat": "frost", "color": "#fff176", "visible": false},
+      {"id": "sour_drop_r", "shape": "oval", "pos": [562, 352, 44], "size": [11, 15, 10], "mat": "frost", "color": "#fff176", "visible": false},
+      {"id": "taste_star", "shape": "star", "pos": [522, 314, 48], "size": [18, 18, 10], "mat": "glow", "color": "#ffe863", "visible": false},
+      {"id": "bamboo_dish", "shape": "cyl", "pos": [732, 375, 14], "size": [52, 42, 16], "mat": "leaf", "color": "#8ac979"},
+      {"id": "dish_slot", "shape": "torus", "pos": [732, 368, 22], "size": [30, 42], "rot": [80, 0, 0], "mat": "gold", "color": "$primary", "visible": false},
+      {"id": "gourd_mat", "shape": "box", "pos": [626, 444, 20], "size": [76, 10, 48], "bevel": 4, "mat": "leaf", "color": "#84cf7e"},
+      {"id": "bitter_melon", "shape": "group", "pos": [626, 428, 32], "shadow": true},
+      {"id": "gourd_main", "shape": "capsule", "parent": "bitter_melon", "pos": [0, 0, 0], "size": [16, 66], "rot": [0, 0, 82], "mat": "leaf", "color": "$secondary"},
+      {"id": "gourd_bump_1", "shape": "oval", "parent": "bitter_melon", "pos": [-16, -8, 12], "size": [9, 8, 9], "mat": "leaf", "color": "#72db8e"},
+      {"id": "gourd_bump_2", "shape": "oval", "parent": "bitter_melon", "pos": [12, 6, 12], "size": [9, 8, 9], "mat": "leaf", "color": "#72db8e"},
+      {"id": "chili_bowl", "shape": "cyl", "pos": [890, 440, 12], "size": [82, 64, 18], "mat": "biscuit", "color": "#fff5e2", "shadow": true},
+      {"id": "chili_1", "shape": "group", "pos": [820, 412, 34], "rot": [0, 0, -56]},
+      {"id": "c1_body", "shape": "cone", "parent": "chili_1", "pos": [0, 10, 0], "size": [14, 54], "rot": [0, 0, 180], "mat": "gummy", "color": "$accent"},
+      {"id": "c1_cap", "shape": "oval", "parent": "chili_1", "pos": [0, -17, 0], "size": [14, 10, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "c1_stem", "shape": "capsule", "parent": "chili_1", "pos": [0, -28, 0], "size": [4, 16], "rot": [0, 0, 14], "mat": "leaf", "color": "#43b560"},
+      {"id": "chili_2", "shape": "group", "pos": [890, 368, 28], "rot": [0, 0, 6]},
+      {"id": "c2_body", "shape": "cone", "parent": "chili_2", "pos": [0, 26, 0], "size": [15, 78], "rot": [0, 0, 180], "mat": "gummy", "color": "#f2483c"},
+      {"id": "c2_cap", "shape": "oval", "parent": "chili_2", "pos": [0, -14, 0], "size": [15, 10, 15], "mat": "gummy", "color": "#f2483c"},
+      {"id": "c2_stem", "shape": "capsule", "parent": "chili_2", "pos": [0, -26, 0], "size": [4, 16], "rot": [0, 0, -12], "mat": "leaf", "color": "#43b560"},
+      {"id": "chili_3", "shape": "group", "pos": [960, 412, 34], "rot": [0, 0, 56]},
+      {"id": "c3_body", "shape": "cone", "parent": "chili_3", "pos": [0, 10, 0], "size": [14, 54], "rot": [0, 0, 180], "mat": "gummy", "color": "$accent"},
+      {"id": "c3_cap", "shape": "oval", "parent": "chili_3", "pos": [0, -17, 0], "size": [14, 10, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "c3_stem", "shape": "capsule", "parent": "chili_3", "pos": [0, -28, 0], "size": [4, 16], "rot": [0, 0, -14], "mat": "leaf", "color": "#43b560"},
+      {"id": "chili_steam_1", "shape": "oval", "pos": [860, 284, 46], "size": [20, 24, 14], "mat": "glow", "color": "#ff9c66", "visible": false},
+      {"id": "chili_steam_2", "shape": "oval", "pos": [922, 274, 46], "size": [22, 26, 14], "mat": "glow", "color": "#ffbe73", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 104,
+      "char": "甜",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "转蜂蜜罐滴蜂蜜",
+      "verb": "dial",
+      "goal": {
+        "node": "honey_jar",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 72,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [{"target": "honey_saucer", "prop": "glow", "to": 0.9}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "honey_jar", "to": [0, 0, 72], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "honey_drop", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "honey_drop", "to": [426, 384, 36], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "sweet_heart", "pop": true, "delay": 0.15, "dur": 0.35},
+        {"op": "tint", "target": "lemon_body", "color": "#ffea59", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "honey_jar", "style": "star"}
+      ]
+    },
+    {
+      "card": 105,
+      "char": "酸",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "轻点柠檬挤出酸酸的汁",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lemon_fruit"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "scale", "target": "lemon_fruit", "to": [1.16, 0.82, 1.1], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "sour_drop_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "sour_drop_r", "pop": true, "delay": 0.08, "dur": 0.3},
+        {"op": "show", "target": "taste_star", "pop": true, "delay": 0.12, "dur": 0.35},
+        {"op": "anim", "target": "taste_star", "loop": "spin", "amp": 12.0, "speed": 2.4},
+        {"op": "show", "target": "dish_slot", "pop": true, "delay": 0.2, "dur": 0.3},
+        {"op": "burst", "target": "lemon_fruit", "style": "drop"}
+      ]
+    },
+    {
+      "card": 106,
+      "char": "苦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把小苦瓜放到竹碟上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bitter_melon", "to": "bamboo_dish", "snap_r": 108, "drop_offset": [0, -18, 16]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "bitter_melon", "to": [732, 358, 30], "arc": 56, "dur": 0.42, "ease": "bounce"},
+        {"op": "rotate", "target": "bitter_melon", "by": [0, 0, -12], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "dish_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "chili_2", "color": "#ff6a57", "glow": 0.7, "dur": 0.35},
+        {"op": "burst", "target": "bamboo_dish", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "look"}
+      ]
+    },
+    {
+      "card": 107,
+      "char": "辣",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮辣椒冒热气",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["chili_1", "chili_2", "chili_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ff9b54"
+      },
+      "effects": [
+        {"op": "scale", "target": "chili_2", "to": [1.18, 1.18, 1.18], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "chili_steam_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "chili_steam_2", "pop": true, "delay": 0.1, "dur": 0.3},
+        {"op": "anim", "target": "chili_steam_1", "loop": "bob", "amp": 8.0, "speed": 3.0},
+        {"op": "anim", "target": "chili_steam_2", "loop": "bob", "amp": 10.0, "speed": 3.4},
+        {"op": "burst", "target": "chili_2", "style": "steam"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sweet_heart", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "bitter_melon", "loop": "sway", "amp": 8.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "taste_star", "style": "flower"}
+    ]
+  }
+}

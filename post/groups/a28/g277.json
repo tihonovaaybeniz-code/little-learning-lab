@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 277,
+  "title": "院里运动",
+  "letters": "乒乓武术",
+  "backdrop": "land28",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#2fa38b",
+    "secondary": "#e85a50",
+    "accent": "#ffbf3f",
+    "ground": "#b56f3e",
+    "sky": "#4e9be8"
+  },
+  "summary": "中式小院乒乓对打、转动落地木人桩练武术并在稳固画架绘出缤纷画。",
+  "stage": {
+    "nodes": [
+      {"id": "tt_table", "shape": "box", "pos": [415, 498, -14], "size": [288, 22, 92], "bevel": 6, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "tt_apron", "shape": "box", "pos": [415, 513, -14], "size": [284, 12, 88], "bevel": 4, "mat": "biscuit", "color": "#f7f3e8"},
+      {"id": "tt_leg_l", "shape": "cyl", "pos": [315, 542, -16], "size": [12, 14, 52], "mat": "wood", "color": "#b88a62"},
+      {"id": "tt_leg_r", "shape": "cyl", "pos": [515, 542, -16], "size": [12, 14, 52], "mat": "wood", "color": "#b88a62"},
+      {"id": "tt_net_post", "shape": "box", "pos": [415, 470, -10], "size": [8, 36, 94], "bevel": 2, "mat": "frost", "color": "#eef6fa"},
+      {"id": "tt_net_top", "shape": "box", "pos": [415, 452, -10], "size": [10, 7, 96], "bevel": 2, "mat": "biscuit", "color": "#ffffff"},
+      {"id": "ping_ball", "shape": "oval", "pos": [352, 464, 24], "size": [13, 13, 13], "mat": "glow", "color": "$accent"},
+      {"id": "grandpa_bat", "shape": "group", "pos": [292, 444, 24]},
+      {"id": "gbat_face", "shape": "cyl", "parent": "grandpa_bat", "pos": [0, 0, 0], "size": [26, 26, 9], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "gbat_handle", "shape": "capsule", "parent": "grandpa_bat", "pos": [-16, 28, 0], "size": [6, 32], "rot": [0, 0, 32], "mat": "wood", "color": "#d49a62"},
+      {"id": "dad_bat", "shape": "group", "pos": [528, 444, 24]},
+      {"id": "dbat_face", "shape": "cyl", "parent": "dad_bat", "pos": [0, 0, 0], "size": [26, 26, 9], "rot": [90, 0, 0], "mat": "gummy", "color": "$sky"},
+      {"id": "dbat_handle", "shape": "capsule", "parent": "dad_bat", "pos": [16, 28, 0], "size": [6, 32], "rot": [0, 0, -32], "mat": "wood", "color": "#d49a62"},
+      {"id": "wushu_base", "shape": "box", "pos": [640, 556, -16], "size": [116, 24, 90], "bevel": 8, "mat": "wood", "color": "#8f4e2a", "shadow": true},
+      {"id": "wushu_collar", "shape": "cyl", "pos": [640, 536, -16], "size": [36, 46, 22], "mat": "wood", "color": "#b86b3a"},
+      {"id": "wushu_pillar", "shape": "cyl", "pos": [640, 408, -16], "size": [30, 32, 240], "mat": "wood", "color": "#c97d42"},
+      {"id": "wushu_cap", "shape": "oval", "pos": [640, 286, -16], "size": [32, 16, 32], "mat": "gold", "color": "#e6a94e"},
+      {"id": "wushu_band", "shape": "cyl", "pos": [640, 422, -16], "size": [33, 33, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "wushu_disc", "shape": "group", "pos": [640, 344, 18], "rot": [0, 0, 0]},
+      {"id": "disc_hub", "shape": "cyl", "parent": "wushu_disc", "pos": [0, 0, -2], "size": [28, 28, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "disc_rim", "shape": "torus", "parent": "wushu_disc", "pos": [0, 0, 3], "size": [22, 30], "rot": [90, 0, 0], "mat": "wood", "color": "#8f4e2a"},
+      {"id": "disc_arm_l", "shape": "capsule", "parent": "wushu_disc", "pos": [-48, -8, 4], "size": [9, 64], "rot": [0, 0, -78], "mat": "wood", "color": "#dfa163"},
+      {"id": "disc_arm_r", "shape": "capsule", "parent": "wushu_disc", "pos": [48, -8, 4], "size": [9, 64], "rot": [0, 0, 78], "mat": "wood", "color": "#dfa163"},
+      {"id": "disc_arm_low", "shape": "capsule", "parent": "wushu_disc", "pos": [0, 44, 4], "size": [8, 52], "rot": [0, 0, 0], "mat": "wood", "color": "#cf8c4e"},
+      {"id": "wushu_star_l", "shape": "star", "pos": [554, 242, 38], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "wushu_star_r", "shape": "star", "pos": [726, 242, 38], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "easel_leg_l", "shape": "capsule", "pos": [842, 466, -12], "size": [8, 210], "rot": [0, 0, 12], "mat": "wood", "color": "#a86438", "shadow": true},
+      {"id": "easel_leg_r", "shape": "capsule", "pos": [948, 466, -12], "size": [8, 210], "rot": [0, 0, -12], "mat": "wood", "color": "#a86438", "shadow": true},
+      {"id": "easel_leg_b", "shape": "capsule", "pos": [895, 420, -24], "size": [8, 300], "mat": "wood", "color": "#96552c"},
+      {"id": "easel_frame", "shape": "box", "pos": [895, 360, -4], "size": [172, 134, 14], "bevel": 5, "mat": "wood", "color": "$ground"},
+      {"id": "easel_board", "shape": "box", "pos": [895, 360, 4], "size": [152, 114, 10], "bevel": 3, "mat": "biscuit", "color": "#fff8ea"},
+      {"id": "easel_ledge", "shape": "box", "pos": [895, 430, 12], "size": [178, 16, 26], "bevel": 5, "mat": "wood", "color": "#9c5930"},
+      {"id": "paint_pot_a", "shape": "cyl", "pos": [834, 416, 18], "size": [9, 10, 16], "mat": "gummy", "color": "#ff6b6b"},
+      {"id": "paint_pot_b", "shape": "cyl", "pos": [860, 416, 18], "size": [9, 10, 16], "mat": "gummy", "color": "$accent"},
+      {"id": "canvas_slot", "shape": "torus", "pos": [895, 356, 14], "size": [12, 40], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "art_card", "shape": "card", "pos": [895, 356, 11], "size": [140, 105], "tex": "illus", "card": 1111, "visible": false},
+      {"id": "paint_brush", "shape": "group", "pos": [748, 518, 36], "shadow": true},
+      {"id": "brush_stick", "shape": "capsule", "parent": "paint_brush", "pos": [0, 12, 0], "size": [8, 76], "rot": [0, 0, -18], "mat": "wood", "color": "#4da3d9"},
+      {"id": "brush_ferrule", "shape": "cyl", "parent": "paint_brush", "pos": [-11, -24, 2], "size": [10, 9, 14], "rot": [0, 0, -18], "mat": "gold", "color": "$accent"},
+      {"id": "brush_tip", "shape": "cone", "parent": "paint_brush", "pos": [-17, -42, 3], "size": [12, 24], "rot": [0, 0, -18], "mat": "gummy", "color": "#ff6b6b"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1108,
+      "char": "乒",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "推动球拍发个好球",
+      "verb": "slide",
+      "goal": {
+        "node": "grandpa_bat",
+        "axis": "right",
+        "dist": 90,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "grandpa_bat", "prop": "rotate", "to": [0, 0, 18]}]
+      },
+      "effects": [
+        {"op": "move", "target": "grandpa_bat", "to": [382, 444, 24], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "ping_ball", "to": [494, 460, 24], "arc": 88, "dur": 0.45, "ease": "bounce"},
+        {"op": "scale", "target": "dad_bat", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce", "delay": 0.15},
+        {"op": "burst", "target": "ping_ball", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1109,
+      "char": "乓",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点一下，接球打回去",
+      "verb": "tap",
+      "goal": {
+        "targets": ["dad_bat"],
+        "taps_each": 1,
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "rotate", "target": "dad_bat", "to": [0, 0, -24], "dur": 0.25, "ease": "bounce"},
+        {"op": "move", "target": "ping_ball", "to": [415, 420, 28], "arc": 96, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "ping_ball", "loop": "bob", "amp": 12.0, "speed": 4.2},
+        {"op": "tint", "target": "disc_hub", "color": "#ffe87a", "glow": 1.0, "dur": 0.35},
+        {"op": "burst", "target": "wushu_disc", "style": "star"}
+      ]
+    },
+    {
+      "card": 1110,
+      "char": "武",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转动桩子练武术",
+      "verb": "dial",
+      "goal": {
+        "node": "wushu_disc",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [{"target": "easel_board", "prop": "glow", "to": 0.45}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wushu_disc", "to": [0, 0, 120], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "wushu_star_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "wushu_star_r", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "canvas_slot", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "anim", "target": "wushu_disc", "loop": "sway", "amp": 8.0, "speed": 2.4},
+        {"op": "burst", "target": "wushu_disc", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1111,
+      "char": "术",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把画笔送到画架上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "paint_brush", "to": "canvas_slot", "snap_r": 110}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "paint_brush", "to": [832, 390, 32], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "rotate", "target": "paint_brush", "to": [0, 0, 26], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "canvas_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "art_card", "pop": true, "dur": 0.45, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "art_card", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wushu_star_l", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "anim", "target": "wushu_star_r", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "art_card", "style": "star"}
+    ]
+  }
+}

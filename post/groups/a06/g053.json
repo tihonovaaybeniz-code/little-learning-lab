@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 53,
+  "title": "四位邻居",
+  "letters": "竹松柏柳",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#4db870",
+    "secondary": "#7ec850",
+    "accent": "#ffcf4d",
+    "ground": "#d49b63",
+    "sky": "#b5e6ff"
+  },
+  "summary": "林间花坛四位树邻：节节点高绿竹，给青松披层叠绿衣，扶正圆柏并轻拉柔美垂柳丝。",
+  "stage": {
+    "nodes": [
+      {"id": "yard_base", "shape": "box", "pos": [640, 502, -22], "size": [636, 36, 86], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bamboo_pot", "shape": "cyl", "pos": [324, 474, 18], "size": [42, 34, 40], "mat": "biscuit", "color": "#e39f6b", "shadow": true},
+      {"id": "bamboo_seg1", "shape": "group", "pos": [324, 412, 22]},
+      {"id": "bm_s1_cyl", "shape": "cyl", "parent": "bamboo_seg1", "pos": [0, 8, 0], "size": [18, 20, 86], "mat": "leaf", "color": "#6bc94e"},
+      {"id": "bamboo_ring1", "shape": "torus", "parent": "bamboo_seg1", "pos": [0, -34, 0], "size": [16, 22], "rot": [78, 0, 0], "mat": "gold", "color": "#e6d973"},
+      {"id": "bm_s1_leaf", "shape": "oval", "parent": "bamboo_seg1", "pos": [28, -22, 6], "size": [22, 8, 6], "rot": [0, 0, -24], "mat": "leaf", "color": "#8ce35d"},
+      {"id": "bamboo_seg2", "shape": "group", "pos": [324, 336, 22], "visible": false},
+      {"id": "bm_s2_cyl", "shape": "cyl", "parent": "bamboo_seg2", "pos": [0, 0, 0], "size": [16, 18, 74], "mat": "leaf", "color": "#64c248"},
+      {"id": "bm_s2_ring", "shape": "torus", "parent": "bamboo_seg2", "pos": [0, -36, 0], "size": [14, 20], "rot": [78, 0, 0], "mat": "gold", "color": "#e6d973"},
+      {"id": "bm_s2_leaf", "shape": "oval", "parent": "bamboo_seg2", "pos": [-28, -14, 6], "size": [22, 8, 6], "rot": [0, 0, 22], "mat": "leaf", "color": "#8ce35d"},
+      {"id": "bamboo_seg3", "shape": "group", "pos": [324, 260, 22], "visible": false},
+      {"id": "bamboo_top_cyl", "shape": "cyl", "parent": "bamboo_seg3", "pos": [0, 0, 0], "size": [14, 16, 76], "mat": "leaf", "color": "$secondary"},
+      {"id": "bamboo_leaf_l", "shape": "oval", "parent": "bamboo_seg3", "pos": [-26, -26, 6], "size": [24, 9, 6], "rot": [0, 0, -24], "mat": "leaf", "color": "#90e362"},
+      {"id": "bamboo_leaf_r", "shape": "oval", "parent": "bamboo_seg3", "pos": [26, -22, 6], "size": [24, 9, 6], "rot": [0, 0, 22], "mat": "leaf", "color": "#90e362"},
+      {"id": "pine_soil", "shape": "oval", "pos": [556, 486, 12], "size": [52, 16, 30], "mat": "leaf", "color": "#67bf6a"},
+      {"id": "pine_trunk", "shape": "capsule", "pos": [556, 424, 20], "size": [18, 128], "mat": "wood", "color": "#a8683d", "shadow": true},
+      {"id": "pine_slot", "shape": "torus", "pos": [556, 332, 32], "size": [32, 46], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "pine_coat", "shape": "group", "pos": [440, 444, 50], "shadow": true},
+      {"id": "pine_tier_bot", "shape": "cone", "parent": "pine_coat", "pos": [0, 24, 0], "size": [56, 62], "mat": "leaf", "color": "#2c8f59"},
+      {"id": "pine_tier_mid", "shape": "cone", "parent": "pine_coat", "pos": [0, -14, 2], "size": [46, 60], "mat": "leaf", "color": "#3ea868"},
+      {"id": "pine_tier_top", "shape": "cone", "parent": "pine_coat", "pos": [0, -48, 4], "size": [34, 52], "mat": "leaf", "color": "#57c278"},
+      {"id": "cypress_base", "shape": "oval", "pos": [746, 486, 14], "size": [48, 16, 28], "mat": "leaf", "color": "#5eb568"},
+      {"id": "cypress_tree", "shape": "group", "pos": [746, 468, 28], "rot": [0, 0, -32], "shadow": true},
+      {"id": "cypress_trunk", "shape": "capsule", "parent": "cypress_tree", "pos": [0, -18, 0], "size": [14, 72], "mat": "wood", "color": "#995c36"},
+      {"id": "cyp_tier_1", "shape": "oval", "parent": "cypress_tree", "pos": [0, -68, 4], "size": [42, 34, 30], "mat": "leaf", "color": "#2b8259"},
+      {"id": "cyp_tier_2", "shape": "oval", "parent": "cypress_tree", "pos": [0, -112, 4], "size": [35, 34, 26], "mat": "leaf", "color": "#369967"},
+      {"id": "cyp_tier_3", "shape": "oval", "parent": "cypress_tree", "pos": [0, -152, 4], "size": [26, 28, 22], "mat": "leaf", "color": "#46b076"},
+      {"id": "cypress_tip", "shape": "cone", "parent": "cypress_tree", "pos": [0, -184, 4], "size": [18, 42], "mat": "leaf", "color": "#5bc484"},
+      {"id": "cypress_guide", "shape": "star", "pos": [746, 232, 36], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "willow_base", "shape": "oval", "pos": [922, 486, 16], "size": [50, 16, 30], "mat": "leaf", "color": "#67c26c"},
+      {"id": "willow_trunk", "shape": "capsule", "pos": [922, 388, 18], "size": [20, 204], "mat": "wood", "color": "#ad6e42", "shadow": true},
+      {"id": "willow_crown", "shape": "oval", "pos": [922, 268, 24], "size": [74, 46, 38], "mat": "leaf", "color": "#6ccc62"},
+      {"id": "willow_crown_t", "shape": "oval", "pos": [902, 244, 28], "size": [48, 32, 30], "mat": "leaf", "color": "#88de72"},
+      {"id": "willow_curtain", "shape": "group", "pos": [922, 304, 48], "scale": [1.0, 0.30, 1.0]},
+      {"id": "willow_hair_1", "shape": "capsule", "parent": "willow_curtain", "pos": [-46, 0, 0], "size": [4.5, 146], "rot": [0, 0, 9], "mat": "leaf", "color": "#90e376"},
+      {"id": "willow_hair_2", "shape": "capsule", "parent": "willow_curtain", "pos": [-16, 6, 4], "size": [4.5, 158], "rot": [0, 0, 3], "mat": "leaf", "color": "#7ad666"},
+      {"id": "willow_hair_3", "shape": "capsule", "parent": "willow_curtain", "pos": [16, 6, 4], "size": [4.5, 158], "rot": [0, 0, -3], "mat": "leaf", "color": "#7ad666"},
+      {"id": "willow_hair_4", "shape": "capsule", "parent": "willow_curtain", "pos": [46, 0, 0], "size": [4.5, 146], "rot": [0, 0, -9], "mat": "leaf", "color": "#90e376"},
+      {"id": "willow_tab", "shape": "group", "pos": [922, 306, 62], "visible": false},
+      {"id": "tab_heart", "shape": "heart", "parent": "willow_tab", "pos": [0, 0, 4], "size": [18], "mat": "gummy", "color": "#ff8c9e"},
+      {"id": "tab_bead", "shape": "oval", "parent": "willow_tab", "pos": [0, 18, 6], "size": [10, 10, 10], "mat": "gold", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 212,
+      "char": "竹",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点一点让绿竹子长高",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bamboo_seg1"],
+        "taps_each": 3,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "scale", "target": "bamboo_seg1", "to": [1.08, 1.06, 1.08], "dur": 0.22, "ease": "bounce"},
+        {"op": "burst", "target": "bamboo_ring1", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "bamboo_seg1", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "show", "target": "bamboo_seg2", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "bamboo_seg3", "pop": true, "dur": 0.32, "delay": 0.16},
+        {"op": "show", "target": "pine_slot", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "bamboo_seg3", "style": "star"}
+      ]
+    },
+    {
+      "card": 213,
+      "char": "松",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "给松树穿上绿衣服",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "pine_coat", "to": "pine_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "pine_coat", "to": [556, 326, 32], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "pine_coat", "to": [1.10, 1.12, 1.10], "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "pine_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "cypress_guide", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "pine_coat", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 214,
+      "char": "柏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转动柏树让它站笔直",
+      "verb": "dial",
+      "goal": {
+        "node": "cypress_tree",
+        "axis": "z",
+        "from_deg": -32,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 94,
+        "follow": [
+          {"target": "cypress_guide", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cypress_tree", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "cypress_tree", "to": [1.04, 1.08, 1.04], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "cypress_guide", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+        {"op": "show", "target": "willow_tab", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "burst", "target": "cypress_guide", "style": "star"}
+      ]
+    },
+    {
+      "card": 215,
+      "char": "柳",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "轻轻拉下长长的柳丝",
+      "verb": "slide",
+      "goal": {
+        "node": "willow_tab",
+        "axis": "down",
+        "dist": 146,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "willow_curtain", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "willow_curtain", "prop": "move", "to": [922, 376, 48]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "willow_tab", "to": [922, 452, 62], "dur": 0.25, "ease": "out"},
+        {"op": "hide", "target": "willow_tab", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "move", "target": "willow_curtain", "to": [922, 376, 48], "dur": 0.32, "ease": "out"},
+        {"op": "scale", "target": "willow_curtain", "to": [1.04, 1.06, 1.04], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "willow_curtain", "loop": "sway", "amp": 6.0, "speed": 2.0},
+        {"op": "burst", "target": "willow_crown", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bamboo_seg3", "loop": "sway", "amp": 4.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "pine_coat", "style": "flower"}
+    ]
+  }
+}

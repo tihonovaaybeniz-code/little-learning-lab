@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 91,
+  "title": "沿路走",
+  "letters": "路桥街道",
+  "backdrop": "land10",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f27d52",
+    "secondary": "#54bce6",
+    "accent": "#ffc947",
+    "ground": "#f0d6a8",
+    "sky": "#fff0d1"
+  },
+  "summary": "划亮乡间草坡石板路、跨溪架稳木拱桥、拨转街口路牌，再沿人行道散步。",
+  "stage": {
+    "nodes": [
+      {"id": "town_terrace", "shape": "box", "pos": [640, 488, -16], "size": [636, 36, 98], "bevel": 12, "mat": "wood", "color": "#cc8c54", "shadow": true},
+      {"id": "sidewalk_strip", "shape": "box", "pos": [640, 462, 6], "size": [604, 24, 52], "bevel": 8, "mat": "biscuit", "color": "$ground"},
+      {"id": "meadow_hill_l", "shape": "oval", "pos": [454, 392, -34], "size": [132, 86, 34], "mat": "leaf", "color": "#74c766"},
+      {"id": "road_bush", "shape": "oval", "pos": [374, 326, -12], "size": [36, 26, 20], "mat": "leaf", "color": "#57b85c"},
+      {"id": "brook_water", "shape": "box", "pos": [614, 412, -14], "size": [112, 86, 36], "bevel": 10, "mat": "frost", "color": "$secondary"},
+      {"id": "street_plaza_r", "shape": "box", "pos": [810, 412, -24], "size": [292, 114, 56], "bevel": 12, "mat": "biscuit", "color": "#f2dec0"},
+
+      {"id": "stone_1", "shape": "cyl", "pos": [334, 396, 14], "size": [25, 27, 12], "rot": [70, 0, 0], "mat": "biscuit", "color": "#f0d9b2"},
+      {"id": "stone_2", "shape": "cyl", "pos": [400, 346, 14], "size": [24, 26, 12], "rot": [70, 0, 0], "mat": "biscuit", "color": "#f0d9b2"},
+      {"id": "stone_3", "shape": "cyl", "pos": [480, 328, 14], "size": [24, 26, 12], "rot": [70, 0, 0], "mat": "biscuit", "color": "#f0d9b2"},
+      {"id": "stone_4", "shape": "cyl", "pos": [552, 370, 14], "size": [24, 26, 12], "rot": [70, 0, 0], "mat": "biscuit", "color": "#f0d9b2"},
+
+      {"id": "bridge_slot", "shape": "torus", "pos": [614, 382, 18], "size": [18, 46], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "arch_bridge", "shape": "group", "pos": [758, 386, 34], "shadow": true},
+      {"id": "bridge_arch_l", "shape": "cyl", "parent": "arch_bridge", "pos": [-48, 12, 0], "size": [14, 18, 22], "mat": "wood", "color": "#a85f30"},
+      {"id": "bridge_arch_r", "shape": "cyl", "parent": "arch_bridge", "pos": [48, 12, 0], "size": [14, 18, 22], "mat": "wood", "color": "#a85f30"},
+      {"id": "bridge_deck", "shape": "box", "parent": "arch_bridge", "pos": [0, 2, 0], "size": [134, 16, 42], "bevel": 6, "mat": "wood", "color": "#d48546"},
+      {"id": "bridge_rail_u", "shape": "capsule", "parent": "arch_bridge", "pos": [0, -18, 14], "size": [6, 126], "rot": [0, 0, 90], "mat": "wood", "color": "#ebb87a"},
+      {"id": "bridge_post_l", "shape": "cyl", "parent": "arch_bridge", "pos": [-52, -8, 14], "size": [6, 7, 26], "mat": "wood", "color": "#9f582c"},
+      {"id": "bridge_post_r", "shape": "cyl", "parent": "arch_bridge", "pos": [52, -8, 14], "size": [6, 7, 26], "mat": "wood", "color": "#9f582c"},
+
+      {"id": "street_post", "shape": "cyl", "pos": [778, 304, 0], "size": [9, 12, 118], "mat": "wood", "color": "#9e5c34", "shadow": true},
+      {"id": "sign_arrow", "shape": "group", "pos": [778, 256, 18], "rot": [0, 0, -45]},
+      {"id": "sign_board", "shape": "box", "parent": "sign_arrow", "pos": [14, 0, 0], "size": [66, 26, 12], "bevel": 5, "mat": "gummy", "color": "$primary"},
+      {"id": "sign_tip", "shape": "cone", "parent": "sign_arrow", "pos": [52, 0, 0], "size": [16, 20], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+
+      {"id": "street_shop", "shape": "group", "pos": [894, 336, 2], "scale": [0.94, 0.94, 0.94], "shadow": true},
+      {"id": "shop_wall", "shape": "box", "parent": "street_shop", "pos": [0, 14, 0], "size": [122, 84, 58], "bevel": 10, "mat": "biscuit", "color": "#fff5df"},
+      {"id": "shop_roof", "shape": "cone", "parent": "street_shop", "pos": [0, -46, 0], "size": [82, 46], "scale": [1.0, 1.0, 0.56], "mat": "gummy", "color": "$primary"},
+      {"id": "shop_awning", "shape": "box", "parent": "street_shop", "pos": [0, -14, 34], "size": [116, 16, 18], "bevel": 6, "mat": "gummy", "color": "#4ec2b2"},
+      {"id": "shop_door", "shape": "box", "parent": "street_shop", "pos": [-26, 26, 30], "size": [30, 52, 8], "bevel": 3, "mat": "wood", "color": "#b86d3b"},
+      {"id": "shop_win", "shape": "box", "parent": "street_shop", "pos": [24, 16, 30], "size": [44, 34, 8], "bevel": 3, "mat": "glow", "color": "#f5c76e"},
+      {"id": "street_lamp_l", "shape": "oval", "pos": [826, 324, 32], "size": [15, 17, 13], "mat": "glow", "color": "#ffe270", "visible": false},
+      {"id": "street_lamp_r", "shape": "oval", "pos": [962, 324, 32], "size": [15, 17, 13], "mat": "glow", "color": "#ffe270", "visible": false},
+
+      {"id": "walker_toy", "shape": "group", "pos": [388, 452, 38], "shadow": true},
+      {"id": "walker_base", "shape": "box", "parent": "walker_toy", "pos": [0, 6, 0], "size": [94, 34, 42], "bevel": 12, "mat": "gummy", "color": "#ff7e8f"},
+      {"id": "walker_canopy", "shape": "box", "parent": "walker_toy", "pos": [-4, -18, 0], "size": [58, 24, 36], "bevel": 10, "mat": "biscuit", "color": "#fff4d6"},
+      {"id": "walker_win", "shape": "box", "parent": "walker_toy", "pos": [2, -16, 18], "size": [40, 14, 6], "bevel": 2, "mat": "frost", "color": "#9de0ff"},
+      {"id": "walker_lamp", "shape": "oval", "parent": "walker_toy", "pos": [46, 4, 8], "size": [8, 8, 7], "mat": "glow", "color": "#ffe46e"},
+      {"id": "walker_wl", "shape": "cyl", "parent": "walker_toy", "pos": [-26, 22, 20], "size": [13, 13, 10], "rot": [90, 0, 0], "mat": "wood", "color": "#7a4d34"},
+      {"id": "walker_wr", "shape": "cyl", "parent": "walker_toy", "pos": [26, 22, 20], "size": [13, 13, 10], "rot": [90, 0, 0], "mat": "wood", "color": "#7a4d34"},
+
+      {"id": "walk_heart", "shape": "heart", "pos": [810, 434, 44], "size": [22], "mat": "gummy", "color": "#ff7386", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [410, 232, 20], "size": [128, 96], "tex": "illus", "card": 367, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 364,
+      "char": "路",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划亮乡间小路",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["stone_1", "stone_2", "stone_3", "stone_4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffd15c"
+      },
+      "effects": [
+        {"op": "show", "target": "bridge_slot", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "arch_bridge", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "brook_water", "color": "#72d4f5", "glow": 0.45, "dur": 0.4},
+        {"op": "burst", "target": "stone_4", "style": "flower"}
+      ]
+    },
+    {
+      "card": 365,
+      "char": "桥",
+      "voice": {"intro": "word_line", "hint": "line", "done": "bridge"},
+      "cue": "搭好拱形小桥",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "arch_bridge", "to": "bridge_slot", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "arch_bridge", "to": [614, 380, 34], "arc": 44, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "arch_bridge", "to": [1.0, 1.0, 1.0], "dur": 0.25},
+        {"op": "hide", "target": "bridge_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "sign_arrow", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "arch_bridge", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 366,
+      "char": "街",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "拨动牌子转到大街",
+      "verb": "dial",
+      "goal": {
+        "node": "sign_arrow",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 15,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "street_shop", "prop": "scale", "to": [1.04, 1.04, 1.04]},
+          {"target": "shop_win", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sign_arrow", "to": [0, 0, 15], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "street_shop", "to": [1.04, 1.04, 1.04], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "shop_win", "color": "#ffe470", "glow": 1.1, "dur": 0.35},
+        {"op": "show", "target": "street_lamp_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "street_lamp_r", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "street_shop", "style": "star"}
+      ]
+    },
+    {
+      "card": 367,
+      "char": "道",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "沿人行道散步",
+      "verb": "slide",
+      "goal": {
+        "node": "walker_toy",
+        "axis": "right",
+        "dist": 350,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "walker_lamp", "prop": "glow", "to": 1.3},
+          {"target": "street_lamp_l", "prop": "glow", "to": 1.15},
+          {"target": "street_lamp_r", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "walker_toy", "to": [738, 452, 38], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "walk_heart", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "walk_heart", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "walker_toy", "style": "flower"},
+        {"op": "actor", "target": "right", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "street_lamp_l", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "anim", "target": "street_lamp_r", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

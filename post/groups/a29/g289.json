@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "area": 29,
+  "group": 289,
+  "title": "梦幻舞会",
+  "letters": "梦幻旋律",
+  "backdrop": "land29",
+  "mood": "night",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#8d75e6",
+    "secondary": "#f593b8",
+    "accent": "#ffe066",
+    "ground": "#4e5294",
+    "sky": "#333a75"
+  },
+  "summary": "星夜推开蓬松云朵双开门、点亮梦幻城堡彩窗、旋转音乐盒舞池并划亮星空旋律。",
+  "stage": {
+    "nodes": [
+      {"id": "castle_wall", "shape": "box", "pos": [640, 412, -46], "size": [368, 196, 48], "bevel": 10, "mat": "biscuit", "color": "#7368ba"},
+      {"id": "castle_gate", "shape": "oval", "parent": "castle_wall", "pos": [0, 8, 28], "size": [36, 46, 14], "mat": "gold", "color": "#f5c65c"},
+
+      {"id": "tower_l", "shape": "cyl", "pos": [482, 370, -36], "size": [28, 34, 276], "mat": "gummy", "color": "$primary"},
+      {"id": "roof_l", "shape": "cone", "parent": "tower_l", "pos": [0, -162, 0], "size": [38, 56], "mat": "gummy", "color": "$secondary"},
+      {"id": "crescent_moon", "shape": "oval", "parent": "tower_l", "pos": [-96, -188, -16], "size": [26, 26, 12], "mat": "glow", "color": "#fff19e"},
+      {"id": "moon_star", "shape": "star", "parent": "tower_l", "pos": [-56, -202, -12], "size": [16, 16, 8], "mat": "glow", "color": "$accent"},
+
+      {"id": "tower_m", "shape": "cyl", "pos": [640, 348, -66], "size": [36, 42, 320], "mat": "gummy", "color": "#a38df7"},
+      {"id": "roof_m", "shape": "cone", "parent": "tower_m", "pos": [0, -184, 0], "size": [48, 58], "mat": "gummy", "color": "$secondary"},
+      {"id": "spire_star", "shape": "star", "parent": "tower_m", "pos": [0, -216, 4], "size": [16, 16, 8], "mat": "glow", "color": "$accent"},
+
+      {"id": "tower_r", "shape": "cyl", "pos": [798, 370, -36], "size": [28, 34, 276], "mat": "gummy", "color": "$primary"},
+      {"id": "roof_r", "shape": "cone", "parent": "tower_r", "pos": [0, -162, 0], "size": [38, 56], "mat": "gummy", "color": "$secondary"},
+
+      {"id": "win_l", "shape": "oval", "pos": [482, 294, 4], "size": [20, 28, 12], "mat": "frost", "color": "#9cb0f5", "visible": false},
+      {"id": "win_m", "shape": "heart", "pos": [640, 256, -20], "size": [24], "mat": "frost", "color": "#b4c4ff", "visible": false},
+      {"id": "win_r", "shape": "oval", "pos": [798, 294, 4], "size": [20, 28, 12], "mat": "frost", "color": "#9cb0f5", "visible": false},
+
+      {"id": "music_base", "shape": "cyl", "pos": [640, 514, 22], "size": [152, 160, 40], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "dance_floor", "shape": "group", "pos": [640, 468, 44], "rot": [0, -24, 0], "shadow": true},
+      {"id": "floor_disc", "shape": "cyl", "parent": "dance_floor", "pos": [0, 28, 0], "size": [148, 152, 18], "mat": "gold", "color": "$accent"},
+
+      {"id": "dancer_me", "shape": "group", "parent": "dance_floor", "pos": [-62, -18, 12]},
+      {"id": "dancer_skirt", "shape": "cone", "parent": "dancer_me", "pos": [0, 16, 0], "size": [34, 54], "mat": "gummy", "color": "#ff8cb8"},
+      {"id": "dancer_head", "shape": "oval", "face": "smile", "parent": "dancer_me", "pos": [0, -22, 2], "size": [23, 23, 21], "mat": "biscuit", "color": "#ffe3c7"},
+      {"id": "dancer_hair", "shape": "oval", "parent": "dancer_me", "pos": [0, -34, -5], "size": [25, 16, 18], "mat": "wood", "color": "#7c4936"},
+
+      {"id": "ball_bear", "shape": "group", "parent": "dance_floor", "pos": [62, -18, 12]},
+      {"id": "ball_bear_body", "shape": "oval", "parent": "ball_bear", "pos": [0, 16, 0], "size": [29, 28, 25], "mat": "gummy", "color": "#d99259"},
+      {"id": "ball_bear_head", "shape": "oval", "face": "muzzle", "parent": "ball_bear", "pos": [0, -20, 3], "size": [25, 23, 22], "mat": "gummy", "color": "#d99259"},
+      {"id": "ball_bear_ear_l", "shape": "oval", "parent": "ball_bear", "pos": [-19, -39, 0], "size": [10, 10, 8], "mat": "wood", "color": "#b06c39"},
+      {"id": "ball_bear_ear_r", "shape": "oval", "parent": "ball_bear", "pos": [19, -39, 0], "size": [10, 10, 8], "mat": "wood", "color": "#b06c39"},
+      {"id": "ball_bear_bow", "shape": "star", "parent": "ball_bear", "pos": [0, 0, 27], "size": [13, 13, 7], "mat": "gold", "color": "$accent"},
+
+      {"id": "cloud_door_l", "shape": "group", "pos": [544, 316, 68]},
+      {"id": "cloud_l_main", "shape": "oval", "parent": "cloud_door_l", "pos": [0, 8, 0], "size": [98, 50, 28], "mat": "biscuit", "color": "#fffaf4"},
+      {"id": "cloud_l_top", "shape": "oval", "parent": "cloud_door_l", "pos": [-8, -28, 6], "size": [64, 46, 26], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "cloud_l_puff", "shape": "oval", "parent": "cloud_door_l", "pos": [-64, 18, 8], "size": [50, 36, 24], "mat": "biscuit", "color": "#fff2fb"},
+      {"id": "cloud_l_star", "shape": "star", "parent": "cloud_door_l", "pos": [94, 0, 26], "size": [20, 20, 9], "mat": "glow", "color": "$accent"},
+
+      {"id": "cloud_door_r", "shape": "group", "pos": [736, 316, 68]},
+      {"id": "cloud_r_main", "shape": "oval", "parent": "cloud_door_r", "pos": [0, 8, 0], "size": [98, 50, 28], "mat": "biscuit", "color": "#fffaf4"},
+      {"id": "cloud_r_top", "shape": "oval", "parent": "cloud_door_r", "pos": [8, -28, 6], "size": [64, 46, 26], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "cloud_r_puff", "shape": "oval", "parent": "cloud_door_r", "pos": [64, 18, 8], "size": [50, 36, 24], "mat": "biscuit", "color": "#fff2fb"},
+
+      {"id": "music_ring", "shape": "torus", "pos": [640, 496, 56], "size": [146, 158], "rot": [76, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "note_1", "shape": "oval", "pos": [430, 198, 54], "size": [22, 18, 14], "mat": "glow", "color": "#b8b0f2", "visible": false},
+      {"id": "note_2", "shape": "star", "pos": [640, 162, 54], "size": [22, 22, 12], "mat": "glow", "color": "#b8b0f2", "visible": false},
+      {"id": "note_3", "shape": "heart", "pos": [850, 198, 54], "size": [20], "mat": "glow", "color": "#b8b0f2", "visible": false},
+      {"id": "ball_card", "shape": "card", "pos": [348, 466, 46], "size": [120, 90], "tex": "illus", "card": 1159, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1156,
+      "char": "梦",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开云朵门走进美梦",
+      "verb": "slide",
+      "goal": {
+        "node": "cloud_door_l",
+        "axis": "left",
+        "dist": 240,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "cloud_door_r", "prop": "move", "to": [976, 316, 68]},
+          {"target": "cloud_door_l", "prop": "scale", "to": [0.52, 0.52, 0.52]},
+          {"target": "cloud_door_r", "prop": "scale", "to": [0.52, 0.52, 0.52]}
+        ]
+      },
+      "effects": [
+        {"op": "scale", "target": "cloud_door_l", "to": [0.52, 0.52, 0.52], "dur": 0.32, "ease": "out"},
+        {"op": "move", "target": "cloud_door_r", "to": [976, 316, 68], "dur": 0.32, "ease": "out"},
+        {"op": "scale", "target": "cloud_door_r", "to": [0.52, 0.52, 0.52], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "win_l", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "win_m", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "win_r", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "crescent_moon", "style": "star"}
+      ]
+    },
+    {
+      "card": 1157,
+      "char": "幻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮梦幻城堡的窗户",
+      "verb": "tap",
+      "goal": {
+        "targets": ["win_l", "win_m", "win_r"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "effects": [
+        {"op": "tint", "target": "win_l", "color": "#ffe885", "glow": 1.2, "dur": 0.35},
+        {"op": "tint", "target": "win_m", "color": "#ffe885", "glow": 1.3, "dur": 0.35},
+        {"op": "tint", "target": "win_r", "color": "#ffe885", "glow": 1.2, "dur": 0.35},
+        {"op": "scale", "target": "roof_m", "to": [1.12, 1.15, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "music_ring", "pop": true, "dur": 0.32},
+        {"op": "tint", "target": "castle_wall", "color": "#8275cc", "glow": 0.35, "dur": 0.4},
+        {"op": "tint", "target": "castle_gate", "color": "#ffe57a", "glow": 0.85, "dur": 0.4},
+        {"op": "burst", "target": "win_m", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1158,
+      "char": "旋",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "和小熊在舞池里旋转",
+      "verb": "dial",
+      "goal": {
+        "node": "dance_floor",
+        "axis": "y",
+        "from_deg": -24,
+        "to_deg": 24,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [{"target": "crescent_moon", "prop": "glow", "to": 1.25}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "dance_floor", "by": [0, 360, 0], "dur": 1.2, "ease": "in_out"},
+        {"op": "show", "target": "note_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "note_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "note_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "dance_floor", "style": "star"}
+      ]
+    },
+    {
+      "card": 1159,
+      "char": "律",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮星空的旋律来跳舞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["note_1", "note_2", "note_3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe46b"
+      },
+      "effects": [
+        {"op": "anim", "target": "note_2", "loop": "bob", "amp": 6.0, "speed": 3.0},
+        {"op": "anim", "target": "dancer_me", "loop": "bob", "amp": 5.0, "speed": 3.4},
+        {"op": "anim", "target": "ball_bear", "loop": "bob", "amp": 5.0, "speed": 3.4},
+        {"op": "show", "target": "ball_card", "pop": true, "dur": 0.38},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "note_2", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "crescent_moon", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "anim", "target": "music_ring", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "ball_card", "style": "star"}
+    ]
+  }
+}

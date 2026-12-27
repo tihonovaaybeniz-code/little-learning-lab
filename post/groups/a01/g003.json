@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "area": 1,
+  "group": 3,
+  "title": "谁的篮子",
+  "letters": "我你他她",
+  "backdrop": "land18",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f2645a",
+    "secondary": "#38c2b0",
+    "accent": "#ffbd38",
+    "ground": "#cf864c",
+    "sky": "#fff1d2"
+  },
+  "summary": "溪畔敞顶双层野餐木架掀开柔垂盖布找我的爱心篮、点出你的星标篮、放球进他的编织篮并划亮她的花篮三朵花。",
+  "stage": {
+    "nodes": [
+      {"id": "stand_post_l", "shape": "cyl", "pos": [314, 386, -34], "size": [13, 15, 344], "mat": "wood", "color": "#b36b3a", "shadow": true},
+      {"id": "stand_post_r", "shape": "cyl", "pos": [956, 386, -34], "size": [13, 15, 344], "mat": "wood", "color": "#b36b3a", "shadow": true},
+      {"id": "shelf_upper", "shape": "box", "pos": [635, 326, -22], "size": [640, 24, 96], "bevel": 7, "mat": "wood", "color": "#e3ae72", "shadow": false},
+      {"id": "shelf_lower", "shape": "box", "pos": [635, 490, -18], "size": [640, 34, 112], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": false},
+      {"id": "my_basket", "shape": "group", "pos": [418, 276, 8], "shadow": false},
+      {"id": "my_tub", "shape": "cyl", "parent": "my_basket", "pos": [0, 11, 0], "size": [46, 36, 54], "mat": "wood", "color": "#d99654"},
+      {"id": "my_rim", "shape": "cyl", "parent": "my_basket", "pos": [0, -14, 0], "size": [50, 48, 12], "mat": "wood", "color": "#b87138"},
+      {"id": "my_arch", "shape": "torus", "parent": "my_basket", "pos": [0, -24, 0], "size": [27, 35], "rot": [0, 0, 0], "mat": "wood", "color": "#a86230"},
+      {"id": "my_heart", "shape": "heart", "parent": "my_basket", "pos": [0, 8, 40], "size": [16], "mat": "gummy", "color": "$primary"},
+      {"id": "cloth_group", "shape": "group", "pos": [418, 260, 56], "shadow": false},
+      {"id": "cloth_drape", "shape": "oval", "parent": "cloth_group", "pos": [0, 0, 0], "size": [60, 44, 24], "mat": "biscuit", "color": "$sky"},
+      {"id": "cloth_fold_l", "shape": "oval", "parent": "cloth_group", "pos": [-34, 16, 4], "size": [26, 26, 16], "rot": [0, 0, 14], "mat": "biscuit", "color": "#f7dfb5"},
+      {"id": "cloth_fold_r", "shape": "oval", "parent": "cloth_group", "pos": [34, 16, 4], "size": [26, 26, 16], "rot": [0, 0, -14], "mat": "biscuit", "color": "#f7dfb5"},
+      {"id": "cloth_band", "shape": "oval", "parent": "cloth_group", "pos": [0, 16, 14], "size": [54, 11, 14], "mat": "gummy", "color": "#ff8aa2"},
+      {"id": "cloth_tab", "shape": "heart", "parent": "cloth_group", "pos": [0, -40, 16], "size": [11], "mat": "gummy", "color": "$primary"},
+      {"id": "decoy_pot", "shape": "group", "pos": [635, 278, 10], "shadow": false},
+      {"id": "pot_body", "shape": "cyl", "parent": "decoy_pot", "pos": [0, 13, 0], "size": [32, 23, 46], "mat": "gummy", "color": "#df7a54"},
+      {"id": "pot_leaf_l", "shape": "oval", "parent": "decoy_pot", "pos": [-14, -14, 0], "size": [24, 18, 18], "rot": [0, 0, -18], "mat": "leaf", "color": "#4ebc6c"},
+      {"id": "pot_leaf_r", "shape": "oval", "parent": "decoy_pot", "pos": [14, -16, 2], "size": [22, 18, 18], "rot": [0, 0, 18], "mat": "leaf", "color": "#62cc7a"},
+      {"id": "pot_bud", "shape": "star", "parent": "decoy_pot", "pos": [0, -28, 10], "size": [12, 12, 6], "mat": "gummy", "color": "#ffd454"},
+      {"id": "your_basket", "shape": "group", "pos": [852, 276, 14], "shadow": false},
+      {"id": "your_tub", "shape": "cyl", "parent": "your_basket", "pos": [0, 11, 0], "size": [46, 36, 54], "mat": "gummy", "color": "$secondary"},
+      {"id": "your_rim", "shape": "cyl", "parent": "your_basket", "pos": [0, -14, 0], "size": [50, 48, 12], "mat": "biscuit", "color": "#fff2d4"},
+      {"id": "your_arch", "shape": "torus", "parent": "your_basket", "pos": [0, -24, 0], "size": [28, 36], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "your_star", "shape": "star", "parent": "your_basket", "pos": [0, 10, 41], "size": [20, 20, 10], "mat": "glow", "color": "$accent"},
+      {"id": "his_basket", "shape": "group", "pos": [424, 435, 10], "shadow": false},
+      {"id": "his_tub", "shape": "cyl", "parent": "his_basket", "pos": [0, 10, 0], "size": [50, 40, 56], "mat": "gummy", "color": "#4fa0eb"},
+      {"id": "his_rim", "shape": "cyl", "parent": "his_basket", "pos": [0, -16, 0], "size": [54, 52, 12], "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "his_stripe", "shape": "cyl", "parent": "his_basket", "pos": [0, 10, 0], "size": [48, 46, 12], "mat": "biscuit", "color": "#fff5de"},
+      {"id": "his_arch", "shape": "torus", "parent": "his_basket", "pos": [0, -26, 0], "size": [32, 40], "rot": [0, 0, 0], "mat": "wood", "color": "#c98448"},
+      {"id": "play_ball", "shape": "group", "pos": [635, 442, 30], "shadow": true},
+      {"id": "ball_core", "shape": "oval", "parent": "play_ball", "pos": [0, 0, 0], "size": [31, 31, 31], "mat": "gummy", "color": "$primary"},
+      {"id": "ball_stripe", "shape": "torus", "parent": "play_ball", "pos": [0, 0, 0], "size": [27, 33], "rot": [26, 0, 28], "mat": "gold", "color": "$accent"},
+      {"id": "ball_star", "shape": "star", "parent": "play_ball", "pos": [0, 0, 29], "size": [12, 12, 6], "mat": "biscuit", "color": "#fff7e2"},
+      {"id": "her_basket", "shape": "group", "pos": [846, 435, 12], "shadow": false},
+      {"id": "her_tub", "shape": "cyl", "parent": "her_basket", "pos": [0, 10, 0], "size": [56, 46, 56], "mat": "gummy", "color": "#ff82a6"},
+      {"id": "her_rim", "shape": "cyl", "parent": "her_basket", "pos": [0, -16, 0], "size": [60, 58, 12], "mat": "biscuit", "color": "#fff2d6"},
+      {"id": "her_arch", "shape": "torus", "parent": "her_basket", "pos": [0, -24, 0], "size": [42, 50], "rot": [0, 0, 0], "mat": "biscuit", "color": "#fff1d0"},
+      {"id": "bloom_1", "shape": "star", "parent": "her_basket", "pos": [-56, -12, 24], "size": [20, 20, 11], "mat": "gummy", "color": "#ff7098", "visible": false},
+      {"id": "bloom_2", "shape": "star", "parent": "her_basket", "pos": [0, -72, 24], "size": [20, 20, 11], "mat": "gummy", "color": "#ff9f43", "visible": false},
+      {"id": "bloom_3", "shape": "star", "parent": "her_basket", "pos": [56, -12, 24], "size": [20, 20, 11], "mat": "gummy", "color": "#f25c78", "visible": false},
+      {"id": "basket_pic", "shape": "card", "pos": [635, 420, 16], "size": [112, 82], "tex": "illus", "card": 15, "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 12,
+      "char": "我",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "掀开布找我的篮子",
+      "verb": "slide",
+      "goal": {
+        "node": "cloth_group",
+        "axis": "up",
+        "dist": 96,
+        "threshold": 0.52,
+        "hit_r": 84,
+        "follow": [{"target": "my_heart", "prop": "glow", "to": 0.78}]
+      },
+      "effects": [
+        {"op": "move", "target": "cloth_group", "to": [418, 164, 56], "dur": 0.24, "ease": "out"},
+        {"op": "hide", "target": "cloth_group", "pop": true, "dur": 0.26, "delay": 0.14},
+        {"op": "scale", "target": "my_basket", "to": [1.08, 1.08, 1.08], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "your_star", "color": "#ffe675", "glow": 1.15, "dur": 0.35},
+        {"op": "burst", "target": "my_basket", "style": "heart"}
+      ]
+    },
+    {
+      "card": 13,
+      "char": "你",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点点你的星星篮",
+      "verb": "tap",
+      "goal": {
+        "targets": ["your_basket"],
+        "decoys": ["decoy_pot"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "anim", "target": "your_basket", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "scale", "target": "play_ball", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "your_basket", "style": "star"}
+      ]
+    },
+    {
+      "card": 14,
+      "char": "他",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "把球放进他的篮子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "play_ball", "to": [424, 410, 22], "snap_r": 100}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "play_ball", "to": [424, 412, 22], "arc": 52, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "his_basket", "to": [1.06, 1.06, 1.06], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "bloom_1", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "show", "target": "bloom_2", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "show", "target": "bloom_3", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "his_basket", "style": "spark"}
+      ]
+    },
+    {
+      "card": 15,
+      "char": "她",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "给她的篮子划亮小花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bloom_1", "bloom_2", "bloom_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "scale", "target": "bloom_1", "to": [1.34, 1.34, 1.34], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "bloom_2", "to": [1.38, 1.38, 1.38], "dur": 0.3, "delay": 0.06, "ease": "bounce"},
+        {"op": "scale", "target": "bloom_3", "to": [1.34, 1.34, 1.34], "dur": 0.3, "delay": 0.12, "ease": "bounce"},
+        {"op": "show", "target": "basket_pic", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "burst", "target": "her_basket", "style": "flower", "delay": 0.1}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "my_basket", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "her_basket", "loop": "sway", "amp": 5.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "basket_pic", "style": "flower"}
+    ]
+  }
+}

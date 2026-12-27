@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 273,
+  "title": "家里的约定",
+  "letters": "规惯懂理",
+  "backdrop": "land28",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#de5b48",
+    "secondary": "#5eb8a8",
+    "accent": "#f6c445",
+    "ground": "#d6955a",
+    "sky": "#fbf1de"
+  },
+  "summary": "通透小院敞廊拉下竹卷家规、拧开青瓷洗手台龙头、摆好碗筷并划亮道理星。",
+  "stage": {
+    "nodes": [
+      {"id": "hall_wainscot", "shape": "box", "pos": [640, 445, -68], "size": [624, 174, 20], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "veranda_col_l", "shape": "cyl", "pos": [338, 272, -56], "size": [12, 13, 176], "mat": "wood", "color": "#a8623b"},
+      {"id": "scroll_wall_r", "shape": "box", "pos": [852, 272, -62], "size": [176, 174, 18], "bevel": 6, "mat": "biscuit", "color": "#f7e8cc"},
+      {"id": "wall_top_beam", "shape": "box", "pos": [640, 174, -54], "size": [638, 22, 34], "bevel": 6, "mat": "wood", "color": "#a8623b"},
+      {"id": "wash_stand", "shape": "box", "pos": [376, 478, -14], "size": [148, 108, 72], "bevel": 10, "mat": "biscuit", "color": "#f6e7cc", "shadow": true},
+      {"id": "wash_top", "shape": "box", "pos": [376, 422, -10], "size": [158, 18, 80], "bevel": 5, "mat": "wood", "color": "$ground"},
+      {"id": "wash_basin", "shape": "cyl", "pos": [376, 398, 2], "size": [56, 42, 32], "scale": [1.0, 1.0, 0.52], "mat": "gummy", "color": "$secondary"},
+      {"id": "basin_water", "shape": "oval", "pos": [376, 386, 8], "size": [44, 10, 16], "mat": "frost", "color": "#8ce4ff"},
+      {"id": "faucet_pipe", "shape": "cyl", "pos": [338, 360, -14], "size": [8, 10, 106], "mat": "gold", "color": "#e0aa48"},
+      {"id": "faucet_spout", "shape": "capsule", "pos": [358, 314, -8], "size": [7, 48], "rot": [0, 0, 90], "mat": "gold", "color": "#e6b450"},
+      {"id": "faucet_knob", "shape": "group", "pos": [338, 314, 4], "rot": [0, 0, -45]},
+      {"id": "knob_hub", "shape": "cyl", "parent": "faucet_knob", "pos": [0, 0, 0], "size": [13, 13, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "knob_bar", "shape": "capsule", "parent": "faucet_knob", "pos": [0, 0, 8], "size": [6, 54], "rot": [0, 0, 90], "mat": "gold", "color": "#f0be52"},
+      {"id": "side_cabinet", "shape": "box", "pos": [538, 488, -12], "size": [136, 88, 62], "bevel": 9, "mat": "gummy", "color": "#69b8a8", "shadow": true},
+      {"id": "side_top", "shape": "box", "pos": [538, 442, -10], "size": [144, 12, 66], "bevel": 4, "mat": "wood", "color": "#e0ab70"},
+      {"id": "dining_table", "shape": "box", "pos": [776, 446, -6], "size": [272, 22, 82], "bevel": 7, "mat": "wood", "color": "#cf884e", "shadow": true},
+      {"id": "table_leg_l", "shape": "box", "pos": [668, 494, -6], "size": [20, 76, 62], "bevel": 5, "mat": "wood", "color": "#a86436", "shadow": true},
+      {"id": "table_leg_r", "shape": "box", "pos": [884, 494, -6], "size": [20, 76, 62], "bevel": 5, "mat": "wood", "color": "#a86436", "shadow": true},
+      {"id": "mat_bowl", "shape": "cyl", "pos": [718, 434, 14], "size": [36, 38, 8], "mat": "biscuit", "color": "#fff5dc"},
+      {"id": "mat_chop", "shape": "box", "pos": [834, 434, 14], "size": [78, 10, 22], "bevel": 3, "mat": "gold", "color": "#f2ca68"},
+      {"id": "rule_hanger", "shape": "capsule", "pos": [852, 186, -46], "size": [7, 138], "rot": [0, 0, 90], "mat": "wood", "color": "#8c4d2d"},
+      {"id": "rule_canvas", "shape": "box", "pos": [852, 204, -44], "size": [116, 126, 10], "bevel": 4, "scale": [1.0, 0.24, 1.0], "mat": "biscuit", "color": "#d4e8b4"},
+      {"id": "rule_scroll", "shape": "group", "pos": [852, 220, -32]},
+      {"id": "scroll_roller", "shape": "capsule", "parent": "rule_scroll", "pos": [0, 0, 0], "size": [10, 138], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "scroll_knot", "shape": "heart", "parent": "rule_scroll", "pos": [0, 14, 10], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "rule_badge", "shape": "card", "pos": [852, 254, -34], "size": [68, 68], "tex": "icon", "card": 1092, "visible": false},
+      {"id": "water_jet", "shape": "cyl", "pos": [376, 352, -4], "size": [8, 11, 66], "mat": "frost", "color": "#8ce3ff", "visible": false},
+      {"id": "soap_bubbles", "shape": "oval", "pos": [376, 376, 20], "size": [18, 16, 14], "mat": "frost", "color": "#c7f3ff", "visible": false},
+      {"id": "rice_bowl", "shape": "group", "pos": [492, 410, 16], "visible": false, "shadow": true},
+      {"id": "bowl_body", "shape": "cyl", "parent": "rice_bowl", "pos": [0, 6, 0], "size": [32, 19, 30], "scale": [1.0, 1.0, 0.6], "mat": "gummy", "color": "$secondary"},
+      {"id": "bowl_rice", "shape": "oval", "parent": "rice_bowl", "pos": [0, -10, 2], "size": [26, 13, 22], "mat": "biscuit", "color": "#fff9ee"},
+      {"id": "chopsticks", "shape": "group", "pos": [588, 424, 18], "visible": false, "shadow": true},
+      {"id": "chop_a", "shape": "capsule", "parent": "chopsticks", "pos": [0, -6, 0], "size": [4, 68], "rot": [0, 0, 86], "mat": "wood", "color": "#b54534"},
+      {"id": "chop_b", "shape": "capsule", "parent": "chopsticks", "pos": [0, 6, 2], "size": [4, 68], "rot": [0, 0, 94], "mat": "wood", "color": "#c95742"},
+      {"id": "story_lantern", "shape": "group", "pos": [570, 238, -24], "visible": false},
+      {"id": "lantern_body", "shape": "cyl", "parent": "story_lantern", "pos": [0, 0, 0], "size": [30, 30, 62], "mat": "glow", "color": "#ffd27a"},
+      {"id": "lantern_cap", "shape": "cone", "parent": "story_lantern", "pos": [0, -42, 0], "size": [36, 20], "mat": "wood", "color": "#c74838"},
+      {"id": "wisdom_s1", "shape": "star", "pos": [454, 244, 20], "size": [24, 24, 12], "mat": "glow", "color": "#d4ad6e", "visible": false},
+      {"id": "wisdom_s2", "shape": "star", "pos": [570, 174, 20], "size": [22, 22, 12], "mat": "glow", "color": "#d4ad6e", "visible": false},
+      {"id": "wisdom_s3", "shape": "star", "pos": [686, 244, 20], "size": [24, 24, 12], "mat": "glow", "color": "#d4ad6e", "visible": false},
+      {"id": "wisdom_card", "shape": "card", "pos": [570, 336, 36], "size": [132, 99], "tex": "illus", "card": 1095, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1092,
+      "char": "规",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉下约定的小竹卷",
+      "verb": "slide",
+      "goal": {
+        "node": "rule_scroll",
+        "axis": "down",
+        "dist": 100,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "rule_canvas", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "rule_canvas", "prop": "move", "to": [852, 254, -44]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "rule_scroll", "to": [852, 320, -32], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "rule_canvas", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "rule_canvas", "to": [852, 254, -44], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "rule_badge", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "knob_bar", "color": "#ffe875", "glow": 1.1, "dur": 0.3},
+        {"op": "burst", "target": "rule_badge", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1093,
+      "char": "惯",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "拧开水龙头洗洗手",
+      "verb": "dial",
+      "goal": {
+        "node": "faucet_knob",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 75,
+        "steps": 2,
+        "hit_r": 82,
+        "follow": [{"target": "basin_water", "prop": "glow", "to": 0.55}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "faucet_knob", "to": [0, 0, 75], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "water_jet", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "soap_bubbles", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "anim", "target": "soap_bubbles", "loop": "bob", "amp": 8.0, "speed": 2.6},
+        {"op": "show", "target": "rice_bowl", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "chopsticks", "pop": true, "dur": 0.3, "delay": 0.24},
+        {"op": "burst", "target": "wash_basin", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 1094,
+      "char": "懂",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "摆好小碗和筷子",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "rice_bowl", "to": "mat_bowl", "snap_r": 102, "drop_offset": [0, -18, 2]},
+          {"node": "chopsticks", "to": "mat_chop", "snap_r": 102, "drop_offset": [0, -8, 4]}
+        ],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "move", "target": "rice_bowl", "to": [718, 416, 16], "arc": 34, "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "chopsticks", "to": [834, 426, 18], "arc": 30, "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "story_lantern", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "wisdom_s1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "wisdom_s2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "wisdom_s3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "dining_table", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1095,
+      "char": "理",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮小星星学道理",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wisdom_s1", "wisdom_s2", "wisdom_s3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe259"
+      },
+      "effects": [
+        {"op": "tint", "target": "lantern_body", "color": "#ffea8a", "glow": 1.35, "dur": 0.35},
+        {"op": "anim", "target": "story_lantern", "loop": "sway", "amp": 8.0, "speed": 2.2},
+        {"op": "anim", "target": "wisdom_s2", "loop": "pulse", "amp": 0.16, "speed": 3.2},
+        {"op": "show", "target": "wisdom_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "story_lantern", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wisdom_s1", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "wisdom_s3", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "wisdom_card", "style": "flower"}
+    ]
+  }
+}

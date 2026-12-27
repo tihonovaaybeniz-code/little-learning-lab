@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 151,
+  "title": "小小剧场",
+  "letters": "儿童视屏",
+  "backdrop": "land16",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e85668",
+    "secondary": "#6187c9",
+    "accent": "#ffd260",
+    "ground": "#c87e4a",
+    "sky": "#3b4f82"
+  },
+  "summary": "温馨儿童小剧场，拉开红彩幕、抱小熊入座、拧开墙上大电视并划亮童话星星。",
+  "stage": {
+    "nodes": [
+      {"id": "theater_wall", "shape": "box", "pos": [640, 326, -74], "size": [564, 344, 20], "bevel": 8, "mat": "biscuit", "color": "#fae9d0"},
+      {"id": "theater_floor", "shape": "box", "pos": [640, 516, -14], "size": [616, 36, 126], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stage_post_l", "shape": "cyl", "pos": [356, 330, 18], "size": [18, 20, 340], "mat": "wood", "color": "#b5693c"},
+      {"id": "stage_post_r", "shape": "cyl", "pos": [924, 330, 18], "size": [18, 20, 340], "mat": "wood", "color": "#b5693c"},
+      {"id": "roof_beam", "shape": "box", "pos": [640, 148, 60], "size": [612, 28, 66], "bevel": 10, "mat": "wood", "color": "#a45834"},
+      {"id": "valance_swag_l", "shape": "oval", "pos": [456, 174, 82], "size": [108, 20, 20], "mat": "gummy", "color": "#c93b4f"},
+      {"id": "valance_swag_m", "shape": "oval", "pos": [640, 176, 86], "size": [116, 22, 22], "mat": "gummy", "color": "#d64559"},
+      {"id": "valance_swag_r", "shape": "oval", "pos": [824, 174, 82], "size": [108, 20, 20], "mat": "gummy", "color": "#c93b4f"},
+      {"id": "tv_frame", "shape": "box", "pos": [640, 318, -32], "size": [348, 172, 34], "bevel": 14, "mat": "wood", "color": "#b86b42"},
+      {"id": "tv_antenna_l", "shape": "capsule", "pos": [592, 218, -30], "size": [4, 34], "rot": [0, 0, -26], "mat": "gold", "color": "$accent"},
+      {"id": "tv_antenna_r", "shape": "capsule", "pos": [688, 218, -30], "size": [4, 34], "rot": [0, 0, 26], "mat": "gold", "color": "$accent"},
+      {"id": "tv_screen", "shape": "box", "pos": [610, 318, -12], "size": [258, 132, 12], "bevel": 5, "mat": "slot", "color": "#2b3759"},
+      {"id": "tv_glass", "shape": "box", "pos": [610, 318, -4], "size": [254, 128, 6], "bevel": 2, "mat": "frost", "color": "#a8d8ff"},
+      {"id": "tv_knob", "shape": "group", "pos": [780, 318, 14], "rot": [0, 0, -60]},
+      {"id": "knob_disc", "shape": "cyl", "parent": "tv_knob", "pos": [0, 0, 0], "size": [23, 25, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "knob_bar", "shape": "box", "parent": "tv_knob", "pos": [0, -6, 10], "size": [10, 34, 10], "bevel": 3, "mat": "gummy", "color": "$primary"},
+      {"id": "scr_star_1", "shape": "star", "pos": [524, 344, 22], "size": [22, 22, 10], "mat": "glow", "color": "#a6b7e8", "visible": false},
+      {"id": "scr_star_2", "shape": "star", "pos": [610, 284, 22], "size": [24, 24, 10], "mat": "glow", "color": "#a6b7e8", "visible": false},
+      {"id": "scr_star_3", "shape": "star", "pos": [696, 342, 22], "size": [22, 22, 10], "mat": "glow", "color": "#a6b7e8", "visible": false},
+      {"id": "fairy_pic", "shape": "card", "pos": [610, 318, 26], "size": [152, 114], "tex": "illus", "card": 607, "visible": false},
+      {"id": "story_seat", "shape": "cyl", "pos": [640, 486, 16], "size": [54, 60, 22], "mat": "biscuit", "color": "#ffcf94", "visible": false, "shadow": true},
+      {"id": "seat_ring", "shape": "torus", "pos": [640, 466, 24], "size": [24, 34], "rot": [78, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "bear_doll", "shape": "group", "pos": [476, 456, 30], "visible": false, "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "bear_doll", "pos": [0, 16, 0], "size": [27, 27, 23], "mat": "gummy", "color": "#d68a52"},
+      {"id": "bear_paw_l", "shape": "oval", "parent": "bear_doll", "pos": [-21, 18, 15], "size": [10, 9, 10], "mat": "gummy", "color": "#e8a56e"},
+      {"id": "bear_paw_r", "shape": "oval", "parent": "bear_doll", "pos": [21, 18, 15], "size": [10, 9, 10], "mat": "gummy", "color": "#e8a56e"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "bear_doll", "pos": [0, -21, 2], "size": [24, 22, 22], "mat": "gummy", "color": "#e49c64"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_doll", "pos": [-18, -38, 0], "size": [9, 9, 8], "mat": "gummy", "color": "#c2743e"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_doll", "pos": [18, -38, 0], "size": [9, 9, 8], "mat": "gummy", "color": "#c2743e"},
+      {"id": "bear_book", "shape": "box", "parent": "bear_doll", "pos": [0, 17, 22], "size": [26, 20, 10], "bevel": 3, "mat": "gummy", "color": "$primary"},
+      {"id": "curtain_l", "shape": "group", "pos": [504, 342, 48], "scale": [1.0, 1.0, 0.36]},
+      {"id": "curtain_l_p1", "shape": "cyl", "parent": "curtain_l", "pos": [-90, 0, 2], "size": [48, 50, 314], "mat": "gummy", "color": "#d43d52"},
+      {"id": "curtain_l_p2", "shape": "cyl", "parent": "curtain_l", "pos": [0, 0, 8], "size": [50, 52, 314], "mat": "gummy", "color": "$primary"},
+      {"id": "curtain_l_p3", "shape": "cyl", "parent": "curtain_l", "pos": [90, 0, 2], "size": [48, 50, 314], "mat": "gummy", "color": "#d43d52"},
+      {"id": "curtain_l_tie", "shape": "box", "parent": "curtain_l", "pos": [0, 22, 48], "size": [268, 18, 30], "bevel": 7, "mat": "gold", "color": "$accent"},
+      {"id": "curtain_r", "shape": "group", "pos": [776, 342, 48], "scale": [1.0, 1.0, 0.36]},
+      {"id": "curtain_r_p1", "shape": "cyl", "parent": "curtain_r", "pos": [-90, 0, 2], "size": [48, 50, 314], "mat": "gummy", "color": "#d43d52"},
+      {"id": "curtain_r_p2", "shape": "cyl", "parent": "curtain_r", "pos": [0, 0, 8], "size": [50, 52, 314], "mat": "gummy", "color": "$primary"},
+      {"id": "curtain_r_p3", "shape": "cyl", "parent": "curtain_r", "pos": [90, 0, 2], "size": [48, 50, 314], "mat": "gummy", "color": "#d43d52"},
+      {"id": "curtain_r_tie", "shape": "box", "parent": "curtain_r", "pos": [0, 22, 48], "size": [268, 18, 30], "bevel": 7, "mat": "gold", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 604,
+      "char": "儿",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开红幕布，剧场开啦",
+      "verb": "slide",
+      "goal": {
+        "node": "curtain_r",
+        "axis": "right",
+        "dist": 110,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "curtain_l", "prop": "move", "to": [394, 342, 48]},
+          {"target": "curtain_l", "prop": "scale", "to": [0.35, 1.0, 0.36]},
+          {"target": "curtain_r", "prop": "scale", "to": [0.35, 1.0, 0.36]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "curtain_r", "to": [886, 342, 48], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "curtain_l", "to": [394, 342, 48], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "curtain_r", "to": [0.35, 1.0, 0.36], "dur": 0.3},
+        {"op": "scale", "target": "curtain_l", "to": [0.35, 1.0, 0.36], "dur": 0.3},
+        {"op": "show", "target": "story_seat", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "seat_ring", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "show", "target": "bear_doll", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "valance_swag_m", "style": "spark"}
+      ]
+    },
+    {
+      "card": 605,
+      "char": "童",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "请小熊坐上故事椅",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bear_doll", "to": "seat_ring", "snap_r": 108}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bear_doll", "to": [640, 440, 28], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "seat_ring", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "bear_doll", "loop": "sway", "amp": 5.0, "speed": 2.2},
+        {"op": "scale", "target": "tv_knob", "to": [1.16, 1.16, 1.16], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "knob_disc", "color": "#ffe885", "glow": 0.65, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "bear_doll", "style": "heart"}
+      ]
+    },
+    {
+      "card": 606,
+      "char": "视",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "拧动大电视的圆旋钮",
+      "verb": "dial",
+      "goal": {
+        "node": "tv_knob",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "tv_screen", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "tv_knob", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "tv_screen", "color": "#4362ad", "glow": 0.45, "dur": 0.35},
+        {"op": "show", "target": "scr_star_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "scr_star_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "scr_star_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "tv_frame", "style": "spark"}
+      ]
+    },
+    {
+      "card": 607,
+      "char": "屏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮屏幕里的小星星",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["scr_star_1", "scr_star_2", "scr_star_3"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe46b"
+      },
+      "effects": [
+        {"op": "move", "target": "scr_star_1", "to": [516, 240, 34], "arc": 24, "dur": 0.4, "ease": "out"},
+        {"op": "move", "target": "scr_star_2", "to": [610, 236, 34], "arc": 24, "dur": 0.4, "ease": "out"},
+        {"op": "move", "target": "scr_star_3", "to": [704, 240, 34], "arc": 24, "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "fairy_pic", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "anim", "target": "scr_star_2", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "burst", "target": "fairy_pic", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "scr_star_1", "loop": "bob", "amp": 6.0, "speed": 2.6},
+      {"op": "anim", "target": "scr_star_3", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "bear_book", "loop": "pulse", "amp": 0.1, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tv_frame", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 51,
+  "title": "抬头找鸟",
+  "letters": "森树枝叶",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#4dc47d",
+    "secondary": "#57c4f2",
+    "accent": "#ffd15c",
+    "ground": "#82c46c",
+    "sky": "#bfe8fa"
+  },
+  "summary": "转起彩色木玩大风车唤来森林清风，拍稳层叠大树伸枝唤来小鸟，送小鸟落枝并划动绿叶。",
+  "stage": {
+    "nodes": [
+      {"id": "tree_bg_l", "shape": "group", "pos": [262, 496, -62]},
+      {"id": "t_l_trunk", "shape": "capsule", "parent": "tree_bg_l", "pos": [0, -68, 0], "size": [11, 138], "mat": "wood", "color": "#b07d56"},
+      {"id": "t_l_crown_b", "shape": "oval", "parent": "tree_bg_l", "pos": [-4, -140, 2], "size": [38, 34, 22], "mat": "leaf", "color": "#7fd490"},
+      {"id": "t_l_crown_t", "shape": "oval", "parent": "tree_bg_l", "pos": [6, -172, 6], "size": [28, 26, 20], "mat": "leaf", "color": "#9ee3a4"},
+      {"id": "tree_bg_r", "shape": "group", "pos": [962, 496, -58]},
+      {"id": "t_r_trunk", "shape": "capsule", "parent": "tree_bg_r", "pos": [0, -72, 0], "size": [12, 146], "mat": "wood", "color": "#ad7a53"},
+      {"id": "t_r_crown_b", "shape": "oval", "parent": "tree_bg_r", "pos": [6, -148, 2], "size": [52, 42, 24], "mat": "leaf", "color": "#77ce88"},
+      {"id": "t_r_crown_t", "shape": "oval", "parent": "tree_bg_r", "pos": [-12, -186, 6], "size": [38, 32, 22], "mat": "leaf", "color": "#99e0a0"},
+      {"id": "windmill_base", "shape": "cyl", "pos": [434, 486, 22], "size": [44, 54, 28], "mat": "wood", "color": "#c9864c", "shadow": true},
+      {"id": "windmill_post", "shape": "capsule", "pos": [434, 384, 24], "size": [14, 198], "mat": "wood", "color": "#d9985a", "shadow": true},
+      {"id": "windmill_leg_l", "shape": "capsule", "pos": [402, 444, 28], "size": [8, 92], "rot": [0, 0, 26], "mat": "wood", "color": "#b8743e"},
+      {"id": "windmill_leg_r", "shape": "capsule", "pos": [466, 444, 28], "size": [8, 92], "rot": [0, 0, -26], "mat": "wood", "color": "#b8743e"},
+      {"id": "breeze_wheel", "shape": "group", "pos": [434, 286, 58], "rot": [0, 0, 0]},
+      {"id": "wheel_hub", "shape": "cyl", "parent": "breeze_wheel", "pos": [0, 0, -2], "size": [22, 24, 38], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "blade_1", "shape": "oval", "parent": "breeze_wheel", "pos": [0, -50, 0], "size": [26, 38, 10], "rot": [0, 12, 0], "mat": "gummy", "color": "#ff6f69"},
+      {"id": "blade_2", "shape": "oval", "parent": "breeze_wheel", "pos": [50, 0, 0], "size": [38, 26, 10], "rot": [12, 0, 0], "mat": "gummy", "color": "#ffd152"},
+      {"id": "blade_3", "shape": "oval", "parent": "breeze_wheel", "pos": [0, 50, 0], "size": [26, 38, 10], "rot": [0, -12, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "blade_4", "shape": "oval", "parent": "breeze_wheel", "pos": [-50, 0, 0], "size": [38, 26, 10], "rot": [-12, 0, 0], "mat": "gummy", "color": "#ff9b52"},
+      {"id": "bird_stump", "shape": "cyl", "pos": [576, 484, 32], "size": [30, 36, 32], "mat": "wood", "color": "#c88850", "shadow": true},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [722, 412, 8], "size": [30, 44, 176], "mat": "wood", "color": "#b06c3d", "shadow": true},
+      {"id": "trunk_fork", "shape": "capsule", "pos": [696, 322, 10], "size": [13, 72], "rot": [0, 0, -26], "mat": "wood", "color": "#a36337"},
+      {"id": "trunk_roots", "shape": "oval", "pos": [746, 488, 18], "size": [92, 18, 32], "mat": "leaf", "color": "#5ec472"},
+      {"id": "canopy_group", "shape": "group", "pos": [722, 266, 16]},
+      {"id": "canopy_main", "shape": "oval", "parent": "canopy_group", "pos": [0, -6, 4], "size": [88, 62, 34], "mat": "leaf", "color": "$primary"},
+      {"id": "canopy_l", "shape": "oval", "parent": "canopy_group", "pos": [-70, 22, -2], "size": [60, 44, 28], "mat": "leaf", "color": "#5dd084"},
+      {"id": "canopy_r", "shape": "oval", "parent": "canopy_group", "pos": [74, 20, -2], "size": [64, 46, 28], "mat": "leaf", "color": "#3fae6a"},
+      {"id": "canopy_top", "shape": "oval", "parent": "canopy_group", "pos": [14, -44, 10], "size": [54, 34, 26], "mat": "leaf", "color": "#74dd8e"},
+      {"id": "perch_branch", "shape": "capsule", "pos": [814, 336, 24], "size": [11, 148], "rot": [0, 0, 70], "scale": [0.35, 0.35, 0.35], "mat": "wood", "color": "#9e6036", "visible": false},
+      {"id": "branch_slot", "shape": "torus", "pos": [864, 304, 36], "size": [28, 40], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "little_bird", "shape": "group", "pos": [576, 444, 52], "visible": false, "shadow": true},
+      {"id": "bird_body", "shape": "oval", "parent": "little_bird", "pos": [0, 6, 0], "size": [22, 18, 19], "mat": "gummy", "color": "#4db8f0"},
+      {"id": "bird_belly", "shape": "oval", "parent": "little_bird", "pos": [0, 10, 12], "size": [15, 11, 9], "mat": "biscuit", "color": "#fff7e0"},
+      {"id": "bird_head", "shape": "oval", "face": "beak", "parent": "little_bird", "pos": [4, -15, 5], "size": [18, 17, 17], "rot": [0, 0, -6], "mat": "gummy", "color": "#5ec7ff"},
+      {"id": "bird_wing_l", "shape": "oval", "parent": "little_bird", "pos": [-20, 4, 6], "size": [12, 8, 6], "rot": [0, 0, 22], "mat": "gummy", "color": "#3897d6"},
+      {"id": "bird_wing_r", "shape": "oval", "parent": "little_bird", "pos": [20, 4, 6], "size": [12, 8, 6], "rot": [0, 0, -22], "mat": "gummy", "color": "#3897d6"},
+      {"id": "leaf_1", "shape": "oval", "pos": [618, 248, 56], "size": [28, 16, 10], "rot": [0, 0, -24], "mat": "leaf", "color": "#84e68e", "visible": false},
+      {"id": "leaf_2", "shape": "oval", "pos": [694, 196, 56], "size": [28, 16, 10], "rot": [0, 0, -8], "mat": "leaf", "color": "#72de82", "visible": false},
+      {"id": "leaf_3", "shape": "oval", "pos": [776, 212, 56], "size": [28, 16, 10], "rot": [0, 0, 16], "mat": "leaf", "color": "#84e68e", "visible": false},
+      {"id": "leaf_4", "shape": "oval", "pos": [858, 236, 56], "size": [26, 15, 10], "rot": [0, 0, 26], "mat": "leaf", "color": "#72de82", "visible": false},
+      {"id": "bird_card", "shape": "card", "pos": [922, 412, 56], "size": [120, 90], "tex": "illus", "card": 206, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 204,
+      "char": "森",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "转动森林里的小风车",
+      "verb": "dial",
+      "goal": {
+        "node": "breeze_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "canopy_group", "prop": "rotate", "to": [0, 0, 5]},
+          {"target": "tree_bg_l", "prop": "rotate", "to": [0, 0, 4]},
+          {"target": "tree_bg_r", "prop": "rotate", "to": [0, 0, 4]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "breeze_wheel", "to": [0, 0, 150], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "breeze_wheel", "loop": "spin", "amp": 12.0, "speed": 2.4},
+        {"op": "rotate", "target": "canopy_group", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "tree_bg_l", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "tree_bg_r", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "tree_bg_l", "loop": "sway", "amp": 3.5, "speed": 2.0},
+        {"op": "anim", "target": "tree_bg_r", "loop": "sway", "amp": 3.5, "speed": 2.1},
+        {"op": "burst", "target": "breeze_wheel", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 205,
+      "char": "树",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "拍拍大树，靠一靠",
+      "verb": "tap",
+      "goal": {
+        "targets": ["tree_trunk"],
+        "taps_each": 2,
+        "hit_r": 94
+      },
+      "each_effects": [
+        {"op": "scale", "target": "canopy_group", "to": [1.06, 1.05, 1.06], "dur": 0.24, "ease": "bounce"},
+        {"op": "burst", "target": "tree_trunk", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "canopy_group", "to": [1.04, 1.04, 1.04], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "perch_branch", "pop": true, "dur": 0.32},
+        {"op": "scale", "target": "perch_branch", "to": [1.0, 1.0, 1.0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "branch_slot", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "little_bird", "pop": true, "dur": 0.32, "delay": 0.16},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 206,
+      "char": "枝",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "送小鸟跳上树枝",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "little_bird", "to": "branch_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "little_bird", "to": [864, 288, 52], "arc": 68, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "little_bird", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "hide", "target": "branch_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "leaf_1", "pop": true, "dur": 0.26},
+        {"op": "show", "target": "leaf_2", "pop": true, "dur": 0.26, "delay": 0.06},
+        {"op": "show", "target": "leaf_3", "pop": true, "dur": 0.26, "delay": 0.12},
+        {"op": "show", "target": "leaf_4", "pop": true, "dur": 0.26, "delay": 0.18},
+        {"op": "burst", "target": "little_bird", "style": "star"}
+      ]
+    },
+    {
+      "card": 207,
+      "char": "叶",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划动绿叶摇一摇",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["leaf_1", "leaf_2", "leaf_3", "leaf_4"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#8ef0a8"
+      },
+      "effects": [
+        {"op": "anim", "target": "leaf_1", "loop": "sway", "amp": 10.0, "speed": 3.2},
+        {"op": "anim", "target": "leaf_2", "loop": "flutter", "amp": 12.0, "speed": 3.6},
+        {"op": "anim", "target": "leaf_3", "loop": "sway", "amp": 10.0, "speed": 3.2},
+        {"op": "anim", "target": "leaf_4", "loop": "flutter", "amp": 12.0, "speed": 3.6},
+        {"op": "rotate", "target": "little_bird", "to": [0, 0, -10], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "bird_card", "pop": true, "dur": 0.38},
+        {"op": "burst", "target": "canopy_group", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "canopy_group", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "bird_card", "style": "flower"}
+    ]
+  }
+}

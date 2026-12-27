@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 106,
+  "title": "称一称",
+  "letters": "斤两元角",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb8f46",
+    "secondary": "#5fb38e",
+    "accent": "#f7c548",
+    "ground": "#c98956",
+    "sky": "#fae8cc"
+  },
+  "summary": "拨平带吊盘与铜砣的木秤称花生、挑两朵立体花、投一元硬币并推出五角种子包。",
+  "stage": {
+    "nodes": [
+      {"id": "market_desk", "shape": "box", "pos": [640, 526, -10], "size": [610, 44, 126], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "flower_shelf", "shape": "box", "pos": [834, 464, -18], "size": [296, 80, 60], "bevel": 10, "mat": "wood", "color": "#e2a970", "shadow": true},
+      {"id": "seed_chute", "shape": "box", "pos": [850, 486, 36], "size": [188, 36, 42], "bevel": 8, "mat": "wood", "color": "#b77746", "shadow": true},
+      {"id": "disp_flag", "shape": "box", "pos": [920, 456, 40], "size": [42, 24, 10], "bevel": 4, "rot": [0, 0, -24], "mat": "wood", "color": "#f0c270", "visible": false},
+      {"id": "scale_base", "shape": "box", "pos": [415, 480, 0], "size": [132, 48, 62], "bevel": 10, "mat": "wood", "color": "#a86438", "shadow": true},
+      {"id": "scale_pillar", "shape": "cyl", "pos": [415, 386, 0], "size": [12, 16, 144], "mat": "wood", "color": "#c67d47"},
+      {"id": "scale_beam", "shape": "group", "pos": [415, 312, 20], "rot": [0, 0, -34]},
+      {"id": "beam_bar", "shape": "capsule", "parent": "scale_beam", "pos": [0, 0, 0], "size": [7, 206], "rot": [0, 0, 90], "mat": "wood", "color": "#d9924e"},
+      {"id": "left_hanger", "shape": "capsule", "parent": "scale_beam", "pos": [-90, 20, 0], "size": [3.5, 42], "mat": "gold", "color": "#e6b048"},
+      {"id": "peanut_pan", "shape": "cyl", "parent": "scale_beam", "pos": [-90, 42, 0], "size": [38, 28, 12], "mat": "wood", "color": "#e8b378"},
+      {"id": "peanut_a", "shape": "oval", "parent": "scale_beam", "pos": [-100, 30, 6], "size": [16, 11, 12], "rot": [0, 0, -16], "mat": "gummy", "color": "$primary"},
+      {"id": "peanut_b", "shape": "oval", "parent": "scale_beam", "pos": [-80, 28, 9], "size": [17, 12, 12], "rot": [0, 0, 14], "mat": "gummy", "color": "#f2a452"},
+      {"id": "right_hanger", "shape": "capsule", "parent": "scale_beam", "pos": [90, 20, 0], "size": [3.5, 42], "mat": "gold", "color": "#e6b048"},
+      {"id": "weight_pan", "shape": "cyl", "parent": "scale_beam", "pos": [90, 42, 0], "size": [34, 24, 12], "mat": "wood", "color": "#e8b378"},
+      {"id": "weight_brass", "shape": "cyl", "parent": "scale_beam", "pos": [90, 24, 2], "size": [16, 22, 26], "mat": "gold", "color": "#ebb038"},
+      {"id": "flower_a", "shape": "group", "pos": [726, 372, 4]},
+      {"id": "fl_a_stem", "shape": "capsule", "parent": "flower_a", "pos": [0, 32, -4], "size": [5, 52], "mat": "leaf", "color": "#57b868"},
+      {"id": "fl_a_p1", "shape": "oval", "parent": "flower_a", "pos": [0, -20, 2], "size": [15, 16, 10], "mat": "gummy", "color": "#f57696"},
+      {"id": "fl_a_p2", "shape": "oval", "parent": "flower_a", "pos": [19, -2, 2], "size": [16, 15, 10], "mat": "gummy", "color": "#ff8ea9"},
+      {"id": "fl_a_p3", "shape": "oval", "parent": "flower_a", "pos": [0, 14, 2], "size": [15, 16, 10], "mat": "gummy", "color": "#f57696"},
+      {"id": "fl_a_p4", "shape": "oval", "parent": "flower_a", "pos": [-19, -2, 2], "size": [16, 15, 10], "mat": "gummy", "color": "#ff8ea9"},
+      {"id": "fl_a_core", "shape": "oval", "parent": "flower_a", "pos": [0, -2, 10], "size": [13, 13, 10], "mat": "glow", "color": "$accent"},
+      {"id": "flower_b", "shape": "group", "pos": [942, 372, 4]},
+      {"id": "fl_b_stem", "shape": "capsule", "parent": "flower_b", "pos": [0, 32, -4], "size": [5, 52], "mat": "leaf", "color": "#57b868"},
+      {"id": "fl_b_p1", "shape": "oval", "parent": "flower_b", "pos": [0, -20, 2], "size": [15, 16, 10], "mat": "gummy", "color": "#ff9457"},
+      {"id": "fl_b_p2", "shape": "oval", "parent": "flower_b", "pos": [19, -2, 2], "size": [16, 15, 10], "mat": "gummy", "color": "#ffb074"},
+      {"id": "fl_b_p3", "shape": "oval", "parent": "flower_b", "pos": [0, 14, 2], "size": [15, 16, 10], "mat": "gummy", "color": "#ff9457"},
+      {"id": "fl_b_p4", "shape": "oval", "parent": "flower_b", "pos": [-19, -2, 2], "size": [16, 15, 10], "mat": "gummy", "color": "#ffb074"},
+      {"id": "fl_b_core", "shape": "oval", "parent": "flower_b", "pos": [0, -2, 10], "size": [13, 13, 10], "mat": "glow", "color": "$accent"},
+      {"id": "twig_decoy", "shape": "group", "pos": [834, 384, 0]},
+      {"id": "twig_stem", "shape": "capsule", "parent": "twig_decoy", "pos": [0, 20, 0], "size": [5, 54], "rot": [0, 0, 12], "mat": "wood", "color": "#9a633b"},
+      {"id": "twig_leaf_l", "shape": "oval", "parent": "twig_decoy", "pos": [-18, 0, 4], "size": [19, 11, 8], "rot": [0, 0, -28], "mat": "leaf", "color": "#54b368"},
+      {"id": "twig_leaf_r", "shape": "oval", "parent": "twig_decoy", "pos": [18, 10, 4], "size": [19, 11, 8], "rot": [0, 0, 24], "mat": "leaf", "color": "#72cc7e"},
+      {"id": "cash_box", "shape": "box", "pos": [596, 474, 28], "size": [108, 60, 44], "bevel": 10, "mat": "gummy", "color": "#d97c46", "shadow": true},
+      {"id": "cash_slot", "shape": "box", "parent": "cash_box", "pos": [0, -28, 6], "size": [48, 8, 16], "bevel": 3, "mat": "slot", "color": "#42221c"},
+      {"id": "coin_gold", "shape": "group", "pos": [385, 470, 72], "visible": false},
+      {"id": "coin_disc", "shape": "cyl", "parent": "coin_gold", "pos": [0, 0, 0], "size": [30, 30, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "coin_star", "shape": "star", "parent": "coin_gold", "pos": [0, 0, 9], "size": [15, 15, 6], "mat": "glow", "color": "#fff09c"},
+      {"id": "seed_pouch", "shape": "box", "pos": [895, 464, 70], "size": [70, 82, 24], "bevel": 8, "mat": "gummy", "color": "#f7e2bc", "visible": false},
+      {"id": "pouch_seal", "shape": "box", "parent": "seed_pouch", "pos": [0, -33, 4], "size": [72, 18, 26], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "pouch_sprout", "shape": "oval", "parent": "seed_pouch", "pos": [0, 6, 16], "size": [16, 22, 8], "mat": "leaf", "color": "#69c472"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 424,
+      "char": "斤",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨平木秤称花生",
+      "verb": "dial",
+      "goal": {
+        "node": "scale_beam",
+        "axis": "z",
+        "from_deg": -34,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "peanut_a", "prop": "scale", "to": [1.14, 1.14, 1.14]},
+          {"target": "peanut_b", "prop": "scale", "to": [1.14, 1.14, 1.14]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "scale_beam", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "flower_a", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "flower_b", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "out"},
+        {"op": "burst", "target": "peanut_pan", "style": "spark"}
+      ]
+    },
+    {
+      "card": 425,
+      "char": "两",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挑出两朵小花",
+      "verb": "tap",
+      "goal": {
+        "targets": ["flower_a", "flower_b"],
+        "decoys": ["twig_decoy"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "move", "target": "flower_a", "to": [514, 442, -18], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "move", "target": "flower_b", "to": [692, 442, 24], "arc": 46, "dur": 0.38, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "twig_decoy", "to": [0.82, 0.82, 0.82], "dur": 0.28},
+        {"op": "show", "target": "coin_gold", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "flower_b", "style": "flower"}
+      ]
+    },
+    {
+      "card": 426,
+      "char": "元",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "投进一元硬币",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "coin_gold", "to": "cash_slot", "snap_r": 102, "hide_on_drop": true}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "scale", "target": "cash_box", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "disp_flag", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "show", "target": "seed_pouch", "pop": true, "dur": 0.38, "delay": 0.12},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "cash_box", "style": "star"}
+      ]
+    },
+    {
+      "card": 427,
+      "char": "角",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推出五角钱的种子包",
+      "verb": "slide",
+      "goal": {
+        "node": "seed_pouch",
+        "axis": "left",
+        "dist": 170,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "disp_flag", "prop": "rotate", "to": [0, 0, 0]},
+          {"target": "pouch_sprout", "prop": "scale", "to": [1.26, 1.26, 1.26]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "seed_pouch", "to": [725, 464, 70], "dur": 0.32, "ease": "bounce"},
+        {"op": "rotate", "target": "disp_flag", "to": [0, 0, 0], "dur": 0.28, "ease": "bounce"},
+        {"op": "anim", "target": "pouch_sprout", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "burst", "target": "seed_pouch", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "flower_a", "loop": "sway", "amp": 6.0, "speed": 2.6},
+      {"op": "anim", "target": "flower_b", "loop": "sway", "amp": 6.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "cash_box", "style": "star"}
+    ]
+  }
+}

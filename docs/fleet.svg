@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#71d5fa"/><stop offset=".67" stop-color="#a5ebfa"/><stop offset="1" stop-color="#e3f8fa"/></linearGradient>
+    <linearGradient id="cab" x2=".2" y2="1"><stop stop-color="#ffbd44"/><stop offset=".41" stop-color="#ff923b"/><stop offset="1" stop-color="#f15531"/></linearGradient>
+    <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#1b597a"/><stop offset="1" stop-color="#3a99b4"/></linearGradient>
+    <g id="wheel"><circle r="54" fill="#163e57"/><circle r="32" fill="#f5f8e9"/><circle r="17" fill="#61cfd8"/></g>
+    <path id="blade" d="M0 1 Q-30-16-8-73 Q31-52 12-15 Z"/>
+  </defs>
+  <rect x="5" y="5" width="502" height="502" rx="120" fill="url(#sky)"/>
+  <g fill="#fffef0"><circle cx="329" cy="135" r="32"/><circle cx="374" cy="117" r="45"/><circle cx="420" cy="139" r="28"/><rect x="326" y="137" width="93" height="30"/></g>
+  <ellipse cx="254" cy="404" rx="166" ry="18" fill="#4aaeb0" opacity=".45"/>
+  <path d="M171 205L139 114" stroke="#966044" stroke-width="14" stroke-linecap="round"/>
+  <g transform="translate(139 114) rotate(-21)" stroke="#fff7d7" stroke-width="5">
+    <use href="#blade" fill="#fa5846"/><use href="#blade" fill="#ffbd22" transform="rotate(90)"/>
+    <use href="#blade" fill="#20bc91" transform="rotate(180)"/><use href="#blade" fill="#3b83ea" transform="rotate(270)"/>
+    <circle r="14" fill="#fff5c3"/>
+  </g>
+  <path d="M72 306Q70 269 113 250L159 195Q182 175 222 175H297Q328 175 348 214L373 265Q427 272 438 313L437 338Q430 367 392 367H115Q72 367 72 332Z" fill="url(#cab)" stroke="#bd4832" stroke-width="9"/>
+  <path d="M218 207H281Q309 207 317 229L335 269H160L189 221Q200 207 218 207Z" fill="url(#glass)" stroke="#ffedb4" stroke-width="9"/>
+  <g fill="#fff8dc">
+    <ellipse cx="221" cy="243" rx="9" ry="15"/><ellipse cx="284" cy="243" rx="9" ry="15"/>
+    <rect x="372" y="296" width="52" height="29" rx="14"/>
+    <path d="M229 300Q251 326 276 300" fill="none" stroke="#7b3629" stroke-linecap="round" stroke-width="10"/>
+  </g>
+  <use href="#wheel" x="151" y="357"/><use href="#wheel" x="360" y="357"/>
+</svg>

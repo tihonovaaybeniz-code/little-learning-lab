@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 62,
+  "title": "四季小树",
+  "letters": "春夏秋冬",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4bc46c",
+    "secondary": "#e85f3e",
+    "accent": "#a2e354",
+    "ground": "#cf884e",
+    "sky": "#f7fbff"
+  },
+  "summary": "立体四季庭院小树台：点饱满嫩芽开春花、向上撑起丰满绿伞、划染红金秋叶秋果、拖雪团覆厚实冬雪。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_deck", "shape": "box", "pos": [640, 496, -16], "size": [490, 32, 118], "bevel": 12, "mat": "wood", "color": "#d8975d", "shadow": true},
+      {"id": "planter_base", "shape": "cyl", "pos": [640, 464, -12], "size": [106, 122, 46], "scale": [1.0, 1.0, 0.42], "mat": "wood", "color": "#c47942", "shadow": true},
+      {"id": "planter_rim", "shape": "torus", "pos": [640, 442, -12], "size": [98, 114], "rot": [80, 0, 0], "scale": [1.0, 1.0, 0.42], "mat": "wood", "color": "#e8af72"},
+      {"id": "soil_mound", "shape": "oval", "pos": [640, 438, -12], "size": [94, 22, 34], "mat": "wood", "color": "#8f5938"},
+      {"id": "tuft_l", "shape": "oval", "pos": [478, 470, 6], "size": [48, 22, 22], "mat": "leaf", "color": "#6ac46c"},
+      {"id": "tuft_r", "shape": "oval", "pos": [802, 470, 6], "size": [48, 22, 22], "mat": "leaf", "color": "#62bd68"},
+      {"id": "shade_pad", "shape": "oval", "pos": [640, 482, -10], "size": [188, 18, 34], "mat": "leaf", "color": "#449e56", "visible": false},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [640, 366, -12], "size": [24, 42, 152], "scale": [1.0, 1.0, 0.72], "mat": "wood", "color": "#9a5c34"},
+      {"id": "branch_l", "shape": "capsule", "pos": [576, 326, -8], "size": [13, 134], "rot": [0, 0, -56], "mat": "wood", "color": "#a86a3e"},
+      {"id": "branch_r", "shape": "capsule", "pos": [704, 326, -8], "size": [13, 134], "rot": [0, 0, 56], "mat": "wood", "color": "#a86a3e"},
+      {"id": "branch_c", "shape": "capsule", "pos": [640, 284, -8], "size": [12, 86], "mat": "wood", "color": "#a86a3e"},
+      {"id": "twig_l", "shape": "capsule", "pos": [584, 304, -7], "size": [7, 48], "rot": [0, 0, -16], "mat": "wood", "color": "#b57446"},
+      {"id": "twig_r", "shape": "capsule", "pos": [696, 304, -7], "size": [7, 48], "rot": [0, 0, 16], "mat": "wood", "color": "#b57446"},
+      {"id": "twig_leaf_l", "shape": "oval", "pos": [574, 278, -2], "size": [15, 11, 10], "rot": [0, 0, -24], "mat": "leaf", "color": "#6fd468"},
+      {"id": "twig_leaf_r", "shape": "oval", "pos": [706, 278, -2], "size": [15, 11, 10], "rot": [0, 0, 24], "mat": "leaf", "color": "#6fd468"},
+      {"id": "bud_l", "shape": "oval", "pos": [518, 286, 12], "size": [30, 21, 17], "rot": [0, 0, -28], "mat": "leaf", "color": "#8ce65a"},
+      {"id": "bud_c", "shape": "oval", "pos": [640, 232, 12], "size": [22, 30, 17], "mat": "leaf", "color": "#8ce65a"},
+      {"id": "bud_r", "shape": "oval", "pos": [762, 286, 12], "size": [30, 21, 17], "rot": [0, 0, 28], "mat": "leaf", "color": "#8ce65a"},
+      {"id": "spring_blossom", "shape": "group", "pos": [640, 272, 34], "visible": false},
+      {"id": "blos_1", "shape": "oval", "parent": "spring_blossom", "pos": [-96, 12, 0], "size": [16, 16, 11], "mat": "gummy", "color": "#ff9eb8"},
+      {"id": "blos_2", "shape": "oval", "parent": "spring_blossom", "pos": [0, -28, 4], "size": [17, 17, 11], "mat": "gummy", "color": "#ffb0c6"},
+      {"id": "blos_3", "shape": "oval", "parent": "spring_blossom", "pos": [96, 12, 0], "size": [16, 16, 11], "mat": "gummy", "color": "#ff9eb8"},
+      {"id": "canopy_lift", "shape": "group", "pos": [640, 326, 26], "scale": [0.46, 0.46, 0.46], "visible": false},
+      {"id": "canopy_left", "shape": "oval", "parent": "canopy_lift", "pos": [-112, 48, -2], "size": [74, 56, 28], "mat": "leaf", "color": "#44ba66"},
+      {"id": "canopy_right", "shape": "oval", "parent": "canopy_lift", "pos": [112, 48, -2], "size": [74, 56, 28], "mat": "leaf", "color": "#44ba66"},
+      {"id": "canopy_mid", "shape": "oval", "parent": "canopy_lift", "pos": [0, 44, 6], "size": [86, 54, 30], "mat": "leaf", "color": "$primary"},
+      {"id": "canopy_top", "shape": "oval", "parent": "canopy_lift", "pos": [0, -14, 4], "size": [92, 64, 30], "mat": "leaf", "color": "#64da80"},
+      {"id": "umbrella_knob", "shape": "heart", "parent": "canopy_lift", "pos": [0, -72, 14], "size": [16], "mat": "gold", "color": "#ffdf5c"},
+      {"id": "autumn_decors", "shape": "group", "pos": [640, 260, 26], "visible": false},
+      {"id": "fruit_1", "shape": "oval", "parent": "autumn_decors", "pos": [-96, 14, 28], "size": [15, 15, 13], "mat": "gummy", "color": "#ffca45"},
+      {"id": "fruit_2", "shape": "oval", "parent": "autumn_decors", "pos": [96, 14, 28], "size": [15, 15, 13], "mat": "gummy", "color": "#ff7a4d"},
+      {"id": "fleaf_l", "shape": "oval", "parent": "autumn_decors", "pos": [-136, 218, -2], "size": [22, 10, 8], "rot": [0, 0, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "fleaf_r", "shape": "oval", "parent": "autumn_decors", "pos": [132, 218, 0], "size": [22, 10, 8], "rot": [0, 0, -18], "mat": "gummy", "color": "#f5973b"},
+      {"id": "snow_puff_l", "shape": "group", "pos": [328, 424, 58], "visible": false, "shadow": true},
+      {"id": "sp_l_a", "shape": "oval", "parent": "snow_puff_l", "pos": [0, 0, 0], "size": [48, 34, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "sp_l_b", "shape": "oval", "parent": "snow_puff_l", "pos": [-26, 8, 4], "size": [28, 22, 16], "mat": "biscuit", "color": "#e8f4ff"},
+      {"id": "snow_puff_r", "shape": "group", "pos": [952, 424, 58], "visible": false, "shadow": true},
+      {"id": "sp_r_a", "shape": "oval", "parent": "snow_puff_r", "pos": [0, 0, 0], "size": [48, 34, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "sp_r_b", "shape": "oval", "parent": "snow_puff_r", "pos": [26, 8, 4], "size": [28, 22, 16], "mat": "biscuit", "color": "#e8f4ff"},
+      {"id": "snow_cap_top", "shape": "oval", "pos": [640, 166, 60], "size": [98, 34, 24], "mat": "biscuit", "color": "$sky", "visible": false},
+      {"id": "icicle_trim", "shape": "oval", "pos": [640, 434, -8], "size": [104, 20, 38], "mat": "biscuit", "color": "#f0f8ff", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 248,
+      "char": "春",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点枝头长新芽",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bud_l", "bud_c", "bud_r"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "scale", "target": "bud_l", "to": [1.55, 1.55, 1.3], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "bud_c", "to": [1.55, 1.55, 1.3], "dur": 0.35, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "bud_r", "to": [1.55, 1.55, 1.3], "dur": 0.35, "delay": 0.16, "ease": "bounce"},
+        {"op": "tint", "target": "bud_l", "color": "$accent", "glow": 0.25, "dur": 0.35},
+        {"op": "tint", "target": "bud_c", "color": "$accent", "glow": 0.25, "dur": 0.35},
+        {"op": "tint", "target": "bud_r", "color": "$accent", "glow": 0.25, "dur": 0.35},
+        {"op": "show", "target": "spring_blossom", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "canopy_lift", "pop": true, "dur": 0.4, "delay": 0.18},
+        {"op": "burst", "target": "bud_c", "style": "flower"}
+      ]
+    },
+    {
+      "card": 249,
+      "char": "夏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "向上撑开绿伞",
+      "verb": "slide",
+      "goal": {
+        "node": "canopy_lift",
+        "axis": "up",
+        "dist": 108,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "canopy_lift", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "canopy_lift", "to": [640, 218, 26], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "canopy_lift", "to": [1.0, 1.0, 1.0], "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "spring_blossom", "dur": 0.25},
+        {"op": "show", "target": "shade_pad", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "canopy_lift", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 250,
+      "char": "秋",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划过树顶把叶子染红",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["canopy_left", "canopy_top", "canopy_right"],
+        "order": "any",
+        "hit_r": 82,
+        "mark": "tint",
+        "mark_color": "#e85f3e"
+      },
+      "effects": [
+        {"op": "tint", "target": "canopy_left", "color": "$secondary", "glow": 0.16, "dur": 0.35},
+        {"op": "tint", "target": "canopy_top", "color": "#f49738", "glow": 0.18, "dur": 0.35},
+        {"op": "tint", "target": "canopy_right", "color": "$secondary", "glow": 0.16, "dur": 0.35},
+        {"op": "tint", "target": "canopy_mid", "color": "#e35542", "glow": 0.14, "dur": 0.35},
+        {"op": "show", "target": "autumn_decors", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "canopy_lift", "loop": "sway", "amp": 6.0, "speed": 2.0},
+        {"op": "show", "target": "snow_puff_l", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "snow_puff_r", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "canopy_top", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 251,
+      "char": "冬",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "给冬天的树挂满白雪",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "snow_puff_l", "to": "canopy_left", "snap_r": 115, "drop_offset": [-14, -32, 34]},
+          {"node": "snow_puff_r", "to": "canopy_right", "snap_r": 115, "drop_offset": [14, -32, 34]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "snow_puff_l", "to": [514, 234, 58], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "snow_puff_r", "to": [766, 234, 58], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "snow_puff_l", "to": [1.28, 0.84, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "snow_puff_r", "to": [1.28, 0.84, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "snow_cap_top", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "icicle_trim", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "canopy_top", "color": "#d9eaf7", "glow": 0.22, "dur": 0.45},
+        {"op": "burst", "target": "snow_cap_top", "style": "snow"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "snow_cap_top", "loop": "pulse", "amp": 0.06, "speed": 2.2},
+      {"op": "burst", "target": "canopy_lift", "style": "snow"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

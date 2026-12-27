@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 149,
+  "title": "剪纸小花",
+  "letters": "工剪贴连",
+  "backdrop": "land15",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ff728d",
+    "secondary": "#4ec9ac",
+    "accent": "#ffcf4a",
+    "ground": "#d49358",
+    "sky": "#fffdf6"
+  },
+  "summary": "在暖木手作台推开彩纸工具盘，合拢儿童安全剪刀剪出小花，贴上落地展板连成花环。",
+  "stage": {
+    "nodes": [
+      {"id": "craft_desk", "shape": "box", "pos": [640, 503, -16], "size": [640, 26, 112], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "board_rig", "shape": "group", "pos": [640, 228, -38], "shadow": true},
+      {"id": "board_back", "shape": "box", "parent": "board_rig", "pos": [0, 0, 0], "size": [560, 144, 22], "bevel": 9, "mat": "wood", "color": "$ground"},
+      {"id": "board_cotton", "shape": "box", "parent": "board_rig", "pos": [0, 0, 12], "size": [528, 116, 10], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "board_leg_l", "shape": "cyl", "parent": "board_rig", "pos": [-232, 174, -4], "size": [11, 13, 228], "mat": "wood", "color": "#b07240"},
+      {"id": "board_leg_r", "shape": "cyl", "parent": "board_rig", "pos": [232, 174, -4], "size": [11, 13, 228], "mat": "wood", "color": "#b07240"},
+      {"id": "string_guide", "shape": "capsule", "parent": "board_rig", "pos": [0, 0, 20], "size": [4, 464], "rot": [0, 0, 90], "mat": "wood", "color": "#dfb882"},
+      {"id": "fl_edge_l", "shape": "group", "pos": [436, 228, 12]},
+      {"id": "fl_el_petal", "shape": "star", "parent": "fl_edge_l", "pos": [0, 0, 0], "size": [28, 28, 10], "mat": "gummy", "color": "#ff8ba7"},
+      {"id": "fl_el_core", "shape": "oval", "parent": "fl_edge_l", "pos": [0, 0, 9], "size": [11, 11, 8], "mat": "gold", "color": "$accent"},
+      {"id": "fl_edge_r", "shape": "group", "pos": [844, 228, 12]},
+      {"id": "fl_er_petal", "shape": "star", "parent": "fl_edge_r", "pos": [0, 0, 0], "size": [28, 28, 10], "mat": "gummy", "color": "#ffab66"},
+      {"id": "fl_er_core", "shape": "oval", "parent": "fl_edge_r", "pos": [0, 0, 9], "size": [11, 11, 8], "mat": "gold", "color": "$accent"},
+      {"id": "paste_dot_1", "shape": "oval", "pos": [572, 228, -4], "size": [15, 15, 6], "mat": "glow", "color": "#ffe184", "visible": false},
+      {"id": "paste_dot_2", "shape": "oval", "pos": [708, 228, -4], "size": [15, 15, 6], "mat": "glow", "color": "#ffe184", "visible": false},
+      {"id": "garland_ribbon", "shape": "capsule", "pos": [640, 228, 4], "size": [8, 468], "rot": [0, 0, 90], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "tray_home", "shape": "box", "pos": [414, 458, 0], "size": [156, 64, 52], "bevel": 10, "mat": "wood", "color": "#b97a48", "shadow": true},
+      {"id": "tray_drawer", "shape": "group", "pos": [426, 464, 18], "shadow": true},
+      {"id": "drawer_box", "shape": "box", "parent": "tray_drawer", "pos": [0, 0, 0], "size": [148, 52, 42], "bevel": 9, "mat": "gummy", "color": "$secondary"},
+      {"id": "drawer_paper_1", "shape": "box", "parent": "tray_drawer", "pos": [-20, -24, 2], "size": [64, 12, 32], "bevel": 3, "mat": "gummy", "color": "#ffd0dc"},
+      {"id": "drawer_paper_2", "shape": "box", "parent": "tray_drawer", "pos": [12, -28, 4], "size": [56, 10, 28], "bevel": 3, "mat": "gummy", "color": "#ffe48f"},
+      {"id": "drawer_knob", "shape": "oval", "parent": "tray_drawer", "pos": [76, 0, 8], "size": [12, 16, 12], "mat": "gold", "color": "$accent"},
+      {"id": "cut_mat", "shape": "box", "pos": [834, 480, 14], "size": [192, 20, 74], "bevel": 7, "mat": "gummy", "color": "#ff9eb3", "shadow": true},
+      {"id": "cut_rest", "shape": "box", "pos": [824, 454, 16], "size": [54, 32, 42], "bevel": 6, "mat": "wood", "color": "#e3aa72"},
+      {"id": "punch_paper", "shape": "box", "pos": [812, 436, 22], "size": [74, 8, 40], "bevel": 3, "mat": "gummy", "color": "#ffe48f", "visible": false},
+      {"id": "scissor_bot", "shape": "group", "pos": [856, 426, 26]},
+      {"id": "sc_blade_b", "shape": "box", "parent": "scissor_bot", "pos": [-22, -2, 0], "size": [92, 12, 8], "bevel": 3, "rot": [0, 0, -6], "mat": "biscuit", "color": "#eef4fa"},
+      {"id": "sc_ring_b", "shape": "torus", "parent": "scissor_bot", "pos": [28, -15, 0], "size": [8, 14], "rot": [0, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "punch_lever", "shape": "group", "pos": [856, 426, 34], "rot": [0, 0, 36]},
+      {"id": "sc_pivot", "shape": "cyl", "parent": "punch_lever", "pos": [0, 0, 5], "size": [7, 7, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "sc_blade_t", "shape": "box", "parent": "punch_lever", "pos": [-22, 2, 0], "size": [92, 12, 8], "bevel": 3, "rot": [0, 0, 6], "mat": "biscuit", "color": "#f8fbff"},
+      {"id": "sc_ring_t", "shape": "torus", "parent": "punch_lever", "pos": [28, 15, 0], "size": [8, 14], "rot": [0, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "cut_fl_1", "shape": "group", "pos": [614, 376, 44], "visible": false},
+      {"id": "cf1_petal", "shape": "star", "parent": "cut_fl_1", "pos": [0, 0, 0], "size": [28, 28, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "cf1_core", "shape": "oval", "parent": "cut_fl_1", "pos": [0, 0, 9], "size": [11, 11, 8], "mat": "gold", "color": "$accent"},
+      {"id": "cut_fl_2", "shape": "group", "pos": [718, 376, 44], "visible": false},
+      {"id": "cf2_petal", "shape": "star", "parent": "cut_fl_2", "pos": [0, 0, 0], "size": [28, 28, 10], "mat": "gummy", "color": "#9f84f7"},
+      {"id": "cf2_core", "shape": "oval", "parent": "cut_fl_2", "pos": [0, 0, 9], "size": [11, 11, 8], "mat": "gold", "color": "$accent"},
+      {"id": "leaf_l", "shape": "cone", "pos": [504, 246, 6], "size": [12, 28], "rot": [0, 0, -52], "mat": "leaf", "color": "#57c27e", "visible": false},
+      {"id": "leaf_r", "shape": "cone", "pos": [776, 246, 6], "size": [12, 28], "rot": [0, 0, 52], "mat": "leaf", "color": "#57c27e", "visible": false},
+      {"id": "flower_card", "shape": "card", "pos": [640, 362, 56], "size": [124, 93], "tex": "illus", "card": 599, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 596,
+      "char": "工",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开手工工具盘",
+      "verb": "slide",
+      "goal": {
+        "node": "tray_drawer",
+        "axis": "right",
+        "dist": 112,
+        "threshold": 0.52,
+        "hit_r": 88,
+        "follow": [
+          {"target": "drawer_knob", "prop": "scale", "to": [1.2, 1.2, 1.2]},
+          {"target": "sc_pivot", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "tray_drawer", "to": [538, 464, 18], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "punch_paper", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "punch_lever", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "tray_drawer", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 597,
+      "char": "剪",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "压压手柄剪小花",
+      "verb": "dial",
+      "goal": {
+        "node": "punch_lever",
+        "axis": "z",
+        "from_deg": 36,
+        "to_deg": 2,
+        "steps": 2,
+        "hit_r": 94,
+        "follow": [
+          {"target": "cut_mat", "prop": "scale", "to": [1.04, 0.96, 1.02]},
+          {"target": "punch_paper", "prop": "scale", "to": [0.76, 1.0, 0.86]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "punch_lever", "to": [0, 0, 2], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "punch_lever", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "scale", "target": "cut_mat", "to": [1.0, 1.0, 1.0], "dur": 0.25, "delay": 0.15},
+        {"op": "hide", "target": "punch_paper", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "paste_dot_1", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "paste_dot_2", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "cut_fl_1", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "cut_fl_2", "pop": true, "dur": 0.35, "delay": 0.22},
+        {"op": "burst", "target": "cut_mat", "style": "flower"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 598,
+      "char": "贴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把小花贴在挂板上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "cut_fl_1", "to": "paste_dot_1", "snap_r": 108, "drop_offset": [0, 0, 18]},
+          {"node": "cut_fl_2", "to": "paste_dot_2", "snap_r": 108, "drop_offset": [0, 0, 18]}
+        ],
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "burst", "target": "board_cotton", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "cut_fl_1", "to": [572, 228, 12], "dur": 0.25, "ease": "bounce"},
+        {"op": "move", "target": "cut_fl_2", "to": [708, 228, 12], "dur": 0.25, "ease": "bounce"},
+        {"op": "hide", "target": "paste_dot_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "paste_dot_2", "pop": true, "dur": 0.2},
+        {"op": "tint", "target": "string_guide", "color": "#ffd966", "glow": 0.6, "dur": 0.35},
+        {"op": "burst", "target": "board_cotton", "style": "flower"}
+      ]
+    },
+    {
+      "card": 599,
+      "char": "连",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把小花连成一串",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["fl_edge_l", "cut_fl_1", "cut_fl_2", "fl_edge_r"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "pop"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "board_cotton", "style": "star"}
+      ],
+      "effects": [
+        {"op": "show", "target": "garland_ribbon", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "leaf_l", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "leaf_r", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "anim", "target": "fl_edge_l", "loop": "sway", "amp": 7.0, "speed": 2.2},
+        {"op": "anim", "target": "cut_fl_1", "loop": "sway", "amp": 7.0, "speed": 2.4},
+        {"op": "anim", "target": "cut_fl_2", "loop": "sway", "amp": 7.0, "speed": 2.4},
+        {"op": "anim", "target": "fl_edge_r", "loop": "sway", "amp": 7.0, "speed": 2.2},
+        {"op": "show", "target": "flower_card", "pop": true, "dur": 0.4, "delay": 0.25},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "garland_ribbon", "loop": "bob", "amp": 4.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "flower_card", "style": "flower"}
+    ]
+  }
+}

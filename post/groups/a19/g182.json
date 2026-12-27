@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 182,
+  "title": "过马路",
+  "letters": "斑纹清楚",
+  "backdrop": "land19",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4a9ff5",
+    "secondary": "#47c98e",
+    "accent": "#ffd147",
+    "ground": "#4c5d73",
+    "sky": "#cde9ff"
+  },
+  "summary": "拼齐斑马线、划亮白条纹、点亮人行绿灯并牵手平安走过马路。",
+  "stage": {
+    "nodes": [
+      {"id": "stage_plinth", "shape": "box", "pos": [640, 526, -8], "size": [640, 34, 120], "bevel": 10, "mat": "wood", "color": "#d6a472", "shadow": true},
+      {"id": "road_base", "shape": "box", "pos": [610, 496, -6], "size": [372, 28, 104], "rot": [32, 0, 0], "bevel": 6, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "walk_left", "shape": "box", "pos": [374, 484, -4], "size": [108, 52, 108], "bevel": 10, "mat": "wood", "color": "#edd2a9", "shadow": true},
+      {"id": "walk_right", "shape": "box", "pos": [876, 484, -4], "size": [168, 52, 108], "bevel": 10, "mat": "wood", "color": "#edd2a9", "shadow": true},
+      {"id": "wait_line_l", "shape": "box", "pos": [422, 454, 4], "size": [10, 10, 92], "bevel": 3, "mat": "gummy", "color": "$accent"},
+      {"id": "wait_line_r", "shape": "box", "pos": [798, 454, 4], "size": [10, 10, 92], "bevel": 3, "mat": "gummy", "color": "$accent"},
+      {"id": "zebra_slot", "shape": "box", "pos": [478, 482, 3], "size": [54, 12, 86], "rot": [32, 0, 0], "bevel": 4, "mat": "slot", "color": "#2d3b4d"},
+      {"id": "stand_post", "shape": "cyl", "pos": [598, 444, -56], "size": [10, 18, 92], "mat": "wood", "color": "#b87642"},
+      {"id": "piece_stand", "shape": "box", "pos": [598, 392, -48], "size": [86, 14, 78], "rot": [32, 0, 0], "bevel": 4, "mat": "wood", "color": "#df9f64"},
+      {"id": "zebra_piece", "shape": "box", "pos": [598, 381, -41], "size": [50, 12, 84], "rot": [32, 0, 0], "bevel": 4, "mat": "gummy", "color": "#fffdf4", "shadow": true},
+      {"id": "stripe_2", "shape": "box", "pos": [566, 480, 4], "size": [50, 12, 84], "rot": [32, 0, 0], "bevel": 4, "mat": "gummy", "color": "#eef2f6"},
+      {"id": "stripe_3", "shape": "box", "pos": [654, 480, 4], "size": [50, 12, 84], "rot": [32, 0, 0], "bevel": 4, "mat": "gummy", "color": "#eef2f6"},
+      {"id": "stripe_4", "shape": "box", "pos": [742, 480, 4], "size": [50, 12, 84], "rot": [32, 0, 0], "bevel": 4, "mat": "gummy", "color": "#eef2f6"},
+      {"id": "signal_base", "shape": "cyl", "pos": [922, 448, -34], "size": [18, 24, 24], "mat": "gummy", "color": "#5b6f87"},
+      {"id": "signal_pole", "shape": "cyl", "pos": [922, 378, -34], "size": [9, 10, 128], "mat": "gummy", "color": "#8fa3bc"},
+      {"id": "signal_btn", "shape": "box", "pos": [906, 392, -22], "size": [22, 32, 18], "bevel": 5, "mat": "gummy", "color": "$accent"},
+      {"id": "signal_box", "shape": "box", "pos": [922, 244, -26], "size": [80, 190, 44], "bevel": 16, "mat": "gummy", "color": "#3c526e", "shadow": true},
+      {"id": "visor_red", "shape": "box", "pos": [922, 164, 0], "size": [62, 10, 24], "bevel": 4, "mat": "gummy", "color": "#2d4059"},
+      {"id": "red_light", "shape": "oval", "pos": [922, 192, -2], "size": [24, 24, 12], "mat": "glow", "color": "#f56156"},
+      {"id": "visor_green", "shape": "box", "pos": [922, 272, 0], "size": [62, 10, 24], "bevel": 4, "mat": "gummy", "color": "#2d4059"},
+      {"id": "green_light", "shape": "oval", "pos": [922, 300, -2], "size": [24, 24, 12], "mat": "glow", "color": "#699c89"},
+      {"id": "go_star", "shape": "star", "pos": [848, 250, 8], "size": [22, 22, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "goal_pot", "shape": "box", "pos": [922, 444, 26], "size": [56, 28, 28], "bevel": 6, "mat": "wood", "color": "#cf864e"},
+      {"id": "goal_leaf", "shape": "oval", "pos": [922, 424, 26], "size": [26, 15, 16], "mat": "leaf", "color": "#52c47b"},
+      {"id": "goal_flower", "shape": "star", "pos": [922, 408, 32], "size": [13, 13, 8], "mat": "gummy", "color": "$accent"},
+      {"id": "hand_pair", "shape": "group", "pos": [374, 408, 22], "shadow": true},
+      {"id": "big_body", "shape": "cyl", "parent": "hand_pair", "pos": [-22, 18, 0], "size": [17, 24, 64], "mat": "gummy", "color": "#f28d52"},
+      {"id": "big_collar", "shape": "oval", "parent": "hand_pair", "pos": [-22, -13, 4], "size": [18, 7, 16], "mat": "biscuit", "color": "#fff4de"},
+      {"id": "big_head", "shape": "oval", "face": "smile", "parent": "hand_pair", "pos": [-22, -34, 2], "size": [20, 20, 20], "mat": "biscuit", "color": "#ffe0c2"},
+      {"id": "big_hair", "shape": "oval", "parent": "hand_pair", "pos": [-22, -46, -2], "size": [22, 13, 21], "mat": "gummy", "color": "#8c5638"},
+      {"id": "small_body", "shape": "cyl", "parent": "hand_pair", "pos": [22, 26, 2], "size": [14, 19, 48], "mat": "gummy", "color": "$primary"},
+      {"id": "small_head", "shape": "oval", "face": "smile", "parent": "hand_pair", "pos": [22, -12, 4], "size": [17, 17, 17], "mat": "biscuit", "color": "#ffe0c2"},
+      {"id": "small_cap", "shape": "cone", "parent": "hand_pair", "pos": [22, -33, 3], "size": [19, 17], "mat": "gummy", "color": "$accent"},
+      {"id": "hold_arm", "shape": "capsule", "parent": "hand_pair", "pos": [0, 16, 12], "size": [6, 36], "rot": [0, 0, 82], "mat": "biscuit", "color": "#ffd9b8"},
+      {"id": "hold_heart", "shape": "heart", "parent": "hand_pair", "pos": [0, 6, 20], "size": [11], "mat": "glow", "color": "#ff7a92"},
+      {"id": "cross_card", "shape": "card", "pos": [618, 224, -14], "size": [132, 99], "tex": "illus", "card": 731, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 728,
+      "char": "斑",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "拼上斑马线的白块",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "zebra_piece", "to": "zebra_slot", "snap_r": 100}],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "zebra_piece", "to": [478, 480, 4], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "zebra_slot", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "piece_stand", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "stand_post", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "stripe_2", "color": "#f5f8fc", "glow": 0.18, "dur": 0.3},
+        {"op": "burst", "target": "zebra_piece", "style": "star"}
+      ]
+    },
+    {
+      "card": 729,
+      "char": "纹",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "连着划，擦亮白条纹",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["zebra_piece", "stripe_2", "stripe_3", "stripe_4"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#fff8d6"
+      },
+      "effects": [
+        {"op": "tint", "target": "zebra_piece", "color": "#fffdf2", "glow": 0.45, "dur": 0.3},
+        {"op": "tint", "target": "stripe_2", "color": "#fffdf2", "glow": 0.45, "dur": 0.3},
+        {"op": "tint", "target": "stripe_3", "color": "#fffdf2", "glow": 0.45, "dur": 0.3},
+        {"op": "tint", "target": "stripe_4", "color": "#fffdf2", "glow": 0.45, "dur": 0.3},
+        {"op": "scale", "target": "green_light", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "stripe_4", "style": "spark"}
+      ]
+    },
+    {
+      "card": 730,
+      "char": "清",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点亮绿灯看清楚",
+      "verb": "tap",
+      "goal": {
+        "targets": ["green_light"],
+        "decoys": ["red_light"],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "tint", "target": "red_light", "color": "#8f5652", "glow": 0.05, "dur": 0.3},
+        {"op": "tint", "target": "green_light", "color": "#45e08e", "glow": 1.25, "dur": 0.35},
+        {"op": "show", "target": "go_star", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "hand_pair", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "green_light", "style": "star"}
+      ]
+    },
+    {
+      "card": 731,
+      "char": "楚",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拉着小手走过街",
+      "verb": "slide",
+      "goal": {
+        "node": "hand_pair",
+        "axis": "right",
+        "dist": 360,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "goal_flower", "prop": "scale", "to": [1.2, 1.2, 1.2]},
+          {"target": "hold_heart", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "hand_pair", "to": [840, 408, 22], "arc": 22, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "goal_flower", "to": [1.25, 1.25, 1.25], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "cross_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "hand_pair", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "go_star", "loop": "spin", "amp": 15.0, "speed": 2.4},
+      {"op": "anim", "target": "hand_pair", "loop": "bob", "amp": 6.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "cross_card", "style": "flower"}
+    ]
+  }
+}

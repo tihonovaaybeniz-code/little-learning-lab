@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 76,
+  "title": "果子数数",
+  "letters": "棵串粒颗",
+  "backdrop": "land08",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#4ea850",
+    "secondary": "#8b4ec9",
+    "accent": "#ffca42",
+    "ground": "#7fc45a",
+    "sky": "#ea3d54"
+  },
+  "summary": "阳光果园数果子：拉长枝繁叶茂小树、挂两串多粒紫葡萄、喂蓝雀玉米、数三颗红樱桃。",
+  "stage": {
+    "nodes": [
+      {"id": "lawn_base", "shape": "box", "pos": [640, 526, -24], "size": [640, 50, 114], "bevel": 16, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "yard_bench", "shape": "box", "pos": [730, 492, 16], "size": [540, 28, 80], "bevel": 8, "mat": "wood", "color": "#d99b62", "shadow": true},
+      {"id": "tree_soil", "shape": "oval", "pos": [374, 498, 14], "size": [58, 16, 36], "mat": "wood", "color": "#a46e42"},
+      {"id": "trunk_pivot", "shape": "group", "pos": [374, 494, 16], "scale": [1.0, 0.38, 1.0]},
+      {"id": "tree_trunk", "shape": "capsule", "parent": "trunk_pivot", "pos": [0, -88, 0], "size": [18, 186], "mat": "wood", "color": "#a6683a"},
+      {"id": "tree_top", "shape": "group", "pos": [374, 412, 32], "shadow": true},
+      {"id": "crown_puff_c", "shape": "oval", "parent": "tree_top", "pos": [0, -18, 2], "size": [70, 56, 48], "mat": "leaf", "color": "$primary"},
+      {"id": "crown_puff_l", "shape": "oval", "parent": "tree_top", "pos": [-50, 10, -4], "size": [48, 40, 38], "mat": "leaf", "color": "#61c45e"},
+      {"id": "crown_puff_r", "shape": "oval", "parent": "tree_top", "pos": [50, 10, -4], "size": [48, 40, 38], "mat": "leaf", "color": "#61c45e"},
+      {"id": "grape_branch", "shape": "capsule", "pos": [528, 294, 22], "size": [9, 276], "rot": [0, 0, 90], "mat": "wood", "color": "#9e6238", "visible": false},
+      {"id": "hook_a", "shape": "torus", "pos": [526, 308, 34], "size": [12, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "hook_b", "shape": "torus", "pos": [646, 308, 34], "size": [12, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "grape_a", "shape": "group", "pos": [526, 446, 48]},
+      {"id": "ga_1", "shape": "oval", "parent": "grape_a", "pos": [-14, -12, 0], "size": [15, 15, 14], "mat": "gummy", "color": "$secondary"},
+      {"id": "ga_2", "shape": "oval", "parent": "grape_a", "pos": [14, -12, 0], "size": [15, 15, 14], "mat": "gummy", "color": "#9e62de"},
+      {"id": "ga_3", "shape": "oval", "parent": "grape_a", "pos": [0, 4, 6], "size": [15, 15, 15], "mat": "gummy", "color": "#7f43bf"},
+      {"id": "ga_4", "shape": "oval", "parent": "grape_a", "pos": [0, 21, 2], "size": [13, 13, 13], "mat": "gummy", "color": "#a870eb"},
+      {"id": "ga_leaf", "shape": "oval", "parent": "grape_a", "pos": [-4, -28, 4], "size": [18, 9, 6], "rot": [0, 0, -20], "mat": "leaf", "color": "#58ba52"},
+      {"id": "grape_b", "shape": "group", "pos": [646, 446, 48]},
+      {"id": "gb_1", "shape": "oval", "parent": "grape_b", "pos": [-14, -12, 0], "size": [15, 15, 14], "mat": "gummy", "color": "#9e62de"},
+      {"id": "gb_2", "shape": "oval", "parent": "grape_b", "pos": [14, -12, 0], "size": [15, 15, 14], "mat": "gummy", "color": "$secondary"},
+      {"id": "gb_3", "shape": "oval", "parent": "grape_b", "pos": [0, 4, 6], "size": [15, 15, 15], "mat": "gummy", "color": "#7f43bf"},
+      {"id": "gb_4", "shape": "oval", "parent": "grape_b", "pos": [0, 21, 2], "size": [13, 13, 13], "mat": "gummy", "color": "#a870eb"},
+      {"id": "gb_leaf", "shape": "oval", "parent": "grape_b", "pos": [4, -28, 4], "size": [18, 9, 6], "rot": [0, 0, 20], "mat": "leaf", "color": "#58ba52"},
+      {"id": "bird_grp", "shape": "group", "pos": [736, 452, 42], "visible": false},
+      {"id": "bird_body", "shape": "oval", "face": "beak", "parent": "bird_grp", "pos": [0, 2, 0], "size": [27, 23, 24], "mat": "gummy", "color": "#58b8eb"},
+      {"id": "bird_wing", "shape": "oval", "parent": "bird_grp", "pos": [26, 4, -2], "size": [14, 10, 7], "rot": [0, 0, -24], "mat": "gummy", "color": "#8edaff"},
+      {"id": "corn_cob", "shape": "capsule", "pos": [590, 464, 34], "size": [15, 86], "rot": [0, 0, 84], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "corn_husk", "shape": "oval", "parent": "corn_cob", "pos": [0, -24, 8], "size": [18, 28, 12], "rot": [0, 0, 14], "mat": "leaf", "color": "#62bd52"},
+      {"id": "corn_1", "shape": "oval", "pos": [482, 466, 62], "size": [15, 12, 14], "mat": "gummy", "color": "#ffd44d", "visible": false},
+      {"id": "corn_2", "shape": "oval", "pos": [594, 452, 64], "size": [15, 12, 14], "mat": "gummy", "color": "#ffd44d", "visible": false},
+      {"id": "corn_3", "shape": "oval", "pos": [706, 466, 62], "size": [15, 12, 14], "mat": "gummy", "color": "#ffd44d", "visible": false},
+      {"id": "cherry_dish", "shape": "cyl", "pos": [894, 472, 26], "size": [92, 68, 16], "mat": "biscuit", "color": "#fff8eb", "shadow": true},
+      {"id": "cherry_1", "shape": "oval", "pos": [810, 452, 48], "size": [16, 15, 16], "mat": "gummy", "color": "$sky"},
+      {"id": "ch1_stem", "shape": "capsule", "parent": "cherry_1", "pos": [7, -21, -2], "size": [3, 28], "rot": [0, 0, 22], "mat": "leaf", "color": "#49a64d"},
+      {"id": "cherry_2", "shape": "oval", "pos": [894, 450, 52], "size": [16, 15, 16], "mat": "gummy", "color": "#f2485e"},
+      {"id": "ch2_stem", "shape": "capsule", "parent": "cherry_2", "pos": [4, -22, -2], "size": [3, 30], "rot": [0, 0, 10], "mat": "leaf", "color": "#49a64d"},
+      {"id": "ch2_leaf", "shape": "oval", "parent": "cherry_2", "pos": [15, -33, 4], "size": [14, 7, 5], "rot": [0, 0, -24], "mat": "leaf", "color": "#64c75c"},
+      {"id": "cherry_3", "shape": "oval", "pos": [978, 452, 48], "size": [16, 15, 16], "mat": "gummy", "color": "$sky"},
+      {"id": "ch3_stem", "shape": "capsule", "parent": "cherry_3", "pos": [-7, -21, -2], "size": [3, 28], "rot": [0, 0, -22], "mat": "leaf", "color": "#49a64d"},
+      {"id": "count_star", "shape": "star", "pos": [894, 344, 62], "size": [22, 22, 12], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 304,
+      "char": "棵",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向上拉，长出一棵树",
+      "verb": "slide",
+      "goal": {
+        "node": "tree_top",
+        "axis": "up",
+        "dist": 158,
+        "threshold": 0.52,
+        "hit_r": 90,
+        "follow": [
+          {"target": "trunk_pivot", "prop": "scale", "to": [1.0, 1.24, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "tree_top", "to": [374, 254, 32], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "tree_top", "to": [1.14, 1.12, 1.12], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "trunk_pivot", "to": [1.0, 1.24, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "grape_branch", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "hook_a", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "hook_b", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "burst", "target": "tree_top", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 305,
+      "char": "串",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挂上两串葡萄",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "grape_a", "to": "hook_a", "snap_r": 102, "drop_offset": [0, 28, 12]},
+          {"node": "grape_b", "to": "hook_b", "snap_r": 102, "drop_offset": [0, 28, 12]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "grape_a", "to": [526, 336, 46], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "grape_b", "to": [646, 336, 46], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "hook_a", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "hook_b", "pop": true, "dur": 0.2},
+        {"op": "anim", "target": "grape_a", "loop": "sway", "amp": 4.0, "speed": 2.2},
+        {"op": "anim", "target": "grape_b", "loop": "sway", "amp": 4.0, "speed": 2.4},
+        {"op": "show", "target": "bird_grp", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "corn_cob", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "corn_1", "pop": true, "dur": 0.24, "delay": 0.16},
+        {"op": "show", "target": "corn_2", "pop": true, "dur": 0.24, "delay": 0.22},
+        {"op": "show", "target": "corn_3", "pop": true, "dur": 0.24, "delay": 0.28},
+        {"op": "burst", "target": "bird_grp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 306,
+      "char": "粒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一点喂小鸟吃玉米",
+      "verb": "tap",
+      "goal": {
+        "targets": ["corn_1", "corn_2", "corn_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 74
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bird_grp", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "hide", "target": "corn_1", "pop": true, "dur": 0.22},
+        {"op": "hide", "target": "corn_2", "pop": true, "dur": 0.22, "delay": 0.08},
+        {"op": "hide", "target": "corn_3", "pop": true, "dur": 0.22, "delay": 0.16},
+        {"op": "move", "target": "bird_grp", "to": [588, 264, 44], "arc": 56, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "bird_grp", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 307,
+      "char": "颗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "数出三颗樱桃",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["cherry_1", "cherry_2", "cherry_3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ff6e7c"
+      },
+      "effects": [
+        {"op": "scale", "target": "cherry_1", "to": [1.22, 1.22, 1.22], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "cherry_2", "to": [1.22, 1.22, 1.22], "dur": 0.3, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "cherry_3", "to": [1.22, 1.22, 1.22], "dur": 0.3, "delay": 0.16, "ease": "bounce"},
+        {"op": "show", "target": "count_star", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "cherry_2", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "count_star", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+      {"op": "anim", "target": "tree_top", "loop": "sway", "amp": 2.5, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tree_top", "style": "flower"}
+    ]
+  }
+}

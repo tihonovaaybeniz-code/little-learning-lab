@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 21,
+  "title": "好香的早晨",
+  "letters": "牛豆粥浆",
+  "backdrop": "land03",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb7b59",
+    "secondary": "#5cb6e5",
+    "accent": "#ffcb47",
+    "ground": "#d89558",
+    "sky": "#bce4ff"
+  },
+  "summary": "暖木早餐奶吧台上推来奶牛送奶车、端上黄豆碗、搅香米粥并倒满豆浆。",
+  "stage": {
+    "nodes": [
+      {"id": "dairy_bar", "shape": "group", "pos": [640, 496, -22], "shadow": true},
+      {"id": "bar_counter", "shape": "box", "parent": "dairy_bar", "pos": [0, 8, 0], "size": [640, 56, 126], "bevel": 14, "mat": "wood", "color": "$ground"},
+      {"id": "pour_step", "shape": "box", "parent": "dairy_bar", "pos": [228, -42, 0], "size": [182, 52, 114], "bevel": 12, "mat": "wood", "color": "#e5ab6c"},
+      {"id": "bean_shelf", "shape": "box", "parent": "dairy_bar", "pos": [-136, -138, -20], "size": [176, 20, 78], "bevel": 7, "mat": "wood", "color": "#e6b072"},
+      {"id": "shelf_post_l", "shape": "cyl", "parent": "dairy_bar", "pos": [-208, -74, -24], "size": [10, 11, 118], "mat": "wood", "color": "#be7740"},
+      {"id": "shelf_post_r", "shape": "cyl", "parent": "dairy_bar", "pos": [-64, -108, -24], "size": [10, 12, 176], "mat": "wood", "color": "#be7740"},
+      {"id": "morning_lamp", "shape": "oval", "parent": "dairy_bar", "pos": [-64, -206, -22], "size": [16, 16, 16], "mat": "glow", "color": "$accent"},
+      {"id": "milk_cart", "shape": "group", "pos": [374, 436, 30], "shadow": true},
+      {"id": "cart_body", "shape": "box", "parent": "milk_cart", "pos": [0, 6, 0], "size": [104, 34, 58], "bevel": 10, "mat": "biscuit", "color": "#fffcf5"},
+      {"id": "cow_spot_1", "shape": "oval", "parent": "milk_cart", "pos": [-28, 6, 28], "size": [15, 11, 5], "mat": "gummy", "color": "#4a332b"},
+      {"id": "cow_spot_2", "shape": "oval", "parent": "milk_cart", "pos": [4, 2, 28], "size": [11, 8, 5], "mat": "gummy", "color": "#4a332b"},
+      {"id": "cow_head_badge", "shape": "oval", "parent": "milk_cart", "pos": [40, 0, 28], "size": [15, 14, 12], "mat": "biscuit", "color": "#fff8eb", "face": "muzzle"},
+      {"id": "cart_wheel_l", "shape": "cyl", "parent": "milk_cart", "pos": [-30, 26, 26], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "cart_wheel_r", "shape": "cyl", "parent": "milk_cart", "pos": [30, 26, 26], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "dairy_bottle_l", "shape": "cyl", "parent": "milk_cart", "pos": [-16, -26, 2], "size": [10, 17, 46], "mat": "biscuit", "color": "#fffdf8"},
+      {"id": "flask_cap_l", "shape": "cyl", "parent": "milk_cart", "pos": [-16, -50, 2], "size": [11, 11, 8], "mat": "gummy", "color": "$secondary"},
+      {"id": "dairy_bottle_r", "shape": "cyl", "parent": "milk_cart", "pos": [14, -22, -2], "size": [9, 15, 40], "mat": "biscuit", "color": "#fff9ec"},
+      {"id": "flask_cap_r", "shape": "cyl", "parent": "milk_cart", "pos": [14, -43, -2], "size": [10, 10, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "bean_slot", "shape": "torus", "pos": [582, 470, 20], "size": [26, 40], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "soy_bowl", "shape": "group", "pos": [504, 326, 28], "shadow": true},
+      {"id": "sbowl_body", "shape": "cyl", "parent": "soy_bowl", "pos": [0, 6, 0], "size": [38, 24, 32], "mat": "wood", "color": "#cf8446"},
+      {"id": "sbowl_beans_l", "shape": "oval", "parent": "soy_bowl", "pos": [-12, -12, 4], "size": [16, 12, 14], "mat": "gummy", "color": "#f7c948"},
+      {"id": "sbowl_beans_r", "shape": "oval", "parent": "soy_bowl", "pos": [12, -12, 4], "size": [16, 12, 14], "mat": "gummy", "color": "#f2b938"},
+      {"id": "porridge_pot", "shape": "group", "pos": [702, 448, 26], "shadow": true},
+      {"id": "ppot_body", "shape": "cyl", "parent": "porridge_pot", "pos": [0, 6, 0], "size": [48, 52, 48], "mat": "gummy", "color": "$primary"},
+      {"id": "ppot_surface", "shape": "oval", "parent": "porridge_pot", "pos": [0, -18, 2], "size": [43, 11, 36], "mat": "biscuit", "color": "#fff8e7"},
+      {"id": "porridge_ladle", "shape": "capsule", "parent": "porridge_pot", "pos": [24, -36, 8], "size": [7, 58], "rot": [0, 0, 26], "mat": "wood", "color": "#d99958"},
+      {"id": "porridge_s1", "shape": "oval", "pos": [622, 384, 42], "size": [16, 14, 12], "mat": "glow", "color": "#ffe89c", "visible": false},
+      {"id": "porridge_s2", "shape": "oval", "pos": [702, 344, 44], "size": [17, 15, 12], "mat": "glow", "color": "#ffe89c", "visible": false},
+      {"id": "porridge_s3", "shape": "oval", "pos": [782, 384, 42], "size": [16, 14, 12], "mat": "glow", "color": "#ffe89c", "visible": false},
+      {"id": "porridge_steam", "shape": "oval", "pos": [702, 304, 48], "size": [28, 19, 15], "mat": "frost", "color": "#fff8ec", "visible": false},
+      {"id": "papa_cup", "shape": "group", "pos": [834, 405, 30], "shadow": true},
+      {"id": "papa_vessel", "shape": "cyl", "parent": "papa_cup", "pos": [0, 0, 0], "size": [25, 21, 46], "mat": "gummy", "color": "#4fb8a6"},
+      {"id": "papa_handle", "shape": "torus", "parent": "papa_cup", "pos": [-25, 0, 0], "size": [6, 14], "rot": [0, 0, 0], "mat": "gummy", "color": "#4fb8a6"},
+      {"id": "papa_inner", "shape": "oval", "parent": "papa_cup", "pos": [0, -21, 2], "size": [20, 6, 16], "mat": "biscuit", "color": "#d9f5ef"},
+      {"id": "soy_milk_fill", "shape": "oval", "parent": "papa_cup", "pos": [0, -19, 4], "size": [22, 10, 19], "mat": "biscuit", "color": "#fff6dc", "visible": false},
+      {"id": "soy_pitcher", "shape": "group", "pos": [924, 388, 34], "shadow": true},
+      {"id": "pitcher_body", "shape": "cyl", "parent": "soy_pitcher", "pos": [0, 6, 0], "size": [24, 32, 68], "mat": "biscuit", "color": "#f8e4bd"},
+      {"id": "pitcher_spout", "shape": "cone", "parent": "soy_pitcher", "pos": [-26, -22, 2], "size": [11, 25], "rot": [0, 0, -72], "mat": "gold", "color": "$accent"},
+      {"id": "pitcher_handle", "shape": "torus", "parent": "soy_pitcher", "pos": [28, 4, 0], "size": [7, 16], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "story_pic", "shape": "card", "pos": [726, 224, -18], "size": [124, 93], "tex": "illus", "card": 87, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 84,
+      "char": "牛",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推来牧场送奶车",
+      "verb": "slide",
+      "goal": {
+        "node": "milk_cart",
+        "axis": "right",
+        "dist": 96,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [{"target": "morning_lamp", "prop": "glow", "to": 1.25}]
+      },
+      "effects": [
+        {"op": "move", "target": "milk_cart", "to": [470, 436, 30], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "bean_slot", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "soy_bowl", "loop": "bob", "amp": 4.0, "speed": 2.8},
+        {"op": "burst", "target": "milk_cart", "style": "spark"}
+      ]
+    },
+    {
+      "card": 85,
+      "char": "豆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把一碗黄豆端上桌",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "soy_bowl", "to": "bean_slot", "snap_r": 106, "drop_offset": [0, -16, 12]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "soy_bowl", "to": [582, 454, 28], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "soy_bowl", "loop": "none"},
+        {"op": "hide", "target": "bean_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "porridge_s1", "pop": true, "dur": 0.28, "delay": 0.05},
+        {"op": "show", "target": "porridge_s2", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "porridge_s3", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "burst", "target": "soy_bowl", "style": "star"}
+      ]
+    },
+    {
+      "card": 86,
+      "char": "粥",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "搅动米粥飘清香",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["porridge_s1", "porridge_s2", "porridge_s3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#fff2a6"
+      },
+      "effects": [
+        {"op": "rotate", "target": "porridge_ladle", "by": [0, 0, -34], "dur": 0.35, "ease": "in_out"},
+        {"op": "anim", "target": "porridge_ladle", "loop": "sway", "amp": 8.0, "speed": 2.4},
+        {"op": "show", "target": "porridge_steam", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "soy_pitcher", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "porridge_pot", "style": "steam"}
+      ]
+    },
+    {
+      "card": 87,
+      "char": "浆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "倒满爸爸的豆浆",
+      "verb": "dial",
+      "goal": {
+        "node": "soy_pitcher",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -56,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [{"target": "papa_cup", "prop": "scale", "to": [1.08, 1.08, 1.08]}]
+      },
+      "effects": [
+        {"op": "move", "target": "soy_pitcher", "to": [906, 366, 34], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "soy_pitcher", "to": [0, 0, -56], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "soy_milk_fill", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "papa_cup", "style": "drop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "porridge_steam", "loop": "bob", "amp": 5.5, "speed": 2.0},
+      {"op": "anim", "target": "morning_lamp", "loop": "pulse", "amp": 0.1, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

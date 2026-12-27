@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 171,
+  "title": "愿望瓶",
+  "letters": "愿望情兴",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff7a99",
+    "secondary": "#67c7f0",
+    "accent": "#ffd14d",
+    "ground": "#e3a466",
+    "sky": "#8fd4ff"
+  },
+  "summary": "往玻璃愿望瓶放星星、拨转立架晴天盘放晴、划亮好心情泡泡并点点开心小兔。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_top", "shape": "box", "pos": [640, 488, -10], "size": [638, 36, 130], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "window_unit", "shape": "group", "pos": [400, 230, -56]},
+      {"id": "window_frame", "shape": "box", "parent": "window_unit", "pos": [0, 0, 0], "size": [240, 174, 22], "bevel": 8, "mat": "wood", "color": "#d68f54"},
+      {"id": "window_sky", "shape": "box", "parent": "window_unit", "pos": [0, 0, 12], "size": [208, 142, 6], "bevel": 2, "mat": "biscuit", "color": "#6cc4ff"},
+      {"id": "window_sill", "shape": "box", "parent": "window_unit", "pos": [0, 88, 16], "size": [262, 18, 34], "bevel": 6, "mat": "wood", "color": "#ebb273"},
+      {"id": "window_pane", "shape": "box", "parent": "window_unit", "pos": [0, 0, 31], "size": [208, 142, 6], "bevel": 2, "mat": "frost", "color": "#d8f4ff"},
+      {"id": "rain_cloud", "shape": "group", "parent": "window_unit", "pos": [-14, -6, 20]},
+      {"id": "cloud_puff_l", "shape": "oval", "parent": "rain_cloud", "pos": [-18, 6, 0], "size": [34, 22, 6], "mat": "biscuit", "color": "#e4effc"},
+      {"id": "cloud_puff_r", "shape": "oval", "parent": "rain_cloud", "pos": [16, -2, 1], "size": [38, 24, 6], "mat": "biscuit", "color": "#f5faff"},
+      {"id": "sun_rays", "shape": "star", "parent": "window_unit", "pos": [42, -26, 20], "size": [34, 34, 6], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "wish_jar", "shape": "group", "pos": [576, 404, 12], "shadow": true},
+      {"id": "bottle_pad", "shape": "cyl", "parent": "wish_jar", "pos": [0, 60, 0], "size": [54, 58, 14], "mat": "wood", "color": "#c98449"},
+      {"id": "bottle_belly", "shape": "oval", "parent": "wish_jar", "pos": [0, 6, 0], "size": [52, 50, 44], "mat": "frost", "color": "#dff8ff"},
+      {"id": "bottle_neck", "shape": "cyl", "parent": "wish_jar", "pos": [0, -48, 0], "size": [26, 30, 32], "mat": "frost", "color": "#e6faff"},
+      {"id": "bottle_collar", "shape": "cyl", "parent": "wish_jar", "pos": [0, -64, 0], "size": [32, 32, 10], "mat": "gold", "color": "$accent"},
+      {"id": "bottle_tag", "shape": "heart", "parent": "wish_jar", "pos": [32, -46, 26], "size": [13], "mat": "gold", "color": "$accent"},
+      {"id": "jar_cork", "shape": "cyl", "pos": [672, 458, 26], "size": [24, 20, 26], "mat": "wood", "color": "#c77a3f", "shadow": true},
+      {"id": "wish_star_a", "shape": "star", "pos": [340, 446, 56], "size": [25, 25, 12], "mat": "glow", "color": "$accent", "shadow": true},
+      {"id": "wish_star_b", "shape": "star", "pos": [446, 446, 56], "size": [25, 25, 12], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "weather_stand", "shape": "group", "pos": [768, 358, -4], "shadow": true},
+      {"id": "stand_base", "shape": "cyl", "parent": "weather_stand", "pos": [0, 104, 0], "size": [36, 42, 16], "mat": "wood", "color": "#c98249"},
+      {"id": "stand_post", "shape": "cyl", "parent": "weather_stand", "pos": [0, 18, -6], "size": [9, 12, 164], "mat": "wood", "color": "#d99252"},
+      {"id": "dial_plate", "shape": "cyl", "parent": "weather_stand", "pos": [0, -104, 6], "size": [64, 64, 16], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff6e3"},
+      {"id": "dial_ring", "shape": "torus", "parent": "weather_stand", "pos": [0, -104, 14], "size": [56, 66], "rot": [90, 0, 0], "mat": "wood", "color": "#de9452"},
+      {"id": "cloud_mark", "shape": "oval", "parent": "weather_stand", "pos": [-28, -124, 20], "size": [16, 10, 8], "mat": "biscuit", "color": "#9eb6de"},
+      {"id": "sun_mark", "shape": "oval", "parent": "weather_stand", "pos": [28, -124, 20], "size": [14, 14, 8], "mat": "glow", "color": "#ffc63b"},
+      {"id": "dial_hand", "shape": "group", "parent": "weather_stand", "pos": [0, -104, 28], "rot": [0, 0, -55]},
+      {"id": "hand_pin", "shape": "oval", "parent": "dial_hand", "pos": [0, 0, 4], "size": [12, 12, 9], "mat": "gold", "color": "$accent"},
+      {"id": "hand_stick", "shape": "capsule", "parent": "dial_hand", "pos": [0, -20, 2], "size": [7, 46], "mat": "gummy", "color": "$primary"},
+      {"id": "bunny_toy", "shape": "group", "pos": [904, 422, 44], "shadow": true},
+      {"id": "bunny_body", "shape": "oval", "parent": "bunny_toy", "pos": [0, 18, 0], "size": [28, 30, 24], "mat": "gummy", "color": "#fff2e8"},
+      {"id": "bunny_feet", "shape": "capsule", "parent": "bunny_toy", "pos": [0, 40, 18], "size": [10, 52], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffe6dc"},
+      {"id": "bunny_paws", "shape": "capsule", "parent": "bunny_toy", "pos": [0, 10, 18], "size": [8, 70], "rot": [0, 0, 90], "mat": "gummy", "color": "#fff8f2"},
+      {"id": "bunny_head", "shape": "oval", "face": "muzzle", "parent": "bunny_toy", "pos": [0, -18, 4], "size": [26, 24, 23], "mat": "gummy", "color": "#fff8f2"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "bunny_toy", "pos": [-12, -50, 2], "size": [8, 38], "rot": [0, 0, -12], "mat": "gummy", "color": "#ffcad9"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "bunny_toy", "pos": [12, -50, 2], "size": [8, 38], "rot": [0, 0, 12], "mat": "gummy", "color": "#ffcad9"},
+      {"id": "bunny_bow", "shape": "heart", "parent": "bunny_toy", "pos": [0, 4, 24], "size": [11], "mat": "gummy", "color": "$primary"},
+      {"id": "bunny_heart", "shape": "heart", "pos": [904, 332, 62], "size": [19], "mat": "glow", "color": "#ff6688", "visible": false},
+      {"id": "mood_b1", "shape": "oval", "pos": [430, 308, 60], "size": [24, 24, 16], "mat": "frost", "color": "#ffe28a", "visible": false},
+      {"id": "mood_b2", "shape": "oval", "pos": [558, 228, 60], "size": [26, 26, 16], "mat": "frost", "color": "#ffb5cf", "visible": false},
+      {"id": "mood_b3", "shape": "oval", "pos": [680, 272, 60], "size": [24, 24, 16], "mat": "frost", "color": "#9be8ff", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [350, 228, 38], "size": [132, 99], "tex": "illus", "card": 687, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 684,
+      "char": "愿",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把星星放进瓶子里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "wish_star_a", "to": "wish_jar", "snap_r": 114, "drop_offset": [-16, 12, 42]},
+          {"node": "wish_star_b", "to": "wish_jar", "snap_r": 114, "drop_offset": [16, -2, 42]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "wish_star_a", "to": [560, 416, 54], "arc": 36, "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "wish_star_b", "to": [592, 402, 54], "arc": 36, "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "jar_cork", "to": [576, 326, 12], "arc": 48, "dur": 0.4, "ease": "bounce"},
+        {"op": "tint", "target": "bottle_belly", "color": "#fff0c2", "glow": 0.72, "dur": 0.45},
+        {"op": "burst", "target": "wish_jar", "style": "star"}
+      ]
+    },
+    {
+      "card": 685,
+      "char": "望",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把指针转到晴天",
+      "verb": "dial",
+      "goal": {
+        "node": "dial_hand",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 55,
+        "steps": 2,
+        "hit_r": 94,
+        "follow": [
+          {"target": "sun_mark", "prop": "glow", "to": 1.2},
+          {"target": "rain_cloud", "prop": "move", "to": [-72, -16, 20]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "dial_hand", "to": [0, 0, 55], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "rain_cloud", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "sun_rays", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "window_sky", "color": "#9be3ff", "glow": 0.38, "dur": 0.4},
+        {"op": "show", "target": "mood_b1", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "mood_b2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "mood_b3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "sun_rays", "style": "spark"}
+      ]
+    },
+    {
+      "card": 686,
+      "char": "情",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮开心小泡泡",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mood_b1", "mood_b2", "mood_b3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "anim", "target": "mood_b1", "loop": "bob", "amp": 8.0, "speed": 2.4},
+        {"op": "anim", "target": "mood_b2", "loop": "bob", "amp": 9.0, "speed": 2.6},
+        {"op": "anim", "target": "mood_b3", "loop": "bob", "amp": 8.0, "speed": 2.5},
+        {"op": "anim", "target": "bunny_toy", "loop": "sway", "amp": 7.0, "speed": 3.0},
+        {"op": "burst", "target": "mood_b2", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 687,
+      "char": "兴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点开心的小兔",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bunny_toy"],
+        "taps_each": 2,
+        "hit_r": 94
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bunny_toy", "style": "heart"},
+        {"op": "scale", "target": "bunny_toy", "to": [1.08, 1.12, 1.04], "dur": 0.18, "ease": "bounce"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "bunny_toy", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "move", "target": "bunny_toy", "to": [904, 422, 44], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "bunny_toy", "loop": "bob", "amp": 8.0, "speed": 3.0},
+        {"op": "show", "target": "bunny_heart", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "burst", "target": "bunny_heart", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_rays", "loop": "spin", "amp": 12.0, "speed": 1.6},
+      {"op": "anim", "target": "wish_star_a", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

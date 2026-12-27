@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 37,
+  "title": "彩虹朋友",
+  "letters": "白黑彩色",
+  "backdrop": "land04",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f25555",
+    "secondary": "#6ec2f5",
+    "accent": "#ffbe2e",
+    "ground": "#c98c55",
+    "sky": "#ffffff"
+  },
+  "summary": "工坊窗景推开洁白蓬松云露暖阳、请萌系黑猫跃窗台、摇柄升拱桥并涂彩点亮彩虹。",
+  "stage": {
+    "nodes": [
+      {"id": "win_outer", "shape": "box", "pos": [640, 300, -58], "size": [612, 324, 32], "bevel": 12, "mat": "wood", "color": "#c9884f"},
+      {"id": "sky_back", "shape": "box", "pos": [640, 300, -38], "size": [564, 278, 12], "bevel": 4, "mat": "biscuit", "color": "$secondary"},
+      {"id": "win_sill", "shape": "box", "pos": [640, 472, -6], "size": [636, 38, 96], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "sill_corbel_l", "shape": "box", "pos": [385, 510, -20], "size": [36, 48, 52], "bevel": 6, "mat": "wood", "color": "#a66838"},
+      {"id": "sill_corbel_r", "shape": "box", "pos": [895, 510, -20], "size": [36, 48, 52], "bevel": 6, "mat": "wood", "color": "#a66838"},
+      {"id": "warm_sun", "shape": "group", "pos": [438, 214, 10]},
+      {"id": "sun_core", "shape": "oval", "parent": "warm_sun", "pos": [0, 0, 2], "size": [34, 34, 18], "mat": "glow", "color": "#ffe45e"},
+      {"id": "sun_rays", "shape": "star", "parent": "warm_sun", "pos": [0, 0, -4], "size": [48, 48, 8], "mat": "glow", "color": "#ffb938"},
+      {"id": "sun_halo", "shape": "torus", "parent": "warm_sun", "pos": [0, 0, -8], "size": [35, 45], "rot": [0, 0, 0], "mat": "gold", "color": "#ffa43b"},
+      {"id": "white_cloud", "shape": "group", "pos": [470, 224, 48]},
+      {"id": "cld_mid", "shape": "oval", "parent": "white_cloud", "pos": [0, -4, 0], "size": [48, 34, 24], "mat": "gummy", "color": "$sky"},
+      {"id": "cld_top_l", "shape": "oval", "parent": "white_cloud", "pos": [-26, -1, 3], "size": [34, 28, 22], "mat": "gummy", "color": "#ffffff"},
+      {"id": "cld_top_r", "shape": "oval", "parent": "white_cloud", "pos": [26, -1, 3], "size": [36, 28, 22], "mat": "gummy", "color": "#ffffff"},
+      {"id": "cld_left", "shape": "oval", "parent": "white_cloud", "pos": [-46, 10, 5], "size": [28, 22, 20], "mat": "gummy", "color": "#f5faff"},
+      {"id": "cld_right", "shape": "oval", "parent": "white_cloud", "pos": [46, 10, 5], "size": [28, 22, 20], "mat": "gummy", "color": "#f5faff"},
+      {"id": "cat_stool", "shape": "cyl", "pos": [362, 506, 74], "size": [38, 42, 28], "mat": "wood", "color": "#df9f64", "shadow": true},
+      {"id": "sunbeam_patch", "shape": "oval", "pos": [484, 452, 16], "size": [64, 10, 24], "mat": "glow", "color": "#ffe87a", "visible": false},
+      {"id": "black_cat", "shape": "group", "pos": [362, 456, 78], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "black_cat", "pos": [0, 14, 0], "size": [34, 28, 28], "mat": "gummy", "color": "#49425c"},
+      {"id": "cat_head", "shape": "oval", "parent": "black_cat", "pos": [14, -14, 6], "size": [29, 26, 26], "face": "muzzle", "mat": "gummy", "color": "#554e6b"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "black_cat", "pos": [0, -40, 6], "size": [11, 22], "rot": [0, 0, -22], "mat": "gummy", "color": "#49425c"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "black_cat", "pos": [28, -40, 6], "size": [11, 22], "rot": [0, 0, 22], "mat": "gummy", "color": "#49425c"},
+      {"id": "cat_collar", "shape": "torus", "parent": "black_cat", "pos": [10, 4, 8], "size": [14, 20], "rot": [76, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_bell", "shape": "oval", "parent": "black_cat", "pos": [14, 10, 30], "size": [6, 6, 6], "mat": "gold", "color": "$accent"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "black_cat", "pos": [-32, -2, -2], "size": [7, 46], "rot": [0, 0, -34], "mat": "gummy", "color": "#49425c"},
+      {"id": "cat_paw_l", "shape": "oval", "parent": "black_cat", "pos": [-10, 36, 14], "size": [11, 8, 10], "mat": "gummy", "color": "#5a5270"},
+      {"id": "cat_paw_r", "shape": "oval", "parent": "black_cat", "pos": [14, 36, 14], "size": [11, 8, 10], "mat": "gummy", "color": "#5a5270"},
+      {"id": "flower_pot", "shape": "cyl", "pos": [808, 437, 14], "size": [21, 17, 32], "mat": "gummy", "color": "#f27c63", "shadow": true},
+      {"id": "pot_leaf", "shape": "oval", "pos": [808, 415, 16], "size": [22, 13, 13], "mat": "leaf", "color": "#52bf63"},
+      {"id": "pot_bloom", "shape": "heart", "pos": [808, 398, 20], "size": [12], "mat": "gummy", "color": "#ff8cb4"},
+      {"id": "crank_rig", "shape": "group", "pos": [904, 386, 68], "rot": [0, 0, -55], "visible": false},
+      {"id": "crank_wheel", "shape": "cyl", "parent": "crank_rig", "pos": [0, 0, 0], "size": [32, 32, 16], "rot": [90, 0, 0], "mat": "wood", "color": "#e8a864"},
+      {"id": "crank_arm", "shape": "capsule", "parent": "crank_rig", "pos": [0, -24, 10], "size": [7, 46], "mat": "gold", "color": "$accent"},
+      {"id": "crank_grip", "shape": "oval", "parent": "crank_rig", "pos": [0, -46, 16], "size": [12, 12, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "rainbow_bridge", "shape": "group", "pos": [640, 312, 54], "scale": [0.92, 0.82, 0.96]},
+      {"id": "arch_1", "shape": "box", "parent": "rainbow_bridge", "pos": [-196, 36, 0], "size": [126, 34, 38], "bevel": 10, "rot": [0, 0, -34], "mat": "gummy", "color": "#f4e6d2", "visible": false},
+      {"id": "arch_2", "shape": "box", "parent": "rainbow_bridge", "pos": [-68, -24, 0], "size": [128, 34, 38], "bevel": 10, "rot": [0, 0, -12], "mat": "gummy", "color": "#f4e6d2", "visible": false},
+      {"id": "arch_3", "shape": "box", "parent": "rainbow_bridge", "pos": [68, -24, 0], "size": [128, 34, 38], "bevel": 10, "rot": [0, 0, 12], "mat": "gummy", "color": "#f4e6d2", "visible": false},
+      {"id": "arch_4", "shape": "box", "parent": "rainbow_bridge", "pos": [196, 36, 0], "size": [126, 34, 38], "bevel": 10, "rot": [0, 0, 34], "mat": "gummy", "color": "#f4e6d2", "visible": false},
+      {"id": "rainbow_star", "shape": "star", "pos": [640, 208, 62], "size": [22, 22, 12], "mat": "glow", "color": "#ffe052", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [640, 378, 32], "size": [132, 99], "tex": "illus", "card": 150, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 148,
+      "char": "白",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开蓬松的小白云",
+      "verb": "slide",
+      "goal": {
+        "node": "white_cloud",
+        "axis": "right",
+        "dist": 324,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "sun_core", "prop": "glow", "to": 1.25},
+          {"target": "warm_sun", "prop": "scale", "to": [1.26, 1.26, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "white_cloud", "to": [794, 224, 48], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "warm_sun", "to": [1.26, 1.26, 1.18], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "sun_core", "color": "#ffe45e", "glow": 1.25, "dur": 0.35},
+        {"op": "anim", "target": "white_cloud", "loop": "bob", "amp": 5.0, "speed": 1.6},
+        {"op": "show", "target": "sunbeam_patch", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "warm_sun", "style": "spark"}
+      ]
+    },
+    {
+      "card": 149,
+      "char": "黑",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点黑猫上窗台",
+      "verb": "tap",
+      "goal": {
+        "targets": ["black_cat"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "black_cat", "to": [484, 410, 14], "arc": 78, "dur": 0.42, "ease": "bounce"},
+        {"op": "anim", "target": "cat_tail", "loop": "sway", "amp": 14.0, "speed": 3.4},
+        {"op": "tint", "target": "sunbeam_patch", "color": "#ffe87a", "glow": 0.9, "dur": 0.3},
+        {"op": "show", "target": "crank_rig", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "black_cat", "style": "heart"}
+      ]
+    },
+    {
+      "card": 150,
+      "char": "彩",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转把手升起彩虹桥",
+      "verb": "dial",
+      "goal": {
+        "node": "crank_rig",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 65,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "white_cloud", "prop": "move", "to": [832, 206, 48]},
+          {"target": "sunbeam_patch", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "crank_rig", "to": [0, 0, 65], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "white_cloud", "to": [832, 206, 48], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "arch_1", "pop": true, "dur": 0.3, "delay": 0.04},
+        {"op": "show", "target": "arch_2", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "arch_3", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "arch_4", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "arch_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 151,
+      "char": "色",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给彩虹桥涂颜色",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["arch_1", "arch_2", "arch_3", "arch_4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "tint", "target": "arch_1", "color": "#f25555", "glow": 0.45, "dur": 0.3},
+        {"op": "tint", "target": "arch_2", "color": "#ffbe2e", "glow": 0.45, "dur": 0.3, "delay": 0.06},
+        {"op": "tint", "target": "arch_3", "color": "#47c46b", "glow": 0.45, "dur": 0.3, "delay": 0.12},
+        {"op": "tint", "target": "arch_4", "color": "#8b6be8", "glow": 0.45, "dur": 0.3, "delay": 0.18},
+        {"op": "scale", "target": "rainbow_bridge", "to": [1.04, 1.14, 1.1], "dur": 0.36, "ease": "bounce"},
+        {"op": "move", "target": "rainbow_bridge", "to": [640, 296, 58], "dur": 0.36, "ease": "bounce"},
+        {"op": "show", "target": "rainbow_star", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.26},
+        {"op": "burst", "target": "rainbow_star", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "rainbow_star", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "anim", "target": "warm_sun", "loop": "pulse", "amp": 0.1, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

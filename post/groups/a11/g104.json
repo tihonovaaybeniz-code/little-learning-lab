@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 104,
+  "title": "颜料洒了",
+  "letters": "青紫粉金",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff7eb6",
+    "secondary": "#a67ef0",
+    "accent": "#ffd247",
+    "ground": "#60c970",
+    "sky": "#f2e4ca"
+  },
+  "summary": "均衡木石花径上颜料桶洒出春色，划长青草、为花仙换紫裙、点粉花并旋亮金心。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_path", "shape": "box", "pos": [640, 526, -18], "size": [624, 48, 96], "bevel": 16, "mat": "wood", "color": "#cfa06e", "shadow": true},
+      {"id": "path_curb", "shape": "box", "pos": [640, 500, -10], "size": [590, 16, 76], "bevel": 7, "mat": "gummy", "color": "$sky"},
+      {"id": "paint_bucket", "shape": "group", "pos": [334, 470, -6], "rot": [0, 0, 100], "shadow": true},
+      {"id": "bucket_body", "shape": "cyl", "parent": "paint_bucket", "pos": [0, 0, 0], "size": [26, 22, 48], "mat": "wood", "color": "#d49257"},
+      {"id": "bucket_rim", "shape": "torus", "parent": "paint_bucket", "pos": [0, -23, 0], "size": [21, 27], "rot": [-90, 0, 0], "mat": "gold", "color": "#ebc05b"},
+      {"id": "paint_splash", "shape": "oval", "pos": [396, 488, 2], "size": [48, 12, 26], "mat": "gummy", "color": "#a882f2"},
+      {"id": "grass_1", "shape": "heart", "pos": [380, 486, 30], "size": [22], "mat": "leaf", "color": "$ground"},
+      {"id": "grass_2", "shape": "heart", "pos": [540, 492, 32], "size": [23], "mat": "leaf", "color": "#52be66"},
+      {"id": "grass_3", "shape": "heart", "pos": [710, 492, 32], "size": [23], "mat": "leaf", "color": "$ground"},
+      {"id": "grass_4", "shape": "heart", "pos": [870, 486, 30], "size": [22], "mat": "leaf", "color": "#70d476"},
+      {"id": "dress_flower", "shape": "group", "pos": [595, 398, 4], "shadow": true},
+      {"id": "dancer_base", "shape": "oval", "parent": "dress_flower", "pos": [0, 90, -2], "size": [32, 14, 22], "mat": "leaf", "color": "#52bd69"},
+      {"id": "dancer_stem", "shape": "capsule", "parent": "dress_flower", "pos": [0, 56, -4], "size": [8, 86], "mat": "leaf", "color": "#4eb866"},
+      {"id": "dancer_tunic", "shape": "cone", "parent": "dress_flower", "pos": [0, 18, 0], "size": [30, 54], "mat": "gummy", "color": "#fff4de"},
+      {"id": "dancer_petals_b", "shape": "star", "parent": "dress_flower", "pos": [0, -40, -6], "size": [48, 48, 12], "mat": "gummy", "color": "#ff9ebb"},
+      {"id": "dancer_petals_f", "shape": "star", "parent": "dress_flower", "pos": [0, -40, -1], "size": [42, 42, 10], "rot": [0, 0, 36], "mat": "gummy", "color": "#ffc7d9"},
+      {"id": "dancer_head", "shape": "oval", "parent": "dress_flower", "pos": [0, -40, 8], "size": [26, 25, 16], "face": "smile", "mat": "gummy", "color": "#fff5dc"},
+      {"id": "garden_planter", "shape": "cyl", "pos": [850, 466, -12], "size": [40, 32, 54], "mat": "wood", "color": "#c9834d", "shadow": true},
+      {"id": "planter_bush", "shape": "oval", "parent": "garden_planter", "pos": [0, -38, 4], "size": [46, 26, 24], "mat": "leaf", "color": "#58c46e"},
+      {"id": "planter_bud", "shape": "star", "parent": "garden_planter", "pos": [0, -58, 18], "size": [18, 18, 10], "mat": "gummy", "color": "#ff9fc2"},
+      {"id": "skirt_slot", "shape": "torus", "pos": [595, 416, 44], "size": [24, 34], "rot": [-76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "purple_skirt", "shape": "group", "pos": [396, 408, 60], "visible": false},
+      {"id": "skirt_bell", "shape": "cone", "parent": "purple_skirt", "pos": [0, 0, 0], "size": [40, 58], "mat": "gummy", "color": "$secondary"},
+      {"id": "skirt_frill", "shape": "oval", "parent": "purple_skirt", "pos": [0, 24, 4], "size": [42, 14, 20], "mat": "gummy", "color": "#c4a3fa"},
+      {"id": "skirt_bow", "shape": "oval", "parent": "purple_skirt", "pos": [0, -22, 14], "size": [16, 10, 8], "mat": "gold", "color": "$accent"},
+      {"id": "blue_decoy", "shape": "group", "pos": [715, 224, 48], "visible": false},
+      {"id": "blue_petals", "shape": "star", "parent": "blue_decoy", "pos": [0, 0, 0], "size": [42, 42, 12], "mat": "gummy", "color": "#5eb8f2"},
+      {"id": "blue_core", "shape": "oval", "parent": "blue_decoy", "pos": [0, 0, 10], "size": [14, 14, 10], "mat": "gummy", "color": "#fff6dc"},
+      {"id": "pink_flower", "shape": "group", "pos": [845, 242, 48], "visible": false},
+      {"id": "pink_petal_t", "shape": "oval", "parent": "pink_flower", "pos": [0, -26, 0], "size": [22, 26, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "pink_petal_b", "shape": "oval", "parent": "pink_flower", "pos": [0, 26, 0], "size": [22, 26, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "pink_petal_l", "shape": "oval", "parent": "pink_flower", "pos": [-26, 0, 0], "size": [26, 22, 10], "mat": "gummy", "color": "#ff94c4"},
+      {"id": "pink_petal_r", "shape": "oval", "parent": "pink_flower", "pos": [26, 0, 0], "size": [26, 22, 10], "mat": "gummy", "color": "#ff94c4"},
+      {"id": "pink_center_pad", "shape": "oval", "parent": "pink_flower", "pos": [0, 0, 6], "size": [18, 18, 8], "mat": "gummy", "color": "#fff0f6"},
+      {"id": "orange_decoy", "shape": "group", "pos": [965, 268, 48], "visible": false},
+      {"id": "orange_petals", "shape": "star", "parent": "orange_decoy", "pos": [0, 0, 0], "size": [42, 42, 12], "mat": "gummy", "color": "#ffa04a"},
+      {"id": "orange_core", "shape": "oval", "parent": "orange_decoy", "pos": [0, 0, 10], "size": [14, 14, 10], "mat": "gummy", "color": "#fff5d6"},
+      {"id": "gold_core_dial", "shape": "group", "pos": [850, 342, 72], "rot": [0, 0, -45], "visible": false},
+      {"id": "gold_halo", "shape": "torus", "parent": "gold_core_dial", "pos": [0, 0, -2], "size": [26, 33], "rot": [0, 0, 0], "mat": "gold", "color": "#ffe375"},
+      {"id": "gold_star_core", "shape": "star", "parent": "gold_core_dial", "pos": [0, 0, 4], "size": [28, 28, 12], "mat": "glow", "color": "$accent"},
+      {"id": "gold_beam_l", "shape": "cone", "pos": [778, 294, 66], "size": [15, 56], "rot": [0, 0, -50], "mat": "glow", "color": "#ffeb85", "visible": false},
+      {"id": "gold_beam_r", "shape": "cone", "pos": [922, 294, 66], "size": [15, 56], "rot": [0, 0, 50], "mat": "glow", "color": "#ffeb85", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 416,
+      "char": "青",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出路边的青草",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["grass_1", "grass_2", "grass_3", "grass_4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "pop"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "grass_2", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "grass_1", "to": [1.38, 1.85, 1.3], "dur": 0.34, "ease": "bounce"},
+        {"op": "scale", "target": "grass_2", "to": [1.38, 1.85, 1.3], "dur": 0.34, "delay": 0.06, "ease": "bounce"},
+        {"op": "scale", "target": "grass_3", "to": [1.38, 1.85, 1.3], "dur": 0.34, "delay": 0.12, "ease": "bounce"},
+        {"op": "scale", "target": "grass_4", "to": [1.38, 1.85, 1.3], "dur": 0.34, "delay": 0.18, "ease": "bounce"},
+        {"op": "show", "target": "skirt_slot", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "purple_skirt", "pop": true, "dur": 0.38},
+        {"op": "burst", "target": "paint_splash", "style": "spark"}
+      ]
+    },
+    {
+      "card": 417,
+      "char": "紫",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给花穿上紫色裙子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "purple_skirt", "to": "skirt_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "purple_skirt", "to": [595, 416, 4], "arc": 48, "dur": 0.36, "ease": "bounce"},
+        {"op": "hide", "target": "dancer_tunic", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "skirt_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "dress_flower", "loop": "bob", "amp": 4.5, "speed": 2.0},
+        {"op": "anim", "target": "purple_skirt", "loop": "bob", "amp": 4.5, "speed": 2.0},
+        {"op": "show", "target": "blue_decoy", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "pink_flower", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "orange_decoy", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "dress_flower", "style": "flower"}
+      ]
+    },
+    {
+      "card": 418,
+      "char": "粉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点出粉色小花",
+      "verb": "tap",
+      "goal": {
+        "targets": ["pink_flower"],
+        "decoys": ["blue_decoy", "orange_decoy"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 74
+      },
+      "effects": [
+        {"op": "move", "target": "pink_flower", "to": [850, 342, 46], "arc": 36, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "pink_flower", "to": [1.32, 1.32, 1.32], "dur": 0.38, "ease": "out"},
+        {"op": "hide", "target": "blue_decoy", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "orange_decoy", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "gold_core_dial", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "pink_flower", "style": "flower"}
+      ]
+    },
+    {
+      "card": 419,
+      "char": "金",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出金色的花心",
+      "verb": "dial",
+      "goal": {
+        "node": "gold_core_dial",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 90,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "gold_star_core", "prop": "glow", "to": 1.35},
+          {"target": "gold_halo", "prop": "scale", "to": [1.32, 1.32, 1.32]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "gold_core_dial", "to": [0, 0, 90], "dur": 0.34, "ease": "out"},
+        {"op": "tint", "target": "gold_star_core", "color": "#ffe86b", "glow": 1.35, "dur": 0.4},
+        {"op": "show", "target": "gold_beam_l", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "gold_beam_r", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "anim", "target": "gold_core_dial", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "burst", "target": "gold_core_dial", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "gold_core_dial", "loop": "spin", "amp": 14.0, "speed": 2.0},
+      {"op": "anim", "target": "pink_flower", "loop": "pulse", "amp": 0.08, "speed": 2.2},
+      {"op": "burst", "target": "dress_flower", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

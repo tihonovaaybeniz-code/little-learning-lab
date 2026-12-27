@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 72,
+  "title": "剥开尝尝",
+  "letters": "蕉橙橘柿",
+  "backdrop": "room",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ffd447",
+    "secondary": "#ff8d33",
+    "accent": "#f2612b",
+    "ground": "#c67e48",
+    "sky": "#ffe5c2"
+  },
+  "summary": "夕阳品尝吧台下拉剥香蕉、拧橙榨满果汁、划开橘瓣并按弹软柿。",
+  "stage": {
+    "nodes": [
+      {"id": "bar_counter", "shape": "box", "pos": [640, 504, -36], "size": [640, 88, 128], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bar_top_trim", "shape": "box", "pos": [640, 456, -24], "size": [636, 16, 134], "bevel": 5, "mat": "biscuit", "color": "#ffe8c6"},
+      {"id": "banana_stand", "shape": "group", "pos": [338, 444, 18], "shadow": true},
+      {"id": "banana_holder", "shape": "cyl", "parent": "banana_stand", "pos": [0, 0, 0], "size": [44, 52, 20], "rot": [12, 0, 0], "mat": "wood", "color": "#d99658"},
+      {"id": "banana_flesh_lo", "shape": "capsule", "parent": "banana_stand", "pos": [-2, -40, 4], "size": [17, 68], "rot": [0, 0, -14], "mat": "biscuit", "color": "#fff5ca"},
+      {"id": "banana_flesh_hi", "shape": "capsule", "parent": "banana_stand", "pos": [5, -80, 5], "size": [16, 62], "rot": [0, 0, 24], "mat": "biscuit", "color": "#fff7d4"},
+      {"id": "peel_left", "shape": "group", "pos": [324, 420, 28], "rot": [0, 0, -8]},
+      {"id": "peel_l_seg1", "shape": "capsule", "parent": "peel_left", "pos": [-4, -30, 0], "size": [12, 64], "rot": [0, 0, -12], "mat": "gummy", "color": "$primary"},
+      {"id": "peel_l_seg2", "shape": "capsule", "parent": "peel_left", "pos": [4, -68, 1], "size": [11, 52], "rot": [0, 0, 24], "mat": "gummy", "color": "#f7c736"},
+      {"id": "peel_right", "shape": "group", "pos": [350, 420, 28], "rot": [0, 0, 6]},
+      {"id": "peel_r_seg1", "shape": "capsule", "parent": "peel_right", "pos": [-2, -26, 0], "size": [12, 58], "rot": [0, 0, -6], "mat": "gummy", "color": "$primary"},
+      {"id": "peel_r_seg2", "shape": "capsule", "parent": "peel_right", "pos": [8, -60, 1], "size": [11, 46], "rot": [0, 0, 22], "mat": "gummy", "color": "#f7c736"},
+      {"id": "banana_peel_front", "shape": "group", "pos": [340, 366, 42]},
+      {"id": "peel_front_hi", "shape": "capsule", "parent": "banana_peel_front", "pos": [4, -4, 0], "size": [16, 62], "rot": [0, 0, 24], "mat": "gummy", "color": "#ffd94d"},
+      {"id": "peel_front_lo", "shape": "capsule", "parent": "banana_peel_front", "pos": [-4, 36, -1], "size": [17, 66], "rot": [0, 0, -14], "mat": "gummy", "color": "$primary"},
+      {"id": "peel_tip", "shape": "cyl", "parent": "banana_peel_front", "pos": [18, -32, 2], "size": [4.5, 8, 12], "rot": [0, 0, 32], "mat": "wood", "color": "#7a4c28"},
+      {"id": "juicer_base", "shape": "group", "pos": [538, 404, 22], "shadow": true},
+      {"id": "juice_cup", "shape": "cyl", "parent": "juicer_base", "pos": [0, 4, 0], "size": [46, 38, 88], "scale": [1.0, 1.0, 0.78], "mat": "frost", "color": "#fff4e2"},
+      {"id": "juice_rim", "shape": "cyl", "parent": "juicer_base", "pos": [0, -40, 0], "size": [52, 48, 12], "mat": "biscuit", "color": "#fff0cc"},
+      {"id": "juicer_cone", "shape": "cone", "parent": "juicer_base", "pos": [0, -52, 0], "size": [28, 22], "mat": "gold", "color": "#ffd054"},
+      {"id": "orange_juice", "shape": "cyl", "pos": [538, 442, 22], "size": [36, 33, 66], "scale": [1.0, 0.18, 0.72], "mat": "gummy", "color": "$secondary"},
+      {"id": "orange_half", "shape": "group", "pos": [538, 338, 34], "rot": [0, 0, -45]},
+      {"id": "orange_dome", "shape": "oval", "parent": "orange_half", "pos": [0, -6, 0], "size": [44, 32, 36], "mat": "gummy", "color": "#ff8524"},
+      {"id": "orange_slice_face", "shape": "cyl", "parent": "orange_half", "pos": [0, 12, 3], "size": [36, 36, 8], "rot": [18, 0, 0], "mat": "glow", "color": "#ffc94d"},
+      {"id": "orange_drop", "shape": "oval", "pos": [538, 382, 42], "size": [8, 12, 8], "mat": "glow", "color": "#ff9d2e", "visible": false},
+      {"id": "tang_board", "shape": "box", "pos": [748, 446, 16], "size": [148, 18, 86], "bevel": 6, "mat": "wood", "color": "#dda064", "shadow": true},
+      {"id": "tang_pith_core", "shape": "oval", "pos": [748, 412, 22], "size": [38, 22, 18], "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "tang_seg_l", "shape": "capsule", "pos": [724, 404, 32], "size": [15, 58], "rot": [0, 0, -28], "mat": "gummy", "color": "#ff9a2e"},
+      {"id": "tang_seg_m", "shape": "capsule", "pos": [748, 400, 36], "size": [15, 62], "rot": [0, 0, 0], "mat": "gummy", "color": "#ffae36"},
+      {"id": "tang_seg_r", "shape": "capsule", "pos": [772, 404, 32], "size": [15, 58], "rot": [0, 0, 28], "mat": "gummy", "color": "#ff9a2e"},
+      {"id": "seg_pt_1", "shape": "star", "pos": [686, 344, 56], "size": [16, 16, 8], "mat": "glow", "color": "#ffe680", "visible": false},
+      {"id": "seg_pt_2", "shape": "star", "pos": [748, 406, 56], "size": [16, 16, 8], "mat": "glow", "color": "#ffe680", "visible": false},
+      {"id": "seg_pt_3", "shape": "star", "pos": [810, 344, 56], "size": [16, 16, 8], "mat": "glow", "color": "#ffe680", "visible": false},
+      {"id": "persimmon_plate", "shape": "cyl", "pos": [936, 446, 18], "size": [58, 42, 18], "rot": [16, 0, 0], "mat": "biscuit", "color": "#fff5e2", "shadow": true},
+      {"id": "persimmon_group", "shape": "group", "pos": [936, 404, 28]},
+      {"id": "persimmon_body", "shape": "oval", "parent": "persimmon_group", "pos": [0, 4, 0], "size": [48, 33, 44], "mat": "gummy", "color": "$accent"},
+      {"id": "calyx_l", "shape": "oval", "parent": "persimmon_group", "pos": [-20, -24, 10], "size": [20, 8, 14], "rot": [16, 0, -22], "mat": "leaf", "color": "#3d7a34"},
+      {"id": "calyx_r", "shape": "oval", "parent": "persimmon_group", "pos": [20, -24, 10], "size": [20, 8, 14], "rot": [16, 0, 22], "mat": "leaf", "color": "#3d7a34"},
+      {"id": "calyx_c", "shape": "oval", "parent": "persimmon_group", "pos": [0, -26, 16], "size": [16, 8, 18], "rot": [22, 0, 0], "mat": "leaf", "color": "#4a8c3e"},
+      {"id": "calyx_stem", "shape": "cyl", "parent": "persimmon_group", "pos": [0, -34, 8], "size": [4.5, 6, 10], "mat": "wood", "color": "#6e4628"},
+      {"id": "soft_heart", "shape": "heart", "pos": [936, 308, 46], "size": [24], "mat": "glow", "color": "#ff8a75", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 288,
+      "char": "蕉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "下拉剥香蕉",
+      "verb": "slide",
+      "goal": {
+        "node": "banana_peel_front",
+        "axis": "down",
+        "dist": 96,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "peel_left", "prop": "rotate", "to": [0, 0, -68]},
+          {"target": "peel_right", "prop": "rotate", "to": [0, 0, 68]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "banana_peel_front", "to": [340, 434, 42], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "banana_peel_front", "to": [1.06, 0.42, 1.0], "dur": 0.28},
+        {"op": "rotate", "target": "peel_left", "to": [0, 0, -68], "dur": 0.28, "ease": "bounce"},
+        {"op": "rotate", "target": "peel_right", "to": [0, 0, 68], "dur": 0.28, "ease": "bounce"},
+        {"op": "tint", "target": "banana_flesh_hi", "color": "#fff8d6", "glow": 0.35, "dur": 0.3},
+        {"op": "burst", "target": "banana_flesh_hi", "style": "spark"}
+      ]
+    },
+    {
+      "card": 289,
+      "char": "橙",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧橙子榨果汁",
+      "verb": "dial",
+      "goal": {
+        "node": "orange_half",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "orange_juice", "prop": "scale", "to": [1.0, 1.06, 0.72]},
+          {"target": "orange_juice", "prop": "move", "to": [538, 414, 22]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "orange_half", "to": [0, 0, 45], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "orange_juice", "to": [1.0, 1.1, 0.72], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "orange_juice", "to": [538, 412, 22], "dur": 0.35},
+        {"op": "show", "target": "orange_drop", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "seg_pt_1", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "seg_pt_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "seg_pt_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "juicer_base", "style": "drop"}
+      ]
+    },
+    {
+      "card": 290,
+      "char": "橘",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划开分橘子瓣",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["seg_pt_1", "seg_pt_2", "seg_pt_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "move", "target": "tang_seg_l", "to": [696, 412, 34], "arc": 18, "dur": 0.34, "ease": "bounce"},
+        {"op": "rotate", "target": "tang_seg_l", "to": [0, 0, -48], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "tang_seg_m", "to": [748, 396, 38], "arc": 16, "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "tang_seg_r", "to": [800, 412, 34], "arc": 18, "dur": 0.34, "ease": "bounce"},
+        {"op": "rotate", "target": "tang_seg_r", "to": [0, 0, 48], "dur": 0.34, "ease": "bounce"},
+        {"op": "tint", "target": "persimmon_body", "color": "#f76d38", "glow": 0.35, "dur": 0.35},
+        {"op": "burst", "target": "tang_seg_m", "style": "spark"}
+      ]
+    },
+    {
+      "card": 291,
+      "char": "柿",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻轻按软软的柿子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["persimmon_group"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "scale", "target": "persimmon_group", "to": [1.22, 0.76, 1.14], "dur": 0.22, "ease": "bounce"},
+        {"op": "tint", "target": "persimmon_body", "color": "#fa7440", "glow": 0.4, "dur": 0.22}
+      ],
+      "effects": [
+        {"op": "scale", "target": "persimmon_group", "to": [1.16, 0.88, 1.1], "dur": 0.34, "ease": "bounce"},
+        {"op": "anim", "target": "persimmon_group", "loop": "pulse", "amp": 0.1, "speed": 2.6},
+        {"op": "show", "target": "soft_heart", "pop": true, "dur": 0.32},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "persimmon_group", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "complete",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "orange_drop", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "soft_heart", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tang_seg_m", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 121,
+  "title": "麦穗弯弯",
+  "letters": "掰玉麦穗",
+  "backdrop": "land13",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f5be3e",
+    "secondary": "#68b54c",
+    "accent": "#ffd84d",
+    "ground": "#c48247",
+    "sky": "#f6e1ad"
+  },
+  "summary": "先掰开绿叶露出整齐玉米粒，划亮后在旁边土垄种上小麦并轻点麦穗点头。",
+  "stage": {
+    "nodes": [
+      {"id": "corn_stand", "shape": "box", "pos": [410, 514, -6], "size": [270, 72, 132], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "corn_dish", "shape": "cyl", "pos": [410, 474, 16], "size": [74, 80, 18], "mat": "biscuit", "color": "$sky", "shadow": true},
+      {"id": "corn_base", "shape": "cyl", "pos": [410, 454, 20], "size": [24, 30, 32], "mat": "leaf", "color": "#569840"},
+      {"id": "husk_back", "shape": "oval", "pos": [410, 368, 0], "size": [56, 78, 22], "mat": "leaf", "color": "#4f943c"},
+      {"id": "corn_cob", "shape": "oval", "pos": [410, 334, 20], "size": [44, 108, 30], "mat": "gummy", "color": "#f8ca3e", "shadow": true},
+      {"id": "corn_silk", "shape": "cone", "pos": [410, 212, 18], "size": [18, 32], "mat": "gold", "color": "#e8a43a"},
+      {"id": "husk_left", "shape": "group", "pos": [368, 394, 44], "rot": [0, 0, 8]},
+      {"id": "husk_l_body", "shape": "oval", "parent": "husk_left", "pos": [0, -10, 0], "size": [24, 70, 12], "mat": "leaf", "color": "#64b048"},
+      {"id": "husk_l_tip", "shape": "cone", "parent": "husk_left", "pos": [2, -88, 1], "size": [18, 42], "rot": [0, 0, 8], "mat": "leaf", "color": "#76c254"},
+      {"id": "husk_right", "shape": "group", "pos": [452, 394, 48], "rot": [0, 0, -8]},
+      {"id": "husk_r_body", "shape": "oval", "parent": "husk_right", "pos": [0, -10, 0], "size": [24, 70, 12], "mat": "leaf", "color": "$secondary"},
+      {"id": "husk_r_tip", "shape": "cone", "parent": "husk_right", "pos": [-2, -88, 1], "size": [18, 42], "rot": [0, 0, -8], "mat": "leaf", "color": "#7ec95a"},
+      {"id": "kernel_top", "shape": "box", "pos": [410, 252, 36], "size": [48, 22, 18], "bevel": 7, "mat": "gummy", "color": "#ffdc54", "visible": false},
+      {"id": "kernel_mid", "shape": "box", "pos": [410, 334, 46], "size": [66, 26, 22], "bevel": 9, "mat": "gummy", "color": "#ffe466", "visible": false},
+      {"id": "kernel_bot", "shape": "box", "pos": [410, 416, 36], "size": [48, 22, 18], "bevel": 7, "mat": "gummy", "color": "#ffdc54", "visible": false},
+      {"id": "field_frame", "shape": "box", "pos": [785, 514, -8], "size": [470, 72, 134], "bevel": 14, "mat": "wood", "color": "#be7b42", "shadow": true},
+      {"id": "field_soil", "shape": "box", "pos": [785, 474, -4], "size": [438, 26, 110], "bevel": 10, "mat": "biscuit", "color": "#8f5934"},
+      {"id": "soil_mound_l", "shape": "oval", "pos": [775, 460, 8], "size": [68, 22, 34], "mat": "biscuit", "color": "#9f673e"},
+      {"id": "soil_mound_r", "shape": "oval", "pos": [925, 460, 8], "size": [68, 22, 34], "mat": "biscuit", "color": "#9f673e"},
+      {"id": "seed_box", "shape": "box", "pos": [621, 464, 24], "size": [142, 24, 66], "bevel": 8, "mat": "wood", "color": "#d99a5b", "shadow": true},
+      {"id": "plot_slot_1", "shape": "torus", "pos": [775, 450, 46], "size": [30, 38], "rot": [74, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "plot_slot_2", "shape": "torus", "pos": [925, 450, 46], "size": [30, 38], "rot": [74, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "wheat_pack_1", "shape": "group", "pos": [572, 430, 62], "visible": false, "shadow": true},
+      {"id": "pack1_bag", "shape": "oval", "parent": "wheat_pack_1", "pos": [0, 8, 0], "size": [26, 26, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "pack1_sprout", "shape": "cone", "parent": "wheat_pack_1", "pos": [0, -24, 4], "size": [15, 32], "mat": "leaf", "color": "#72be4c"},
+      {"id": "wheat_pack_2", "shape": "group", "pos": [670, 430, 62], "visible": false, "shadow": true},
+      {"id": "pack2_bag", "shape": "oval", "parent": "wheat_pack_2", "pos": [0, 8, 0], "size": [26, 26, 20], "mat": "biscuit", "color": "$sky"},
+      {"id": "pack2_sprout", "shape": "cone", "parent": "wheat_pack_2", "pos": [0, -24, 4], "size": [15, 32], "mat": "leaf", "color": "#72be4c"},
+      {"id": "ear_left", "shape": "group", "pos": [775, 454, 34], "visible": false},
+      {"id": "ear_l_stem", "shape": "capsule", "parent": "ear_left", "pos": [0, -56, 0], "size": [7, 118], "mat": "leaf", "color": "#7eb346"},
+      {"id": "ear_l_leaf", "shape": "cone", "parent": "ear_left", "pos": [-22, -48, 2], "size": [12, 54], "rot": [0, 0, -48], "mat": "leaf", "color": "#65a844"},
+      {"id": "ear_l_head", "shape": "oval", "parent": "ear_left", "pos": [-6, -124, 6], "size": [24, 46, 20], "rot": [0, 0, -12], "mat": "gold", "color": "$primary"},
+      {"id": "ear_l_tip", "shape": "oval", "parent": "ear_left", "pos": [-20, -158, 8], "size": [14, 24, 14], "rot": [0, 0, -26], "mat": "gold", "color": "#ffd452"},
+      {"id": "ear_right", "shape": "group", "pos": [925, 454, 34], "visible": false},
+      {"id": "ear_r_stem", "shape": "capsule", "parent": "ear_right", "pos": [0, -56, 0], "size": [7, 118], "mat": "leaf", "color": "#7eb346"},
+      {"id": "ear_r_leaf", "shape": "cone", "parent": "ear_right", "pos": [22, -48, 2], "size": [12, 54], "rot": [0, 0, 48], "mat": "leaf", "color": "#65a844"},
+      {"id": "ear_r_head", "shape": "oval", "parent": "ear_right", "pos": [-6, -124, 6], "size": [24, 46, 20], "rot": [0, 0, -12], "mat": "gold", "color": "$primary"},
+      {"id": "ear_r_tip", "shape": "oval", "parent": "ear_right", "pos": [-20, -158, 8], "size": [14, 24, 14], "rot": [0, 0, -26], "mat": "gold", "color": "#ffd452"},
+      {"id": "wheat_pic", "shape": "card", "pos": [635, 205, -28], "size": [128, 96], "tex": "illus", "card": 487, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 484,
+      "char": "掰",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "掰开绿绿的玉米叶",
+      "verb": "dial",
+      "goal": {
+        "node": "husk_right",
+        "axis": "z",
+        "from_deg": -8,
+        "to_deg": 56,
+        "steps": 2,
+        "hit_r": 118,
+        "follow": [
+          {"target": "husk_left", "prop": "rotate", "to": [0, 0, -56]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "husk_right", "to": [0, 0, 56], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "husk_left", "to": [0, 0, -56], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "kernel_top", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "kernel_mid", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "kernel_bot", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "corn_cob", "style": "spark"}
+      ]
+    },
+    {
+      "card": 485,
+      "char": "玉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过整齐的玉米粒",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["kernel_top", "kernel_mid", "kernel_bot"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe156"
+      },
+      "effects": [
+        {"op": "scale", "target": "corn_cob", "to": [1.08, 1.06, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "wheat_pack_1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "wheat_pack_2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "plot_slot_1", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "plot_slot_2", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "burst", "target": "kernel_mid", "style": "star"}
+      ]
+    },
+    {
+      "card": 486,
+      "char": "麦",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "种好旁边的小麦",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "wheat_pack_1", "to": "plot_slot_1", "snap_r": 100, "hide_on_drop": true},
+          {"node": "wheat_pack_2", "to": "plot_slot_2", "snap_r": 100, "hide_on_drop": true}
+        ],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "hide", "target": "plot_slot_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "plot_slot_2", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "ear_left", "pop": true, "dur": 0.38, "delay": 0.1},
+        {"op": "show", "target": "ear_right", "pop": true, "dur": 0.38, "delay": 0.18},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "ear_left", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 487,
+      "char": "穗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一下让麦穗点点头",
+      "verb": "tap",
+      "goal": {
+        "targets": ["ear_l_head", "ear_r_head"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "rotate", "target": "ear_left", "to": [0, 0, -24], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "ear_right", "to": [0, 0, -22], "dur": 0.35, "delay": 0.08, "ease": "out"},
+        {"op": "anim", "target": "ear_left", "loop": "sway", "amp": 5.0, "speed": 2.4},
+        {"op": "anim", "target": "ear_right", "loop": "sway", "amp": 5.0, "speed": 2.6},
+        {"op": "show", "target": "wheat_pic", "pop": true, "dur": 0.4, "delay": 0.18},
+        {"op": "burst", "target": "ear_r_head", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "corn_cob", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "wheat_pic", "style": "flower"}
+    ]
+  }
+}

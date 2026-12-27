@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 145,
+  "title": "墨香小屋",
+  "letters": "蘸墨砚章",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#d94f43",
+    "secondary": "#548a73",
+    "accent": "#f5c451",
+    "ground": "#c98a52",
+    "sky": "#fffdf6"
+  },
+  "summary": "温暖书案上立着画卷与笔架，毛笔蘸墨画竹、磨砚生香，最后盖下朱砂红印章。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_top", "shape": "box", "pos": [640, 470, -14], "size": [640, 30, 128], "bevel": 9, "mat": "wood", "color": "#d99d62", "shadow": true},
+      {"id": "desk_leg_l", "shape": "box", "pos": [376, 499, -22], "size": [30, 56, 68], "bevel": 6, "mat": "wood", "color": "#9e6136", "shadow": true},
+      {"id": "desk_leg_r", "shape": "box", "pos": [904, 499, -22], "size": [30, 56, 68], "bevel": 6, "mat": "wood", "color": "#9e6136", "shadow": true},
+      {"id": "scroll_stand", "shape": "group", "pos": [516, 304, -44], "shadow": true},
+      {"id": "scroll_foot", "shape": "box", "parent": "scroll_stand", "pos": [0, 146, 2], "size": [364, 16, 46], "bevel": 5, "mat": "wood", "color": "#9a5d36"},
+      {"id": "scroll_post_l", "shape": "cyl", "parent": "scroll_stand", "pos": [-166, 8, 6], "size": [11, 12, 266], "mat": "wood", "color": "#8c4d30"},
+      {"id": "scroll_post_r", "shape": "cyl", "parent": "scroll_stand", "pos": [166, 8, 6], "size": [11, 12, 266], "mat": "wood", "color": "#8c4d30"},
+      {"id": "scroll_top_bar", "shape": "box", "parent": "scroll_stand", "pos": [0, -118, 6], "size": [358, 16, 22], "bevel": 5, "mat": "wood", "color": "#a8643c"},
+      {"id": "scroll_bot_bar", "shape": "box", "parent": "scroll_stand", "pos": [0, 108, 6], "size": [346, 14, 20], "bevel": 4, "mat": "wood", "color": "#a8643c"},
+      {"id": "scroll_cotton", "shape": "box", "parent": "scroll_stand", "pos": [0, -5, 2], "size": [322, 214, 10], "bevel": 3, "mat": "biscuit", "color": "$sky"},
+      {"id": "ink_dot_1", "shape": "oval", "pos": [424, 354, -18], "size": [16, 16, 10], "mat": "glow", "color": "#6f8fa3", "visible": false},
+      {"id": "ink_dot_2", "shape": "oval", "pos": [516, 298, -18], "size": [16, 16, 10], "mat": "glow", "color": "#6f8fa3", "visible": false},
+      {"id": "ink_dot_3", "shape": "oval", "pos": [608, 242, -18], "size": [16, 16, 10], "mat": "glow", "color": "#6f8fa3", "visible": false},
+      {"id": "bamboo_art", "shape": "group", "pos": [516, 298, -28], "visible": false},
+      {"id": "bamboo_stem", "shape": "capsule", "parent": "bamboo_art", "pos": [0, 2, 0], "size": [6, 162], "rot": [0, 0, 28], "mat": "gummy", "color": "#2f3d4c"},
+      {"id": "bamboo_leaf_a", "shape": "oval", "parent": "bamboo_art", "pos": [-42, 18, 4], "size": [30, 9, 4], "rot": [0, 0, -32], "mat": "gummy", "color": "#364a5c"},
+      {"id": "bamboo_leaf_b", "shape": "oval", "parent": "bamboo_art", "pos": [40, -24, 4], "size": [32, 9, 4], "rot": [0, 0, 22], "mat": "gummy", "color": "#364a5c"},
+      {"id": "brush_rack", "shape": "group", "pos": [856, 326, -46], "shadow": true},
+      {"id": "rack_base", "shape": "box", "parent": "brush_rack", "pos": [0, 124, 0], "size": [152, 18, 46], "bevel": 6, "mat": "wood", "color": "#8f5634"},
+      {"id": "rack_post_l", "shape": "cyl", "parent": "brush_rack", "pos": [-58, 22, 0], "size": [8, 9, 200], "mat": "leaf", "color": "$secondary"},
+      {"id": "rack_post_r", "shape": "cyl", "parent": "brush_rack", "pos": [58, 22, 0], "size": [8, 9, 200], "mat": "leaf", "color": "$secondary"},
+      {"id": "rack_bar", "shape": "capsule", "parent": "brush_rack", "pos": [0, -76, 0], "size": [8, 152], "rot": [0, 0, 90], "mat": "leaf", "color": "#699e85"},
+      {"id": "brush_rig", "shape": "group", "pos": [856, 306, -26], "rot": [0, 0, 8]},
+      {"id": "brush_handle", "shape": "capsule", "parent": "brush_rig", "pos": [0, -14, 0], "size": [9, 86], "mat": "wood", "color": "#d99d5e"},
+      {"id": "brush_ferrule", "shape": "cyl", "parent": "brush_rig", "pos": [0, 32, 0], "size": [10, 11, 16], "mat": "gold", "color": "$accent"},
+      {"id": "brush_tip", "shape": "cone", "parent": "brush_rig", "pos": [0, 56, 0], "size": [12, 34], "rot": [0, 0, 180], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "inkstone", "shape": "box", "pos": [838, 440, 22], "size": [160, 32, 74], "bevel": 10, "mat": "wood", "color": "#4d566b", "shadow": true},
+      {"id": "ink_pool", "shape": "oval", "pos": [832, 426, 26], "size": [52, 10, 24], "mat": "slot", "color": "#242938"},
+      {"id": "ink_sheen", "shape": "oval", "pos": [832, 424, 30], "size": [42, 7, 18], "mat": "glow", "color": "#3d4e78", "visible": false},
+      {"id": "ink_stick", "shape": "group", "pos": [892, 393, 28], "rot": [0, 0, -18]},
+      {"id": "stick_body", "shape": "cyl", "parent": "ink_stick", "pos": [0, 0, 0], "size": [12, 13, 62], "mat": "gummy", "color": "#333952"},
+      {"id": "stick_band", "shape": "cyl", "parent": "ink_stick", "pos": [0, -16, 0], "size": [13, 13, 9], "mat": "gold", "color": "$accent"},
+      {"id": "ink_steam", "shape": "oval", "pos": [832, 356, 38], "size": [26, 18, 12], "mat": "frost", "color": "#dce8f5", "visible": false},
+      {"id": "pad_box", "shape": "cyl", "pos": [378, 442, 24], "size": [36, 40, 28], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "pad_ink", "shape": "oval", "pos": [378, 428, 26], "size": [28, 9, 22], "mat": "gummy", "color": "#e84438"},
+      {"id": "seal_rig", "shape": "group", "pos": [498, 434, 26], "shadow": true},
+      {"id": "seal_base", "shape": "box", "parent": "seal_rig", "pos": [0, 6, 0], "size": [42, 34, 40], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "seal_knob", "shape": "oval", "parent": "seal_rig", "pos": [0, -24, 0], "size": [16, 17, 16], "mat": "gold", "color": "$accent"},
+      {"id": "seal_mark", "shape": "box", "pos": [408, 354, -28], "size": [34, 34, 6], "bevel": 2, "mat": "gummy", "color": "#e04338", "visible": false},
+      {"id": "seal_heart", "shape": "heart", "pos": [408, 354, -22], "size": [11], "mat": "gold", "color": "#fff3d4", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [662, 368, 60], "size": [128, 96], "tex": "illus", "card": 583, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 580,
+      "char": "蘸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "用毛笔蘸点墨",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "brush_rig", "to": "ink_pool", "snap_r": 108, "drop_offset": [0, -34, 20]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "brush_rig", "to": [644, 246, 44], "arc": 56, "dur": 0.48, "ease": "out"},
+        {"op": "rotate", "target": "brush_rig", "to": [0, 0, 26], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "brush_tip", "color": "#32364c", "glow": 0.22, "dur": 0.3},
+        {"op": "scale", "target": "ink_pool", "to": [1.08, 1.08, 1.0], "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "ink_dot_1", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "show", "target": "ink_dot_2", "pop": true, "dur": 0.25, "delay": 0.22},
+        {"op": "show", "target": "ink_dot_3", "pop": true, "dur": 0.25, "delay": 0.3},
+        {"op": "burst", "target": "ink_pool", "style": "drop"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 581,
+      "char": "墨",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过宣纸画墨竹",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["ink_dot_1", "ink_dot_2", "ink_dot_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "each_effects": [
+        {"op": "scale", "target": "brush_rig", "to": [1.08, 1.08, 1.08], "dur": 0.15, "ease": "bounce"}
+      ],
+      "effects": [
+        {"op": "show", "target": "bamboo_art", "pop": true, "dur": 0.4},
+        {"op": "move", "target": "brush_rig", "to": [856, 306, -26], "arc": 48, "dur": 0.45, "ease": "out"},
+        {"op": "rotate", "target": "brush_rig", "to": [0, 0, 8], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "ink_stick", "to": [832, 394, 30], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "ink_sheen", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "bamboo_art", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 582,
+      "char": "砚",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "在砚台里转转墨条",
+      "verb": "dial",
+      "goal": {
+        "node": "ink_stick",
+        "axis": "z",
+        "from_deg": -18,
+        "to_deg": 62,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "ink_pool", "prop": "scale", "to": [1.14, 1.14, 1.0]},
+          {"target": "ink_sheen", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "ink_stick", "to": [0, 0, 62], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "ink_sheen", "color": "#44527a", "glow": 0.95, "dur": 0.35},
+        {"op": "show", "target": "ink_steam", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "ink_steam", "loop": "bob", "amp": 8.0, "speed": 1.8},
+        {"op": "move", "target": "seal_rig", "to": [438, 428, 42], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "burst", "target": "ink_sheen", "style": "steam"}
+      ]
+    },
+    {
+      "card": 583,
+      "char": "章",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点盖上红章",
+      "verb": "tap",
+      "goal": {
+        "targets": ["seal_rig"],
+        "taps_each": 1,
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "move", "target": "seal_rig", "to": [408, 344, 44], "arc": 64, "dur": 0.42, "ease": "bounce"},
+        {"op": "show", "target": "seal_mark", "pop": true, "dur": 0.3, "delay": 0.32},
+        {"op": "show", "target": "seal_heart", "pop": true, "dur": 0.3, "delay": 0.36},
+        {"op": "move", "target": "seal_rig", "to": [498, 434, 26], "arc": 44, "dur": 0.4, "delay": 0.5, "ease": "out"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.45},
+        {"op": "burst", "target": "seal_mark", "style": "star", "delay": 0.35},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bamboo_art", "loop": "sway", "amp": 4.0, "speed": 2.0},
+      {"op": "anim", "target": "seal_heart", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

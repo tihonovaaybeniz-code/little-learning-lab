@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 276,
+  "title": "针线盒",
+  "letters": "统俗针绣",
+  "backdrop": "desk",
+  "mood": "festival",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e24b45",
+    "secondary": "#ff85ab",
+    "accent": "#ffd050",
+    "ground": "#9c5138",
+    "sky": "#f7ebd4"
+  },
+  "summary": "点亮落地挂架红灯笼、挂起针插与玉饰、拉开木质针线屉并在绣绷绣出桃花。",
+  "stage": {
+    "nodes": [
+      {"id": "stand_l", "shape": "cyl", "pos": [330, 369, -48], "size": [10, 16, 374], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "arm_l", "shape": "capsule", "pos": [348, 184, -44], "size": [6, 54], "rot": [0, 0, 90], "mat": "wood", "color": "#b86846"},
+      {"id": "stand_r", "shape": "cyl", "pos": [940, 369, -48], "size": [10, 16, 374], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "arm_r", "shape": "capsule", "pos": [922, 184, -44], "size": [6, 54], "rot": [0, 0, 90], "mat": "wood", "color": "#b86846"},
+      {"id": "lantern_l", "shape": "group", "pos": [364, 224, -40]},
+      {"id": "lan_l_cap", "shape": "cyl", "parent": "lantern_l", "pos": [0, -34, 0], "size": [16, 20, 14], "mat": "gold", "color": "$accent"},
+      {"id": "lan_l_body", "shape": "oval", "parent": "lantern_l", "pos": [0, 0, 0], "size": [38, 33, 33], "mat": "gummy", "color": "$primary"},
+      {"id": "lan_l_tassel", "shape": "cone", "parent": "lantern_l", "pos": [0, 46, 0], "size": [10, 28], "mat": "gold", "color": "#ffbb33"},
+      {"id": "lantern_r", "shape": "group", "pos": [906, 224, -40]},
+      {"id": "lan_r_cap", "shape": "cyl", "parent": "lantern_r", "pos": [0, -34, 0], "size": [16, 20, 14], "mat": "gold", "color": "$accent"},
+      {"id": "lan_r_body", "shape": "oval", "parent": "lantern_r", "pos": [0, 0, 0], "size": [38, 33, 33], "mat": "gummy", "color": "$primary"},
+      {"id": "lan_r_tassel", "shape": "cone", "parent": "lantern_r", "pos": [0, 46, 0], "size": [10, 28], "mat": "gold", "color": "#ffbb33"},
+      {"id": "rack_post", "shape": "cyl", "pos": [590, 412, -26], "size": [11, 24, 288], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "custom_rack", "shape": "box", "pos": [590, 268, -26], "size": [198, 16, 22], "bevel": 5, "mat": "wood", "color": "#b86846"},
+      {"id": "hook_l", "shape": "torus", "pos": [535, 286, -22], "size": [8, 22], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "hook_r", "shape": "torus", "pos": [645, 286, -22], "size": [8, 22], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "sewing_chest", "shape": "box", "pos": [392, 500, 4], "size": [176, 112, 72], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "decor_spool", "shape": "cyl", "pos": [348, 428, 10], "size": [16, 16, 32], "mat": "gummy", "color": "#4ab8a1"},
+      {"id": "drawer_tray", "shape": "group", "pos": [400, 504, 34]},
+      {"id": "drawer_face", "shape": "box", "parent": "drawer_tray", "pos": [0, 0, 0], "size": [142, 52, 32], "bevel": 8, "mat": "wood", "color": "#be6a48"},
+      {"id": "drawer_knob", "shape": "oval", "parent": "drawer_tray", "pos": [24, 0, 19], "size": [13, 13, 11], "mat": "gold", "color": "$accent"},
+      {"id": "thread_spool", "shape": "cyl", "pos": [536, 476, 42], "size": [17, 17, 40], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "gold_shuttle", "shape": "capsule", "pos": [590, 482, 44], "size": [9, 52], "rot": [0, 0, 62], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "sachet_charm", "shape": "group", "pos": [535, 530, 42], "shadow": true},
+      {"id": "sachet_bag", "shape": "oval", "parent": "sachet_charm", "pos": [0, 2, 0], "size": [28, 24, 24], "mat": "gummy", "color": "#ef5e68"},
+      {"id": "safety_pin", "shape": "capsule", "parent": "sachet_charm", "pos": [14, -14, 14], "size": [3, 22], "rot": [0, 0, 38], "mat": "gold", "color": "#f2e5c6"},
+      {"id": "sachet_knot", "shape": "heart", "parent": "sachet_charm", "pos": [0, -24, 2], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "ruyi_charm", "shape": "group", "pos": [655, 528, 42], "shadow": true},
+      {"id": "ruyi_body", "shape": "oval", "parent": "ruyi_charm", "pos": [0, 2, 0], "size": [26, 26, 12], "mat": "gummy", "color": "#43b599"},
+      {"id": "ruyi_star", "shape": "star", "parent": "ruyi_charm", "pos": [0, 2, 10], "size": [15, 15, 7], "mat": "gold", "color": "$accent"},
+      {"id": "hoop_stand", "shape": "cyl", "pos": [835, 520, 0], "size": [16, 44, 72], "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "hoop_ring", "shape": "torus", "pos": [835, 396, 12], "size": [88, 102], "rot": [90, 0, 0], "mat": "wood", "color": "#e2b26e"},
+      {"id": "hoop_screw", "shape": "box", "pos": [835, 294, 12], "size": [22, 16, 16], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "hoop_cloth", "shape": "cyl", "pos": [835, 396, 4], "size": [90, 90, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "$sky"},
+      {"id": "hoop_lace", "shape": "torus", "pos": [835, 396, 12], "size": [68, 74], "rot": [90, 0, 0], "mat": "gummy", "color": "#f4b8a8"},
+      {"id": "stitch_a", "shape": "star", "pos": [835, 338, 28], "size": [15, 15, 8], "mat": "glow", "color": "#ffbcd1", "visible": false},
+      {"id": "stitch_b", "shape": "star", "pos": [782, 424, 28], "size": [15, 15, 8], "mat": "glow", "color": "#ffbcd1", "visible": false},
+      {"id": "stitch_c", "shape": "star", "pos": [888, 424, 28], "size": [15, 15, 8], "mat": "glow", "color": "#ffbcd1", "visible": false},
+      {"id": "blossom_flower", "shape": "group", "pos": [835, 396, 38], "visible": false},
+      {"id": "petal_h", "shape": "oval", "parent": "blossom_flower", "pos": [0, 0, 0], "size": [40, 26, 10], "mat": "gummy", "color": "$secondary"},
+      {"id": "petal_v", "shape": "oval", "parent": "blossom_flower", "pos": [0, 0, 2], "size": [26, 40, 10], "mat": "gummy", "color": "#ff739e"},
+      {"id": "flower_core", "shape": "oval", "parent": "blossom_flower", "pos": [0, 0, 10], "size": [17, 17, 13], "mat": "glow", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1104,
+      "char": "统",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "点亮红灯笼",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lantern_l", "lantern_r"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "burst", "target": "custom_rack", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "lan_l_body", "color": "#ff6a4f", "glow": 1.0, "dur": 0.35},
+        {"op": "tint", "target": "lan_r_body", "color": "#ff6a4f", "glow": 1.0, "dur": 0.35},
+        {"op": "anim", "target": "lantern_l", "loop": "sway", "amp": 6.0, "speed": 2.2},
+        {"op": "anim", "target": "lantern_r", "loop": "sway", "amp": 6.0, "speed": 2.2},
+        {"op": "show", "target": "hook_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "hook_r", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "custom_rack", "style": "star"}
+      ]
+    },
+    {
+      "card": 1105,
+      "char": "俗",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "挂上习俗小挂饰",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "sachet_charm", "to": "hook_l", "snap_r": 106, "drop_offset": [0, 40, 4]},
+          {"node": "ruyi_charm", "to": "hook_r", "snap_r": 106, "drop_offset": [0, 40, 4]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "sachet_charm", "to": [535, 326, -18], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "ruyi_charm", "to": [645, 326, -18], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "sachet_charm", "loop": "sway", "amp": 5.0, "speed": 2.0},
+        {"op": "anim", "target": "ruyi_charm", "loop": "sway", "amp": 5.0, "speed": 2.2},
+        {"op": "tint", "target": "drawer_knob", "color": "#ffea75", "glow": 1.1, "dur": 0.35},
+        {"op": "burst", "target": "custom_rack", "style": "flower"}
+      ]
+    },
+    {
+      "card": 1106,
+      "char": "针",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开针线抽屉",
+      "verb": "slide",
+      "goal": {
+        "node": "drawer_tray",
+        "axis": "right",
+        "dist": 145,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "hoop_ring", "prop": "glow", "to": 0.5}]
+      },
+      "effects": [
+        {"op": "move", "target": "drawer_tray", "to": [545, 504, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "thread_spool", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "gold_shuttle", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "stitch_a", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "stitch_b", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "stitch_c", "pop": true, "dur": 0.3, "delay": 0.3}
+      ]
+    },
+    {
+      "card": 1107,
+      "char": "绣",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划一划，绣出粉色桃花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["stitch_a", "stitch_b", "stitch_c"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ff85ad"
+      },
+      "effects": [
+        {"op": "move", "target": "gold_shuttle", "to": [736, 428, 54], "arc": 42, "dur": 0.4, "ease": "out"},
+        {"op": "rotate", "target": "gold_shuttle", "to": [0, 0, -28], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "blossom_flower", "pop": true, "dur": 0.45, "delay": 0.1},
+        {"op": "scale", "target": "blossom_flower", "to": [1.18, 1.18, 1.18], "dur": 0.4, "ease": "bounce", "delay": 0.15},
+        {"op": "anim", "target": "blossom_flower", "loop": "pulse", "amp": 0.1, "speed": 2.4},
+        {"op": "burst", "target": "blossom_flower", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "blossom_flower", "loop": "spin", "amp": 12.0, "speed": 1.2},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "blossom_flower", "style": "star"},
+      {"op": "burst", "target": "lantern_l", "style": "flower"}
+    ]
+  }
+}

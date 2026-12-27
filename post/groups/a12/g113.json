@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 113,
+  "title": "水盆实验",
+  "letters": "捧拾浮沉",
+  "backdrop": "land12",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#4cbce8",
+    "secondary": "#df8a44",
+    "accent": "#ffdc5c",
+    "ground": "#e3b67c",
+    "sky": "#b8e8fa"
+  },
+  "summary": "海边木台落地沙盒捧沙装桶、拾卵石放盆边、轻点木片浮水并推石沉底冒水泡。",
+  "stage": {
+    "nodes": [
+      {"id": "sandbox_base", "shape": "box", "pos": [375, 484, -26], "size": [226, 44, 104], "bevel": 10, "mat": "wood", "color": "#d49052", "shadow": true},
+      {"id": "sandbox_sand", "shape": "box", "pos": [375, 460, -20], "size": [206, 16, 82], "bevel": 6, "mat": "gummy", "color": "#fae3b0"},
+      {"id": "sandbox_mound", "shape": "oval", "pos": [368, 448, 8], "size": [92, 16, 36], "mat": "gummy", "color": "#f5d89e"},
+      {"id": "bucket_stand", "shape": "box", "pos": [368, 428, -28], "size": [84, 66, 46], "bevel": 8, "mat": "wood", "color": "#c98548", "shadow": true},
+      {"id": "sand_bucket", "shape": "group", "pos": [368, 364, -22], "shadow": true},
+      {"id": "bucket_body", "shape": "cyl", "parent": "sand_bucket", "pos": [0, 2, 0], "size": [34, 26, 62], "mat": "gummy", "color": "#ff7e6b"},
+      {"id": "bucket_rim", "shape": "cyl", "parent": "sand_bucket", "pos": [0, -30, 0], "size": [38, 36, 10], "mat": "gummy", "color": "$accent"},
+      {"id": "bucket_stripe", "shape": "cyl", "parent": "sand_bucket", "pos": [0, 4, 0], "size": [31, 29, 12], "mat": "gummy", "color": "#fff5dc"},
+      {"id": "shovel_stick", "shape": "capsule", "parent": "sand_bucket", "pos": [22, -40, -6], "size": [4.5, 46], "rot": [0, 0, 24], "mat": "wood", "color": "#df9e58"},
+      {"id": "sand_fill", "shape": "oval", "parent": "sand_bucket", "pos": [0, -34, 2], "size": [30, 14, 24], "mat": "wood", "color": "#e6b86a", "visible": false},
+      {"id": "sand_pile1", "shape": "cone", "pos": [286, 442, 30], "size": [24, 26], "mat": "wood", "color": "#d89c52"},
+      {"id": "sand_pile2", "shape": "cone", "pos": [368, 434, 28], "size": [26, 28], "mat": "wood", "color": "#cf9044"},
+      {"id": "sand_pile3", "shape": "cone", "pos": [452, 444, 30], "size": [24, 26], "mat": "wood", "color": "#d89c52"},
+      {"id": "center_table", "shape": "box", "pos": [648, 484, -26], "size": [272, 44, 108], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "basin_rig", "shape": "group", "pos": [648, 404, -6], "scale": [1.0, 1.0, 0.4], "shadow": true},
+      {"id": "basin_base", "shape": "cyl", "parent": "basin_rig", "pos": [0, 48, 0], "size": [116, 104, 20], "mat": "gummy", "color": "#4daed0"},
+      {"id": "basin_wall", "shape": "cyl", "parent": "basin_rig", "pos": [0, 4, 0], "size": [122, 112, 82], "mat": "frost", "color": "#9ae3fa"},
+      {"id": "basin_water", "shape": "cyl", "parent": "basin_rig", "pos": [0, 12, 0], "size": [110, 102, 56], "mat": "frost", "color": "$primary"},
+      {"id": "basin_rim", "shape": "torus", "parent": "basin_rig", "pos": [0, -38, 0], "size": [112, 128], "rot": [82, 0, 0], "mat": "gummy", "color": "#46a6ca"},
+      {"id": "drop_ledge", "shape": "box", "pos": [706, 358, -28], "size": [60, 12, 30], "bevel": 4, "mat": "wood", "color": "#d99858"},
+      {"id": "rim_slot", "shape": "torus", "pos": [706, 334, 14], "size": [24, 34], "rot": [80, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "right_stand", "shape": "box", "pos": [894, 484, -26], "size": [204, 44, 104], "bevel": 10, "mat": "wood", "color": "#e6c38c", "shadow": true},
+      {"id": "tray_right", "shape": "box", "pos": [894, 456, -8], "size": [184, 14, 84], "bevel": 6, "mat": "gummy", "color": "#fff4df", "shadow": true},
+      {"id": "wood_chip", "shape": "group", "pos": [842, 438, 22], "shadow": true},
+      {"id": "chip_board", "shape": "box", "parent": "wood_chip", "pos": [0, 4, 0], "size": [74, 14, 34], "bevel": 5, "mat": "wood", "color": "$secondary"},
+      {"id": "chip_grain", "shape": "box", "parent": "wood_chip", "pos": [0, -4, 4], "size": [54, 6, 20], "bevel": 2, "mat": "wood", "color": "#b86b32"},
+      {"id": "chip_leaf", "shape": "oval", "parent": "wood_chip", "pos": [18, -10, 10], "size": [12, 7, 8], "rot": [0, 0, -24], "mat": "leaf", "color": "#5ec970"},
+      {"id": "pebble_stone", "shape": "group", "pos": [942, 434, 24], "shadow": true},
+      {"id": "stone_body", "shape": "oval", "parent": "pebble_stone", "pos": [0, 0, 0], "size": [28, 21, 18], "mat": "gummy", "color": "#7e92a8"},
+      {"id": "stone_shine", "shape": "oval", "parent": "pebble_stone", "pos": [-8, -7, 13], "size": [8, 5, 4], "mat": "gummy", "color": "#cedce8"},
+      {"id": "sink_bub1", "shape": "oval", "pos": [702, 394, 46], "size": [11, 11, 11], "mat": "frost", "color": "#e0f9ff", "visible": false},
+      {"id": "sink_bub2", "shape": "oval", "pos": [722, 356, 48], "size": [14, 14, 14], "mat": "frost", "color": "#e0f9ff", "visible": false},
+      {"id": "float_star", "shape": "star", "pos": [592, 336, 36], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "lab_card", "shape": "card", "pos": [454, 214, -18], "size": [120, 90], "tex": "illus", "card": 454, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 452,
+      "char": "捧",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "捧起细沙装进小桶",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sand_pile1", "sand_pile2", "sand_pile3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "sand_fill", "pop": true, "dur": 0.4},
+        {"op": "scale", "target": "sand_bucket", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "rim_slot", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "sand_bucket", "style": "spark"}
+      ]
+    },
+    {
+      "card": 453,
+      "char": "拾",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拾起石头放到盆边",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "pebble_stone", "to": "rim_slot", "snap_r": 106}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "pebble_stone", "to": [706, 328, 14], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "rim_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "wood_chip", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "pebble_stone", "style": "star"}
+      ]
+    },
+    {
+      "card": 454,
+      "char": "浮",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点点木片，让它浮起来",
+      "verb": "tap",
+      "goal": {
+        "targets": ["wood_chip"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "wood_chip", "to": [592, 384, 14], "arc": 56, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "wood_chip", "loop": "bob", "amp": 6.0, "speed": 2.6},
+        {"op": "show", "target": "float_star", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "burst", "target": "wood_chip", "style": "drop"}
+      ]
+    },
+    {
+      "card": 455,
+      "char": "沉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推下石头沉到盆底",
+      "verb": "slide",
+      "goal": {
+        "node": "pebble_stone",
+        "axis": "down",
+        "dist": 92,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "basin_water", "prop": "scale", "to": [1.0, 1.12, 1.0]},
+          {"target": "wood_chip", "prop": "move", "to": [592, 376, 14]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "pebble_stone", "to": [706, 420, 14], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "basin_water", "to": [1.0, 1.12, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "wood_chip", "to": [592, 376, 14], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "sink_bub1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "sink_bub2", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "lab_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "pebble_stone", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sink_bub2", "loop": "bob", "amp": 6.5, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "lab_card", "style": "star"}
+    ]
+  }
+}

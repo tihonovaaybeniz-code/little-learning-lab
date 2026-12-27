@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 200,
+  "title": "打开书屋",
+  "letters": "书本页册",
+  "backdrop": "land21",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e86452",
+    "secondary": "#5b9bd5",
+    "accent": "#ffcb47",
+    "ground": "#d99a5b",
+    "sky": "#fff2d6"
+  },
+  "summary": "推开晨光书屋玻璃门，挑红书放到托架，翻开第一页唤醒动物画册。",
+  "stage": {
+    "nodes": [
+      {"id": "floor_deck", "shape": "box", "pos": [620, 488, -18], "size": [640, 36, 130], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bookhouse", "shape": "group", "pos": [460, 340, -10], "shadow": true},
+      {"id": "shelf_frame", "shape": "box", "parent": "bookhouse", "pos": [0, 0, -24], "size": [304, 260, 62], "bevel": 12, "mat": "wood", "color": "#d48c4e"},
+      {"id": "shelf_cavity", "shape": "box", "parent": "bookhouse", "pos": [0, 4, 2], "size": [274, 224, 16], "bevel": 5, "mat": "wood", "color": "#9e5c30"},
+      {"id": "shelf_mid", "shape": "box", "parent": "bookhouse", "pos": [0, 4, 10], "size": [274, 14, 34], "bevel": 4, "mat": "wood", "color": "#ebb87e"},
+      {"id": "door_rail_t", "shape": "box", "parent": "bookhouse", "pos": [0, -108, 38], "size": [284, 12, 24], "bevel": 4, "mat": "wood", "color": "#f0be82"},
+      {"id": "door_rail_b", "shape": "box", "parent": "bookhouse", "pos": [0, 116, 38], "size": [284, 14, 28], "bevel": 5, "mat": "wood", "color": "#f0be82"},
+      {"id": "roof_gable", "shape": "cone", "parent": "bookhouse", "pos": [0, -154, -22], "size": [142, 48], "mat": "wood", "color": "#f2c68c"},
+      {"id": "roof_l", "shape": "box", "parent": "bookhouse", "pos": [-74, -156, -12], "size": [178, 22, 82], "rot": [0, 0, -18], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "roof_r", "shape": "box", "parent": "bookhouse", "pos": [74, -156, -12], "size": [178, 22, 82], "rot": [0, 0, 18], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "roof_crest", "shape": "oval", "parent": "bookhouse", "pos": [0, -184, -6], "size": [16, 15, 15], "mat": "gold", "color": "$accent"},
+      {"id": "books_row_a", "shape": "group", "pos": [460, 306, 6]},
+      {"id": "book_blue", "shape": "box", "parent": "books_row_a", "pos": [-104, 0, 0], "size": [28, 60, 28], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "book_gold", "shape": "box", "parent": "books_row_a", "pos": [-72, 5, 2], "size": [26, 50, 28], "bevel": 5, "mat": "gummy", "color": "$accent"},
+      {"id": "book_mint", "shape": "box", "parent": "books_row_a", "pos": [-38, 1, 0], "size": [30, 58, 28], "bevel": 5, "mat": "leaf", "color": "#5ec488"},
+      {"id": "book_low_a", "shape": "box", "parent": "books_row_a", "pos": [-88, 112, 0], "size": [30, 58, 28], "bevel": 5, "mat": "gummy", "color": "#7bc4e8"},
+      {"id": "book_r_a", "shape": "box", "parent": "books_row_a", "pos": [72, 2, 0], "size": [28, 56, 28], "bevel": 5, "mat": "gummy", "color": "#f59ca8"},
+      {"id": "red_book", "shape": "group", "pos": [530, 412, 12], "visible": false, "shadow": true},
+      {"id": "red_cover", "shape": "box", "parent": "red_book", "pos": [0, 0, 0], "size": [52, 66, 20], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "red_spine", "shape": "capsule", "parent": "red_book", "pos": [-21, 0, 2], "size": [7, 62], "mat": "gold", "color": "$accent"},
+      {"id": "red_star", "shape": "star", "parent": "red_book", "pos": [4, -2, 13], "size": [14, 14, 6], "mat": "gold", "color": "$accent"},
+      {"id": "glass_door", "shape": "group", "pos": [530, 344, 32]},
+      {"id": "door_frame", "shape": "box", "parent": "glass_door", "pos": [0, 0, 0], "size": [134, 210, 14], "bevel": 5, "mat": "wood", "color": "#e8ae72"},
+      {"id": "door_glass", "shape": "box", "parent": "glass_door", "pos": [0, -2, 6], "size": [104, 174, 8], "bevel": 3, "mat": "frost", "color": "#d6f2ff"},
+      {"id": "door_knob", "shape": "oval", "parent": "glass_door", "pos": [58, 4, 14], "size": [11, 11, 11], "mat": "gold", "color": "$accent"},
+      {"id": "read_desk", "shape": "group", "pos": [792, 434, 4], "shadow": true},
+      {"id": "desk_top", "shape": "box", "parent": "read_desk", "pos": [0, -34, 0], "size": [264, 22, 114], "bevel": 8, "mat": "wood", "color": "#ebb77c"},
+      {"id": "desk_leg_l", "shape": "cyl", "parent": "read_desk", "pos": [-106, 6, 0], "size": [13, 15, 62], "mat": "wood", "color": "#c57c42"},
+      {"id": "desk_leg_r", "shape": "cyl", "parent": "read_desk", "pos": [106, 6, 0], "size": [13, 15, 62], "mat": "wood", "color": "#c57c42"},
+      {"id": "lamp_base", "shape": "cyl", "parent": "read_desk", "pos": [96, -52, -10], "size": [20, 26, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "lamp_stem", "shape": "cyl", "parent": "read_desk", "pos": [96, -86, -10], "size": [6, 7, 56], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_shade", "shape": "cyl", "parent": "read_desk", "pos": [96, -126, -10], "size": [24, 38, 38], "mat": "gummy", "color": "#ffe3a8"},
+      {"id": "lamp_glow", "shape": "oval", "parent": "read_desk", "pos": [96, -104, -6], "size": [14, 14, 14], "mat": "glow", "color": "$accent"},
+      {"id": "book_slot", "shape": "torus", "pos": [762, 378, 22], "size": [14, 42], "rot": [-72, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "open_book", "shape": "group", "pos": [762, 376, 32], "visible": false},
+      {"id": "book_base_l", "shape": "box", "parent": "open_book", "pos": [-48, 4, -4], "size": [92, 18, 68], "bevel": 6, "mat": "gummy", "color": "#fff5dc"},
+      {"id": "book_base_r", "shape": "box", "parent": "open_book", "pos": [48, 4, -4], "size": [92, 18, 68], "bevel": 6, "mat": "gummy", "color": "#fff5dc"},
+      {"id": "page_leaf", "shape": "group", "parent": "open_book", "pos": [0, -6, 12], "rot": [0, 0, -15]},
+      {"id": "page_sheet", "shape": "box", "parent": "page_leaf", "pos": [42, 0, 0], "size": [80, 8, 62], "bevel": 3, "mat": "gummy", "color": "#fffaf0"},
+      {"id": "page_tab", "shape": "heart", "parent": "page_leaf", "pos": [74, -6, 8], "size": [13], "mat": "gummy", "color": "$primary"},
+      {"id": "animal_album", "shape": "card", "pos": [762, 248, 44], "size": [140, 105], "tex": "illus", "card": 803, "visible": false},
+      {"id": "pop_star", "shape": "star", "pos": [664, 192, 48], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 800,
+      "char": "书",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开书屋玻璃门",
+      "verb": "slide",
+      "goal": {
+        "node": "glass_door",
+        "axis": "left",
+        "dist": 142,
+        "threshold": 0.52,
+        "hit_r": 90,
+        "follow": [{"target": "lamp_glow", "prop": "glow", "to": 1.15}]
+      },
+      "effects": [
+        {"op": "move", "target": "glass_door", "to": [388, 344, 32], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "red_book", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "books_row_a", "loop": "bob", "amp": 4.0, "speed": 2.0},
+        {"op": "tint", "target": "lamp_glow", "color": "#ffe67a", "glow": 1.15, "dur": 0.4},
+        {"op": "burst", "target": "red_book", "style": "spark"}
+      ]
+    },
+    {
+      "card": 801,
+      "char": "本",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把红色的书放到托架上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "red_book", "to": "book_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "red_book", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "book_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "open_book", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "open_book", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 802,
+      "char": "页",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "翻开书本的第一页",
+      "verb": "dial",
+      "goal": {
+        "node": "page_leaf",
+        "axis": "z",
+        "from_deg": -15,
+        "to_deg": -155,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [{"target": "lamp_glow", "prop": "glow", "to": 1.35}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "page_leaf", "to": [0, 0, -155], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "animal_album", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "pop_star", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "animal_album", "style": "flower"}
+      ]
+    },
+    {
+      "card": 803,
+      "char": "册",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮动物立体画册",
+      "verb": "tap",
+      "goal": {
+        "targets": ["animal_album"],
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "scale", "target": "animal_album", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "animal_album", "loop": "bob", "amp": 7.0, "speed": 2.2},
+        {"op": "anim", "target": "pop_star", "loop": "spin", "amp": 18.0, "speed": 2.5},
+        {"op": "burst", "target": "animal_album", "style": "heart"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_glow", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "open_book", "style": "star"}
+    ]
+  }
+}

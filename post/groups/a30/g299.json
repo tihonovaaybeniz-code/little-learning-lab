@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 299,
+  "title": "相约明天",
+  "letters": "未曾遇约",
+  "backdrop": "land30",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e04c5a",
+    "secondary": "#243b73",
+    "accent": "#f5be42",
+    "ground": "#b06d3e",
+    "sky": "#fff3dc"
+  },
+  "summary": "晚霞码头观景灯廊：点亮顶梁星座未来星、投递立体火漆信、转正木座花盘展相框、划亮四色心灯庆终章。",
+  "stage": {
+    "nodes": [
+      {"id": "arch_post_l", "shape": "cyl", "pos": [358, 356, -10], "size": [16, 24, 268], "mat": "wood", "color": "#c7834e", "shadow": true},
+      {"id": "arch_post_r", "shape": "cyl", "pos": [914, 356, -10], "size": [16, 24, 268], "mat": "wood", "color": "#c7834e", "shadow": true},
+      {"id": "arch_beam", "shape": "box", "pos": [636, 214, -8], "size": [620, 34, 60], "bevel": 8, "mat": "wood", "color": "$ground", "shadow": false},
+      {"id": "deck_plank", "shape": "box", "pos": [636, 482, -6], "size": [596, 32, 98], "bevel": 10, "mat": "wood", "color": "#a86438", "shadow": true},
+      {"id": "future_s1", "shape": "cyl", "pos": [476, 180, -4], "size": [24, 28, 34], "mat": "wood", "color": "#3d4c78", "shadow": false},
+      {"id": "fs1_star", "shape": "star", "parent": "future_s1", "pos": [0, -8, 22], "size": [26, 26, 12], "mat": "biscuit", "color": "#6f7ea8"},
+      {"id": "future_s2", "shape": "cyl", "pos": [636, 180, -4], "size": [24, 28, 34], "mat": "wood", "color": "#3d4c78", "shadow": false},
+      {"id": "fs2_star", "shape": "star", "parent": "future_s2", "pos": [0, -8, 22], "size": [26, 26, 12], "mat": "biscuit", "color": "#6f7ea8"},
+      {"id": "future_s3", "shape": "cyl", "pos": [796, 180, -4], "size": [24, 28, 34], "mat": "wood", "color": "#3d4c78", "shadow": false},
+      {"id": "fs3_star", "shape": "star", "parent": "future_s3", "pos": [0, -8, 22], "size": [26, 26, 12], "mat": "biscuit", "color": "#6f7ea8"},
+      {"id": "mb_body", "shape": "capsule", "pos": [804, 414, 6], "size": [38, 108], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "mb_mouth", "shape": "box", "pos": [804, 404, 42], "size": [48, 13, 8], "bevel": 3, "mat": "slot", "color": "#3d1e28", "shadow": false},
+      {"id": "mb_flag", "shape": "group", "pos": [842, 412, 12], "rot": [0, 0, 88], "shadow": false},
+      {"id": "mb_flag_pole", "shape": "capsule", "parent": "mb_flag", "pos": [0, -22, 0], "size": [4.5, 44], "mat": "gold", "color": "$accent"},
+      {"id": "mb_flag_vane", "shape": "box", "parent": "mb_flag", "pos": [12, -35, 2], "size": [22, 16, 8], "bevel": 3, "mat": "gummy", "color": "#f5be42"},
+      {"id": "past_letter", "shape": "group", "pos": [636, 433, 24], "shadow": true},
+      {"id": "letter_body", "shape": "box", "parent": "past_letter", "pos": [0, 0, 0], "size": [102, 66, 16], "bevel": 7, "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "letter_flap", "shape": "cone", "parent": "past_letter", "pos": [0, -14, 9], "size": [46, 36], "rot": [0, 0, 180], "scale": [1.0, 1.0, 0.22], "mat": "biscuit", "color": "#ebd4b2"},
+      {"id": "letter_seal", "shape": "heart", "parent": "past_letter", "pos": [0, 4, 14], "size": [15], "mat": "gummy", "color": "#e6455b"},
+      {"id": "memory_illus", "shape": "card", "pos": [636, 412, 14], "size": [116, 87], "tex": "illus", "card": 1198, "visible": false},
+      {"id": "dial_stand", "shape": "box", "pos": [468, 458, 10], "size": [86, 18, 46], "bevel": 6, "mat": "wood", "color": "#a36034", "shadow": true},
+      {"id": "dial_plate", "shape": "cyl", "pos": [468, 404, 8], "size": [48, 48, 12], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff6e2", "shadow": false},
+      {"id": "meet_dial", "shape": "group", "pos": [468, 404, 18], "rot": [0, 0, -45], "shadow": false},
+      {"id": "meet_ring", "shape": "torus", "parent": "meet_dial", "pos": [0, 0, 0], "size": [40, 52], "rot": [0, 0, 0], "mat": "gold", "color": "#e8b343"},
+      {"id": "meet_bar", "shape": "capsule", "parent": "meet_dial", "pos": [0, 0, 4], "size": [6, 98], "rot": [0, 0, 90], "mat": "wood", "color": "#c77d44"},
+      {"id": "meet_star_r", "shape": "star", "parent": "meet_dial", "pos": [46, 0, 9], "size": [15, 15, 9], "mat": "gummy", "color": "#3b8be0"},
+      {"id": "meet_heart", "shape": "heart", "parent": "meet_dial", "pos": [0, 0, 12], "size": [24], "scale": [0.78, 0.78, 0.78], "mat": "gummy", "color": "#e84a68"},
+      {"id": "lamp_frame_1", "shape": "box", "pos": [450, 278, 8], "size": [58, 52, 26], "bevel": 10, "mat": "frost", "color": "#e04b5a", "visible": false, "shadow": false},
+      {"id": "lamp_cord_1", "shape": "capsule", "parent": "lamp_frame_1", "pos": [0, -34, -6], "size": [5, 36], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_core_1", "shape": "heart", "parent": "lamp_frame_1", "pos": [0, 0, 13], "size": [25], "mat": "biscuit", "color": "#d8dfee"},
+      {"id": "lamp_frame_2", "shape": "box", "pos": [574, 278, 8], "size": [58, 52, 26], "bevel": 10, "mat": "frost", "color": "#3888d4", "visible": false, "shadow": false},
+      {"id": "lamp_cord_2", "shape": "capsule", "parent": "lamp_frame_2", "pos": [0, -34, -6], "size": [5, 36], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_core_2", "shape": "heart", "parent": "lamp_frame_2", "pos": [0, 0, 13], "size": [25], "mat": "biscuit", "color": "#d8dfee"},
+      {"id": "lamp_frame_3", "shape": "box", "pos": [698, 278, 8], "size": [58, 52, 26], "bevel": 10, "mat": "frost", "color": "#2fa886", "visible": false, "shadow": false},
+      {"id": "lamp_cord_3", "shape": "capsule", "parent": "lamp_frame_3", "pos": [0, -34, -6], "size": [5, 36], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_core_3", "shape": "heart", "parent": "lamp_frame_3", "pos": [0, 0, 13], "size": [25], "mat": "biscuit", "color": "#d8dfee"},
+      {"id": "lamp_frame_4", "shape": "box", "pos": [822, 278, 8], "size": [58, 52, 26], "bevel": 10, "mat": "frost", "color": "#d4529a", "visible": false, "shadow": false},
+      {"id": "lamp_cord_4", "shape": "capsule", "parent": "lamp_frame_4", "pos": [0, -34, -6], "size": [5, 36], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_core_4", "shape": "heart", "parent": "lamp_frame_4", "pos": [0, 0, 13], "size": [25], "mat": "biscuit", "color": "#d8dfee"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1196,
+      "char": "未",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮未来星",
+      "verb": "tap",
+      "goal": {
+        "targets": ["future_s1", "future_s2", "future_s3"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "effects": [
+        {"op": "tint", "target": "fs1_star", "color": "#ffe45e", "glow": 1.48, "dur": 0.32},
+        {"op": "tint", "target": "fs2_star", "color": "#ffe45e", "glow": 1.48, "dur": 0.32},
+        {"op": "tint", "target": "fs3_star", "color": "#ffe45e", "glow": 1.48, "dur": 0.32},
+        {"op": "scale", "target": "fs1_star", "to": [1.24, 1.24, 1.24], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "fs2_star", "to": [1.28, 1.28, 1.28], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "fs3_star", "to": [1.24, 1.24, 1.24], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "fs1_star", "loop": "pulse", "amp": 0.1, "speed": 2.3},
+        {"op": "anim", "target": "fs2_star", "loop": "pulse", "amp": 0.12, "speed": 2.5},
+        {"op": "anim", "target": "fs3_star", "loop": "pulse", "amp": 0.1, "speed": 2.3},
+        {"op": "scale", "target": "past_letter", "to": [1.08, 1.08, 1.08], "dur": 0.32, "ease": "bounce", "delay": 0.12},
+        {"op": "burst", "target": "future_s2", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 1197,
+      "char": "曾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "寄出曾经的信",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "past_letter", "to": "mb_mouth", "snap_r": 112}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "past_letter", "to": [804, 436, 46], "arc": 28, "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "past_letter", "to": [0.46, 0.46, 0.46], "dur": 0.34, "ease": "out"},
+        {"op": "rotate", "target": "mb_flag", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "mb_flag_vane", "color": "#ffe252", "glow": 1.15, "dur": 0.3},
+        {"op": "scale", "target": "mb_body", "to": [1.04, 1.05, 1.04], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "mb_body", "style": "heart"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1198,
+      "char": "遇",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转正花盘来相遇",
+      "verb": "dial",
+      "goal": {
+        "node": "meet_dial",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "meet_heart", "prop": "scale", "to": [1.16, 1.16, 1.16]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "meet_dial", "to": [0, 0, 0], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "meet_heart", "to": [1.16, 1.16, 1.16], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "meet_ring", "color": "#ffd854", "glow": 0.85, "dur": 0.3},
+        {"op": "show", "target": "memory_illus", "pop": true, "dur": 0.4, "delay": 0.08},
+        {"op": "show", "target": "lamp_frame_1", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "lamp_frame_2", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "show", "target": "lamp_frame_3", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "show", "target": "lamp_frame_4", "pop": true, "dur": 0.28, "delay": 0.3},
+        {"op": "burst", "target": "memory_illus", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1199,
+      "char": "约",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮心灯，约好再见",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["lamp_core_1", "lamp_core_2", "lamp_core_3", "lamp_core_4"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe45e"
+      },
+      "effects": [
+        {"op": "tint", "target": "lamp_core_1", "color": "#ffe45e", "glow": 1.48, "dur": 0.3},
+        {"op": "tint", "target": "lamp_core_2", "color": "#ffe45e", "glow": 1.48, "dur": 0.3},
+        {"op": "tint", "target": "lamp_core_3", "color": "#ffe45e", "glow": 1.48, "dur": 0.3},
+        {"op": "tint", "target": "lamp_core_4", "color": "#ffe45e", "glow": 1.48, "dur": 0.3},
+        {"op": "scale", "target": "lamp_core_1", "to": [1.2, 1.2, 1.2], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "lamp_core_2", "to": [1.2, 1.2, 1.2], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "lamp_core_3", "to": [1.2, 1.2, 1.2], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "lamp_core_4", "to": [1.2, 1.2, 1.2], "dur": 0.3, "ease": "bounce"},
+        {"op": "swap_tex", "target": "memory_illus", "tex": "illus", "card": 1199, "delay": 0.14},
+        {"op": "scale", "target": "memory_illus", "to": [1.06, 1.06, 1.06], "dur": 0.35, "ease": "bounce", "delay": 0.14},
+        {"op": "burst", "target": "memory_illus", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "complete",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "meet_heart", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "mb_flag", "loop": "sway", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "lamp_frame_1", "loop": "sway", "amp": 2.8, "speed": 2.1},
+      {"op": "anim", "target": "lamp_frame_2", "loop": "sway", "amp": 2.8, "speed": 2.3},
+      {"op": "anim", "target": "lamp_frame_3", "loop": "sway", "amp": 2.8, "speed": 2.2},
+      {"op": "anim", "target": "lamp_frame_4", "loop": "sway", "amp": 2.8, "speed": 2.0},
+      {"op": "anim", "target": "lamp_core_1", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+      {"op": "anim", "target": "lamp_core_2", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+      {"op": "anim", "target": "lamp_core_3", "loop": "pulse", "amp": 0.12, "speed": 2.7},
+      {"op": "anim", "target": "lamp_core_4", "loop": "pulse", "amp": 0.12, "speed": 2.5},
+      {"op": "anim", "target": "memory_illus", "loop": "bob", "amp": 3.5, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "memory_illus", "style": "heart"},
+      {"op": "burst", "target": "future_s2", "style": "star", "delay": 0.14},
+      {"op": "burst", "target": "future_s1", "style": "flower", "delay": 0.28},
+      {"op": "burst", "target": "future_s3", "style": "star", "delay": 0.42}
+    ]
+  }
+}

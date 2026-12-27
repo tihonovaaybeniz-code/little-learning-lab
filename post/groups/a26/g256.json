@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 256,
+  "title": "节日声响",
+  "letters": "鞭炮烟吵",
+  "backdrop": "land26",
+  "mood": "night",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#e85a50",
+    "secondary": "#5e6cb8",
+    "accent": "#ffd452",
+    "ground": "#b57348",
+    "sky": "#38437a"
+  },
+  "summary": "落地夜幕画架拉开红纸鞭炮画卷、轻点礼花筒、划亮烟花再戴护耳。",
+  "stage": {
+    "nodes": [
+      {"id": "night_sky", "shape": "box", "pos": [632, 272, -62], "size": [596, 236, 18], "bevel": 6, "mat": "biscuit", "color": "$sky"},
+      {"id": "frame_post_l", "shape": "cyl", "pos": [338, 326, -42], "size": [14, 16, 354], "mat": "wood", "color": "#9e5334"},
+      {"id": "frame_post_r", "shape": "cyl", "pos": [926, 326, -42], "size": [14, 16, 354], "mat": "wood", "color": "#9e5334"},
+      {"id": "gallery_beam", "shape": "capsule", "pos": [632, 152, -40], "size": [12, 628], "rot": [0, 0, 90], "mat": "wood", "color": "#b05f3a"},
+      {"id": "gallery_floor", "shape": "box", "pos": [640, 524, 16], "size": [640, 52, 140], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "scroll_hang", "shape": "group", "pos": [408, 162, 10], "scale": [1, 0.18, 1]},
+      {"id": "scroll_paper", "shape": "box", "parent": "scroll_hang", "pos": [0, 108, 0], "size": [108, 216, 10], "bevel": 4, "mat": "biscuit", "color": "#f7bdb0"},
+      {"id": "scroll_roller", "shape": "group", "pos": [408, 202, 34], "shadow": true},
+      {"id": "roller_bar", "shape": "cyl", "parent": "scroll_roller", "pos": [0, 0, 0], "size": [12, 12, 134], "rot": [0, 0, 90], "mat": "wood", "color": "#9c4b32"},
+      {"id": "scroll_string", "shape": "group", "pos": [408, 272, 26], "visible": false},
+      {"id": "craft_bead_1", "shape": "cyl", "parent": "scroll_string", "pos": [-16, -42, 0], "size": [12, 12, 26], "rot": [0, 0, 24], "mat": "gummy", "color": "#d9382e"},
+      {"id": "craft_bead_2", "shape": "cyl", "parent": "scroll_string", "pos": [16, 0, 0], "size": [12, 12, 26], "rot": [0, 0, -24], "mat": "gummy", "color": "#d9382e"},
+      {"id": "craft_bead_3", "shape": "cyl", "parent": "scroll_string", "pos": [-16, 42, 0], "size": [12, 12, 26], "rot": [0, 0, 24], "mat": "gummy", "color": "$accent"},
+      {"id": "popper_stand", "shape": "box", "pos": [590, 484, 8], "size": [228, 30, 56], "bevel": 8, "mat": "wood", "color": "#c87c4b", "shadow": true},
+      {"id": "popper_left", "shape": "group", "pos": [528, 434, 34], "rot": [0, 0, 10], "shadow": true},
+      {"id": "popper_l_body", "shape": "cyl", "parent": "popper_left", "pos": [0, 2, 0], "size": [22, 24, 68], "mat": "gummy", "color": "#f26374"},
+      {"id": "popper_l_band", "shape": "cyl", "parent": "popper_left", "pos": [0, 4, 0], "size": [24, 24, 14], "mat": "gold", "color": "$accent"},
+      {"id": "popper_l_confetti", "shape": "star", "parent": "popper_left", "pos": [0, -38, 4], "size": [20, 20, 10], "mat": "glow", "color": "#ffe066"},
+      {"id": "popper_right", "shape": "group", "pos": [652, 434, 34], "rot": [0, 0, -10], "shadow": true},
+      {"id": "popper_r_body", "shape": "cyl", "parent": "popper_right", "pos": [0, 2, 0], "size": [22, 24, 68], "mat": "gummy", "color": "#4bc2ad"},
+      {"id": "popper_r_band", "shape": "cyl", "parent": "popper_right", "pos": [0, 4, 0], "size": [24, 24, 14], "mat": "gold", "color": "$accent"},
+      {"id": "popper_r_confetti", "shape": "star", "parent": "popper_right", "pos": [0, -38, 4], "size": [20, 20, 10], "mat": "glow", "color": "#ff9aa8"},
+      {"id": "fw_star_1", "shape": "star", "pos": [540, 250, 18], "size": [28, 28, 12], "mat": "glow", "color": "#ff9aa8", "visible": false},
+      {"id": "fw_star_2", "shape": "star", "pos": [645, 200, 20], "size": [32, 32, 12], "mat": "glow", "color": "#ffe066", "visible": false},
+      {"id": "fw_star_3", "shape": "star", "pos": [755, 244, 18], "size": [30, 30, 12], "mat": "glow", "color": "#7ce3d0", "visible": false},
+      {"id": "fw_star_4", "shape": "star", "pos": [855, 198, 20], "size": [28, 28, 12], "mat": "glow", "color": "#ffb36b", "visible": false},
+      {"id": "plush_doll", "shape": "group", "pos": [818, 424, 34], "shadow": true},
+      {"id": "doll_dress", "shape": "cyl", "parent": "plush_doll", "pos": [0, 42, 0], "size": [17, 30, 64], "mat": "gummy", "color": "#f26c63"},
+      {"id": "doll_arm_l", "shape": "capsule", "parent": "plush_doll", "pos": [-23, 28, 6], "size": [7, 26], "rot": [0, 0, 24], "mat": "gummy", "color": "#f26c63"},
+      {"id": "doll_arm_r", "shape": "capsule", "parent": "plush_doll", "pos": [23, 28, 6], "size": [7, 26], "rot": [0, 0, -24], "mat": "gummy", "color": "#f26c63"},
+      {"id": "doll_collar", "shape": "oval", "parent": "plush_doll", "pos": [0, 10, 14], "size": [16, 8, 10], "mat": "gold", "color": "$accent"},
+      {"id": "doll_head", "shape": "oval", "face": "smile", "parent": "plush_doll", "pos": [0, -18, 4], "size": [28, 27, 26], "mat": "biscuit", "color": "#ffe7c8"},
+      {"id": "doll_hair_l", "shape": "oval", "parent": "plush_doll", "pos": [-24, -40, 2], "size": [11, 11, 10], "mat": "wood", "color": "#6b3e2e"},
+      {"id": "doll_hair_r", "shape": "oval", "parent": "plush_doll", "pos": [24, -40, 2], "size": [11, 11, 10], "mat": "wood", "color": "#6b3e2e"},
+      {"id": "muff_stand", "shape": "cyl", "pos": [926, 486, 48], "size": [28, 32, 24], "mat": "wood", "color": "#c87c4b", "shadow": true},
+      {"id": "earmuffs", "shape": "group", "pos": [926, 456, 54], "shadow": true},
+      {"id": "muff_arc_l", "shape": "capsule", "parent": "earmuffs", "pos": [-18, -22, 0], "size": [5, 34], "rot": [0, 0, 42], "mat": "gummy", "color": "#ff8fa3"},
+      {"id": "muff_arc_top", "shape": "capsule", "parent": "earmuffs", "pos": [0, -34, 0], "size": [5, 24], "rot": [0, 0, 90], "mat": "gummy", "color": "#ff8fa3"},
+      {"id": "muff_arc_r", "shape": "capsule", "parent": "earmuffs", "pos": [18, -22, 0], "size": [5, 34], "rot": [0, 0, -42], "mat": "gummy", "color": "#ff8fa3"},
+      {"id": "muff_pad_l", "shape": "oval", "parent": "earmuffs", "pos": [-30, 2, 0], "size": [13, 17, 15], "mat": "biscuit", "color": "#fff4e0"},
+      {"id": "muff_pad_r", "shape": "oval", "parent": "earmuffs", "pos": [30, 2, 0], "size": [13, 17, 15], "mat": "biscuit", "color": "#fff4e0"},
+      {"id": "night_story_pic", "shape": "card", "pos": [690, 314, -26], "size": [120, 90], "tex": "illus", "card": 1026, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1024,
+      "char": "鞭",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开红纸画卷",
+      "verb": "slide",
+      "goal": {
+        "node": "scroll_roller",
+        "axis": "down",
+        "dist": 176,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "scroll_hang", "prop": "scale", "to": [1, 1, 1]}]
+      },
+      "effects": [
+        {"op": "move", "target": "scroll_roller", "to": [408, 378, 34], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "scroll_hang", "to": [1, 1, 1], "dur": 0.25},
+        {"op": "show", "target": "scroll_string", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "popper_left", "to": [1.06, 1.06, 1.06], "dur": 0.28, "ease": "bounce"},
+        {"op": "burst", "target": "scroll_string", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1025,
+      "char": "炮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点彩纸花炮",
+      "verb": "tap",
+      "goal": {
+        "targets": ["popper_left", "popper_right"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "scale", "target": "popper_left", "to": [1.12, 0.92, 1.12], "dur": 0.25, "ease": "bounce"},
+        {"op": "scale", "target": "popper_right", "to": [1.12, 0.92, 1.12], "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "fw_star_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "fw_star_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "fw_star_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "fw_star_4", "pop": true, "dur": 0.3, "delay": 0.24},
+        {"op": "burst", "target": "popper_left", "style": "flower"},
+        {"op": "burst", "target": "popper_right", "style": "star"}
+      ]
+    },
+    {
+      "card": 1026,
+      "char": "烟",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮夜空的烟花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["fw_star_1", "fw_star_2", "fw_star_3", "fw_star_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe470"
+      },
+      "effects": [
+        {"op": "scale", "target": "fw_star_2", "to": [1.28, 1.28, 1.28], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "fw_star_4", "to": [1.25, 1.25, 1.25], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "fw_star_1", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "anim", "target": "fw_star_3", "loop": "spin", "amp": 12.0, "speed": 2.2},
+        {"op": "tint", "target": "night_sky", "color": "#485796", "glow": 0.28, "dur": 0.45},
+        {"op": "scale", "target": "earmuffs", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "fw_star_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 1027,
+      "char": "吵",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "戴好软绵绵的护耳",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "earmuffs", "to": "doll_head", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "earmuffs", "to": [818, 406, 40], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "earmuffs", "to": [1.0, 1.0, 1.0], "dur": 0.28},
+        {"op": "anim", "target": "plush_doll", "loop": "bob", "amp": 4.0, "speed": 2.0},
+        {"op": "show", "target": "night_story_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "plush_doll", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "fw_star_2", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+      {"op": "anim", "target": "scroll_string", "loop": "sway", "amp": 4.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "night_story_pic", "style": "star"}
+    ]
+  }
+}

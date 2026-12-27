@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 152,
+  "title": "乐器朋友",
+  "letters": "琴鼓笛弦",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e85c6b",
+    "secondary": "#63b884",
+    "accent": "#ffd36b",
+    "ground": "#c78048",
+    "sky": "#fff7e6"
+  },
+  "summary": "阶梯原木乐器台，弹黑白琴键、敲圆肚子小鼓、转正竹笛并拉响小提琴弦。",
+  "stage": {
+    "nodes": [
+      {"id": "shelf_base", "shape": "box", "pos": [600, 514, -14], "size": [638, 36, 122], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "shelf_post_l", "shape": "cyl", "pos": [600, 384, -44], "size": [12, 14, 226], "mat": "wood", "color": "#b87442"},
+      {"id": "shelf_post_r", "shape": "cyl", "pos": [902, 384, -44], "size": [12, 14, 226], "mat": "wood", "color": "#b87442"},
+      {"id": "violin_shelf", "shape": "box", "pos": [740, 268, -12], "size": [380, 24, 96], "bevel": 9, "mat": "wood", "color": "#e2aa72"},
+      {"id": "piano_body", "shape": "box", "pos": [430, 412, -12], "size": [292, 168, 82], "bevel": 11, "mat": "wood", "color": "#6b4439"},
+      {"id": "piano_lid", "shape": "box", "pos": [430, 324, -8], "size": [302, 18, 86], "bevel": 6, "mat": "gummy", "color": "#8c594a"},
+      {"id": "key_white_l", "shape": "box", "pos": [322, 474, 36], "size": [60, 28, 60], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "key_w_2", "shape": "box", "pos": [393, 474, 36], "size": [60, 28, 60], "bevel": 5, "mat": "biscuit", "color": "#f7ebd2"},
+      {"id": "key_w_3", "shape": "box", "pos": [465, 474, 36], "size": [60, 28, 60], "bevel": 5, "mat": "biscuit", "color": "#f7ebd2"},
+      {"id": "key_white_r", "shape": "box", "pos": [536, 474, 36], "size": [60, 28, 60], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "key_b_l", "shape": "box", "pos": [357, 454, 46], "size": [26, 26, 38], "bevel": 4, "mat": "wood", "color": "#473533"},
+      {"id": "key_black_m", "shape": "box", "pos": [429, 452, 50], "size": [30, 28, 42], "bevel": 5, "mat": "gummy", "color": "#4d3836"},
+      {"id": "key_b_r", "shape": "box", "pos": [501, 454, 46], "size": [26, 26, 38], "bevel": 4, "mat": "wood", "color": "#473533"},
+      {"id": "drum_group", "shape": "group", "pos": [668, 454, 16], "shadow": true},
+      {"id": "drum_stand", "shape": "cyl", "parent": "drum_group", "pos": [0, 36, 0], "size": [34, 42, 14], "mat": "wood", "color": "#a86238"},
+      {"id": "drum_belly", "shape": "oval", "parent": "drum_group", "pos": [0, 4, 0], "size": [50, 34, 46], "mat": "gummy", "color": "$primary"},
+      {"id": "drum_top", "shape": "cyl", "parent": "drum_group", "pos": [0, -26, 0], "size": [42, 44, 12], "mat": "biscuit", "color": "$sky"},
+      {"id": "drum_rim", "shape": "torus", "parent": "drum_group", "pos": [0, -24, 0], "size": [40, 48], "rot": [80, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "drum_slot", "shape": "torus", "pos": [668, 418, 28], "size": [20, 30], "rot": [78, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "drumstick", "shape": "group", "pos": [540, 316, 46], "rot": [0, 0, -28], "visible": false},
+      {"id": "stick_rod", "shape": "capsule", "parent": "drumstick", "pos": [0, -10, 0], "size": [6, 86], "mat": "wood", "color": "#e6b478"},
+      {"id": "stick_tip", "shape": "oval", "parent": "drumstick", "pos": [0, 34, 2], "size": [16, 16, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "flute_stand", "shape": "cyl", "pos": [832, 456, -2], "size": [10, 18, 84], "mat": "wood", "color": "#b56e3d"},
+      {"id": "flute_group", "shape": "group", "pos": [832, 410, 20], "rot": [0, 0, -40]},
+      {"id": "flute_tube", "shape": "cyl", "parent": "flute_group", "pos": [0, 0, 0], "size": [13, 13, 170], "rot": [0, 0, 90], "mat": "leaf", "color": "$secondary"},
+      {"id": "flute_hole_1", "shape": "oval", "parent": "flute_group", "pos": [-34, 0, 14], "size": [6.5, 6.5, 5], "mat": "slot", "color": "#354f3d"},
+      {"id": "flute_hole_2", "shape": "oval", "parent": "flute_group", "pos": [0, 0, 14], "size": [6.5, 6.5, 5], "mat": "slot", "color": "#354f3d"},
+      {"id": "flute_hole_3", "shape": "oval", "parent": "flute_group", "pos": [34, 0, 14], "size": [6.5, 6.5, 5], "mat": "slot", "color": "#354f3d"},
+      {"id": "violin_group", "shape": "group", "pos": [738, 222, 0]},
+      {"id": "violin_body_a", "shape": "oval", "parent": "violin_group", "pos": [92, -4, -4], "size": [46, 36, 18], "mat": "gummy", "color": "#d45a3d"},
+      {"id": "violin_body_b", "shape": "oval", "parent": "violin_group", "pos": [26, -4, -4], "size": [36, 29, 18], "mat": "gummy", "color": "#de6849"},
+      {"id": "violin_neck", "shape": "box", "parent": "violin_group", "pos": [-58, -4, 6], "size": [144, 14, 12], "bevel": 4, "mat": "wood", "color": "#52352c"},
+      {"id": "violin_scroll", "shape": "oval", "parent": "violin_group", "pos": [-134, -4, 8], "size": [12, 16, 12], "mat": "gold", "color": "$accent"},
+      {"id": "violin_bridge", "shape": "box", "parent": "violin_group", "pos": [74, -4, 15], "size": [8, 30, 10], "bevel": 2.5, "mat": "wood", "color": "#f2cb8d"},
+      {"id": "violin_str_bar", "shape": "box", "parent": "violin_group", "pos": [-8, -4, 20], "size": [244, 6, 6], "bevel": 2, "mat": "gold", "color": "#fff0b5"},
+      {"id": "violin_bow", "shape": "capsule", "parent": "violin_group", "pos": [-4, 28, 26], "size": [4.5, 224], "rot": [0, 0, 90], "mat": "wood", "color": "#c9854c"},
+      {"id": "str_pt_1", "shape": "star", "pos": [630, 218, 32], "size": [18, 18, 10], "mat": "glow", "color": "#ffe48f", "visible": false},
+      {"id": "str_pt_2", "shape": "star", "pos": [734, 218, 32], "size": [18, 18, 10], "mat": "glow", "color": "#ffe48f", "visible": false},
+      {"id": "str_pt_3", "shape": "star", "pos": [838, 218, 32], "size": [18, 18, 10], "mat": "glow", "color": "#ffe48f", "visible": false},
+      {"id": "music_card", "shape": "card", "pos": [350, 214, -6], "size": [132, 99], "tex": "illus", "card": 611, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 608,
+      "char": "琴",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "轻点黑白琴键弹曲子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["key_white_l", "key_black_m", "key_white_r"],
+        "order": "seq",
+        "taps_each": 1,
+        "hit_r": 64
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "tap"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "piano_lid", "to": [0, 0, -10], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "piano_lid", "by": [0, -10, 0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "drum_slot", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "drumstick", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "burst", "target": "piano_body", "style": "spark"}
+      ]
+    },
+    {
+      "card": 609,
+      "char": "鼓",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "用鼓槌敲响圆肚子的小鼓",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "drumstick", "to": "drum_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "drumstick", "to": [652, 396, 34], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "drumstick", "to": [0, 0, -35], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "drum_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "drum_group", "loop": "pulse", "amp": 0.08, "speed": 3.4},
+        {"op": "scale", "target": "flute_group", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "drum_top", "style": "star"}
+      ]
+    },
+    {
+      "card": 610,
+      "char": "笛",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转正竹笛露出小孔",
+      "verb": "dial",
+      "goal": {
+        "node": "flute_group",
+        "axis": "z",
+        "from_deg": -40,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "flute_hole_1", "prop": "glow", "to": 0.9},
+          {"target": "flute_hole_2", "prop": "glow", "to": 0.9},
+          {"target": "flute_hole_3", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "flute_group", "to": [0, 0, 0], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "flute_hole_1", "color": "#fff08a", "glow": 0.95, "dur": 0.3},
+        {"op": "tint", "target": "flute_hole_2", "color": "#fff08a", "glow": 0.95, "dur": 0.3},
+        {"op": "tint", "target": "flute_hole_3", "color": "#fff08a", "glow": 0.95, "dur": 0.3},
+        {"op": "show", "target": "str_pt_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "str_pt_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "str_pt_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "flute_group", "style": "spark"}
+      ]
+    },
+    {
+      "card": 611,
+      "char": "弦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划过琴弦拉出好听的音乐",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["str_pt_1", "str_pt_2", "str_pt_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe675"
+      },
+      "effects": [
+        {"op": "anim", "target": "violin_str_bar", "loop": "pulse", "amp": 0.14, "speed": 4.0},
+        {"op": "anim", "target": "str_pt_1", "loop": "bob", "amp": 6.0, "speed": 3.0},
+        {"op": "anim", "target": "str_pt_2", "loop": "bob", "amp": 8.0, "speed": 3.4},
+        {"op": "anim", "target": "str_pt_3", "loop": "bob", "amp": 6.0, "speed": 3.0},
+        {"op": "show", "target": "music_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "violin_body_a", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "flute_group", "loop": "sway", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "drumstick", "loop": "sway", "amp": 8.0, "speed": 3.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "music_card", "style": "flower"}
+    ]
+  }
+}

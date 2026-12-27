@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 47,
+  "title": "追风比赛",
+  "letters": "吹跑跳飞",
+  "backdrop": "land05",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f06e58",
+    "secondary": "#61b5e8",
+    "accent": "#ffd24c",
+    "ground": "#72c468",
+    "sky": "#f5f2e6"
+  },
+  "summary": "扎根草坡的木风车竞速台转风车吹草开闸、推小马奔跑、点彩墩助小兔跳、划环护小鸟飞。",
+  "stage": {
+    "nodes": [
+      {"id": "lower_track", "shape": "box", "pos": [646, 524, -6], "size": [628, 66, 106], "bevel": 16, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "ridge_post_l", "shape": "cyl", "parent": "lower_track", "pos": [-148, -80, 12], "size": [14, 16, 108], "mat": "wood", "color": "#b87644"},
+      {"id": "ridge_post_r", "shape": "cyl", "parent": "lower_track", "pos": [230, -80, 12], "size": [14, 16, 108], "mat": "wood", "color": "#b87644"},
+      {"id": "mid_ridge", "shape": "box", "parent": "lower_track", "pos": [42, -138, 18], "size": [440, 34, 72], "bevel": 12, "mat": "leaf", "color": "#7dd170"},
+      {"id": "grass_tuft_1", "shape": "oval", "pos": [575, 480, -2], "size": [18, 28, 14], "rot": [0, 0, -14], "mat": "leaf", "color": "#49b358"},
+      {"id": "grass_tuft_2", "shape": "oval", "pos": [685, 478, -2], "size": [20, 32, 14], "rot": [0, 0, 8], "mat": "leaf", "color": "#58c464"},
+      {"id": "grass_tuft_3", "shape": "oval", "pos": [792, 480, -2], "size": [18, 28, 14], "rot": [0, 0, -8], "mat": "leaf", "color": "#49b358"},
+
+      {"id": "mill_tower", "shape": "cyl", "pos": [326, 434, -12], "size": [34, 54, 248], "mat": "biscuit", "color": "#f5e2c4", "shadow": true},
+      {"id": "mill_roof", "shape": "cone", "parent": "mill_tower", "pos": [0, -150, 2], "size": [50, 56], "scale": [1.0, 1.0, 0.48], "mat": "gummy", "color": "$primary"},
+      {"id": "mill_wheel", "shape": "group", "parent": "mill_tower", "pos": [0, -104, 56], "rot": [0, 0, 0]},
+      {"id": "blade_v", "shape": "box", "parent": "mill_wheel", "pos": [0, 0, 0], "size": [22, 126, 10], "bevel": 4, "mat": "wood", "color": "$accent"},
+      {"id": "blade_h", "shape": "box", "parent": "mill_wheel", "pos": [0, 0, 2], "size": [126, 22, 10], "bevel": 4, "mat": "wood", "color": "#ffad52"},
+      {"id": "mill_hub", "shape": "cyl", "parent": "mill_wheel", "pos": [0, 0, 10], "size": [14, 14, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$primary"},
+
+      {"id": "start_gate", "shape": "capsule", "pos": [538, 464, 24], "size": [8, 72], "rot": [0, 0, 0], "mat": "wood", "color": "#d88d42", "shadow": true},
+      {"id": "finish_flag", "shape": "group", "pos": [904, 442, 18], "shadow": true},
+      {"id": "flag_pole", "shape": "capsule", "parent": "finish_flag", "pos": [0, 0, 0], "size": [6, 104], "mat": "wood", "color": "#c97e46"},
+      {"id": "flag_cloth", "shape": "cone", "parent": "finish_flag", "pos": [24, -32, 4], "size": [18, 42], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+
+      {"id": "race_pony", "shape": "group", "pos": [462, 466, 34], "shadow": true},
+      {"id": "pony_body", "shape": "oval", "parent": "race_pony", "pos": [0, 4, 0], "size": [32, 19, 18], "mat": "gummy", "color": "#d68248"},
+      {"id": "pony_head", "shape": "oval", "face": "muzzle", "parent": "race_pony", "pos": [30, -18, 8], "size": [18, 18, 17], "rot": [0, 16, 0], "mat": "gummy", "color": "#e6985e"},
+      {"id": "pony_mane", "shape": "capsule", "parent": "race_pony", "pos": [14, -22, 2], "size": [8, 30], "rot": [0, 0, 26], "mat": "wood", "color": "#8f4b28"},
+      {"id": "pony_tail", "shape": "capsule", "parent": "race_pony", "pos": [-36, 0, -2], "size": [7, 28], "rot": [0, 0, -46], "mat": "wood", "color": "#8f4b28"},
+      {"id": "pony_leg_f", "shape": "capsule", "parent": "race_pony", "pos": [16, 22, 2], "size": [6, 28], "rot": [0, 0, -24], "mat": "wood", "color": "#a35730"},
+      {"id": "pony_leg_b", "shape": "capsule", "parent": "race_pony", "pos": [-16, 22, 2], "size": [6, 28], "rot": [0, 0, 24], "mat": "wood", "color": "#a35730"},
+
+      {"id": "hop_rabbit", "shape": "group", "pos": [498, 344, 36], "shadow": true},
+      {"id": "rab_body", "shape": "oval", "parent": "hop_rabbit", "pos": [0, 8, 0], "size": [21, 18, 18], "mat": "biscuit", "color": "$sky"},
+      {"id": "rab_tail", "shape": "oval", "parent": "hop_rabbit", "pos": [-22, 12, -2], "size": [9, 9, 9], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "rab_head", "shape": "oval", "face": "muzzle", "parent": "hop_rabbit", "pos": [12, -12, 6], "size": [16, 16, 16], "mat": "biscuit", "color": "#fffbf2"},
+      {"id": "rab_ear_l", "shape": "capsule", "parent": "hop_rabbit", "pos": [6, -32, 4], "size": [5, 24], "rot": [0, 0, -14], "mat": "gummy", "color": "#ff9eb5"},
+      {"id": "rab_ear_r", "shape": "capsule", "parent": "hop_rabbit", "pos": [18, -32, 6], "size": [5, 24], "rot": [0, 0, 14], "mat": "gummy", "color": "#ff9eb5"},
+
+      {"id": "hop_pad_1", "shape": "cyl", "pos": [600, 358, 30], "size": [30, 34, 20], "mat": "gummy", "color": "#ffab52", "visible": false, "shadow": true},
+      {"id": "hop_pad_2", "shape": "cyl", "pos": [725, 350, 30], "size": [30, 34, 36], "mat": "gummy", "color": "#ff8a6b", "visible": false, "shadow": true},
+      {"id": "hop_pad_3", "shape": "cyl", "pos": [855, 358, 30], "size": [30, 34, 20], "mat": "gummy", "color": "$accent", "visible": false, "shadow": true},
+
+      {"id": "sky_bird", "shape": "group", "pos": [446, 208, 60], "visible": false},
+      {"id": "bird_body", "shape": "oval", "parent": "sky_bird", "pos": [0, 2, 0], "size": [24, 17, 17], "mat": "gummy", "color": "$secondary"},
+      {"id": "bird_head", "shape": "oval", "face": "beak", "parent": "sky_bird", "pos": [18, -10, 8], "size": [15, 15, 15], "rot": [0, 16, 0], "mat": "gummy", "color": "#80ccfa"},
+      {"id": "bird_wing", "shape": "oval", "parent": "sky_bird", "pos": [-4, -10, 12], "size": [18, 10, 6], "rot": [0, 0, -24], "mat": "gummy", "color": "#a3deff"},
+
+      {"id": "sky_ring_1", "shape": "torus", "pos": [572, 196, 56], "size": [18, 26], "rot": [90, 0, 0], "mat": "glow", "color": "#96dcff", "visible": false},
+      {"id": "sky_ring_2", "shape": "torus", "pos": [742, 174, 56], "size": [18, 26], "rot": [90, 0, 0], "mat": "glow", "color": "#ffe178", "visible": false},
+      {"id": "sky_ring_3", "shape": "star", "pos": [915, 186, 60], "size": [24, 24, 12], "mat": "gold", "color": "#ffcf47", "visible": false},
+
+      {"id": "race_card", "shape": "card", "pos": [660, 262, -14], "size": [120, 90], "tex": "illus", "card": 191, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 188,
+      "char": "吹",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转风车吹草叶",
+      "verb": "dial",
+      "goal": {
+        "node": "mill_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 135,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "start_gate", "prop": "move", "to": [538, 412, 16]},
+          {"target": "grass_tuft_1", "prop": "rotate", "to": [0, 0, 22]},
+          {"target": "grass_tuft_2", "prop": "rotate", "to": [0, 0, 26]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "mill_wheel", "to": [0, 0, 135], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "mill_wheel", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "move", "target": "start_gate", "to": [538, 412, 16], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "start_gate", "to": [0, 0, 90], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "grass_tuft_1", "loop": "sway", "amp": 14.0, "speed": 3.4},
+        {"op": "anim", "target": "grass_tuft_2", "loop": "sway", "amp": 16.0, "speed": 3.8},
+        {"op": "anim", "target": "grass_tuft_3", "loop": "sway", "amp": 14.0, "speed": 3.2},
+        {"op": "burst", "target": "mill_wheel", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 189,
+      "char": "跑",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推小马跑向终点",
+      "verb": "slide",
+      "goal": {
+        "node": "race_pony",
+        "axis": "right",
+        "dist": 340,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "flag_cloth", "prop": "scale", "to": [1.32, 1.32, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "race_pony", "to": [812, 464, 34], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "race_pony", "loop": "bob", "amp": 6.0, "speed": 4.2},
+        {"op": "show", "target": "hop_pad_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "hop_pad_2", "pop": true, "delay": 0.1, "dur": 0.28},
+        {"op": "show", "target": "hop_pad_3", "pop": true, "delay": 0.2, "dur": 0.28},
+        {"op": "burst", "target": "finish_flag", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 190,
+      "char": "跳",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点小墩子带小兔跳",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hop_pad_1", "hop_pad_2", "hop_pad_3"],
+        "order": "seq",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "each_effects": [
+        {"op": "scale", "target": "hop_rabbit", "to": [1.14, 0.88, 1.1], "dur": 0.14},
+        {"op": "burst", "target": "hop_rabbit", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "hop_rabbit", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "move", "target": "hop_rabbit", "to": [855, 324, 38], "arc": 88, "dur": 0.55, "ease": "bounce"},
+        {"op": "anim", "target": "hop_rabbit", "loop": "bob", "amp": 8.0, "speed": 4.0},
+        {"op": "show", "target": "sky_bird", "pop": true, "delay": 0.15, "dur": 0.35},
+        {"op": "show", "target": "sky_ring_1", "pop": true, "delay": 0.22, "dur": 0.26},
+        {"op": "show", "target": "sky_ring_2", "pop": true, "delay": 0.32, "dur": 0.26},
+        {"op": "show", "target": "sky_ring_3", "pop": true, "delay": 0.42, "dur": 0.3},
+        {"op": "burst", "target": "hop_pad_3", "style": "flower"}
+      ]
+    },
+    {
+      "card": 191,
+      "char": "飞",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出云朵路送小鸟飞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sky_ring_1", "sky_ring_2", "sky_ring_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe275"
+      },
+      "effects": [
+        {"op": "move", "target": "sky_bird", "to": [876, 186, 64], "arc": 52, "dur": 0.65, "ease": "in_out"},
+        {"op": "anim", "target": "sky_bird", "loop": "flutter", "amp": 10.0, "speed": 4.8},
+        {"op": "scale", "target": "sky_ring_3", "to": [1.35, 1.35, 1.35], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "sky_ring_3", "loop": "pulse", "amp": 0.14, "speed": 3.2},
+        {"op": "show", "target": "race_card", "pop": true, "delay": 0.25, "dur": 0.4},
+        {"op": "burst", "target": "sky_ring_3", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "finish_flag", "loop": "sway", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "race_card", "loop": "bob", "amp": 5.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "race_card", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 29,
+  "title": "调味小架",
+  "letters": "盐油糖醋",
+  "backdrop": "land03",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f5a638",
+    "secondary": "#66b8e8",
+    "accent": "#f27c8c",
+    "ground": "#d9965b",
+    "sky": "#fff5dc"
+  },
+  "summary": "宽敞三层A字木调味架依次撒雪白食盐、倒金黄花生油、融方糖与饺子蘸香醋。",
+  "stage": {
+    "nodes": [
+      {"id": "rack_base", "shape": "box", "pos": [640, 514, -22], "size": [636, 26, 98], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "rack_mid", "shape": "box", "pos": [640, 384, -24], "size": [460, 22, 86], "bevel": 8, "mat": "wood", "color": "#e3a86b", "shadow": true},
+      {"id": "rack_top", "shape": "box", "pos": [640, 256, -26], "size": [284, 20, 76], "bevel": 7, "mat": "wood", "color": "#edc082"},
+      {"id": "rack_strut_l", "shape": "capsule", "pos": [427, 384, -30], "size": [9, 310], "rot": [0, 0, 31.5], "mat": "wood", "color": "#b87442"},
+      {"id": "rack_strut_r", "shape": "capsule", "pos": [853, 384, -30], "size": [9, 310], "rot": [0, 0, -31.5], "mat": "wood", "color": "#b87442"},
+      {"id": "salt_shaker", "shape": "group", "pos": [640, 206, 24], "shadow": true},
+      {"id": "salt_body", "shape": "cyl", "parent": "salt_shaker", "pos": [0, 12, 0], "size": [22, 26, 56], "mat": "frost", "color": "#def5ff"},
+      {"id": "salt_fill", "shape": "cyl", "parent": "salt_shaker", "pos": [0, 20, 0], "size": [19, 22, 34], "mat": "biscuit", "color": "#fffef9"},
+      {"id": "salt_cap", "shape": "oval", "parent": "salt_shaker", "pos": [0, -18, 0], "size": [22, 13, 21], "mat": "gummy", "color": "$secondary"},
+      {"id": "salt_hole_1", "shape": "oval", "parent": "salt_shaker", "pos": [-8, -24, 17], "size": [3.2, 3.0, 3.2], "mat": "slot", "color": "#2f4e66"},
+      {"id": "salt_hole_2", "shape": "oval", "parent": "salt_shaker", "pos": [0, -26, 17], "size": [3.2, 3.0, 3.2], "mat": "slot", "color": "#2f4e66"},
+      {"id": "salt_hole_3", "shape": "oval", "parent": "salt_shaker", "pos": [8, -24, 17], "size": [3.2, 3.0, 3.2], "mat": "slot", "color": "#2f4e66"},
+      {"id": "salt_snow_1", "shape": "star", "pos": [640, 274, 46], "size": [16, 16, 8], "mat": "glow", "color": "#fffdf5", "visible": false},
+      {"id": "oil_bottle", "shape": "group", "pos": [524, 326, 28], "shadow": true},
+      {"id": "oil_body", "shape": "oval", "parent": "oil_bottle", "pos": [0, 13, 0], "size": [30, 34, 28], "mat": "gummy", "color": "#ffba2b"},
+      {"id": "oil_neck", "shape": "cyl", "parent": "oil_bottle", "pos": [0, -24, 0], "size": [11, 16, 28], "mat": "gold", "color": "#ffd966"},
+      {"id": "oil_spout", "shape": "capsule", "parent": "oil_bottle", "pos": [16, -32, 0], "size": [4.5, 22], "rot": [0, 0, 52], "mat": "gold", "color": "#ffe17d"},
+      {"id": "oil_handle", "shape": "torus", "parent": "oil_bottle", "pos": [-28, 6, 0], "size": [9, 16], "rot": [0, 0, 0], "mat": "gold", "color": "#e89c31"},
+      {"id": "oil_dish", "shape": "cyl", "pos": [626, 366, 20], "size": [32, 24, 14], "mat": "biscuit", "color": "$sky"},
+      {"id": "oil_stream", "shape": "capsule", "pos": [586, 336, 40], "size": [6, 46], "rot": [0, 0, -40], "mat": "glow", "color": "#ffd347", "visible": false},
+      {"id": "oil_glow_pool", "shape": "oval", "pos": [626, 358, 24], "size": [26, 8, 22], "mat": "glow", "color": "#ffcc33", "visible": false},
+      {"id": "sugar_bowl", "shape": "cyl", "pos": [748, 353, 14], "size": [44, 30, 40], "mat": "gummy", "color": "$accent"},
+      {"id": "sugar_base", "shape": "box", "pos": [734, 330, 24], "size": [24, 22, 22], "rot": [0, 0, -14], "bevel": 4, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "sugar_cube", "shape": "box", "pos": [756, 318, 38], "size": [30, 30, 28], "rot": [0, 0, 12], "bevel": 5, "mat": "biscuit", "color": "#ffffff", "shadow": true},
+      {"id": "tea_cup", "shape": "group", "pos": [436, 472, 24], "shadow": true},
+      {"id": "ceramic_body", "shape": "cyl", "parent": "tea_cup", "pos": [0, 2, 0], "size": [34, 26, 54], "mat": "gummy", "color": "$accent"},
+      {"id": "ceramic_ear", "shape": "torus", "parent": "tea_cup", "pos": [-34, 2, 0], "size": [9, 16], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff9cab"},
+      {"id": "brew_surface", "shape": "oval", "parent": "tea_cup", "pos": [0, -23, 0], "size": [29, 8, 25], "mat": "gummy", "color": "#d98952"},
+      {"id": "cup_slot", "shape": "torus", "pos": [436, 438, 34], "size": [24, 34], "rot": [80, 0, 0], "mat": "gold", "color": "$primary", "visible": false},
+      {"id": "sweet_star", "shape": "star", "pos": [436, 396, 48], "size": [19, 19, 10], "mat": "glow", "color": "#ffe36e", "visible": false},
+      {"id": "dump_plate", "shape": "cyl", "pos": [614, 495, 18], "size": [86, 72, 12], "mat": "gummy", "color": "#6ec4a6"},
+      {"id": "dump_1", "shape": "group", "pos": [574, 476, 32], "shadow": true},
+      {"id": "d1_belly", "shape": "oval", "parent": "dump_1", "pos": [0, 2, 0], "size": [28, 17, 19], "mat": "biscuit", "color": "#fff5df"},
+      {"id": "d1_pleat", "shape": "capsule", "parent": "dump_1", "pos": [0, -14, 2], "size": [5, 38], "rot": [0, 0, 90], "mat": "biscuit", "color": "#f5e3be"},
+      {"id": "dump_2", "shape": "group", "pos": [662, 476, 32], "shadow": true},
+      {"id": "d2_belly", "shape": "oval", "parent": "dump_2", "pos": [0, 2, 0], "size": [28, 17, 19], "mat": "biscuit", "color": "#fff5df"},
+      {"id": "d2_pleat", "shape": "capsule", "parent": "dump_2", "pos": [0, -14, 2], "size": [5, 38], "rot": [0, 0, 90], "mat": "biscuit", "color": "#f5e3be"},
+      {"id": "vinegar_dish", "shape": "cyl", "pos": [768, 493, 22], "size": [40, 30, 16], "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "vinegar_pool", "shape": "oval", "pos": [768, 484, 25], "size": [31, 7, 24], "mat": "slot", "color": "#522b24"},
+      {"id": "vinegar_bottle", "shape": "cyl", "pos": [842, 470, 12], "size": [13, 20, 62], "mat": "wood", "color": "#7a4434"},
+      {"id": "taste_heart", "shape": "heart", "pos": [768, 424, 46], "size": [18], "mat": "glow", "color": "#ff8f7d", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 116,
+      "char": "盐",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "轻点盐罐撒点盐",
+      "verb": "tap",
+      "goal": {
+        "targets": ["salt_shaker"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "salt_shaker", "by": [0, 0, -14], "dur": 0.2, "ease": "bounce"},
+        {"op": "burst", "target": "salt_shaker", "style": "snow"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "salt_shaker", "to": [0, 0, -24], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "salt_snow_1", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "salt_snow_1", "loop": "flutter", "amp": 7.0, "speed": 2.8},
+        {"op": "tint", "target": "oil_body", "color": "#ffbe3b", "glow": 0.5, "dur": 0.35},
+        {"op": "burst", "target": "salt_shaker", "style": "snow"}
+      ]
+    },
+    {
+      "card": 117,
+      "char": "油",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "倒出金黄的花生油",
+      "verb": "dial",
+      "goal": {
+        "node": "oil_bottle",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 64,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [{"target": "oil_dish", "prop": "glow", "to": 0.7}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "oil_bottle", "to": [0, 0, 64], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "oil_stream", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "oil_glow_pool", "pop": true, "delay": 0.14, "dur": 0.35},
+        {"op": "anim", "target": "oil_glow_pool", "loop": "pulse", "amp": 0.12, "speed": 2.5},
+        {"op": "show", "target": "cup_slot", "pop": true, "delay": 0.2, "dur": 0.3},
+        {"op": "burst", "target": "oil_dish", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 118,
+      "char": "糖",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把方糖放进暖暖的茶杯",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "sugar_cube", "to": "cup_slot", "snap_r": 112, "drop_offset": [0, 8, 4]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "sugar_cube", "to": [436, 446, 38], "arc": 58, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "sugar_cube", "to": [0.45, 0.35, 0.45], "delay": 0.24, "dur": 0.35},
+        {"op": "hide", "target": "cup_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "sweet_star", "pop": true, "delay": 0.18, "dur": 0.35},
+        {"op": "anim", "target": "sweet_star", "loop": "spin", "amp": 10.0, "speed": 2.2},
+        {"op": "tint", "target": "vinegar_pool", "color": "#7a4434", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "tea_cup", "style": "star"}
+      ]
+    },
+    {
+      "card": 119,
+      "char": "醋",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划一划让饺子蘸香醋",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dump_1", "dump_2", "vinegar_dish"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "tint",
+        "mark_color": "#c98b55"
+      },
+      "effects": [
+        {"op": "move", "target": "dump_2", "to": [762, 474, 36], "arc": 42, "dur": 0.4, "ease": "bounce"},
+        {"op": "tint", "target": "dump_2", "color": "#d49a6a", "glow": 0.35, "dur": 0.35},
+        {"op": "move", "target": "dump_1", "to": [624, 476, 34], "arc": 22, "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "dump_1", "to": [0, 0, 14], "dur": 0.3},
+        {"op": "show", "target": "taste_heart", "pop": true, "delay": 0.14, "dur": 0.35},
+        {"op": "burst", "target": "vinegar_dish", "style": "drop"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "salt_snow_1", "loop": "flutter", "amp": 6.0, "speed": 2.6},
+      {"op": "anim", "target": "taste_heart", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "sweet_star", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 254,
+  "title": "月饼出炉",
+  "letters": "烤饼尝闻",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#df8b3b",
+    "secondary": "#54a68e",
+    "accent": "#ffd15c",
+    "ground": "#c88a56",
+    "sky": "#fff1d8"
+  },
+  "summary": "烘焙木橱台转复古烤箱旋钮烤月饼、拉出烤盘、配茶尝甜并闻桂花香。",
+  "stage": {
+    "nodes": [
+      {"id": "bakery_root", "shape": "group", "pos": [640, 350, 0]},
+      {"id": "bakery_desk", "shape": "box", "parent": "bakery_root", "pos": [0, 136, -18], "size": [634, 44, 114], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "wall_board", "shape": "box", "parent": "bakery_root", "pos": [0, -36, -74], "size": [612, 304, 18], "bevel": 7, "mat": "biscuit", "color": "#f7e6c9"},
+      {"id": "hutch_post_l", "shape": "box", "parent": "bakery_root", "pos": [-302, -36, -58], "size": [20, 304, 30], "bevel": 6, "mat": "wood", "color": "#c4804c"},
+      {"id": "hutch_post_r", "shape": "box", "parent": "bakery_root", "pos": [302, -36, -58], "size": [20, 304, 30], "bevel": 6, "mat": "wood", "color": "#c4804c"},
+      {"id": "hutch_shelf", "shape": "box", "parent": "bakery_root", "pos": [0, -190, -54], "size": [630, 20, 52], "bevel": 7, "mat": "wood", "color": "#c4804c"},
+      {"id": "wall_rack", "shape": "box", "parent": "bakery_root", "pos": [150, -76, -52], "size": [248, 16, 42], "bevel": 5, "mat": "wood", "color": "#c8824e"},
+      {"id": "rack_jar_1", "shape": "cyl", "parent": "bakery_root", "pos": [88, -104, -46], "size": [18, 20, 38], "mat": "gummy", "color": "$secondary"},
+      {"id": "rack_jar_2", "shape": "cyl", "parent": "bakery_root", "pos": [146, -100, -46], "size": [15, 17, 30], "mat": "gummy", "color": "#f2a84b"},
+      {"id": "rack_moon", "shape": "oval", "parent": "bakery_root", "pos": [222, -118, -56], "size": [24, 24, 8], "mat": "gold", "color": "$accent"},
+      {"id": "oven_foot_l", "shape": "cyl", "parent": "bakery_root", "pos": [-258, 106, 4], "size": [16, 18, 18], "mat": "gold", "color": "#e6b355"},
+      {"id": "oven_foot_r", "shape": "cyl", "parent": "bakery_root", "pos": [-102, 106, 4], "size": [16, 18, 18], "mat": "gold", "color": "#e6b355"},
+      {"id": "oven_body", "shape": "box", "parent": "bakery_root", "pos": [-180, 6, -24], "size": [256, 188, 98], "bevel": 22, "mat": "gummy", "color": "$sky"},
+      {"id": "oven_trim", "shape": "box", "parent": "bakery_root", "pos": [-180, -82, -20], "size": [228, 16, 84], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "oven_door_frame", "shape": "box", "parent": "bakery_root", "pos": [-210, 22, 26], "size": [152, 114, 10], "bevel": 4, "mat": "wood", "color": "#b87442"},
+      {"id": "oven_cavity", "shape": "box", "parent": "bakery_root", "pos": [-210, 26, 31], "size": [130, 86, 6], "bevel": 2, "mat": "slot", "color": "#4d2d22"},
+      {"id": "bake_glow", "shape": "oval", "parent": "bakery_root", "pos": [-210, 32, 36], "size": [36, 22, 6], "mat": "glow", "color": "#e89c45"},
+      {"id": "oven_glass", "shape": "box", "parent": "bakery_root", "pos": [-210, 26, 40], "size": [126, 82, 18], "bevel": 4, "mat": "frost", "color": "#ffe2b4"},
+      {"id": "oven_handle", "shape": "capsule", "parent": "bakery_root", "pos": [-210, -24, 38], "size": [6, 110], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "timer_bezel", "shape": "cyl", "parent": "bakery_root", "pos": [-96, -4, 27], "size": [28, 28, 6], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "serving_mat", "shape": "box", "parent": "bakery_root", "pos": [140, 106, 16], "size": [310, 18, 86], "bevel": 6, "mat": "wood", "color": "#d89d64"},
+      {"id": "tea_plate", "shape": "cyl", "parent": "bakery_root", "pos": [74, 89, 24], "size": [58, 48, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "teapot_body", "shape": "oval", "parent": "bakery_root", "pos": [186, 74, -8], "size": [28, 24, 26], "mat": "gummy", "color": "#df7e52"},
+      {"id": "teapot_lid", "shape": "cyl", "parent": "bakery_root", "pos": [186, 48, -8], "size": [14, 16, 10], "mat": "gold", "color": "$accent"},
+      {"id": "bake_timer", "shape": "group", "pos": [544, 346, 35], "rot": [0, 0, -70]},
+      {"id": "timer_knob", "shape": "cyl", "parent": "bake_timer", "pos": [0, 0, 0], "size": [22, 22, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "timer_hand", "shape": "capsule", "parent": "bake_timer", "pos": [0, -13, 10], "size": [6, 20], "mat": "gummy", "color": "#e85c4a"},
+      {"id": "baking_tray", "shape": "group", "pos": [514, 406, 56], "visible": false},
+      {"id": "tray_base", "shape": "box", "parent": "baking_tray", "pos": [0, 18, 0], "size": [108, 14, 56], "bevel": 5, "mat": "wood", "color": "#b87442"},
+      {"id": "tray_handle", "shape": "capsule", "parent": "baking_tray", "pos": [62, 16, 4], "size": [7, 32], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "mooncake_body", "shape": "cyl", "parent": "baking_tray", "pos": [0, -4, 4], "size": [36, 38, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "mooncake_stamp", "shape": "star", "parent": "baking_tray", "pos": [0, -4, 40], "size": [16, 16, 8], "mat": "gold", "color": "$accent"},
+      {"id": "tea_cup", "shape": "cyl", "pos": [898, 429, 34], "size": [22, 18, 36], "mat": "biscuit", "color": "#fff6e8", "shadow": true},
+      {"id": "sweet_heart", "shape": "heart", "pos": [816, 358, 66], "size": [18], "mat": "glow", "color": "#ff8878", "visible": false},
+      {"id": "scent_1", "shape": "oval", "pos": [548, 202, 46], "size": [22, 18, 14], "mat": "glow", "color": "#f7d88b", "visible": false},
+      {"id": "scent_2", "shape": "oval", "pos": [700, 182, 46], "size": [24, 20, 14], "mat": "glow", "color": "#fce197", "visible": false},
+      {"id": "scent_3", "shape": "oval", "pos": [852, 202, 46], "size": [22, 18, 14], "mat": "glow", "color": "#f7d88b", "visible": false},
+      {"id": "cake_pic", "shape": "card", "pos": [700, 294, 54], "size": [124, 93], "tex": "illus", "card": 1017, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1016,
+      "char": "烤",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动旋钮烤月饼",
+      "verb": "dial",
+      "goal": {
+        "node": "bake_timer",
+        "axis": "z",
+        "from_deg": -70,
+        "to_deg": 70,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "bake_glow", "prop": "glow", "to": 1.35},
+          {"target": "oven_glass", "prop": "glow", "to": 0.75}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "bake_timer", "to": [0, 0, 70], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "bake_glow", "color": "#ffd66b", "glow": 1.2, "dur": 0.35},
+        {"op": "show", "target": "baking_tray", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "bake_timer", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1017,
+      "char": "饼",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉出圆圆的金黄月饼",
+      "verb": "slide",
+      "goal": {
+        "node": "baking_tray",
+        "axis": "right",
+        "dist": 200,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "mooncake_stamp", "prop": "glow", "to": 1.0}]
+      },
+      "effects": [
+        {"op": "move", "target": "baking_tray", "to": [714, 406, 56], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "mooncake_body", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "mooncake_body", "color": "#f09c42", "glow": 0.28, "dur": 0.35},
+        {"op": "burst", "target": "mooncake_body", "style": "star"}
+      ]
+    },
+    {
+      "card": 1018,
+      "char": "尝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点月饼尝尝甜不甜",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mooncake_body", "tea_cup"],
+        "order": "any",
+        "hit_r": 76
+      },
+      "each_effects": [
+        {"op": "burst", "target": "tea_plate", "style": "heart"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "mooncake_body", "to": [1.14, 0.88, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "sweet_heart", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "scent_1", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "scent_2", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "scent_3", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 1019,
+      "char": "闻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过香气闻一闻",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["scent_1", "scent_2", "scent_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe47a"
+      },
+      "effects": [
+        {"op": "anim", "target": "scent_2", "loop": "bob", "amp": 6.0, "speed": 2.2},
+        {"op": "anim", "target": "sweet_heart", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "show", "target": "cake_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "cake_pic", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "scent_3", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "mooncake_body", "style": "steam"}
+    ]
+  }
+}

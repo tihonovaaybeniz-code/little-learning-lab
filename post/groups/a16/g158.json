@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 158,
+  "title": "节拍游戏",
+  "letters": "节整齐遍",
+  "backdrop": "land16",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#59b8b8",
+    "secondary": "#f27988",
+    "accent": "#ffd966",
+    "ground": "#d9a26c",
+    "sky": "#fff3dc"
+  },
+  "summary": "暖阳音乐台拨动节拍器、按序整齐轻拍三面双色小鼓、推滑槽杆让连臂小木偶一齐举手并划亮安可星环。",
+  "stage": {
+    "nodes": [
+      {"id": "hall_floor", "shape": "box", "pos": [640, 488, -16], "size": [640, 40, 128], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "metro_base", "shape": "box", "pos": [376, 456, 4], "size": [96, 28, 66], "bevel": 8, "mat": "wood", "color": "#b06e3e"},
+      {"id": "metro_case", "shape": "cone", "pos": [376, 384, 0], "size": [48, 128], "scale": [1.0, 1.0, 0.5], "mat": "wood", "color": "#cc8650"},
+      {"id": "metro_face", "shape": "box", "pos": [376, 398, 22], "size": [40, 86, 10], "bevel": 4, "mat": "biscuit", "color": "#fff7e6"},
+      {"id": "metro_arm", "shape": "group", "pos": [376, 434, 34], "rot": [0, 0, -34]},
+      {"id": "arm_rod", "shape": "capsule", "parent": "metro_arm", "pos": [0, -36, 0], "size": [4.5, 84], "mat": "gold", "color": "#ebb03d"},
+      {"id": "arm_weight", "shape": "box", "parent": "metro_arm", "pos": [0, -52, 5], "size": [26, 20, 14], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "drum_1", "shape": "cyl", "pos": [508, 446, 32], "size": [40, 42, 44], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "drum_1_skin", "shape": "cyl", "parent": "drum_1", "pos": [0, -22, 0], "size": [42, 42, 8], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "drum_2", "shape": "cyl", "pos": [636, 446, 32], "size": [40, 42, 44], "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "drum_2_skin", "shape": "cyl", "parent": "drum_2", "pos": [0, -22, 0], "size": [42, 42, 8], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "drum_3", "shape": "cyl", "pos": [764, 446, 32], "size": [40, 42, 44], "mat": "gummy", "color": "$accent", "shadow": true},
+      {"id": "drum_3_skin", "shape": "cyl", "parent": "drum_3", "pos": [0, -22, 0], "size": [42, 42, 8], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "pup_1_body", "shape": "cone", "pos": [508, 418, -22], "size": [30, 100], "mat": "gummy", "color": "#7c9ee0"},
+      {"id": "pup_1_head", "shape": "oval", "face": "smile", "pos": [508, 356, -16], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "hands_1", "shape": "group", "pos": [508, 390, -2]},
+      {"id": "arm_1", "shape": "capsule", "parent": "hands_1", "pos": [0, 4, -20], "size": [6, 56], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "pom_1_l", "shape": "oval", "parent": "hands_1", "pos": [-28, -4, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$accent"},
+      {"id": "pom_1_r", "shape": "oval", "parent": "hands_1", "pos": [28, -4, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$accent"},
+      {"id": "pup_2_body", "shape": "cone", "pos": [636, 418, -22], "size": [30, 100], "mat": "gummy", "color": "$primary"},
+      {"id": "pup_2_head", "shape": "oval", "face": "smile", "pos": [636, 356, -16], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "hands_2", "shape": "group", "pos": [636, 390, -2]},
+      {"id": "arm_2", "shape": "capsule", "parent": "hands_2", "pos": [0, 4, -20], "size": [6, 56], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "pom_2_l", "shape": "oval", "parent": "hands_2", "pos": [-28, -4, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "pom_2_r", "shape": "oval", "parent": "hands_2", "pos": [28, -4, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "pup_3_body", "shape": "cone", "pos": [764, 418, -22], "size": [30, 100], "mat": "gummy", "color": "#f5a962"},
+      {"id": "pup_3_head", "shape": "oval", "face": "smile", "pos": [764, 356, -16], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "hands_3", "shape": "group", "pos": [764, 390, -2]},
+      {"id": "arm_3", "shape": "capsule", "parent": "hands_3", "pos": [0, 4, -20], "size": [6, 56], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "pom_3_l", "shape": "oval", "parent": "hands_3", "pos": [-28, -4, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "pom_3_r", "shape": "oval", "parent": "hands_3", "pos": [28, -4, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "lift_panel", "shape": "box", "pos": [902, 390, 0], "size": [68, 162, 40], "bevel": 14, "mat": "wood", "color": "#c88754"},
+      {"id": "lift_slot", "shape": "box", "pos": [902, 388, 18], "size": [14, 134, 10], "bevel": 4, "mat": "slot", "color": "#4a2c22"},
+      {"id": "lift_handle", "shape": "box", "pos": [902, 438, 32], "size": [52, 34, 26], "bevel": 10, "mat": "gold", "color": "$accent"},
+      {"id": "encore_ring", "shape": "torus", "pos": [636, 212, -8], "size": [64, 74], "rot": [0, 0, 0], "scale": [1.75, 0.72, 1.0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "encore_s1", "shape": "star", "pos": [510, 212, 38], "size": [20, 20, 10], "mat": "glow", "color": "#98bfe8", "visible": false},
+      {"id": "encore_s2", "shape": "star", "pos": [636, 160, 38], "size": [20, 20, 10], "mat": "glow", "color": "#98bfe8", "visible": false},
+      {"id": "encore_s3", "shape": "star", "pos": [762, 212, 38], "size": [20, 20, 10], "mat": "glow", "color": "#98bfe8", "visible": false},
+      {"id": "encore_s4", "shape": "star", "pos": [636, 264, 38], "size": [20, 20, 10], "mat": "glow", "color": "#98bfe8", "visible": false},
+      {"id": "encore_pic", "shape": "card", "pos": [376, 224, 24], "size": [132, 99], "tex": "illus", "card": 635, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 632,
+      "char": "节",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "拨动节拍器摇摆",
+      "verb": "dial",
+      "goal": {
+        "node": "metro_arm",
+        "axis": "z",
+        "from_deg": -34,
+        "to_deg": 34,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "drum_1", "prop": "glow", "to": 0.45},
+          {"target": "drum_2", "prop": "glow", "to": 0.45},
+          {"target": "drum_3", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "metro_arm", "to": [0, 0, 34], "dur": 0.25, "ease": "out"},
+        {"op": "anim", "target": "metro_arm", "loop": "sway", "amp": 22.0, "speed": 3.2},
+        {"op": "scale", "target": "drum_1", "to": [1.06, 1.06, 1.06], "dur": 0.25, "ease": "bounce"},
+        {"op": "scale", "target": "drum_2", "to": [1.06, 1.06, 1.06], "dur": 0.25, "delay": 0.06, "ease": "bounce"},
+        {"op": "scale", "target": "drum_3", "to": [1.06, 1.06, 1.06], "dur": 0.25, "delay": 0.12, "ease": "bounce"},
+        {"op": "burst", "target": "metro_arm", "style": "spark"}
+      ]
+    },
+    {
+      "card": 633,
+      "char": "整",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "按顺序轻拍三面小鼓",
+      "verb": "tap",
+      "goal": {
+        "targets": ["drum_1", "drum_2", "drum_3"],
+        "order": "seq",
+        "hit_r": 72
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "drum_2", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "drum_1", "loop": "pulse", "amp": 0.08, "speed": 3.2},
+        {"op": "anim", "target": "drum_2", "loop": "pulse", "amp": 0.08, "speed": 3.2},
+        {"op": "anim", "target": "drum_3", "loop": "pulse", "amp": 0.08, "speed": 3.2},
+        {"op": "tint", "target": "lift_handle", "color": "#ffe575", "glow": 0.85, "dur": 0.35},
+        {"op": "scale", "target": "lift_handle", "to": [1.12, 1.12, 1.12], "dur": 0.28, "ease": "bounce"},
+        {"op": "burst", "target": "drum_3", "style": "star"}
+      ]
+    },
+    {
+      "card": 634,
+      "char": "齐",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "向上推杆一齐举手",
+      "verb": "slide",
+      "goal": {
+        "node": "lift_handle",
+        "axis": "up",
+        "dist": 104,
+        "threshold": 0.52,
+        "hit_r": 86,
+        "follow": [
+          {"target": "hands_1", "prop": "move", "to": [508, 364, -2]},
+          {"target": "hands_2", "prop": "move", "to": [636, 364, -2]},
+          {"target": "hands_3", "prop": "move", "to": [764, 364, -2]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "hands_1", "to": [508, 364, -2], "dur": 0.28, "ease": "bounce"},
+        {"op": "move", "target": "hands_2", "to": [636, 364, -2], "dur": 0.28, "ease": "bounce"},
+        {"op": "move", "target": "hands_3", "to": [764, 364, -2], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "encore_ring", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "encore_s1", "pop": true, "dur": 0.25, "delay": 0.06},
+        {"op": "show", "target": "encore_s2", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "encore_s3", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "encore_s4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "hands_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 635,
+      "char": "遍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮星环再来一遍",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["encore_s1", "encore_s2", "encore_s3", "encore_s4"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "anim", "target": "hands_1", "loop": "bob", "amp": 5.5, "speed": 3.8},
+        {"op": "anim", "target": "hands_2", "loop": "bob", "amp": 5.5, "speed": 3.8},
+        {"op": "anim", "target": "hands_3", "loop": "bob", "amp": 5.5, "speed": 3.8},
+        {"op": "show", "target": "encore_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "encore_s2", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "encore_s2", "loop": "pulse", "amp": 0.16, "speed": 3.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "encore_pic", "style": "star"}
+    ]
+  }
+}

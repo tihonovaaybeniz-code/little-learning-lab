@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 111,
+  "title": "小船出海",
+  "letters": "岛舟帆浪",
+  "backdrop": "land12",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ee604c",
+    "secondary": "#3cb6de",
+    "accent": "#ffd954",
+    "ground": "#cf8d54",
+    "sky": "#8ce0f8"
+  },
+  "summary": "海湾点亮落地小岛红白灯塔、推木质小舟出海、升起鼓鼓白帆并乘浪驶向小岛。",
+  "stage": {
+    "nodes": [
+      {"id": "sea_base", "shape": "box", "pos": [640, 488, -42], "size": [636, 38, 116], "bevel": 12, "mat": "gummy", "color": "$secondary"},
+      {"id": "sea_surface", "shape": "box", "pos": [640, 464, -26], "size": [624, 18, 102], "bevel": 7, "mat": "frost", "color": "#6cdcf6"},
+      {"id": "pier_deck", "shape": "box", "pos": [338, 452, -4], "size": [176, 22, 92], "bevel": 8, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pier_post_l", "shape": "cyl", "pos": [272, 468, 22], "size": [10, 11, 74], "mat": "wood", "color": "#a86b3a"},
+      {"id": "pier_post_r", "shape": "cyl", "pos": [404, 468, 22], "size": [10, 11, 74], "mat": "wood", "color": "#a86b3a"},
+      {"id": "island_base", "shape": "group", "pos": [855, 434, -8], "shadow": true},
+      {"id": "island_sand", "shape": "oval", "parent": "island_base", "pos": [0, 18, 0], "size": [116, 34, 68], "mat": "gummy", "color": "#f6d898"},
+      {"id": "island_grass", "shape": "oval", "parent": "island_base", "pos": [-22, -6, 6], "size": [68, 26, 48], "mat": "leaf", "color": "#5ec970"},
+      {"id": "palm_trunk", "shape": "capsule", "parent": "island_base", "pos": [-58, -46, 8], "size": [7, 74], "rot": [0, 0, -18], "mat": "wood", "color": "#b97a42"},
+      {"id": "palm_leaf_1", "shape": "oval", "parent": "island_base", "pos": [-86, -78, 12], "size": [28, 10, 14], "rot": [0, 0, -28], "mat": "leaf", "color": "#4eb862"},
+      {"id": "palm_leaf_2", "shape": "oval", "parent": "island_base", "pos": [-64, -86, 14], "size": [26, 10, 14], "rot": [0, 0, 8], "mat": "leaf", "color": "#6ad176"},
+      {"id": "palm_leaf_3", "shape": "oval", "parent": "island_base", "pos": [-38, -76, 12], "size": [26, 10, 14], "rot": [0, 0, 32], "mat": "leaf", "color": "#52be66"},
+      {"id": "lighthouse_rig", "shape": "group", "pos": [890, 360, 8], "shadow": true},
+      {"id": "tower_base", "shape": "cyl", "parent": "lighthouse_rig", "pos": [0, 58, 0], "size": [26, 32, 22], "mat": "wood", "color": "#d49862"},
+      {"id": "tower_body", "shape": "cyl", "parent": "lighthouse_rig", "pos": [0, 18, 0], "size": [18, 24, 68], "mat": "gummy", "color": "#fff7ea"},
+      {"id": "tower_stripe", "shape": "cyl", "parent": "lighthouse_rig", "pos": [0, 22, 1], "size": [21, 23, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "tower_gallery", "shape": "cyl", "parent": "lighthouse_rig", "pos": [0, -18, 0], "size": [24, 22, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "tower_lamp", "shape": "oval", "parent": "lighthouse_rig", "pos": [0, -30, 2], "size": [14, 14, 14], "mat": "glow", "color": "#d6c496"},
+      {"id": "tower_roof", "shape": "cone", "parent": "lighthouse_rig", "pos": [0, -52, 0], "size": [22, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "beacon_star", "shape": "star", "parent": "lighthouse_rig", "pos": [0, -30, 14], "size": [26, 26, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "beacon_beam", "shape": "cone", "parent": "lighthouse_rig", "pos": [-72, -26, 4], "size": [36, 118], "rot": [0, 0, 90], "mat": "glow", "color": "#ffe885", "visible": false},
+      {"id": "harbor_ring", "shape": "torus", "pos": [518, 444, 18], "size": [34, 46], "rot": [80, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "boat_rig", "shape": "group", "pos": [338, 422, 26], "shadow": true},
+      {"id": "boat_hull", "shape": "box", "parent": "boat_rig", "pos": [0, 12, 0], "size": [116, 30, 44], "bevel": 13, "mat": "wood", "color": "#d97d42"},
+      {"id": "boat_bow", "shape": "oval", "parent": "boat_rig", "pos": [52, 8, 0], "size": [26, 16, 20], "rot": [0, 0, -14], "mat": "gummy", "color": "$primary"},
+      {"id": "boat_trim", "shape": "capsule", "parent": "boat_rig", "pos": [-2, -2, 16], "size": [6, 118], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "boat_deck_in", "shape": "box", "parent": "boat_rig", "pos": [-6, -2, 0], "size": [92, 10, 34], "bevel": 4, "mat": "biscuit", "color": "#fcecd0"},
+      {"id": "boat_mast", "shape": "capsule", "parent": "boat_rig", "pos": [-4, -72, 0], "size": [6.5, 148], "mat": "wood", "color": "#a86535"},
+      {"id": "sail_boom", "shape": "capsule", "parent": "boat_rig", "pos": [24, -26, 10], "size": [4.5, 76], "rot": [0, 0, 90], "mat": "wood", "color": "#c8864b"},
+      {"id": "sail_flag", "shape": "cone", "parent": "boat_rig", "pos": [-16, -134, 4], "size": [11, 22], "rot": [0, 0, -90], "mat": "gummy", "color": "$primary"},
+      {"id": "boat_sail", "shape": "group", "parent": "boat_rig", "pos": [2, -36, 10]},
+      {"id": "sail_main", "shape": "cone", "parent": "boat_sail", "pos": [18, -2, 0], "size": [36, 84], "rot": [0, 0, 14], "scale": [1.0, 0.3, 0.42], "mat": "gummy", "color": "#fffcf5"},
+      {"id": "wave_p1", "shape": "oval", "pos": [568, 446, 36], "size": [38, 15, 16], "mat": "gummy", "color": "#4bc7eb"},
+      {"id": "wave_foam1", "shape": "oval", "parent": "wave_p1", "pos": [2, -11, 6], "size": [24, 8, 10], "mat": "biscuit", "color": "#f4fcff"},
+      {"id": "wave_p2", "shape": "oval", "pos": [674, 434, 34], "size": [40, 15, 16], "mat": "gummy", "color": "#5ad2f2"},
+      {"id": "wave_foam2", "shape": "oval", "parent": "wave_p2", "pos": [2, -11, 6], "size": [26, 8, 10], "mat": "biscuit", "color": "#f4fcff"},
+      {"id": "wave_p3", "shape": "oval", "pos": [776, 442, 36], "size": [38, 15, 16], "mat": "gummy", "color": "#4bc7eb"},
+      {"id": "wave_foam3", "shape": "oval", "parent": "wave_p3", "pos": [2, -11, 6], "size": [24, 8, 10], "mat": "biscuit", "color": "#f4fcff"},
+      {"id": "voyage_card", "shape": "card", "pos": [410, 218, -18], "size": [120, 90], "tex": "illus", "card": 447, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 444,
+      "char": "岛",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点亮小岛上的指路灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lighthouse_rig"],
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "tint", "target": "tower_lamp", "color": "$accent", "glow": 1.15, "dur": 0.35},
+        {"op": "show", "target": "beacon_star", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "beacon_beam", "pop": true, "dur": 0.4, "delay": 0.08},
+        {"op": "anim", "target": "beacon_star", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "show", "target": "harbor_ring", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "lighthouse_rig", "style": "star"}
+      ]
+    },
+    {
+      "card": 445,
+      "char": "舟",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把小舟推入海湾",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "boat_rig", "to": "harbor_ring", "snap_r": 108}],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "boat_rig", "to": [518, 434, 26], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "harbor_ring", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "sail_main", "to": [1.08, 0.34, 0.45], "dur": 0.3},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "boat_rig", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 446,
+      "char": "帆",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "升起白帆迎海风",
+      "verb": "slide",
+      "goal": {
+        "node": "boat_sail",
+        "axis": "up",
+        "dist": 90,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "sail_main", "prop": "move", "to": [18, 48, 0]},
+          {"target": "sail_main", "prop": "scale", "to": [1.3, 1.18, 0.65]},
+          {"target": "beacon_star", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "boat_sail", "to": [2, -126, 10], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "sail_main", "to": [18, 48, 0], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "sail_main", "to": [1.3, 1.18, 0.65], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "boat_rig", "to": [0, 0, -5], "dur": 0.3, "ease": "out"},
+        {"op": "burst", "target": "boat_sail", "style": "spark"}
+      ]
+    },
+    {
+      "card": 447,
+      "char": "浪",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划过海浪去小岛",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_p1", "wave_p2", "wave_p3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "move", "target": "boat_rig", "to": [712, 422, 26], "arc": 30, "dur": 0.65, "ease": "in_out"},
+        {"op": "rotate", "target": "boat_rig", "to": [0, 0, 0], "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "voyage_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "anim", "target": "boat_rig", "loop": "bob", "amp": 6.0, "speed": 2.4},
+        {"op": "burst", "target": "wave_p3", "style": "drop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wave_p2", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "voyage_card", "style": "star"}
+    ]
+  }
+}

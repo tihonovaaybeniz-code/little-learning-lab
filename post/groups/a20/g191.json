@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 20,
+  "group": 191,
+  "title": "地图帮忙",
+  "letters": "导航指示",
+  "backdrop": "land20",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4fb5d8",
+    "secondary": "#ee7858",
+    "accent": "#f5c542",
+    "ground": "#fbf0d9",
+    "sky": "#7ec992"
+  },
+  "summary": "拉开木框卷轴地图展架、划亮航道送小船入港、转正指路木牌并点亮牌上温馨提示。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_base", "shape": "box", "pos": [640, 504, -18], "size": [636, 44, 110], "bevel": 12, "mat": "wood", "color": "#be7f4d", "shadow": true},
+      {"id": "easel_board", "shape": "box", "pos": [640, 342, -44], "size": [506, 294, 20], "bevel": 8, "mat": "wood", "color": "#c99262"},
+      {"id": "board_inlay", "shape": "box", "pos": [640, 342, -32], "size": [472, 262, 10], "bevel": 4, "mat": "biscuit", "color": "#ecd4ad"},
+      {"id": "frame_post_l", "shape": "cyl", "pos": [384, 336, -26], "size": [13, 15, 314], "mat": "wood", "color": "#9c6038"},
+      {"id": "frame_post_r", "shape": "cyl", "pos": [896, 336, -26], "size": [13, 15, 314], "mat": "wood", "color": "#9c6038"},
+      {"id": "frame_cap_l", "shape": "oval", "pos": [384, 174, -26], "size": [17, 15, 17], "mat": "gold", "color": "$accent"},
+      {"id": "frame_cap_r", "shape": "oval", "pos": [896, 174, -26], "size": [17, 15, 17], "mat": "gold", "color": "$accent"},
+      {"id": "desk_compass", "shape": "group", "pos": [352, 464, 18], "shadow": true},
+      {"id": "dc_ring", "shape": "torus", "parent": "desk_compass", "pos": [0, 0, 0], "size": [16, 24], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dc_face", "shape": "cyl", "parent": "desk_compass", "pos": [0, 0, -2], "size": [20, 20, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff7e5"},
+      {"id": "dc_star", "shape": "star", "parent": "desk_compass", "pos": [0, 0, 6], "size": [13, 13, 6], "mat": "gummy", "color": "$secondary"},
+      {"id": "desk_boat", "shape": "group", "pos": [926, 468, 16], "shadow": true},
+      {"id": "db_hull", "shape": "box", "parent": "desk_boat", "pos": [0, 8, 0], "size": [52, 18, 22], "bevel": 7, "mat": "wood", "color": "#b46c40"},
+      {"id": "db_mast", "shape": "capsule", "parent": "desk_boat", "pos": [-2, -12, 0], "size": [4, 38], "mat": "wood", "color": "#f0cf9e"},
+      {"id": "db_sail", "shape": "cone", "parent": "desk_boat", "pos": [8, -16, 2], "size": [18, 32], "rot": [0, 0, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "scroll_top", "shape": "capsule", "pos": [640, 188, -10], "size": [15, 536], "rot": [0, 0, 90], "mat": "wood", "color": "#9c5f37"},
+      {"id": "map_parchment", "shape": "box", "pos": [640, 224, -14], "size": [474, 250, 12], "scale": [1.0, 0.2, 1.0], "bevel": 5, "mat": "biscuit", "color": "$ground"},
+      {"id": "scroll_roller", "shape": "group", "pos": [640, 248, 4], "shadow": true},
+      {"id": "roller_bar", "shape": "capsule", "parent": "scroll_roller", "pos": [0, 0, 0], "size": [14, 468], "rot": [0, 0, 90], "mat": "wood", "color": "#b97748"},
+      {"id": "roller_knob_l", "shape": "cyl", "parent": "scroll_roller", "pos": [-240, 0, 0], "size": [20, 20, 26], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "roller_knob_r", "shape": "cyl", "parent": "scroll_roller", "pos": [240, 0, 0], "size": [20, 20, 26], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "roller_pull", "shape": "torus", "parent": "scroll_roller", "pos": [0, 14, 10], "size": [10, 20], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "water_lane", "shape": "box", "pos": [565, 366, -2], "size": [348, 60, 10], "rot": [0, 0, -9], "bevel": 4, "mat": "frost", "color": "$primary", "visible": false},
+      {"id": "harbor_isle", "shape": "oval", "pos": [798, 360, 2], "size": [74, 42, 14], "mat": "leaf", "color": "$sky", "visible": false},
+      {"id": "left_isle", "shape": "oval", "pos": [456, 286, 0], "size": [52, 28, 10], "mat": "leaf", "color": "#9cd484", "visible": false},
+      {"id": "nav_w1", "shape": "oval", "pos": [482, 382, 26], "size": [16, 13, 10], "mat": "glow", "color": "#90e0f8", "visible": false},
+      {"id": "nav_w2", "shape": "oval", "pos": [568, 366, 26], "size": [16, 13, 10], "mat": "glow", "color": "#90e0f8", "visible": false},
+      {"id": "nav_w3", "shape": "oval", "pos": [654, 350, 26], "size": [16, 13, 10], "mat": "glow", "color": "#90e0f8", "visible": false},
+      {"id": "nav_w4", "shape": "oval", "pos": [740, 334, 26], "size": [16, 13, 10], "mat": "glow", "color": "#90e0f8", "visible": false},
+      {"id": "mini_boat", "shape": "group", "pos": [426, 384, 30], "visible": false},
+      {"id": "boat_hull", "shape": "box", "parent": "mini_boat", "pos": [0, 10, 0], "size": [58, 20, 24], "bevel": 8, "mat": "wood", "color": "#c87a49"},
+      {"id": "boat_mast", "shape": "capsule", "parent": "mini_boat", "pos": [-2, -14, 0], "size": [4, 46], "mat": "wood", "color": "#f0cf9e"},
+      {"id": "boat_sail", "shape": "cone", "parent": "mini_boat", "pos": [10, -18, 2], "size": [22, 38], "rot": [0, 0, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "sign_dial", "shape": "group", "pos": [798, 326, 36], "rot": [0, 0, -48], "visible": false},
+      {"id": "sd_pole", "shape": "cyl", "parent": "sign_dial", "pos": [0, 14, 0], "size": [8, 10, 62], "mat": "wood", "color": "#a8683d"},
+      {"id": "sd_board", "shape": "box", "parent": "sign_dial", "pos": [0, -16, 4], "size": [86, 34, 14], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "sd_lamp", "shape": "oval", "parent": "sign_dial", "pos": [0, -40, 6], "size": [12, 12, 10], "mat": "glow", "color": "$accent"},
+      {"id": "hint_plaque", "shape": "group", "pos": [798, 232, 46], "visible": false},
+      {"id": "hp_frame", "shape": "box", "parent": "hint_plaque", "pos": [0, 0, 0], "size": [94, 70, 14], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "hp_icon", "shape": "card", "parent": "hint_plaque", "pos": [0, 0, 10], "size": [52, 52], "tex": "icon", "card": 767},
+      {"id": "hp_star", "shape": "star", "parent": "hint_plaque", "pos": [38, -28, 12], "size": [14, 14, 8], "mat": "glow", "color": "#fff099"},
+      {"id": "tip_illus", "shape": "card", "pos": [548, 258, 28], "size": [128, 96], "tex": "illus", "card": 764, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 764,
+      "char": "导",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉一拉，展开地图",
+      "verb": "slide",
+      "goal": {
+        "node": "scroll_roller",
+        "axis": "down",
+        "dist": 210,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "map_parchment", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "map_parchment", "prop": "move", "to": [640, 326, -14]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "scroll_roller", "to": [640, 458, 4], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "map_parchment", "to": [640, 326, -14], "dur": 0.25, "ease": "out"},
+        {"op": "scale", "target": "map_parchment", "to": [1.0, 1.0, 1.0], "dur": 0.25, "ease": "out"},
+        {"op": "show", "target": "water_lane", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "harbor_isle", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "left_isle", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "mini_boat", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "nav_w1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "nav_w2", "pop": true, "dur": 0.25, "delay": 0.15},
+        {"op": "show", "target": "nav_w3", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "nav_w4", "pop": true, "dur": 0.25, "delay": 0.25},
+        {"op": "burst", "target": "mini_boat", "style": "spark"}
+      ]
+    },
+    {
+      "card": 765,
+      "char": "航",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划水送小船去航行",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["nav_w1", "nav_w2", "nav_w3", "nav_w4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#9ef0ff"
+      },
+      "effects": [
+        {"op": "move", "target": "mini_boat", "to": [708, 336, 30], "arc": 24, "dur": 0.65, "ease": "in_out"},
+        {"op": "show", "target": "sign_dial", "pop": true, "dur": 0.35, "delay": 0.3},
+        {"op": "tint", "target": "water_lane", "color": "#64bee0", "glow": 0.35, "dur": 0.4},
+        {"op": "burst", "target": "mini_boat", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 766,
+      "char": "指",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转正指路木牌",
+      "verb": "dial",
+      "goal": {
+        "node": "sign_dial",
+        "axis": "z",
+        "from_deg": -48,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "sd_lamp", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sign_dial", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "hint_plaque", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "hint_plaque", "style": "star"}
+      ]
+    },
+    {
+      "card": 767,
+      "char": "示",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮牌上的提示",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hint_plaque"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "scale", "target": "hint_plaque", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "tip_illus", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "hp_frame", "color": "#ffe16b", "glow": 0.85, "dur": 0.4},
+        {"op": "burst", "target": "tip_illus", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "mini_boat", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "hp_star", "loop": "spin", "amp": 18.0, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tip_illus", "style": "flower"}
+    ]
+  }
+}

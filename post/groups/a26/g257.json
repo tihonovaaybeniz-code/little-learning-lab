@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 257,
+  "title": "祝福满屋",
+  "letters": "吉祥如财",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e04e3f",
+    "secondary": "#4da885",
+    "accent": "#f7c042",
+    "ground": "#ba7444",
+    "sky": "#f7e4c5"
+  },
+  "summary": "暖木博古供桌摆吉祥大橘、划亮盘绕祥龙、扶正玉如意再投币小猪罐。",
+  "stage": {
+    "nodes": [
+      {"id": "curio_back", "shape": "box", "pos": [640, 324, -68], "size": [624, 346, 22], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "curio_top_bar", "shape": "box", "pos": [640, 154, -52], "size": [640, 24, 44], "bevel": 8, "mat": "wood", "color": "#994c2e"},
+      {"id": "hall_counter", "shape": "box", "pos": [640, 522, 12], "size": [640, 54, 140], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_shelf", "shape": "box", "pos": [368, 396, 26], "size": [88, 16, 56], "bevel": 6, "mat": "wood", "color": "#a85f38"},
+      {"id": "stand_post", "shape": "cyl", "pos": [332, 446, 14], "size": [10, 12, 102], "mat": "wood", "color": "#8f4a2a"},
+      {"id": "blessing_tray", "shape": "cyl", "pos": [538, 484, 20], "size": [86, 62, 22], "rot": [10, 0, 0], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "tray_slot_1", "shape": "cyl", "pos": [504, 472, 26], "size": [26, 26, 5], "rot": [10, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "tray_slot_2", "shape": "cyl", "pos": [572, 472, 26], "size": [26, 26, 5], "rot": [10, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "tangerine_1", "shape": "group", "pos": [386, 474, 38], "shadow": true},
+      {"id": "tang_1_body", "shape": "oval", "parent": "tangerine_1", "pos": [0, 0, 0], "size": [24, 20, 22], "mat": "gummy", "color": "#ff8c24"},
+      {"id": "tang_1_leaf", "shape": "oval", "parent": "tangerine_1", "pos": [10, -19, 4], "size": [12, 6, 4], "rot": [0, 0, -28], "mat": "leaf", "color": "#43b55a"},
+      {"id": "tangerine_2", "shape": "group", "pos": [378, 366, 36], "shadow": true},
+      {"id": "tang_2_body", "shape": "oval", "parent": "tangerine_2", "pos": [0, 0, 0], "size": [24, 20, 22], "mat": "gummy", "color": "#ff9a2e"},
+      {"id": "tang_2_leaf", "shape": "oval", "parent": "tangerine_2", "pos": [10, -19, 4], "size": [12, 6, 4], "rot": [0, 0, -28], "mat": "leaf", "color": "#43b55a"},
+      {"id": "dragon_seg_1", "shape": "group", "pos": [438, 284, 24]},
+      {"id": "dseg1_body", "shape": "capsule", "parent": "dragon_seg_1", "pos": [20, -12, 0], "size": [18, 88], "rot": [0, 0, 64], "mat": "gummy", "color": "$primary"},
+      {"id": "dseg1_tail", "shape": "cone", "parent": "dragon_seg_1", "pos": [-28, 12, 2], "size": [18, 34], "rot": [0, 0, -116], "mat": "gummy", "color": "$secondary"},
+      {"id": "dragon_seg_2", "shape": "capsule", "pos": [526, 258, 28], "size": [19, 102], "rot": [0, 0, 108], "mat": "gummy", "color": "$primary"},
+      {"id": "dragon_seg_3", "shape": "capsule", "pos": [614, 276, 28], "size": [19, 106], "rot": [0, 0, 74], "mat": "gummy", "color": "$secondary"},
+      {"id": "dragon_seg_4", "shape": "group", "pos": [700, 248, 36]},
+      {"id": "dhead_base", "shape": "oval", "face": "eyes", "parent": "dragon_seg_4", "pos": [0, -2, 0], "size": [32, 26, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "dhead_snout", "shape": "oval", "parent": "dragon_seg_4", "pos": [0, 12, 22], "size": [19, 11, 12], "mat": "gold", "color": "$accent"},
+      {"id": "dhead_horn_l", "shape": "cone", "parent": "dragon_seg_4", "pos": [-16, -28, -2], "size": [8, 24], "rot": [0, 0, -22], "mat": "gold", "color": "$accent"},
+      {"id": "dhead_horn_r", "shape": "cone", "parent": "dragon_seg_4", "pos": [16, -28, -2], "size": [8, 24], "rot": [0, 0, 22], "mat": "gold", "color": "$accent"},
+      {"id": "dhead_pearl", "shape": "oval", "parent": "dragon_seg_4", "pos": [52, -10, 8], "size": [13, 13, 13], "mat": "glow", "color": "#ffe473"},
+      {"id": "ruyi_wheel", "shape": "group", "pos": [886, 266, 34], "rot": [0, 0, -45]},
+      {"id": "ruyi_head", "shape": "oval", "parent": "ruyi_wheel", "pos": [0, -34, 4], "size": [28, 22, 14], "mat": "gummy", "color": "$secondary"},
+      {"id": "ruyi_gem", "shape": "star", "parent": "ruyi_wheel", "pos": [0, -34, 16], "size": [14, 14, 6], "mat": "gold", "color": "$accent"},
+      {"id": "ruyi_handle", "shape": "capsule", "parent": "ruyi_wheel", "pos": [0, 8, 0], "size": [10, 74], "mat": "gummy", "color": "#6ad1a6"},
+      {"id": "ruyi_tassel", "shape": "cone", "parent": "ruyi_wheel", "pos": [0, 56, 2], "size": [12, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "piggy_bank", "shape": "group", "pos": [884, 456, 44], "shadow": true},
+      {"id": "piggy_body", "shape": "oval", "face": "eyes", "parent": "piggy_bank", "pos": [0, -2, 0], "size": [46, 38, 38], "mat": "gummy", "color": "#ff9aa2"},
+      {"id": "piggy_snout", "shape": "oval", "parent": "piggy_bank", "pos": [0, 8, 35], "size": [17, 12, 10], "mat": "gummy", "color": "#ff7488"},
+      {"id": "piggy_ear_l", "shape": "cone", "parent": "piggy_bank", "pos": [-26, -34, 6], "size": [12, 22], "rot": [0, 0, -28], "mat": "gummy", "color": "#ff7e8d"},
+      {"id": "piggy_ear_r", "shape": "cone", "parent": "piggy_bank", "pos": [26, -34, 6], "size": [12, 22], "rot": [0, 0, 28], "mat": "gummy", "color": "#ff7e8d"},
+      {"id": "piggy_foot_l", "shape": "cyl", "parent": "piggy_bank", "pos": [-20, 32, 8], "size": [10, 11, 14], "mat": "gummy", "color": "#f27988"},
+      {"id": "piggy_foot_r", "shape": "cyl", "parent": "piggy_bank", "pos": [20, 32, 8], "size": [10, 11, 14], "mat": "gummy", "color": "#f27988"},
+      {"id": "piggy_slot", "shape": "box", "parent": "piggy_bank", "pos": [0, -39, 8], "size": [26, 6, 10], "bevel": 2, "mat": "slot", "color": "#4a251d"},
+      {"id": "fortune_coin", "shape": "group", "pos": [724, 466, 56], "visible": false, "shadow": true},
+      {"id": "coin_disc", "shape": "cyl", "parent": "fortune_coin", "pos": [0, 0, 0], "size": [26, 26, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "coin_hole", "shape": "box", "parent": "fortune_coin", "pos": [0, 0, 6], "size": [12, 12, 6], "bevel": 2, "mat": "slot", "color": "#593518"},
+      {"id": "blessing_pic", "shape": "card", "pos": [640, 386, -22], "size": [120, 90], "tex": "illus", "card": 1029, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1028,
+      "char": "吉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "放稳吉祥的橘子",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "tangerine_1", "to": "tray_slot_1", "snap_r": 96},
+          {"node": "tangerine_2", "to": "tray_slot_2", "snap_r": 96}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "tangerine_1", "to": [504, 456, 32], "arc": 40, "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "tangerine_2", "to": [572, 456, 32], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "tray_slot_1", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "tray_slot_2", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "dragon_seg_4", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "dhead_pearl", "color": "#ffe97a", "glow": 1.1, "dur": 0.35},
+        {"op": "burst", "target": "blessing_tray", "style": "star"}
+      ]
+    },
+    {
+      "card": 1029,
+      "char": "祥",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮舞动的祥龙",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dragon_seg_1", "dragon_seg_2", "dragon_seg_3", "dragon_seg_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffd452"
+      },
+      "effects": [
+        {"op": "anim", "target": "dragon_seg_1", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "anim", "target": "dragon_seg_2", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "anim", "target": "dragon_seg_3", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "anim", "target": "dragon_seg_4", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "scale", "target": "ruyi_wheel", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "dragon_seg_4", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1030,
+      "char": "如",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转如意挂饰",
+      "verb": "dial",
+      "goal": {
+        "node": "ruyi_wheel",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [{"target": "dhead_pearl", "prop": "glow", "to": 1.35}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "ruyi_wheel", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "ruyi_wheel", "loop": "sway", "amp": 5.0, "speed": 2.2},
+        {"op": "show", "target": "fortune_coin", "pop": true, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "ruyi_wheel", "style": "flower"}
+      ]
+    },
+    {
+      "card": 1031,
+      "char": "财",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点胖胖的存钱罐",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fortune_coin", "piggy_bank"],
+        "order": "seq",
+        "taps_each": 1,
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "fortune_coin", "to": [884, 412, 56], "arc": 68, "dur": 0.38, "ease": "out"},
+        {"op": "hide", "target": "fortune_coin", "pop": true, "dur": 0.2, "delay": 0.36},
+        {"op": "scale", "target": "piggy_bank", "to": [1.12, 1.12, 1.12], "dur": 0.32, "delay": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "blessing_pic", "pop": true, "dur": 0.4, "delay": 0.38},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "piggy_bank", "style": "star", "delay": 0.35}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "piggy_bank", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "blessing_pic", "style": "flower"}
+    ]
+  }
+}

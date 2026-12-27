@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 248,
+  "title": "建设家乡",
+  "letters": "党产共建",
+  "backdrop": "land25",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#e85a4f",
+    "secondary": "#57b878",
+    "accent": "#ffc645",
+    "ground": "#cf9357",
+    "sky": "#7ec9eb"
+  },
+  "summary": "点亮爷爷红星号召、摘满果园红苹果、转木吊车放稳桥墩并推合河上木大桥。",
+  "stage": {
+    "nodes": [
+      {"id": "bank_left", "shape": "box", "pos": [414, 488, -14], "size": [364, 44, 96], "bevel": 16, "mat": "leaf", "color": "#74bf72", "shadow": true},
+      {"id": "bank_right", "shape": "box", "pos": [918, 488, -14], "size": [228, 44, 96], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "river_water", "shape": "box", "pos": [700, 496, -16], "size": [232, 24, 90], "bevel": 8, "mat": "frost", "color": "#64c8f2"},
+      {"id": "pier_left", "shape": "box", "pos": [574, 454, 4], "size": [48, 36, 54], "bevel": 8, "mat": "biscuit", "color": "#cfc2ae"},
+      {"id": "pier_right", "shape": "box", "pos": [826, 454, 4], "size": [48, 36, 54], "bevel": 8, "mat": "biscuit", "color": "#cfc2ae"},
+      {"id": "orchard_trunk", "shape": "cyl", "pos": [424, 412, -16], "size": [16, 22, 122], "mat": "wood", "color": "#9e5f34"},
+      {"id": "orchard_puff_l", "shape": "oval", "pos": [376, 314, -14], "size": [62, 54, 42], "mat": "leaf", "color": "#4db06e"},
+      {"id": "orchard_puff_r", "shape": "oval", "pos": [472, 316, -16], "size": [60, 52, 42], "mat": "leaf", "color": "#5ec276"},
+      {"id": "orchard_puff_t", "shape": "oval", "pos": [424, 266, -12], "size": [72, 56, 46], "mat": "leaf", "color": "#6cd17e", "shadow": true},
+      {"id": "apple_1", "shape": "group", "pos": [358, 304, 42]},
+      {"id": "apple_1_body", "shape": "oval", "parent": "apple_1", "pos": [0, 0, 0], "size": [21, 20, 20], "mat": "gummy", "color": "#f04c46"},
+      {"id": "apple_1_leaf", "shape": "oval", "parent": "apple_1", "pos": [6, -20, 4], "size": [10, 6, 5], "rot": [0, 0, -28], "mat": "leaf", "color": "#7fe062"},
+      {"id": "apple_2", "shape": "group", "pos": [432, 250, 44]},
+      {"id": "apple_2_body", "shape": "oval", "parent": "apple_2", "pos": [0, 0, 0], "size": [21, 20, 20], "mat": "gummy", "color": "#ff5e4d"},
+      {"id": "apple_2_leaf", "shape": "oval", "parent": "apple_2", "pos": [6, -20, 4], "size": [10, 6, 5], "rot": [0, 0, -24], "mat": "leaf", "color": "#7fe062"},
+      {"id": "apple_3", "shape": "group", "pos": [494, 314, 42]},
+      {"id": "apple_3_body", "shape": "oval", "parent": "apple_3", "pos": [0, 0, 0], "size": [21, 20, 20], "mat": "gummy", "color": "#e8464c"},
+      {"id": "apple_3_leaf", "shape": "oval", "parent": "apple_3", "pos": [6, -20, 4], "size": [10, 6, 5], "rot": [0, 0, -30], "mat": "leaf", "color": "#7fe062"},
+      {"id": "grandpa_doll", "shape": "group", "pos": [314, 418, 44], "shadow": true},
+      {"id": "gp_body", "shape": "cyl", "parent": "grandpa_doll", "pos": [0, 22, 0], "size": [26, 34, 62], "scale": [1.0, 1.0, 0.84], "mat": "biscuit", "color": "#4d78ad"},
+      {"id": "gp_head", "shape": "oval", "face": "smile", "parent": "grandpa_doll", "pos": [0, -24, 4], "size": [28, 27, 25], "mat": "biscuit", "color": "#ffe2c4"},
+      {"id": "gp_hair", "shape": "oval", "parent": "grandpa_doll", "pos": [0, -40, -2], "size": [28, 14, 24], "mat": "biscuit", "color": "#f2ede4"},
+      {"id": "gp_badge", "shape": "star", "parent": "grandpa_doll", "pos": [0, 14, 32], "size": [22, 22, 10], "mat": "glow", "color": "#ff4d42"},
+      {"id": "apple_basket", "shape": "cyl", "pos": [486, 446, 46], "size": [46, 36, 44], "mat": "wood", "color": "#d99b52", "visible": false, "shadow": true},
+      {"id": "crane_base", "shape": "box", "pos": [904, 444, -6], "size": [92, 52, 54], "bevel": 10, "mat": "wood", "color": "#be783f", "shadow": true},
+      {"id": "crane_mast", "shape": "cyl", "pos": [904, 360, -4], "size": [14, 18, 128], "mat": "wood", "color": "#d18e4f"},
+      {"id": "crane_arm", "shape": "group", "pos": [904, 294, 14], "rot": [0, 0, 24]},
+      {"id": "crane_boom", "shape": "box", "parent": "crane_arm", "pos": [-96, 0, 0], "size": [208, 18, 22], "bevel": 5, "mat": "wood", "color": "#e6a84c"},
+      {"id": "crane_wheel", "shape": "cyl", "parent": "crane_arm", "pos": [0, 0, 14], "size": [22, 22, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "crane_hook", "shape": "capsule", "parent": "crane_arm", "pos": [-186, 40, 0], "size": [6, 74], "mat": "wood", "color": "#8f5b31"},
+      {"id": "bridge_pier", "shape": "group", "pos": [706, 320, 20], "visible": false},
+      {"id": "pier_stone", "shape": "cyl", "parent": "bridge_pier", "pos": [0, 10, 0], "size": [34, 40, 56], "mat": "biscuit", "color": "#c9bca8"},
+      {"id": "pier_cap", "shape": "box", "parent": "bridge_pier", "pos": [0, -24, 0], "size": [86, 18, 52], "bevel": 5, "mat": "wood", "color": "#c98143"},
+      {"id": "bridge_deck", "shape": "group", "pos": [910, 422, 46], "visible": false},
+      {"id": "deck_plank", "shape": "box", "parent": "bridge_deck", "pos": [0, 8, 0], "size": [286, 22, 62], "bevel": 6, "mat": "wood", "color": "#de954e"},
+      {"id": "deck_arch", "shape": "box", "parent": "bridge_deck", "pos": [0, -14, -20], "size": [258, 14, 12], "bevel": 4, "mat": "gummy", "color": "$primary"},
+      {"id": "deck_post_l", "shape": "cyl", "parent": "bridge_deck", "pos": [-112, -10, -20], "size": [8, 8, 36], "mat": "gold", "color": "$accent"},
+      {"id": "deck_post_r", "shape": "cyl", "parent": "bridge_deck", "pos": [112, -10, -20], "size": [8, 8, 36], "mat": "gold", "color": "$accent"},
+      {"id": "bridge_cart", "shape": "group", "pos": [572, 392, 62], "visible": false},
+      {"id": "cart_box", "shape": "box", "parent": "bridge_cart", "pos": [0, 0, 0], "size": [54, 28, 30], "bevel": 6, "mat": "wood", "color": "#e09c53"},
+      {"id": "cart_wheel", "shape": "cyl", "parent": "bridge_cart", "pos": [0, 18, 16], "size": [12, 12, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "story_card", "shape": "card", "pos": [665, 206, 46], "size": [132, 99], "tex": "illus", "card": 995, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 992,
+      "char": "党",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮爷爷的红星",
+      "verb": "tap",
+      "goal": {
+        "targets": ["grandpa_doll"],
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "scale", "target": "gp_badge", "to": [1.35, 1.35, 1.35], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "gp_badge", "color": "#ffd24d", "glow": 1.25, "dur": 0.35},
+        {"op": "anim", "target": "gp_badge", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+        {"op": "show", "target": "apple_basket", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "grandpa_doll", "style": "star"}
+      ]
+    },
+    {
+      "card": 993,
+      "char": "产",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "摘苹果装进篮子里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "apple_1", "to": "apple_basket", "snap_r": 106, "drop_offset": [-20, -24, 14]},
+          {"node": "apple_2", "to": "apple_basket", "snap_r": 106, "drop_offset": [0, -28, 16]},
+          {"node": "apple_3", "to": "apple_basket", "snap_r": 106, "drop_offset": [20, -24, 14]}
+        ],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "move", "target": "apple_1", "to": [466, 422, 60], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "apple_2", "to": [486, 418, 62], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "apple_3", "to": [506, 422, 60], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "apple_basket", "to": [1.1, 1.06, 1.1], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "bridge_pier", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "tint", "target": "crane_wheel", "color": "#ffdd59", "glow": 0.9, "dur": 0.4},
+        {"op": "burst", "target": "apple_basket", "style": "flower"}
+      ]
+    },
+    {
+      "card": 994,
+      "char": "共",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "转动吊臂放好桥墩",
+      "verb": "dial",
+      "goal": {
+        "node": "crane_arm",
+        "axis": "z",
+        "from_deg": 24,
+        "to_deg": -16,
+        "steps": 2,
+        "hit_r": 94,
+        "follow": [
+          {"target": "bridge_pier", "prop": "move", "to": [700, 466, 20]},
+          {"target": "river_water", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "crane_arm", "to": [0, 0, -16], "dur": 0.3},
+        {"op": "move", "target": "bridge_pier", "to": [700, 466, 20], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "bridge_deck", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "bridge_pier", "style": "drop"},
+        {"op": "actor", "target": "both", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 995,
+      "char": "建",
+      "voice": {"intro": "word_line", "hint": "line", "done": "bridge"},
+      "cue": "把河上的大木桥推到一起",
+      "verb": "slide",
+      "goal": {
+        "node": "bridge_deck",
+        "axis": "left",
+        "dist": 210,
+        "threshold": 0.55,
+        "hit_r": 94,
+        "follow": [
+          {"target": "bridge_pier", "prop": "glow", "to": 0.45},
+          {"target": "pier_left", "prop": "glow", "to": 0.35}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bridge_deck", "to": [700, 422, 46], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "bridge_cart", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "move", "target": "bridge_cart", "to": [850, 392, 62], "dur": 0.85, "delay": 0.24, "ease": "in_out"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.32},
+        {"op": "burst", "target": "bridge_deck", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bridge_cart", "loop": "bob", "amp": 4.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

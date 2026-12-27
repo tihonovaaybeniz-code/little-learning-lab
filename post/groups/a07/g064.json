@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 64,
+  "title": "追影子",
+  "letters": "明暗光影",
+  "backdrop": "land07",
+  "mood": "night",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ffd854",
+    "secondary": "#3e4d82",
+    "accent": "#ff7f62",
+    "ground": "#82728a",
+    "sky": "#f7f0e2"
+  },
+  "summary": "月夜巷口光影剧场：点亮童话路灯、拉开观山小窗帘、拨转手电照亮影墙、放进小兔木偶映出大影子。",
+  "stage": {
+    "nodes": [
+      {"id": "lane_floor", "shape": "box", "pos": [640, 496, -12], "size": [638, 42, 108], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "lamp_base", "shape": "cyl", "pos": [362, 460, 14], "size": [22, 32, 34], "scale": [1.0, 1.0, 0.72], "mat": "wood", "color": "#5b5675", "shadow": true},
+      {"id": "lamp_pole", "shape": "cyl", "pos": [362, 364, 14], "size": [9, 13, 174], "mat": "wood", "color": "#686285"},
+      {"id": "lamp_bulb", "shape": "oval", "pos": [362, 258, 14], "size": [22, 24, 22], "mat": "glow", "color": "#b8aa7a"},
+      {"id": "lamp_cage", "shape": "torus", "pos": [362, 258, 22], "size": [23, 28], "rot": [0, 0, 0], "mat": "gold", "color": "#d6a04c"},
+      {"id": "lamp_hat", "shape": "cone", "pos": [362, 224, 14], "size": [36, 26], "scale": [1.0, 1.0, 0.85], "mat": "gummy", "color": "#5a638c"},
+      {"id": "lamp_cone", "shape": "cone", "pos": [362, 368, -2], "size": [84, 206], "scale": [1.0, 1.0, 0.2], "mat": "frost", "color": "#ffeb99", "visible": false},
+      {"id": "hill_pillar_l", "shape": "cyl", "pos": [464, 386, -42], "size": [8, 10, 184], "mat": "wood", "color": "#8f6d5a"},
+      {"id": "hill_pillar_r", "shape": "cyl", "pos": [660, 386, -42], "size": [8, 10, 184], "mat": "wood", "color": "#8f6d5a"},
+      {"id": "hill_frame", "shape": "box", "pos": [562, 232, -46], "size": [230, 132, 22], "bevel": 8, "mat": "wood", "color": "#916b58"},
+      {"id": "hill_frame_bg", "shape": "box", "pos": [562, 232, -32], "size": [206, 108, 10], "bevel": 4, "mat": "biscuit", "color": "#4d5e94"},
+      {"id": "dark_hills", "shape": "group", "pos": [546, 258, -22], "visible": false},
+      {"id": "dh_left", "shape": "oval", "parent": "dark_hills", "pos": [-42, 0, 0], "size": [44, 26, 8], "mat": "slot", "color": "#2c324f"},
+      {"id": "dh_right", "shape": "oval", "parent": "dark_hills", "pos": [38, 4, 2], "size": [46, 22, 8], "mat": "slot", "color": "#353c5e"},
+      {"id": "dark_shutter", "shape": "group", "pos": [562, 232, -10]},
+      {"id": "shutter_panel", "shape": "box", "parent": "dark_shutter", "pos": [0, 0, 0], "size": [204, 106, 12], "bevel": 5, "mat": "biscuit", "color": "#b88b76"},
+      {"id": "shutter_knob", "shape": "capsule", "parent": "dark_shutter", "pos": [-10, 0, 10], "size": [6, 36], "mat": "gold", "color": "#f0be58"},
+      {"id": "torch_stand", "shape": "cyl", "pos": [566, 456, 16], "size": [28, 36, 42], "scale": [1.0, 1.0, 0.65], "mat": "wood", "color": "#ba7d4c", "shadow": true},
+      {"id": "torch_rig", "shape": "group", "pos": [566, 418, 24], "rot": [0, 0, 26]},
+      {"id": "torch_body", "shape": "cyl", "parent": "torch_rig", "pos": [-12, 0, 0], "size": [18, 18, 86], "rot": [0, 0, 90], "mat": "gummy", "color": "$accent"},
+      {"id": "torch_btn", "shape": "box", "parent": "torch_rig", "pos": [-6, -20, 4], "size": [18, 10, 12], "bevel": 3, "mat": "gold", "color": "$primary"},
+      {"id": "torch_head", "shape": "cyl", "parent": "torch_rig", "pos": [38, 0, 0], "size": [30, 19, 26], "rot": [0, 0, 90], "mat": "gold", "color": "$primary"},
+      {"id": "torch_lens", "shape": "oval", "parent": "torch_rig", "pos": [51, 0, 0], "size": [8, 25, 25], "mat": "glow", "color": "#d4cfb0"},
+      {"id": "light_beam", "shape": "cone", "pos": [738, 374, 12], "size": [72, 244], "rot": [0, 0, -104], "scale": [1.0, 1.0, 0.16], "mat": "frost", "color": "#ffee9c", "visible": false},
+      {"id": "beam_slot", "shape": "torus", "pos": [712, 408, 28], "size": [26, 38], "rot": [76, 0, 0], "mat": "gold", "color": "$primary", "visible": false},
+      {"id": "wall_plinth", "shape": "box", "pos": [860, 466, -12], "size": [196, 22, 48], "bevel": 6, "mat": "wood", "color": "#9e6b4a", "shadow": true},
+      {"id": "wall_frame", "shape": "box", "pos": [860, 336, -26], "size": [186, 246, 22], "bevel": 7, "mat": "wood", "color": "#b87e52"},
+      {"id": "wall_eave", "shape": "box", "pos": [860, 206, -16], "size": [204, 22, 42], "bevel": 7, "mat": "gummy", "color": "#63709c"},
+      {"id": "white_wall", "shape": "box", "pos": [860, 336, -12], "size": [166, 222, 16], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "wall_spot", "shape": "oval", "pos": [860, 342, 0], "size": [74, 84, 4], "mat": "glow", "color": "#fff6c4", "visible": false},
+      {"id": "bunny_puppet", "shape": "group", "pos": [452, 446, 32], "visible": false, "shadow": true},
+      {"id": "bp_stick", "shape": "capsule", "parent": "bunny_puppet", "pos": [0, 32, -2], "size": [5, 48], "mat": "wood", "color": "#d6985e"},
+      {"id": "bp_body", "shape": "oval", "parent": "bunny_puppet", "pos": [0, 4, 0], "size": [22, 24, 18], "mat": "gummy", "color": "#ffbfd0"},
+      {"id": "bp_head", "shape": "oval", "face": "muzzle", "parent": "bunny_puppet", "pos": [0, -22, 4], "size": [21, 19, 19], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "bp_ear_l", "shape": "capsule", "parent": "bunny_puppet", "pos": [-10, -48, 2], "size": [6, 34], "rot": [0, 0, -12], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "bp_ear_r", "shape": "capsule", "parent": "bunny_puppet", "pos": [10, -48, 2], "size": [6, 34], "rot": [0, 0, 12], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "bunny_shadow", "shape": "group", "pos": [860, 352, 14], "visible": false},
+      {"id": "bs_body", "shape": "oval", "parent": "bunny_shadow", "pos": [0, 12, 0], "size": [32, 36, 4], "mat": "slot", "color": "#3e4260"},
+      {"id": "bs_head", "shape": "oval", "parent": "bunny_shadow", "pos": [0, -22, 2], "size": [28, 26, 4], "mat": "slot", "color": "#3e4260"},
+      {"id": "bs_ear_l", "shape": "capsule", "parent": "bunny_shadow", "pos": [-15, -58, 2], "size": [9, 48], "rot": [0, 0, -14], "scale": [1.0, 1.0, 0.4], "mat": "slot", "color": "#3e4260"},
+      {"id": "bs_ear_r", "shape": "capsule", "parent": "bunny_shadow", "pos": [15, -58, 2], "size": [9, 48], "rot": [0, 0, 14], "scale": [1.0, 1.0, 0.4], "mat": "slot", "color": "#3e4260"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 256,
+      "char": "明",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点亮巷口路灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lamp_bulb"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "tint", "target": "lamp_bulb", "color": "#ffeb78", "glow": 1.35, "dur": 0.35},
+        {"op": "scale", "target": "lamp_bulb", "to": [1.16, 1.16, 1.16], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "lamp_cone", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "lane_floor", "color": "#a8927c", "glow": 0.16, "dur": 0.45},
+        {"op": "tint", "target": "shutter_knob", "color": "$primary", "glow": 0.8, "dur": 0.35},
+        {"op": "burst", "target": "lamp_bulb", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 257,
+      "char": "暗",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "拉开帘子看暗暗的山坡",
+      "verb": "slide",
+      "goal": {
+        "node": "dark_shutter",
+        "axis": "right",
+        "dist": 90,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "shutter_panel", "prop": "scale", "to": [0.16, 1.0, 1.0]},
+          {"target": "hill_frame_bg", "prop": "glow", "to": 0.0}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "dark_shutter", "to": [652, 232, -10], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "shutter_panel", "to": [0.16, 1.0, 1.0], "dur": 0.3},
+        {"op": "show", "target": "dark_hills", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "hill_frame_bg", "color": "#2b3252", "glow": 0.0, "dur": 0.45},
+        {"op": "tint", "target": "torch_lens", "color": "#ffe28a", "glow": 0.45, "dur": 0.35, "delay": 0.12},
+        {"op": "scale", "target": "torch_rig", "to": [1.06, 1.06, 1.06], "dur": 0.3, "delay": 0.12, "ease": "bounce"},
+        {"op": "burst", "target": "dark_shutter", "style": "bubble"},
+        {"op": "actor", "target": "right", "pose": "look", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 258,
+      "char": "光",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转手电照出灯光",
+      "verb": "dial",
+      "goal": {
+        "node": "torch_rig",
+        "axis": "z",
+        "from_deg": 26,
+        "to_deg": -14,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "white_wall", "prop": "glow", "to": 0.42}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "torch_rig", "to": [0, 0, -14], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "torch_lens", "color": "#fff29e", "glow": 1.35, "dur": 0.3},
+        {"op": "show", "target": "light_beam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "wall_spot", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "beam_slot", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "bunny_puppet", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "burst", "target": "torch_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 259,
+      "char": "影",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把小兔放进光里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bunny_puppet", "to": "beam_slot", "snap_r": 110, "drop_offset": [0, -14, 4]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "bunny_puppet", "to": [712, 394, 32], "arc": 45, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "beam_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "bunny_shadow", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "scale", "target": "bunny_shadow", "to": [1.18, 1.18, 1.0], "dur": 0.35, "delay": 0.15, "ease": "bounce"},
+        {"op": "anim", "target": "bunny_puppet", "loop": "sway", "amp": 8.0, "speed": 2.6},
+        {"op": "anim", "target": "bunny_shadow", "loop": "sway", "amp": 10.0, "speed": 2.6},
+        {"op": "burst", "target": "bunny_shadow", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_bulb", "loop": "pulse", "amp": 0.08, "speed": 2.2},
+      {"op": "anim", "target": "bunny_shadow", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "burst", "target": "wall_spot", "style": "star"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

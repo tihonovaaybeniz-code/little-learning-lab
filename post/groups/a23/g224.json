@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 224,
+  "title": "大数字",
+  "letters": "百千万能",
+  "backdrop": "land23",
+  "mood": "festival",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f46f6c",
+    "secondary": "#5266bd",
+    "accent": "#ffd24d",
+    "ground": "#d49154",
+    "sky": "#43559e"
+  },
+  "summary": "落地双柱数字百宝架：拉开百豆盒盖、划亮木框夜空千星、拨转鼓形万花筒并充能点亮能量灯塔。",
+  "stage": {
+    "nodes": [
+      {"id": "exhibit_base", "shape": "box", "pos": [640, 482, -16], "size": [634, 52, 126], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "arch_post_l", "shape": "cyl", "pos": [498, 344, -44], "size": [14, 16, 236], "mat": "wood", "color": "#c07a42"},
+      {"id": "arch_post_r", "shape": "cyl", "pos": [830, 344, -44], "size": [14, 16, 236], "mat": "wood", "color": "#c07a42"},
+      {"id": "sky_frame", "shape": "box", "pos": [664, 220, -48], "size": [360, 128, 28], "bevel": 10, "mat": "wood", "color": "#d99658"},
+      {"id": "dome_rim", "shape": "box", "pos": [664, 282, -38], "size": [376, 18, 38], "bevel": 6, "mat": "gold", "color": "#f2c156"},
+      {"id": "star_dome", "shape": "box", "pos": [664, 220, -32], "size": [332, 96, 10], "bevel": 4, "mat": "gummy", "color": "$sky"},
+      {"id": "sky_s1", "shape": "star", "pos": [538, 228, -16], "size": [21, 21, 10], "mat": "glow", "color": "#8e9ee0", "visible": false},
+      {"id": "sky_s2", "shape": "star", "pos": [622, 202, -16], "size": [23, 23, 10], "mat": "glow", "color": "#8e9ee0", "visible": false},
+      {"id": "sky_s3", "shape": "star", "pos": [706, 202, -16], "size": [23, 23, 10], "mat": "glow", "color": "#8e9ee0", "visible": false},
+      {"id": "sky_s4", "shape": "star", "pos": [790, 228, -16], "size": [21, 21, 10], "mat": "glow", "color": "#8e9ee0", "visible": false},
+      {"id": "bean_box", "shape": "box", "pos": [394, 424, 8], "size": [142, 66, 72], "bevel": 12, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "box_cavity", "shape": "box", "pos": [394, 394, 10], "size": [118, 16, 54], "bevel": 5, "mat": "slot", "color": "#4a2a30"},
+      {"id": "bean_cluster", "shape": "group", "pos": [394, 384, 18], "visible": false},
+      {"id": "bc_1", "shape": "oval", "parent": "bean_cluster", "pos": [-36, 4, 6], "size": [18, 15, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "bc_2", "shape": "oval", "parent": "bean_cluster", "pos": [0, -10, 12], "size": [20, 16, 15], "mat": "gummy", "color": "#5ed6b8"},
+      {"id": "bc_3", "shape": "oval", "parent": "bean_cluster", "pos": [36, 4, 6], "size": [18, 15, 14], "mat": "gummy", "color": "#7ec8f5"},
+      {"id": "bc_4", "shape": "oval", "parent": "bean_cluster", "pos": [-18, -3, 14], "size": [17, 14, 14], "mat": "gummy", "color": "#ff9b7a"},
+      {"id": "bc_5", "shape": "oval", "parent": "bean_cluster", "pos": [18, -3, 14], "size": [17, 14, 14], "mat": "gummy", "color": "#ffe470"},
+      {"id": "box_lid", "shape": "group", "pos": [394, 382, 8], "shadow": true},
+      {"id": "lid_slab", "shape": "box", "parent": "box_lid", "pos": [0, 0, 0], "size": [150, 20, 76], "bevel": 7, "mat": "wood", "color": "#ebb070"},
+      {"id": "lid_knob", "shape": "oval", "parent": "box_lid", "pos": [0, -15, 6], "size": [16, 10, 14], "mat": "gold", "color": "$accent"},
+      {"id": "kaleido_base", "shape": "box", "pos": [638, 444, 10], "size": [116, 26, 66], "bevel": 8, "mat": "wood", "color": "#c27a44", "shadow": true},
+      {"id": "kaleido_cradle", "shape": "cyl", "pos": [638, 418, 6], "size": [18, 24, 34], "mat": "wood", "color": "#d99357"},
+      {"id": "kaleido_wheel", "shape": "group", "pos": [638, 378, 20], "rot": [0, 0, 0], "shadow": true},
+      {"id": "kal_tube", "shape": "cyl", "parent": "kaleido_wheel", "pos": [0, 0, -16], "size": [46, 42, 48], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "kal_rim", "shape": "torus", "parent": "kaleido_wheel", "pos": [0, 0, 10], "size": [42, 50], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "kaleido_core", "shape": "star", "parent": "kaleido_wheel", "pos": [0, 0, 16], "size": [20, 20, 10], "mat": "glow", "color": "#ffe36b"},
+      {"id": "kal_petal_t", "shape": "oval", "parent": "kaleido_wheel", "pos": [0, -25, 13], "size": [11, 14, 9], "mat": "gummy", "color": "$primary"},
+      {"id": "kal_petal_b", "shape": "oval", "parent": "kaleido_wheel", "pos": [0, 25, 13], "size": [11, 14, 9], "mat": "gummy", "color": "#5ed6b8"},
+      {"id": "kal_petal_l", "shape": "oval", "parent": "kaleido_wheel", "pos": [-25, 0, 13], "size": [14, 11, 9], "mat": "gummy", "color": "#7ec8f5"},
+      {"id": "kal_petal_r", "shape": "oval", "parent": "kaleido_wheel", "pos": [25, 0, 13], "size": [14, 11, 9], "mat": "gummy", "color": "#ff9b70"},
+      {"id": "energy_tower", "shape": "group", "pos": [894, 396, 12], "shadow": true},
+      {"id": "tower_base", "shape": "cyl", "parent": "energy_tower", "pos": [0, 50, 0], "size": [42, 48, 22], "mat": "wood", "color": "#c47d45"},
+      {"id": "tower_body", "shape": "cyl", "parent": "energy_tower", "pos": [0, 2, 0], "size": [28, 38, 78], "mat": "biscuit", "color": "#fff4de"},
+      {"id": "tower_gallery", "shape": "cyl", "parent": "energy_tower", "pos": [0, -38, 0], "size": [36, 32, 12], "mat": "gold", "color": "$accent"},
+      {"id": "tower_orb", "shape": "oval", "parent": "energy_tower", "pos": [0, -64, 2], "size": [28, 26, 26], "mat": "frost", "color": "#a8ecff"},
+      {"id": "tower_cap", "shape": "cone", "parent": "energy_tower", "pos": [0, -98, 2], "size": [32, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "energy_ring", "shape": "torus", "pos": [894, 332, 26], "size": [36, 44], "rot": [0, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "power_btn", "shape": "heart", "pos": [894, 404, 54], "size": [28], "mat": "gummy", "color": "#ff6678"},
+      {"id": "beacon_rays", "shape": "star", "pos": [894, 232, 18], "size": [38, 38, 14], "mat": "glow", "color": "#ffe86b", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 896,
+      "char": "百",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开装有一百颗豆的盒子",
+      "verb": "slide",
+      "goal": {
+        "node": "box_lid",
+        "axis": "up",
+        "dist": 108,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "box_lid", "prop": "rotate", "to": [-72, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "box_lid", "to": [394, 356, -26], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "box_lid", "to": [-72, 0, 0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "bean_cluster", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "sky_s1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "sky_s2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "sky_s3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "sky_s4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "bean_cluster", "style": "spark"}
+      ]
+    },
+    {
+      "card": 897,
+      "char": "千",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮一千颗星星",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sky_s1", "sky_s2", "sky_s3", "sky_s4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe46b"
+      },
+      "effects": [
+        {"op": "tint", "target": "star_dome", "color": "#4e62b5", "glow": 0.35, "dur": 0.4},
+        {"op": "scale", "target": "sky_s2", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "sky_s3", "to": [1.3, 1.3, 1.3], "dur": 0.3, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "kaleido_wheel", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "star_dome", "style": "star"}
+      ]
+    },
+    {
+      "card": 898,
+      "char": "万",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转万花筒",
+      "verb": "dial",
+      "goal": {
+        "node": "kaleido_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "kaleido_core", "prop": "scale", "to": [1.45, 1.45, 1.45]},
+          {"target": "tower_orb", "prop": "glow", "to": 0.85}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "kaleido_wheel", "to": [0, 0, 120], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "kaleido_core", "to": [1.45, 1.45, 1.45], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "kaleido_wheel", "loop": "spin", "amp": 10.0, "speed": 1.2},
+        {"op": "show", "target": "energy_ring", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "power_btn", "loop": "pulse", "amp": 0.12, "speed": 3.0},
+        {"op": "burst", "target": "kaleido_wheel", "style": "flower"}
+      ]
+    },
+    {
+      "card": 899,
+      "char": "能",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "多点几下充满能量",
+      "verb": "tap",
+      "goal": {
+        "targets": ["power_btn"],
+        "taps_each": 3,
+        "hit_r": 90
+      },
+      "each_effects": [
+        {"op": "burst", "target": "tower_orb", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "power_btn", "loop": "none"},
+        {"op": "show", "target": "beacon_rays", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "tower_orb", "color": "#fff28c", "glow": 1.4, "dur": 0.35},
+        {"op": "scale", "target": "power_btn", "to": [1.24, 1.24, 1.24], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "energy_tower", "to": [1.06, 1.1, 1.06], "dur": 0.35, "ease": "bounce"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "beacon_rays", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "beacon_rays", "loop": "pulse", "amp": 0.18, "speed": 2.6},
+      {"op": "anim", "target": "bean_cluster", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "burst", "target": "kaleido_wheel", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

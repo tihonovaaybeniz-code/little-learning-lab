@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 65,
+  "title": "天气小报",
+  "letters": "晴阴雪雷",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff8854",
+    "secondary": "#637fc4",
+    "accent": "#ffd84d",
+    "ground": "#cf8b52",
+    "sky": "#a8e0ff"
+  },
+  "summary": "桌面四格木制天气播报架，装晴天牌、推云变阴、划雪覆冬山并轻敲夏日小雷鼓。",
+  "stage": {
+    "nodes": [
+      {"id": "board_base", "shape": "box", "pos": [670, 520, -14], "size": [560, 32, 114], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "board_back", "shape": "box", "pos": [670, 344, -46], "size": [536, 324, 28], "bevel": 12, "mat": "wood", "color": "#e6b883"},
+      {"id": "frame_bar_h", "shape": "capsule", "pos": [670, 344, -20], "size": [8, 518], "rot": [0, 0, 90], "mat": "wood", "color": "#c27d46"},
+      {"id": "frame_bar_v", "shape": "capsule", "pos": [670, 344, -20], "size": [8, 308], "mat": "wood", "color": "#c27d46"},
+      {"id": "pane_tl", "shape": "box", "pos": [538, 264, -26], "size": [238, 138, 12], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "pane_tr", "shape": "box", "pos": [802, 264, -26], "size": [238, 138, 12], "bevel": 5, "mat": "biscuit", "color": "#c7e8ff"},
+      {"id": "pane_bl", "shape": "box", "pos": [538, 424, -26], "size": [238, 138, 12], "bevel": 5, "mat": "biscuit", "color": "#daf0ff"},
+      {"id": "pane_br", "shape": "box", "pos": [802, 424, -26], "size": [238, 138, 12], "bevel": 5, "mat": "biscuit", "color": "#b0c4eb"},
+      {"id": "top_star", "shape": "star", "pos": [670, 172, -24], "size": [22, 22, 12], "mat": "gold", "color": "$accent"},
+      {"id": "sun_tray", "shape": "box", "pos": [324, 502, 8], "size": [108, 68, 66], "bevel": 12, "mat": "wood", "color": "#d48d52", "shadow": true},
+      {"id": "sun_slot", "shape": "torus", "pos": [538, 264, -14], "size": [27, 36], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "sun_token", "shape": "group", "pos": [324, 434, 18], "shadow": true},
+      {"id": "sun_rays", "shape": "star", "parent": "sun_token", "pos": [0, 0, 0], "size": [36, 36, 11], "mat": "gold", "color": "#ffa63b"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_token", "pos": [0, 0, 6], "size": [21, 21, 13], "mat": "glow", "color": "#ffe44d"},
+      {"id": "today_sun", "shape": "star", "pos": [856, 264, -10], "size": [32, 32, 10], "mat": "glow", "color": "#ffbc3b"},
+      {"id": "today_sun_core", "shape": "oval", "parent": "today_sun", "pos": [0, 0, 5], "size": [18, 18, 11], "mat": "glow", "color": "#ffea66"},
+      {"id": "cloud_curtain", "shape": "group", "pos": [740, 264, 12]},
+      {"id": "cloud_mid", "shape": "oval", "parent": "cloud_curtain", "pos": [0, -4, 0], "size": [36, 26, 20], "mat": "biscuit", "color": "#f4f8ff"},
+      {"id": "cloud_l", "shape": "oval", "parent": "cloud_curtain", "pos": [-26, 6, -2], "size": [24, 19, 16], "mat": "biscuit", "color": "#e2edfb"},
+      {"id": "cloud_r", "shape": "oval", "parent": "cloud_curtain", "pos": [26, 6, -2], "size": [24, 19, 16], "mat": "biscuit", "color": "#e2edfb"},
+      {"id": "winter_hill", "shape": "oval", "pos": [552, 464, 2], "size": [70, 34, 22], "mat": "leaf", "color": "#69a88d"},
+      {"id": "winter_hill_l", "shape": "oval", "pos": [482, 474, -4], "size": [48, 25, 18], "mat": "leaf", "color": "#82baa1"},
+      {"id": "hill_cap", "shape": "oval", "pos": [552, 442, 6], "size": [48, 17, 18], "mat": "biscuit", "color": "#f7fbff", "visible": false},
+      {"id": "snow_mound", "shape": "oval", "pos": [538, 486, 12], "size": [86, 14, 16], "mat": "biscuit", "color": "#eef6ff", "visible": false},
+      {"id": "snow_p1", "shape": "star", "pos": [454, 392, 14], "size": [17, 17, 9], "mat": "glow", "color": "#cff0ff", "visible": false},
+      {"id": "snow_p2", "shape": "star", "pos": [538, 376, 14], "size": [18, 18, 9], "mat": "glow", "color": "#cff0ff", "visible": false},
+      {"id": "snow_p3", "shape": "star", "pos": [622, 392, 14], "size": [17, 17, 9], "mat": "glow", "color": "#cff0ff", "visible": false},
+      {"id": "thunder_cloud", "shape": "group", "pos": [802, 394, 0]},
+      {"id": "tcloud_a", "shape": "oval", "parent": "thunder_cloud", "pos": [0, -4, 0], "size": [52, 24, 20], "mat": "gummy", "color": "$secondary"},
+      {"id": "tcloud_b", "shape": "oval", "parent": "thunder_cloud", "pos": [-36, 4, -2], "size": [28, 19, 16], "mat": "gummy", "color": "#7590d1"},
+      {"id": "tcloud_c", "shape": "oval", "parent": "thunder_cloud", "pos": [36, 4, -2], "size": [28, 19, 16], "mat": "gummy", "color": "#7590d1"},
+      {"id": "drum_l", "shape": "cyl", "pos": [744, 480, 6], "size": [22, 20, 36], "rot": [26, 0, -8], "mat": "gummy", "color": "$primary"},
+      {"id": "drum_l_head", "shape": "cyl", "parent": "drum_l", "pos": [0, -18, 0], "size": [25, 25, 8], "mat": "biscuit", "color": "#fff6da"},
+      {"id": "drum_r", "shape": "cyl", "pos": [860, 480, 6], "size": [22, 20, 36], "rot": [26, 0, 8], "mat": "gummy", "color": "#ff9654"},
+      {"id": "drum_r_head", "shape": "cyl", "parent": "drum_r", "pos": [0, -18, 0], "size": [25, 25, 8], "mat": "biscuit", "color": "#fff6da"},
+      {"id": "spark_l", "shape": "star", "pos": [766, 434, 24], "size": [18, 18, 10], "mat": "glow", "color": "#ffe85c", "visible": false},
+      {"id": "spark_r", "shape": "star", "pos": [838, 434, 24], "size": [18, 18, 10], "mat": "glow", "color": "#ffe85c", "visible": false},
+      {"id": "weather_pic", "shape": "card", "pos": [956, 174, 28], "size": [108, 80], "tex": "illus", "card": 260, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 260,
+      "char": "晴",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "放好晴天牌",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "sun_token", "to": "sun_slot", "snap_r": 102, "drop_offset": [0, 0, 12]}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "sun_token", "to": [538, 264, -2], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "sun_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "sun_token", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "tint", "target": "today_sun", "color": "#ffe97d", "glow": 1.0, "dur": 0.35},
+        {"op": "scale", "target": "top_star", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "sun_token", "style": "star"}
+      ]
+    },
+    {
+      "card": 261,
+      "char": "阴",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "推云朵变阴天",
+      "verb": "slide",
+      "goal": {
+        "node": "cloud_curtain",
+        "axis": "right",
+        "dist": 116,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "today_sun", "prop": "scale", "to": [0.45, 0.45, 0.45]},
+          {"target": "today_sun", "prop": "glow", "to": 0.15}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "cloud_curtain", "to": [856, 264, 12], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "pane_tr", "color": "#9cb3cc", "glow": 0.05, "dur": 0.4},
+        {"op": "show", "target": "snow_p1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "snow_p2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "snow_p3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "cloud_curtain", "style": "drop"}
+      ]
+    },
+    {
+      "card": 262,
+      "char": "雪",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划一划让冬天的山上下雪",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["snow_p1", "snow_p2", "snow_p3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "pop",
+        "mark_color": "#e8f8ff"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "winter_hill", "style": "snow"}
+      ],
+      "effects": [
+        {"op": "show", "target": "hill_cap", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "snow_mound", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "scale", "target": "thunder_cloud", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "hill_cap", "style": "snow"}
+      ]
+    },
+    {
+      "card": 263,
+      "char": "雷",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "敲响小雷鼓",
+      "verb": "tap",
+      "goal": {
+        "targets": ["drum_l", "drum_r"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "burst", "target": "thunder_cloud", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "spark_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "spark_r", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "anim", "target": "spark_l", "loop": "sway", "amp": 10.0, "speed": 3.5},
+        {"op": "anim", "target": "spark_r", "loop": "sway", "amp": 10.0, "speed": 3.8},
+        {"op": "anim", "target": "drum_l", "loop": "pulse", "amp": 0.12, "speed": 3.2},
+        {"op": "anim", "target": "drum_r", "loop": "pulse", "amp": 0.12, "speed": 3.2},
+        {"op": "show", "target": "weather_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "thunder_cloud", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "top_star", "loop": "spin", "amp": 16.0, "speed": 2.4},
+      {"op": "anim", "target": "cloud_curtain", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "weather_pic", "style": "flower"}
+    ]
+  }
+}

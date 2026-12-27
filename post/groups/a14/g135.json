@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 135,
+  "title": "脚下慢点",
+  "letters": "结晶摔倒",
+  "backdrop": "land14",
+  "mood": "cool",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#7ec8ec",
+    "secondary": "#3f5d85",
+    "accent": "#ffbc52",
+    "ground": "#f2f7fc",
+    "sky": "#cce5f8"
+  },
+  "summary": "户外雪地水洼结冰擦亮，小企鹅滑上冰面歪斜后被扶稳站好。",
+  "stage": {
+    "nodes": [
+      {"id": "snow_base", "shape": "box", "pos": [640, 502, -52], "size": [620, 68, 74], "bevel": 24, "mat": "gummy", "color": "#eaf4fc", "shadow": true},
+      {"id": "snow_hill_mid", "shape": "oval", "pos": [640, 466, -92], "size": [215, 68, 24], "mat": "gummy", "color": "#dcecf8"},
+      {"id": "snow_hill_l", "shape": "oval", "pos": [355, 456, -78], "size": [152, 80, 32], "mat": "gummy", "color": "$ground", "shadow": true},
+      {"id": "snow_hill_r", "shape": "oval", "pos": [925, 454, -78], "size": [148, 82, 32], "mat": "gummy", "color": "#f4f9ff", "shadow": true},
+      {"id": "puddle_bank", "shape": "oval", "pos": [555, 476, -24], "size": [204, 46, 16], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "snow_path_r", "shape": "oval", "pos": [850, 488, -16], "size": [118, 36, 16], "mat": "gummy", "color": "#f6fbff"},
+      {"id": "pine_l", "shape": "group", "pos": [302, 398, -64], "shadow": true},
+      {"id": "pine_l_trunk", "shape": "cyl", "parent": "pine_l", "pos": [0, 32, 0], "size": [10, 14, 52], "mat": "wood", "color": "#8f5f3e"},
+      {"id": "pine_l_b", "shape": "cone", "parent": "pine_l", "pos": [0, -2, 0], "size": [44, 62], "mat": "leaf", "color": "#4d9174"},
+      {"id": "pine_l_t", "shape": "cone", "parent": "pine_l", "pos": [0, -34, 2], "size": [33, 52], "mat": "leaf", "color": "#60a888"},
+      {"id": "pine_l_snow", "shape": "cone", "parent": "pine_l", "pos": [0, -52, 5], "size": [20, 26], "mat": "gummy", "color": "#f5faff"},
+      {"id": "pine_r", "shape": "group", "pos": [978, 394, -64], "shadow": true},
+      {"id": "pine_r_trunk", "shape": "cyl", "parent": "pine_r", "pos": [0, 34, 0], "size": [10, 14, 54], "mat": "wood", "color": "#8f5f3e"},
+      {"id": "pine_r_b", "shape": "cone", "parent": "pine_r", "pos": [0, -2, 0], "size": [46, 66], "mat": "leaf", "color": "#4a8c70"},
+      {"id": "pine_r_t", "shape": "cone", "parent": "pine_r", "pos": [0, -36, 2], "size": [34, 54], "mat": "leaf", "color": "#5ea585"},
+      {"id": "pine_r_snow", "shape": "cone", "parent": "pine_r", "pos": [0, -54, 5], "size": [21, 28], "mat": "gummy", "color": "#f5faff"},
+      {"id": "puddle_bed", "shape": "oval", "pos": [555, 474, -12], "size": [176, 36, 6], "mat": "gummy", "color": "#4c8cb8"},
+      {"id": "puddle_water", "shape": "oval", "pos": [555, 472, -2], "size": [164, 32, 6], "mat": "frost", "color": "#67b7e3"},
+      {"id": "stone_l", "shape": "oval", "pos": [374, 488, 6], "size": [26, 15, 14], "mat": "wood", "color": "#9d8d82", "shadow": true},
+      {"id": "stone_r", "shape": "oval", "pos": [734, 490, 6], "size": [22, 13, 14], "mat": "wood", "color": "#ad9d92", "shadow": true},
+      {"id": "ripple_l", "shape": "torus", "pos": [472, 466, 20], "size": [20, 30], "rot": [74, 0, 0], "mat": "glow", "color": "#aef0ff"},
+      {"id": "ripple_r", "shape": "torus", "pos": [638, 466, 20], "size": [20, 30], "rot": [74, 0, 0], "mat": "glow", "color": "#aef0ff"},
+      {"id": "ice_sheet", "shape": "oval", "pos": [555, 470, 10], "size": [168, 34, 6], "mat": "frost", "color": "#ccf2ff", "visible": false},
+      {"id": "crystal_1", "shape": "star", "pos": [435, 456, 28], "size": [20, 20, 8], "mat": "frost", "color": "#a8e3ff", "visible": false},
+      {"id": "crystal_2", "shape": "star", "pos": [555, 470, 28], "size": [22, 22, 8], "mat": "frost", "color": "#b8ebff", "visible": false},
+      {"id": "crystal_3", "shape": "star", "pos": [675, 456, 28], "size": [20, 20, 8], "mat": "frost", "color": "#a8e3ff", "visible": false},
+      {"id": "penguin", "shape": "group", "pos": [845, 434, 56], "shadow": true},
+      {"id": "peng_body", "shape": "oval", "parent": "penguin", "pos": [0, 20, 0], "size": [36, 38, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "peng_belly", "shape": "oval", "parent": "penguin", "pos": [0, 24, 12], "size": [26, 28, 14], "mat": "gummy", "color": "#fffbf2"},
+      {"id": "peng_head", "shape": "oval", "parent": "penguin", "pos": [0, -30, 4], "size": [31, 29, 24], "mat": "gummy", "color": "#43638d", "face": "beak"},
+      {"id": "peng_scarf", "shape": "torus", "parent": "penguin", "pos": [0, -3, 4], "size": [24, 33], "rot": [82, 0, 0], "mat": "gummy", "color": "#f26b63"},
+      {"id": "peng_wing_l", "shape": "oval", "parent": "penguin", "pos": [-36, 20, 4], "size": [11, 26, 10], "rot": [0, 0, 22], "mat": "gummy", "color": "#3a567c"},
+      {"id": "peng_wing_r", "shape": "oval", "parent": "penguin", "pos": [36, 20, 4], "size": [11, 26, 10], "rot": [0, 0, -22], "mat": "gummy", "color": "#3a567c"},
+      {"id": "peng_foot_l", "shape": "oval", "parent": "penguin", "pos": [-15, 54, 8], "size": [14, 7, 14], "mat": "gummy", "color": "#f59a3d"},
+      {"id": "peng_foot_r", "shape": "oval", "parent": "penguin", "pos": [15, 54, 8], "size": [14, 7, 14], "mat": "gummy", "color": "#f59a3d"},
+      {"id": "peng_hat", "shape": "cone", "parent": "penguin", "pos": [0, -66, 4], "size": [22, 30], "mat": "gummy", "color": "#ef645e"},
+      {"id": "peng_pom", "shape": "oval", "parent": "penguin", "pos": [0, -82, 4], "size": [8, 8, 8], "mat": "gummy", "color": "#fffaf2"},
+      {"id": "story_card", "shape": "card", "pos": [855, 225, 22], "size": [128, 96], "tex": "illus", "card": 543, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 540,
+      "char": "结",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "点点水洼，让它结冰",
+      "verb": "tap",
+      "goal": {
+        "targets": ["ripple_l", "ripple_r"],
+        "order": "any",
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "hide", "target": "ripple_l", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "ripple_r", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "ice_sheet", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "crystal_1", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "crystal_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "crystal_3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "ice_sheet", "style": "snow"}
+      ]
+    },
+    {
+      "card": 541,
+      "char": "晶",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "擦亮小冰面",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["crystal_1", "crystal_2", "crystal_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#e6f9ff"
+      },
+      "effects": [
+        {"op": "tint", "target": "ice_sheet", "color": "#dff6ff", "glow": 0.72, "dur": 0.45},
+        {"op": "anim", "target": "crystal_1", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "anim", "target": "crystal_2", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+        {"op": "anim", "target": "crystal_3", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "move", "target": "penguin", "to": [825, 434, 56], "arc": 22, "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "crystal_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 542,
+      "char": "摔",
+      "voice": {"intro": "word_line", "hint": "line", "done": "soft"},
+      "cue": "推企鹅滑冰",
+      "verb": "slide",
+      "goal": {
+        "node": "penguin",
+        "axis": "left",
+        "dist": 245,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "penguin", "prop": "rotate", "to": [0, 0, -44]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "penguin", "to": [580, 434, 56], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "penguin", "to": [0, 0, -44], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "peng_wing_l", "to": [0, 0, 58], "dur": 0.3},
+        {"op": "rotate", "target": "peng_wing_r", "to": [0, 0, -58], "dur": 0.3},
+        {"op": "actor", "target": "left", "pose": "look"},
+        {"op": "burst", "target": "penguin", "style": "snow"}
+      ]
+    },
+    {
+      "card": 543,
+      "char": "倒",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "扶稳小企鹅",
+      "verb": "dial",
+      "goal": {
+        "node": "penguin",
+        "axis": "z",
+        "from_deg": -44,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "ice_sheet", "prop": "glow", "to": 0.92}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "penguin", "to": [0, 0, 0], "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "peng_wing_l", "to": [0, 0, 22], "dur": 0.35},
+        {"op": "rotate", "target": "peng_wing_r", "to": [0, 0, -22], "dur": 0.35},
+        {"op": "anim", "target": "penguin", "loop": "sway", "amp": 6.0, "speed": 2.4},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "penguin", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "snow"},
+      {"op": "burst", "target": "penguin", "style": "star"}
+    ]
+  }
+}

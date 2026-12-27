@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 225,
+  "title": "量一量",
+  "letters": "质量测温",
+  "backdrop": "desk",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26b5b",
+    "secondary": "#4ea8de",
+    "accent": "#ffca4b",
+    "ground": "#d69458",
+    "sky": "#fff5e2"
+  },
+  "summary": "暖木烤漆测量台轻敲层叠硬石头、上木天平称重、推游标滑尺测长并旋钮升暖温度计。",
+  "stage": {
+    "nodes": [
+      {"id": "bench_frame", "shape": "box", "pos": [640, 328, -50], "size": [624, 344, 20], "bevel": 8, "mat": "wood", "color": "#d99d62"},
+      {"id": "bench_back", "shape": "box", "pos": [640, 328, -38], "size": [584, 306, 12], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "bench_top", "shape": "box", "pos": [640, 520, -14], "size": [640, 52, 134], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "sponge_pad", "shape": "group", "pos": [362, 477, 26], "shadow": true},
+      {"id": "sponge_bot", "shape": "box", "parent": "sponge_pad", "pos": [0, 8, 0], "size": [54, 18, 46], "bevel": 7, "mat": "gummy", "color": "#e5a94c"},
+      {"id": "sponge_top", "shape": "box", "parent": "sponge_pad", "pos": [0, -6, 0], "size": [56, 22, 48], "bevel": 9, "mat": "biscuit", "color": "#fff099"},
+      {"id": "stone_tray", "shape": "cyl", "pos": [472, 488, 26], "size": [42, 48, 14], "mat": "wood", "color": "#c9844a", "shadow": true},
+      {"id": "hard_stone", "shape": "group", "pos": [472, 464, 30], "shadow": true},
+      {"id": "stone_main", "shape": "oval", "parent": "hard_stone", "pos": [-4, 4, 0], "size": [36, 21, 28], "mat": "gummy", "color": "#8797ad"},
+      {"id": "stone_sub", "shape": "oval", "parent": "hard_stone", "pos": [18, -6, 4], "size": [20, 16, 20], "mat": "gummy", "color": "#a3b1c4"},
+      {"id": "stone_gem", "shape": "oval", "parent": "hard_stone", "pos": [-14, -6, 18], "size": [11, 7, 8], "mat": "gold", "color": "#f5cb6e"},
+      {"id": "stone_ring", "shape": "torus", "parent": "hard_stone", "pos": [0, 0, 24], "size": [32, 40], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "scale_base", "shape": "box", "pos": [616, 481, 2], "size": [134, 28, 62], "bevel": 10, "mat": "wood", "color": "#c88248", "shadow": true},
+      {"id": "scale_pillar", "shape": "cyl", "pos": [616, 424, 2], "size": [14, 22, 94], "mat": "wood", "color": "#b9733c"},
+      {"id": "scale_pivot", "shape": "cyl", "pos": [616, 376, 14], "size": [17, 17, 22], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "scale_beam", "shape": "group", "pos": [616, 376, 8], "rot": [0, 0, 10]},
+      {"id": "beam_bar", "shape": "box", "parent": "scale_beam", "pos": [0, 0, 0], "size": [214, 16, 22], "bevel": 6, "mat": "wood", "color": "#e6ae65"},
+      {"id": "pan_left", "shape": "cyl", "parent": "scale_beam", "pos": [-86, -15, 2], "size": [44, 30, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "pan_right", "shape": "cyl", "parent": "scale_beam", "pos": [86, -15, 2], "size": [44, 30, 18], "mat": "gummy", "color": "$secondary"},
+      {"id": "weight_cube", "shape": "cyl", "parent": "scale_beam", "pos": [86, -34, 4], "size": [15, 20, 26], "mat": "gold", "color": "#f2b949"},
+      {"id": "scale_pointer", "shape": "cone", "parent": "scale_beam", "pos": [0, -20, 6], "size": [9, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "pan_slot", "shape": "torus", "pos": [532, 344, 22], "size": [24, 34], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "weight_star", "shape": "star", "pos": [616, 296, 18], "size": [22, 22, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "ruler_board", "shape": "box", "pos": [534, 214, -22], "size": [334, 62, 22], "bevel": 9, "mat": "wood", "color": "#e6b874"},
+      {"id": "ruler_groove", "shape": "box", "pos": [534, 226, -8], "size": [272, 10, 8], "bevel": 3, "mat": "slot", "color": "#6b4c38"},
+      {"id": "sample_bar", "shape": "box", "pos": [530, 198, -4], "size": [210, 20, 18], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "ruler_slider", "shape": "group", "pos": [425, 224, 18]},
+      {"id": "slider_cap", "shape": "box", "parent": "ruler_slider", "pos": [0, 4, 0], "size": [34, 34, 24], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "slider_tip", "shape": "cone", "parent": "ruler_slider", "pos": [0, -20, 4], "size": [10, 18], "mat": "gold", "color": "$accent"},
+      {"id": "measure_glow", "shape": "box", "pos": [530, 198, 10], "size": [210, 8, 8], "bevel": 3, "scale": [0.1, 1, 1], "mat": "glow", "color": "#ffe37a", "visible": false},
+      {"id": "thermo_base", "shape": "box", "pos": [864, 478, 4], "size": [160, 34, 68], "bevel": 10, "mat": "wood", "color": "#c88248", "shadow": true},
+      {"id": "thermo_board", "shape": "box", "pos": [824, 316, -8], "size": [78, 294, 24], "bevel": 10, "mat": "wood", "color": "#e8be86"},
+      {"id": "thermo_tube", "shape": "capsule", "pos": [824, 298, 10], "size": [16, 210], "mat": "frost", "color": "#d6f3ff"},
+      {"id": "thermo_bulb", "shape": "oval", "pos": [824, 418, 14], "size": [25, 25, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "thermo_liquid", "shape": "capsule", "pos": [824, 386, 12], "size": [10, 110], "scale": [1, 0.34, 1], "mat": "glow", "color": "#ff6b57"},
+      {"id": "dial_post", "shape": "box", "pos": [914, 428, 10], "size": [52, 72, 38], "bevel": 10, "mat": "wood", "color": "#b9733c"},
+      {"id": "sun_dial", "shape": "group", "pos": [914, 422, 32], "rot": [0, 0, -45]},
+      {"id": "dial_knob", "shape": "cyl", "parent": "sun_dial", "pos": [0, 0, 0], "size": [23, 26, 18], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_hand", "shape": "capsule", "parent": "sun_dial", "pos": [0, -14, 12], "size": [6, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "warm_sun", "shape": "star", "pos": [824, 174, 24], "size": [24, 24, 12], "mat": "glow", "color": "#ffd64f", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [416, 314, -12], "size": [108, 81], "tex": "illus", "card": 903, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 900,
+      "char": "质",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "敲敲硬石头",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hard_stone"],
+        "decoys": ["sponge_pad"],
+        "taps_each": 2,
+        "hit_r": 80
+      },
+      "each_effects": [
+        {"op": "burst", "target": "hard_stone", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "stone_ring", "pop": true, "dur": 0.3},
+        {"op": "scale", "target": "hard_stone", "to": [1.06, 1.06, 1.06], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "pan_slot", "pop": true, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 901,
+      "char": "量",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "放上天平称重",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "hard_stone", "to": "pan_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "pan_slot", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "stone_ring", "dur": 0.2},
+        {"op": "rotate", "target": "scale_beam", "to": [0, 0, -6], "dur": 0.45, "ease": "bounce"},
+        {"op": "move", "target": "hard_stone", "to": [532, 342, 26], "arc": 45, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "weight_star", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "burst", "target": "weight_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 902,
+      "char": "测",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推着尺子量长度",
+      "verb": "slide",
+      "goal": {
+        "node": "ruler_slider",
+        "axis": "right",
+        "dist": 210,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "sample_bar", "prop": "glow", "to": 0.7}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "ruler_slider", "to": [635, 224, 18], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "measure_glow", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "measure_glow", "to": [1, 1, 1], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "sun_dial", "loop": "pulse", "amp": 0.08, "speed": 3.0},
+        {"op": "burst", "target": "ruler_slider", "style": "spark"}
+      ]
+    },
+    {
+      "card": 903,
+      "char": "温",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转小旋钮量温度",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_dial",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "thermo_liquid", "prop": "move", "to": [824, 310, 12]},
+          {"target": "thermo_liquid", "prop": "scale", "to": [1, 1.62, 1]},
+          {"target": "thermo_liquid", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "sun_dial", "loop": "none"},
+        {"op": "rotate", "target": "sun_dial", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "thermo_liquid", "to": [824, 310, 12], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "thermo_liquid", "to": [1, 1.62, 1], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "warm_sun", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "warm_sun", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "warm_sun", "loop": "spin", "amp": 12, "speed": 1.8},
+      {"op": "anim", "target": "weight_star", "loop": "bob", "amp": 6, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

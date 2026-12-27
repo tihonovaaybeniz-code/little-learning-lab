@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 293,
+  "title": "系好船绳",
+  "letters": "把缆抓牢",
+  "backdrop": "land30",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#e36046",
+    "secondary": "#2f8d96",
+    "accent": "#f5b638",
+    "ground": "#b5723c",
+    "sky": "#fff1d6"
+  },
+  "summary": "晚霞港湾立体小船与羊角系缆码头：转木舵靠泊、套三层粗麻缆上桩、拉绳靠岸、扣牢金锁亮岸灯。",
+  "stage": {
+    "nodes": [
+      {"id": "slip_water", "shape": "box", "pos": [494, 456, -24], "size": [396, 46, 110], "bevel": 12, "mat": "frost", "color": "#4b95ba", "shadow": false},
+      {"id": "quay_front", "shape": "box", "pos": [494, 482, 24], "size": [416, 26, 30], "bevel": 8, "mat": "wood", "color": "#94572d", "shadow": true},
+      {"id": "pier_deck", "shape": "box", "pos": [844, 439, -4], "size": [306, 38, 114], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pier_leg_l", "shape": "cyl", "pos": [732, 475, -10], "size": [14, 16, 38], "mat": "wood", "color": "#8c522a", "shadow": false},
+      {"id": "pier_leg_r", "shape": "cyl", "pos": [954, 475, -10], "size": [14, 16, 38], "mat": "wood", "color": "#8c522a", "shadow": false},
+      {"id": "bollard_post", "shape": "cyl", "pos": [764, 382, 18], "size": [24, 30, 86], "mat": "wood", "color": "#8c5028", "shadow": true},
+      {"id": "bollard_horn", "shape": "capsule", "parent": "bollard_post", "pos": [0, -28, 0], "size": [11, 88], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "bollard_cap", "shape": "oval", "parent": "bollard_post", "pos": [0, -46, 0], "size": [28, 12, 28], "mat": "gold", "color": "$accent"},
+      {"id": "bollard_slot", "shape": "torus", "pos": [764, 340, 22], "size": [28, 36], "rot": [62, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "pier_lamp_pole", "shape": "cyl", "pos": [958, 346, 16], "size": [8, 10, 148], "mat": "wood", "color": "#854c27", "shadow": false},
+      {"id": "pier_lamp", "shape": "group", "parent": "pier_lamp_pole", "pos": [0, -90, 0]},
+      {"id": "lamp_core", "shape": "cyl", "parent": "pier_lamp", "pos": [0, 2, 0], "size": [15, 15, 30], "mat": "gummy", "color": "#9c7e54"},
+      {"id": "lamp_hat", "shape": "cone", "parent": "pier_lamp", "pos": [0, -22, 0], "size": [32, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "boat_hull", "shape": "group", "pos": [432, 392, 14], "shadow": true},
+      {"id": "hull_keel", "shape": "box", "parent": "boat_hull", "pos": [-4, 42, 0], "size": [172, 24, 82], "bevel": 10, "mat": "wood", "color": "#8f4f2b"},
+      {"id": "hull_body", "shape": "box", "parent": "boat_hull", "pos": [-4, 20, 0], "size": [196, 46, 90], "bevel": 18, "mat": "gummy", "color": "$primary"},
+      {"id": "hull_bow", "shape": "oval", "parent": "boat_hull", "pos": [88, 12, 0], "size": [38, 30, 44], "rot": [0, 0, -18], "mat": "gummy", "color": "$primary"},
+      {"id": "hull_gunwale", "shape": "capsule", "parent": "boat_hull", "pos": [2, -2, 44], "size": [8, 212], "rot": [0, 0, 90], "mat": "biscuit", "color": "#fff3da"},
+      {"id": "hull_cleat", "shape": "torus", "parent": "boat_hull", "pos": [102, -4, 18], "size": [6, 12], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cabin_box", "shape": "box", "parent": "boat_hull", "pos": [-44, -26, -4], "size": [86, 52, 74], "bevel": 11, "mat": "biscuit", "color": "$sky"},
+      {"id": "cabin_roof", "shape": "box", "parent": "boat_hull", "pos": [-44, -54, -4], "size": [100, 16, 84], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "cabin_win", "shape": "box", "parent": "boat_hull", "pos": [-30, -28, 35], "size": [42, 24, 8], "bevel": 3, "mat": "frost", "color": "#9de2ff"},
+      {"id": "helm_stand", "shape": "cyl", "parent": "boat_hull", "pos": [52, -30, 18], "size": [13, 18, 66], "mat": "wood", "color": "#9e5b31"},
+      {"id": "helm_wheel", "shape": "group", "parent": "boat_hull", "pos": [52, -62, 36], "rot": [0, 0, -45]},
+      {"id": "helm_ring", "shape": "torus", "parent": "helm_wheel", "pos": [0, 0, 0], "size": [24, 34], "rot": [0, 0, 0], "mat": "wood", "color": "#c97b3b"},
+      {"id": "helm_spoke1", "shape": "capsule", "parent": "helm_wheel", "pos": [0, 0, 2], "size": [6, 84], "mat": "gold", "color": "$accent"},
+      {"id": "helm_spoke2", "shape": "capsule", "parent": "helm_wheel", "pos": [0, 0, 2], "size": [6, 84], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "helm_center", "shape": "oval", "parent": "helm_wheel", "pos": [0, 0, 10], "size": [14, 14, 10], "mat": "gummy", "color": "$secondary"},
+      {"id": "rope_coil", "shape": "group", "pos": [876, 404, 34], "shadow": true},
+      {"id": "rope_ring1", "shape": "torus", "parent": "rope_coil", "pos": [0, 10, 0], "size": [22, 36], "rot": [68, 0, 0], "mat": "wood", "color": "#cf9146"},
+      {"id": "rope_ring2", "shape": "torus", "parent": "rope_coil", "pos": [0, -2, 3], "size": [20, 34], "rot": [68, 0, 0], "mat": "biscuit", "color": "#ebc178"},
+      {"id": "rope_ring3", "shape": "torus", "parent": "rope_coil", "pos": [0, -14, 6], "size": [18, 31], "rot": [68, 0, 0], "mat": "wood", "color": "#d99f52"},
+      {"id": "rope_tail", "shape": "capsule", "parent": "rope_coil", "pos": [-26, 6, 18], "size": [8, 36], "rot": [0, 0, 48], "mat": "biscuit", "color": "#e6ba6c"},
+      {"id": "taut_rope", "shape": "capsule", "pos": [656, 386, 34], "size": [10, 212], "rot": [0, 0, 90], "mat": "wood", "color": "#dfa959", "visible": false, "shadow": false},
+      {"id": "rope_grip", "shape": "group", "pos": [604, 386, 48], "visible": false, "shadow": false},
+      {"id": "grip_knot", "shape": "oval", "parent": "rope_grip", "pos": [0, 0, 0], "size": [24, 20, 20], "mat": "gummy", "color": "$secondary"},
+      {"id": "grip_band", "shape": "torus", "parent": "rope_grip", "pos": [0, 0, 8], "size": [14, 20], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "lock_badge", "shape": "group", "pos": [764, 384, 54], "visible": false, "shadow": false},
+      {"id": "lock_shackle", "shape": "torus", "parent": "lock_badge", "pos": [0, -22, -2], "size": [14, 22], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "lock_body", "shape": "box", "parent": "lock_badge", "pos": [0, 6, 2], "size": [54, 46, 20], "bevel": 8, "mat": "gold", "color": "$accent"},
+      {"id": "lock_heart", "shape": "heart", "parent": "lock_badge", "pos": [0, 8, 16], "size": [14], "mat": "gummy", "color": "#eb4e5e"},
+      {"id": "dock_pic", "shape": "card", "pos": [354, 202, -10], "size": [124, 93], "tex": "illus", "card": 1175, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1172,
+      "char": "把",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "握住把手转船舵",
+      "verb": "dial",
+      "goal": {
+        "node": "helm_wheel",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 82,
+        "follow": [{"target": "boat_hull", "prop": "move", "to": [464, 392, 14]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "helm_wheel", "to": [0, 0, 45], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "boat_hull", "to": [464, 392, 14], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "bollard_slot", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "helm_wheel", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1173,
+      "char": "缆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "套好岸边的粗缆绳",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "rope_coil", "to": "bollard_slot", "snap_r": 108}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "rope_coil", "to": [764, 384, 20], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "bollard_slot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "taut_rope", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "rope_grip", "pop": true, "dur": 0.32, "delay": 0.1},
+        {"op": "burst", "target": "bollard_cap", "style": "star"}
+      ]
+    },
+    {
+      "card": 1174,
+      "char": "抓",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "抓住缆绳把船拉靠岸",
+      "verb": "slide",
+      "goal": {
+        "node": "rope_grip",
+        "axis": "right",
+        "dist": 104,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "boat_hull", "prop": "move", "to": [532, 392, 14]},
+          {"target": "taut_rope", "prop": "move", "to": [699, 386, 34]},
+          {"target": "taut_rope", "prop": "scale", "to": [1.0, 0.62, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "rope_grip", "to": [708, 386, 48], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "boat_hull", "to": [532, 392, 14], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "taut_rope", "to": [699, 386, 34], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "taut_rope", "to": [1.0, 0.62, 1.0], "dur": 0.3},
+        {"op": "show", "target": "lock_badge", "pop": true, "dur": 0.38, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "rope_grip", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1175,
+      "char": "牢",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "锁紧船绳更牢靠",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lock_badge", "pier_lamp"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "scale", "target": "lock_badge", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "lock_body", "color": "#f5a825", "glow": 0.44, "dur": 0.3},
+        {"op": "anim", "target": "lock_badge", "loop": "pulse", "amp": 0.1, "speed": 2.5},
+        {"op": "tint", "target": "lamp_core", "color": "#ffba30", "glow": 0.86, "dur": 0.35},
+        {"op": "anim", "target": "boat_hull", "loop": "bob", "amp": 3.5, "speed": 1.5},
+        {"op": "show", "target": "dock_pic", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "lock_badge", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_core", "loop": "pulse", "amp": 0.12, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"},
+      {"op": "burst", "target": "pier_lamp", "style": "star"}
+    ]
+  }
+}

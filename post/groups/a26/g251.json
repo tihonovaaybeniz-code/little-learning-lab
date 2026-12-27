@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 251,
+  "title": "灯谜摊",
+  "letters": "笼谜盯瞧",
+  "backdrop": "land26",
+  "mood": "festival",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ea4c46",
+    "secondary": "#479c8e",
+    "accent": "#ffd24c",
+    "ground": "#9c5b3b",
+    "sky": "#f6dfb8"
+  },
+  "summary": "中式飞檐灯谜摊挂红灯笼、拉展谜笺、转可爱小兔盯看并举放大镜瞧瞧。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_root", "shape": "group", "pos": [640, 350, 0]},
+      {"id": "stall_counter", "shape": "box", "parent": "stall_root", "pos": [0, 134, -18], "size": [604, 48, 96], "bevel": 14, "mat": "wood", "color": "#b86d43", "shadow": true},
+      {"id": "counter_apron", "shape": "box", "parent": "stall_root", "pos": [0, 136, 32], "size": [256, 26, 10], "bevel": 4, "mat": "gummy", "color": "#c93e3a"},
+      {"id": "pillar_l", "shape": "cyl", "parent": "stall_root", "pos": [-278, -32, -32], "size": [16, 18, 300], "mat": "wood", "color": "$ground"},
+      {"id": "pillar_r", "shape": "cyl", "parent": "stall_root", "pos": [278, -32, -32], "size": [16, 18, 300], "mat": "wood", "color": "$ground"},
+      {"id": "roof_beam", "shape": "box", "parent": "stall_root", "pos": [0, -178, -24], "size": [584, 18, 56], "bevel": 7, "mat": "gold", "color": "$accent"},
+      {"id": "stall_roof", "shape": "box", "parent": "stall_root", "pos": [0, -198, -30], "size": [624, 28, 76], "bevel": 10, "mat": "gummy", "color": "#c43b36"},
+      {"id": "roof_ridge", "shape": "box", "parent": "stall_root", "pos": [0, -216, -30], "size": [440, 18, 52], "bevel": 7, "mat": "gummy", "color": "#dc4d45"},
+      {"id": "eave_tip_l", "shape": "box", "parent": "stall_root", "pos": [-306, -206, -24], "size": [34, 14, 44], "rot": [0, 0, 24], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "eave_tip_r", "shape": "box", "parent": "stall_root", "pos": [306, -206, -24], "size": [34, 14, 44], "rot": [0, 0, -24], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "lantern_stand", "shape": "cyl", "parent": "stall_root", "pos": [-218, 100, 24], "size": [44, 50, 22], "mat": "wood", "color": "#a8603a"},
+      {"id": "hook_cord", "shape": "capsule", "parent": "stall_root", "pos": [-75, -162, 6], "size": [3, 30], "mat": "gold", "color": "#e6b850"},
+      {"id": "hook_ring", "shape": "cyl", "parent": "stall_root", "pos": [-75, -146, 6], "size": [10, 14, 14], "mat": "gold", "color": "$accent"},
+      {"id": "red_lantern", "shape": "group", "pos": [422, 396, 26], "shadow": true},
+      {"id": "lantern_orb", "shape": "oval", "parent": "red_lantern", "pos": [0, 0, 0], "size": [36, 32, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "lantern_rib_l", "shape": "oval", "parent": "red_lantern", "pos": [-16, 0, 2], "size": [26, 30, 32], "mat": "gummy", "color": "#d43732"},
+      {"id": "lantern_rib_r", "shape": "oval", "parent": "red_lantern", "pos": [16, 0, 2], "size": [26, 30, 32], "mat": "gummy", "color": "#d43732"},
+      {"id": "lantern_cap_t", "shape": "cyl", "parent": "red_lantern", "pos": [0, -32, 0], "size": [20, 24, 12], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_cap_b", "shape": "cyl", "parent": "red_lantern", "pos": [0, 32, 0], "size": [24, 18, 12], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_core", "shape": "oval", "parent": "red_lantern", "pos": [0, 0, 28], "size": [14, 22, 12], "mat": "glow", "color": "#ffe68a"},
+      {"id": "lantern_tassel", "shape": "cone", "parent": "red_lantern", "pos": [0, 42, 0], "size": [9, 14], "mat": "gold", "color": "#f5b841"},
+      {"id": "riddle_scroll", "shape": "box", "pos": [565, 304, 16], "size": [74, 104, 10], "bevel": 4, "scale": [1.0, 0.16, 1.0], "mat": "biscuit", "color": "$sky", "visible": false},
+      {"id": "riddle_star", "shape": "star", "pos": [565, 350, 26], "size": [22, 22, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "riddle_tag", "shape": "group", "pos": [565, 314, 30], "visible": false},
+      {"id": "tag_rod", "shape": "capsule", "parent": "riddle_tag", "pos": [0, 0, 0], "size": [8, 84], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "tag_tassel", "shape": "cone", "parent": "riddle_tag", "pos": [0, 24, 2], "size": [14, 32], "mat": "gummy", "color": "$secondary"},
+      {"id": "wood_bunny", "shape": "group", "pos": [772, 424, 28], "rot": [0, 28, 0], "shadow": true},
+      {"id": "bunny_base", "shape": "cyl", "parent": "wood_bunny", "pos": [0, 32, 0], "size": [38, 42, 12], "mat": "wood", "color": "#d69b66"},
+      {"id": "bunny_body", "shape": "oval", "parent": "wood_bunny", "pos": [0, 6, 0], "size": [30, 30, 28], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "bunny_paw_l", "shape": "oval", "parent": "wood_bunny", "pos": [-16, 16, 22], "size": [9, 10, 10], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "bunny_paw_r", "shape": "oval", "parent": "wood_bunny", "pos": [16, 16, 22], "size": [9, 10, 10], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "bunny_tail", "shape": "oval", "parent": "wood_bunny", "pos": [0, 16, -24], "size": [11, 11, 11], "mat": "biscuit", "color": "#fffbf4"},
+      {"id": "bunny_head", "shape": "oval", "parent": "wood_bunny", "pos": [0, -28, 4], "size": [26, 23, 25], "mat": "biscuit", "color": "#fff8ee", "face": "muzzle"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "wood_bunny", "pos": [-11, -56, 2], "size": [8, 38], "rot": [0, 0, -12], "mat": "gummy", "color": "#ffb7c9"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "wood_bunny", "pos": [11, -56, 2], "size": [8, 38], "rot": [0, 0, 12], "mat": "gummy", "color": "#ffb7c9"},
+      {"id": "loupe", "shape": "group", "pos": [872, 412, 44], "rot": [0, 0, -22], "visible": false},
+      {"id": "loupe_rim", "shape": "torus", "parent": "loupe", "pos": [0, -16, 0], "size": [23, 30], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "loupe_glass", "shape": "oval", "parent": "loupe", "pos": [0, -16, 0], "size": [24, 24, 6], "mat": "frost", "color": "#b6ebff"},
+      {"id": "loupe_handle", "shape": "capsule", "parent": "loupe", "pos": [0, 26, 0], "size": [8, 48], "mat": "wood", "color": "#b5653b"},
+      {"id": "riddle_pic", "shape": "card", "pos": [420, 326, 46], "size": [132, 99], "tex": "illus", "card": 1005, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1004,
+      "char": "笼",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把红灯笼挂上钩",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "red_lantern", "to": "hook_ring", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "red_lantern", "to": [565, 242, 6], "arc": 50, "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "lantern_core", "color": "#fff0a6", "glow": 1.25, "dur": 0.35},
+        {"op": "anim", "target": "red_lantern", "loop": "sway", "amp": 5.0, "speed": 1.8},
+        {"op": "show", "target": "riddle_scroll", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "riddle_tag", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "burst", "target": "red_lantern", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1005,
+      "char": "谜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉下彩色穗子看谜语",
+      "verb": "slide",
+      "goal": {
+        "node": "riddle_tag",
+        "axis": "down",
+        "dist": 92,
+        "threshold": 0.55,
+        "hit_r": 82,
+        "follow": [
+          {"target": "riddle_scroll", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "riddle_scroll", "prop": "move", "to": [565, 350, 16]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "riddle_tag", "to": [565, 406, 30], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "riddle_scroll", "to": [565, 350, 16], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "riddle_scroll", "to": [1.0, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "riddle_star", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "riddle_scroll", "color": "#fff2d1", "glow": 0.25, "dur": 0.35},
+        {"op": "burst", "target": "riddle_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 1006,
+      "char": "盯",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动小兔，盯着谜面看",
+      "verb": "dial",
+      "goal": {
+        "node": "wood_bunny",
+        "axis": "y",
+        "from_deg": 28,
+        "to_deg": -36,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [{"target": "riddle_star", "prop": "glow", "to": 1.3}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wood_bunny", "to": [0, -36, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "wood_bunny", "loop": "bob", "amp": 4.0, "speed": 2.4},
+        {"op": "show", "target": "loupe", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "left", "pose": "look"},
+        {"op": "burst", "target": "wood_bunny", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1007,
+      "char": "瞧",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "举起放大镜来瞧瞧",
+      "verb": "tap",
+      "goal": {
+        "targets": ["loupe"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "loupe", "to": [572, 352, 54], "arc": 52, "dur": 0.45, "ease": "out"},
+        {"op": "rotate", "target": "loupe", "to": [0, 0, 12], "dur": 0.4, "ease": "out"},
+        {"op": "scale", "target": "riddle_star", "to": [1.35, 1.35, 1.35], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "riddle_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "riddle_pic", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "riddle_star", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "red_lantern", "style": "flower"}
+    ]
+  }
+}

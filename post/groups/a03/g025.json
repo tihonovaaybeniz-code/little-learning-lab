@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 25,
+  "title": "肚子叫啦",
+  "letters": "吃喝饿饱",
+  "backdrop": "land03",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f2885c",
+    "secondary": "#5ec4a8",
+    "accent": "#ffd15c",
+    "ground": "#d99b66",
+    "sky": "#ffe8cc"
+  },
+  "summary": "暖暖厨房摇金铃开饭、倾杯喝水、喂饱小猫并推开落地花园木门去散步。",
+  "stage": {
+    "nodes": [
+      {"id": "dining_table", "shape": "box", "pos": [440, 424, -10], "size": [330, 28, 112], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_leg_l", "shape": "cyl", "pos": [306, 482, -14], "size": [11, 13, 92], "mat": "wood", "color": "#b06e3f"},
+      {"id": "table_leg_r", "shape": "cyl", "pos": [574, 482, -14], "size": [11, 13, 92], "mat": "wood", "color": "#b06e3f"},
+      {"id": "dinner_bell", "shape": "group", "pos": [320, 384, 28], "shadow": true},
+      {"id": "bell_handle", "shape": "capsule", "parent": "dinner_bell", "pos": [0, -29, 0], "size": [6.5, 28], "mat": "wood", "color": "#a85636"},
+      {"id": "bell_crown", "shape": "oval", "parent": "dinner_bell", "pos": [0, -6, 0], "size": [21, 18, 21], "mat": "gold", "color": "#ffd64f"},
+      {"id": "bell_skirt", "shape": "cyl", "parent": "dinner_bell", "pos": [0, 8, 0], "size": [19, 27, 24], "mat": "gold", "color": "#ffc83d"},
+      {"id": "bell_rim", "shape": "cyl", "parent": "dinner_bell", "pos": [0, 18, 0], "size": [28, 30, 6], "mat": "gold", "color": "#ffe47a"},
+      {"id": "bell_clapper", "shape": "oval", "parent": "dinner_bell", "pos": [0, 21, 20], "size": [5.2, 5.2, 5.2], "mat": "gummy", "color": "#f26b4e"},
+      {"id": "meal_bowl", "shape": "cyl", "pos": [442, 395, 16], "size": [40, 24, 30], "mat": "gummy", "color": "$primary"},
+      {"id": "rice_mound", "shape": "oval", "parent": "meal_bowl", "pos": [0, -14, 0], "size": [34, 18, 30], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "meal_steam", "shape": "oval", "pos": [442, 326, 38], "size": [18, 22, 14], "mat": "glow", "color": "#fff3c7", "visible": false},
+      {"id": "food_dome", "shape": "oval", "pos": [442, 379, 24], "size": [56, 40, 48], "mat": "frost", "color": "#eaf7ff"},
+      {"id": "dome_knob", "shape": "oval", "parent": "food_dome", "pos": [0, -40, 2], "size": [10, 10, 10], "mat": "gold", "color": "$accent"},
+      {"id": "water_cup", "shape": "group", "pos": [556, 381, 28], "shadow": true},
+      {"id": "glass_shell", "shape": "cyl", "parent": "water_cup", "pos": [0, 0, 0], "size": [24, 19, 58], "mat": "frost", "color": "#d6f2ff"},
+      {"id": "aqua_fill", "shape": "cyl", "parent": "water_cup", "pos": [0, 10, 0], "size": [19, 16, 34], "mat": "gummy", "color": "#69c9f7"},
+      {"id": "glass_handle", "shape": "torus", "parent": "water_cup", "pos": [24, 2, 0], "size": [9, 16], "rot": [0, 0, 0], "mat": "gummy", "color": "#7dd0fa"},
+      {"id": "water_stream", "shape": "capsule", "pos": [510, 396, 40], "size": [6, 42], "rot": [0, 0, 26], "mat": "frost", "color": "#8ce0ff", "visible": false},
+      {"id": "fish_bowl", "shape": "cyl", "pos": [420, 516, 32], "size": [34, 26, 24], "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "fish_snack", "shape": "oval", "parent": "fish_bowl", "pos": [-4, -13, 6], "size": [20, 9, 12], "mat": "gold", "color": "$accent"},
+      {"id": "fish_tail", "shape": "cone", "parent": "fish_bowl", "pos": [16, -13, 6], "size": [8, 13], "rot": [0, 0, -90], "mat": "gold", "color": "#f2a93b"},
+      {"id": "cat_mat", "shape": "cyl", "pos": [690, 520, 4], "size": [76, 82, 16], "mat": "biscuit", "color": "$sky", "shadow": true},
+      {"id": "cat_bowl_slot", "shape": "torus", "pos": [644, 510, 24], "size": [24, 36], "rot": [80, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "cat_pet", "shape": "group", "pos": [726, 484, 28], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "cat_pet", "pos": [0, 12, 0], "size": [26, 22, 24], "mat": "gummy", "color": "#f7b46a"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "cat_pet", "pos": [-3, -16, 6], "size": [24, 22, 22], "mat": "gummy", "color": "#ffc882"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "cat_pet", "pos": [-16, -36, 6], "size": [9, 17], "rot": [0, 0, -18], "mat": "gummy", "color": "#f29a57"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "cat_pet", "pos": [10, -36, 6], "size": [9, 17], "rot": [0, 0, 18], "mat": "gummy", "color": "#f29a57"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "cat_pet", "pos": [25, 6, -4], "size": [6, 32], "rot": [0, 0, 40], "mat": "gummy", "color": "#f29a57"},
+      {"id": "cat_heart", "shape": "heart", "parent": "cat_pet", "pos": [0, -56, 14], "size": [16], "mat": "gummy", "color": "#ff7a96", "visible": false},
+      {"id": "arch_step", "shape": "box", "pos": [868, 519, -20], "size": [176, 18, 60], "bevel": 6, "mat": "wood", "color": "#c9854f", "shadow": true},
+      {"id": "arch_frame_l", "shape": "cyl", "pos": [798, 404, -24], "size": [12, 14, 216], "mat": "wood", "color": "#b97444"},
+      {"id": "arch_frame_r", "shape": "cyl", "pos": [938, 404, -24], "size": [12, 14, 216], "mat": "wood", "color": "#b97444"},
+      {"id": "arch_roof", "shape": "cone", "pos": [868, 270, -22], "size": [96, 56], "mat": "gummy", "color": "$primary"},
+      {"id": "garden_door", "shape": "box", "pos": [868, 404, 14], "size": [120, 212, 18], "bevel": 7, "mat": "wood", "color": "#d99358", "shadow": true},
+      {"id": "door_knob", "shape": "oval", "parent": "garden_door", "pos": [-38, 8, 14], "size": [11, 11, 9], "mat": "gold", "color": "$accent"},
+      {"id": "garden_path", "shape": "group", "pos": [868, 456, -10], "visible": false},
+      {"id": "stone_1", "shape": "oval", "parent": "garden_path", "pos": [0, 32, 4], "size": [42, 13, 18], "mat": "biscuit", "color": "#f5e0c2"},
+      {"id": "path_bush", "shape": "oval", "parent": "garden_path", "pos": [28, -28, -2], "size": [28, 24, 18], "mat": "leaf", "color": "#62c478"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 100,
+      "char": "吃",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "轻摇开饭小铃铛",
+      "verb": "tap",
+      "goal": {
+        "targets": ["dinner_bell"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "rotate", "target": "dinner_bell", "by": [0, 0, 18], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "dinner_bell", "loop": "sway", "amp": 10.0, "speed": 3.5},
+        {"op": "move", "target": "food_dome", "to": [442, 286, 20], "arc": 22, "dur": 0.4, "ease": "out"},
+        {"op": "hide", "target": "food_dome", "pop": true, "delay": 0.35, "dur": 0.25},
+        {"op": "show", "target": "meal_steam", "pop": true, "delay": 0.2, "dur": 0.35},
+        {"op": "anim", "target": "meal_steam", "loop": "bob", "amp": 7.0, "speed": 2.2},
+        {"op": "burst", "target": "meal_bowl", "style": "steam"}
+      ]
+    },
+    {
+      "card": 101,
+      "char": "喝",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "转动水杯喝温水",
+      "verb": "dial",
+      "goal": {
+        "node": "water_cup",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -62,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [{"target": "aqua_fill", "prop": "scale", "to": [0.95, 0.42, 0.95]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "water_cup", "to": [0, 0, -62], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "aqua_fill", "to": [0.95, 0.42, 0.95], "dur": 0.35},
+        {"op": "show", "target": "water_stream", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "water_stream", "pop": true, "delay": 0.55, "dur": 0.25},
+        {"op": "show", "target": "cat_bowl_slot", "pop": true, "delay": 0.2, "dur": 0.3},
+        {"op": "anim", "target": "cat_tail", "loop": "sway", "amp": 12.0, "speed": 3.2},
+        {"op": "burst", "target": "water_cup", "style": "drop"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 102,
+      "char": "饿",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "端一碗鱼喂小猫",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "fish_bowl", "to": "cat_bowl_slot", "snap_r": 110, "drop_offset": [0, -6, 8]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "fish_bowl", "to": [644, 504, 30], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "cat_bowl_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "cat_body", "to": [1.14, 1.12, 1.1], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "cat_heart", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "door_knob", "color": "#ffe875", "glow": 1.1, "dur": 0.35},
+        {"op": "burst", "target": "cat_pet", "style": "heart"}
+      ]
+    },
+    {
+      "card": 103,
+      "char": "饱",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推开花园小木门",
+      "verb": "slide",
+      "goal": {
+        "node": "garden_door",
+        "axis": "right",
+        "dist": 135,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "door_knob", "prop": "glow", "to": 1.3}]
+      },
+      "effects": [
+        {"op": "move", "target": "garden_door", "to": [1003, 404, 14], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "garden_path", "pop": true, "dur": 0.4},
+        {"op": "move", "target": "cat_pet", "to": [868, 474, 26], "arc": 30, "dur": 0.5, "ease": "bounce"},
+        {"op": "anim", "target": "cat_heart", "loop": "bob", "amp": 7.0, "speed": 2.6},
+        {"op": "burst", "target": "garden_path", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "cat_pet", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "stone_1", "loop": "pulse", "amp": 0.08, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "garden_path", "style": "star"}
+    ]
+  }
+}

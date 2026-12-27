@@ -1,0 +1,254 @@
+[
+  {
+    "name": "小熊和我",
+    "invite": "挥挥手打声招呼，听听小熊怎么啦！",
+    "stations": [
+      {
+        "title": "挥手见面",
+        "lessons": ["hello_01", "move_01", "hello_03"],
+        "look": "见面和告别时，孩子挥手的样子有什么不同？",
+        "play": "轮流探头说“Hello!”，挥手说“Goodbye!”。"
+      },
+      {
+        "title": "礼物送给你",
+        "lessons": ["hello_02", "hello_04", "hello_05"],
+        "look": "礼物递过去时，孩子想跟哪位朋友接话？",
+        "play": "轮流假装送礼，收礼的人说“Thank you!”。"
+      },
+      {
+        "title": "小脸会说话",
+        "lessons": ["body_01", "body_03", "feelings_01"],
+        "look": "听到 sleepy 时，孩子的眼睛有什么变化？",
+        "play": "你说“I'm sleepy.”，我打哈欠，再换你来演。"
+      },
+      {
+        "title": "小熊的耳朵",
+        "lessons": ["body_02", "body_04", "body_05"],
+        "look": "听到 ears 时，孩子先摸自己的耳朵还是先点小熊？",
+        "play": "拍腿当鼓，听的人说“I can hear a drum.”。"
+      },
+      {
+        "title": "照顾小熊",
+        "lessons": ["feelings_02", "feelings_04", "feelings_05"],
+        "look": "小熊说冷的时候，孩子想递给它什么？",
+        "play": "轮流说“I'm cold.”，请对方假装帮忙披上外套。"
+      },
+      {
+        "title": "心情小火车",
+        "lessons": ["feelings_03", "hello_06", "feelings_06"],
+        "look": "哪张表情上车时，孩子也跟着做了个表情？",
+        "play": "你扮乘客说“I'm happy!”，我当司机笑着接你上车。"
+      }
+    ]
+  },
+  {
+    "name": "玩具运动会",
+    "invite": "来和小兔拍拍手，再找找藏起来的小球吧！",
+    "stations": [
+      {
+        "title": "小手动起来",
+        "lessons": ["move_03", "body_06", "move_05"],
+        "look": "小兔问能不能拍手时，孩子怎样回应它？",
+        "play": "问“Can you clap?”，你拍两下，我也拍两下。"
+      },
+      {
+        "title": "跑跑停停",
+        "lessons": ["move_02", "move_04", "move_06"],
+        "look": "留意听到停下时，孩子手上的动作有什么变化。",
+        "play": "两根手指在桌上赛跑，谁喊“Stop!”就一起停。"
+      },
+      {
+        "title": "玩具侦探",
+        "lessons": ["toys_01", "toys_02", "toys_03"],
+        "look": "找小汽车时，放大镜从哪里出发，停在哪里？",
+        "play": "手指小车开过，喊“car”，对方就用手圈住它。"
+      },
+      {
+        "title": "玩具回家",
+        "lessons": ["toys_05", "toys_04", "toys_06"],
+        "look": "玩具箱慢慢装满时，孩子会念叨哪件玩具的名字？",
+        "play": "拍腿当鼓，听“Put the drum away.”停手。"
+      },
+      {
+        "title": "小球躲猫猫",
+        "lessons": ["home_01", "home_03", "home_05"],
+        "look": "小球藏到箱子下面时，孩子会用手往哪儿指？",
+        "play": "一手握拳当球，一手当箱子，说“under”就往掌下藏。"
+      },
+      {
+        "title": "小球搬家",
+        "lessons": ["home_02", "home_04", "home_06"],
+        "look": "听到 next to 时，小球被放在箱子的哪一侧？",
+        "play": "轮流指挥拳头小球，说“up”升高，说“down”落下。"
+      }
+    ]
+  },
+  {
+    "name": "花园寻宝",
+    "invite": "给小花涂上颜色，找找谁躲在花丛里！",
+    "stations": [
+      {
+        "title": "三色小花",
+        "lessons": ["garden_01", "colors_01", "colors_03"],
+        "look": "花瓣染上颜色时，孩子的视线跟着哪一朵走？",
+        "play": "两手合成花苞，听到“red”就一起开出一朵红花。"
+      },
+      {
+        "title": "彩虹花圃",
+        "lessons": ["colors_02", "colors_04", "colors_06"],
+        "look": "听到粉色或紫色的名字时，孩子会先看哪滴颜料？",
+        "play": "轮流说“green”或“pink”，一起找家里的同色物。"
+      },
+      {
+        "title": "蜗牛来做客",
+        "lessons": ["garden_02", "garden_03", "garden_05"],
+        "look": "听到蜗牛的名字，孩子怎样移动放大镜去找它？",
+        "play": "伸出两根手指当触角，一起说“snail”慢慢爬。"
+      },
+      {
+        "title": "我的小花园",
+        "lessons": ["garden_04", "colors_05", "garden_06"],
+        "look": "花园越变越热闹，孩子最想把谁指给你看？",
+        "play": "你举起双臂当树，我说“Look at the tree.”。"
+      },
+      {
+        "title": "小屋到荷塘",
+        "lessons": ["pets_01", "pets_02", "pets_04"],
+        "look": "哪只动物让孩子想再点一次，听听它的名字？",
+        "play": "你问“Where's the cat?”，我探头学猫叫。"
+      },
+      {
+        "title": "动物旅行团",
+        "lessons": ["pets_03", "pets_05", "pets_06"],
+        "look": "听到小鸟会飞的问答时，孩子怎样模仿小鸟？",
+        "play": "你问“Can it fly?”，我用双手扮小鸟拍翅膀。"
+      }
+    ]
+  },
+  {
+    "name": "海边野餐",
+    "invite": "来点果汁和蛋糕，再去海边捡贝壳吧！",
+    "stations": [
+      {
+        "title": "小兔买水果",
+        "lessons": ["fruit_01", "fruit_02", "fruit_03"],
+        "look": "小兔开口点单时，孩子先看它还是先看水果？",
+        "play": "说“An apple, please.”，对方比个圆递来。"
+      },
+      {
+        "title": "果汁咕嘟嘟",
+        "lessons": ["cafe_01", "cafe_02", "cafe_03"],
+        "look": "饮料倒进杯子时，孩子对哪种颜色最有反应？",
+        "play": "听到“Some juice, please.”就假装倒果汁。"
+      },
+      {
+        "title": "点心和水果",
+        "lessons": ["fruit_04", "cafe_04", "fruit_06"],
+        "look": "递出面包后，孩子想学店主还是学客人说话？",
+        "play": "两人轮流手捧想象的点心，说“Here you are.”。"
+      },
+      {
+        "title": "野餐小客人",
+        "lessons": ["fruit_05", "cafe_05", "cafe_06"],
+        "look": "听到小熊婉拒梨子时，孩子会怎么回应？",
+        "play": "假装递梨，让对方摇头说“No, thank you.”。"
+      },
+      {
+        "title": "捡小贝壳",
+        "lessons": ["beach_01", "beach_02", "beach_03"],
+        "look": "捡起一枚贝壳时，听听孩子怎样跟着报数。",
+        "play": "说“Two shells.”，两人各伸一指凑成两枚贝壳。"
+      },
+      {
+        "title": "贝壳满篮",
+        "lessons": ["beach_04", "beach_05", "beach_06"],
+        "look": "篮子里的贝壳有点多时，孩子会怎样调整？",
+        "play": "展开五指说“five”，对方藏起一指说“four”。"
+      }
+    ]
+  },
+  {
+    "name": "出门旅行",
+    "invite": "听听天气，给小兔换好衣服去坐火车吧！",
+    "stations": [
+      {
+        "title": "晴天出游",
+        "lessons": ["weather_01", "clothes_01", "clothes_03"],
+        "look": "给小兔戴帽子时，孩子的小手也会摸摸头吗？",
+        "play": "一人比个大太阳，一人说“It's sunny.”假装戴帽子。"
+      },
+      {
+        "title": "看雪穿什么",
+        "lessons": ["weather_03", "clothes_02", "clothes_04"],
+        "look": "天空飘起雪花后，孩子会提到哪件保暖衣物？",
+        "play": "你说“Put on your coat.”，我假装穿外套。"
+      },
+      {
+        "title": "风和彩虹",
+        "lessons": ["weather_02", "weather_04", "weather_05"],
+        "look": "风把叶子吹起来时，留意孩子会怎么学风声。",
+        "play": "你比个弧，我仰头说“I see a rainbow!”。"
+      },
+      {
+        "title": "小兔换装秀",
+        "lessons": ["weather_06", "clothes_05", "clothes_06"],
+        "look": "小兔穿好一身衣服后，孩子最想夸哪一件？",
+        "play": "轮流假装展示新外套，对方鼓掌说“I love it!”。"
+      },
+      {
+        "title": "小船过河",
+        "lessons": ["travel_01", "travel_02", "travel_03"],
+        "look": "小船和火车出发时，孩子的手指怎样跟着走？",
+        "play": "双手当船，说“boat”就一起在桌上划过小河。"
+      },
+      {
+        "title": "火箭出发",
+        "lessons": ["travel_04", "travel_05", "travel_06"],
+        "look": "小兔问准备好了吗，孩子想用声音还是动作回答？",
+        "play": "双掌合成小火箭，听对方喊“Ready!”就举过头顶。"
+      }
+    ]
+  },
+  {
+    "name": "字母列车",
+    "invite": "从苹果到斑马，听听谁要上字母列车！",
+    "stations": [
+      {
+        "title": "苹果和小猫",
+        "lessons": ["abc_01", "abc_02", "abc_03"],
+        "look": "打开字母盒后，孩子喜欢再听哪个字母和它的伙伴？",
+        "play": "你说“A”，我说“apple”，一起用手比个圆苹果。"
+      },
+      {
+        "title": "森林字母桥",
+        "lessons": ["abc_04", "abc_05", "abc_06"],
+        "look": "描大写 B 时，孩子的手指怎样绕过两个小肚子？",
+        "play": "你用手臂弯成大写 C，我说“cat”扮小猫上车。"
+      },
+      {
+        "title": "风筝码头",
+        "lessons": ["jkl_01", "jkl_02", "jkl_03"],
+        "look": "风筝从 K 里出来时，孩子会跟着念哪个声音？",
+        "play": "一人念“K”假装放线，一人说“kite”伸手当风筝。"
+      },
+      {
+        "title": "海边画字",
+        "lessons": ["jkl_04", "jkl_05", "jkl_06"],
+        "look": "画完圆圆的 O，孩子怎样给它找小写伙伴？",
+        "play": "手指在掌心画 O，再合围成橙子，一起说“orange”。"
+      },
+      {
+        "title": "星光小伞",
+        "lessons": ["stu_01", "stu_02", "stu_03"],
+        "look": "打开 U 的盒子时，孩子会怎样模仿撑伞？",
+        "play": "你说“U”，我撑开手掌当伞，说“umbrella”。"
+      },
+      {
+        "title": "斑马上车",
+        "lessons": ["stu_04", "stu_05", "stu_06"],
+        "look": "听到 Z 时，孩子会怎样把斑马送上车？",
+        "play": "你在空中画 Z 当车票，我说“zebra”踏步上车。"
+      }
+    ]
+  }
+]

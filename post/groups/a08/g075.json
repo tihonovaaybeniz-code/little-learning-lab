@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 75,
+  "title": "菜市场",
+  "letters": "茄椒葱蒜",
+  "backdrop": "land08",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#9248cc",
+    "secondary": "#4cb866",
+    "accent": "#ffc145",
+    "ground": "#cf8b54",
+    "sky": "#fff4dc"
+  },
+  "summary": "阳光菜摊擦亮弯弧紫茄、拨正铜杆四瓣青椒、装捆大葱进布袋、挑多瓣白蒜进菜篮。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_counter", "shape": "box", "pos": [640, 498, -18], "size": [628, 72, 104], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stall_frame", "shape": "group", "pos": [640, 340, -24]},
+      {"id": "post_l", "shape": "cyl", "parent": "stall_frame", "pos": [-296, 22, 0], "size": [13, 15, 304], "mat": "wood", "color": "#b5723e"},
+      {"id": "post_r", "shape": "cyl", "parent": "stall_frame", "pos": [296, 22, 0], "size": [13, 15, 304], "mat": "wood", "color": "#b5723e"},
+      {"id": "post_mid_r", "shape": "cyl", "parent": "stall_frame", "pos": [118, 22, -4], "size": [10, 12, 304], "mat": "wood", "color": "#c27f4a"},
+      {"id": "awning_bar", "shape": "capsule", "parent": "stall_frame", "pos": [0, -138, 12], "size": [10, 624], "rot": [0, 0, 90], "mat": "wood", "color": "#a86535"},
+      {"id": "awning_l", "shape": "box", "parent": "stall_frame", "pos": [-206, -162, 16], "size": [212, 44, 68], "bevel": 12, "rot": [16, 0, 0], "mat": "gummy", "color": "#f06c59"},
+      {"id": "awning_c", "shape": "box", "parent": "stall_frame", "pos": [0, -162, 16], "size": [202, 44, 68], "bevel": 12, "rot": [16, 0, 0], "mat": "biscuit", "color": "$sky"},
+      {"id": "awning_r", "shape": "box", "parent": "stall_frame", "pos": [206, -162, 16], "size": [212, 44, 68], "bevel": 12, "rot": [16, 0, 0], "mat": "gummy", "color": "#f06c59"},
+      {"id": "shelf_r", "shape": "box", "parent": "stall_frame", "pos": [212, 34, 24], "size": [196, 16, 62], "bevel": 5, "mat": "wood", "color": "#de9f64"},
+      {"id": "pepper_rod", "shape": "capsule", "parent": "stall_frame", "pos": [0, -108, 26], "size": [5, 56], "mat": "gold", "color": "#e5b04a"},
+      {"id": "eggplant_tray", "shape": "box", "pos": [416, 452, 14], "size": [210, 22, 72], "bevel": 8, "mat": "biscuit", "color": "#fff3da", "shadow": true},
+      {"id": "eggplant_body", "shape": "oval", "pos": [430, 412, 34], "size": [74, 35, 34], "rot": [0, 0, -6], "mat": "gummy", "color": "$primary"},
+      {"id": "eggplant_neck", "shape": "oval", "parent": "eggplant_body", "pos": [-58, -10, -2], "size": [36, 22, 24], "rot": [0, 0, -18], "mat": "gummy", "color": "#a056db"},
+      {"id": "eggplant_cap", "shape": "star", "parent": "eggplant_body", "pos": [-82, -20, 14], "size": [22, 22, 12], "rot": [0, 0, -14], "mat": "leaf", "color": "#4cb050"},
+      {"id": "egg_shine", "shape": "star", "parent": "eggplant_body", "pos": [24, -28, 34], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "dust_1", "shape": "oval", "pos": [342, 404, 72], "size": [20, 15, 10], "mat": "frost", "color": "#f5efe6"},
+      {"id": "dust_2", "shape": "oval", "pos": [426, 396, 72], "size": [22, 16, 10], "mat": "frost", "color": "#f5efe6"},
+      {"id": "dust_3", "shape": "oval", "pos": [508, 410, 72], "size": [20, 15, 10], "mat": "frost", "color": "#f5efe6"},
+      {"id": "pepper_lantern", "shape": "group", "parent": "stall_frame", "pos": [0, -48, 30], "rot": [0, 0, -42]},
+      {"id": "pepper_stem", "shape": "capsule", "parent": "pepper_lantern", "pos": [0, -32, 0], "size": [6, 20], "mat": "leaf", "color": "#3d9447"},
+      {"id": "pepper_lobe_l", "shape": "oval", "parent": "pepper_lantern", "pos": [-21, 4, 2], "size": [20, 34, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "pepper_lobe_cl", "shape": "oval", "parent": "pepper_lantern", "pos": [-7, 8, 12], "size": [21, 36, 22], "mat": "gummy", "color": "#5fd67a"},
+      {"id": "pepper_lobe_cr", "shape": "oval", "parent": "pepper_lantern", "pos": [7, 8, 12], "size": [21, 36, 22], "mat": "gummy", "color": "#5fd67a"},
+      {"id": "pepper_lobe_r", "shape": "oval", "parent": "pepper_lantern", "pos": [21, 4, 2], "size": [20, 34, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "pepper_tassel", "shape": "cone", "parent": "pepper_lantern", "pos": [0, 50, 4], "size": [12, 22], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "mom_bag", "shape": "box", "pos": [592, 434, 34], "size": [84, 62, 46], "bevel": 18, "mat": "biscuit", "color": "#f59a86", "shadow": true},
+      {"id": "mom_bag_handle", "shape": "torus", "parent": "mom_bag", "pos": [0, -34, -2], "size": [18, 25], "rot": [0, 0, 0], "mat": "biscuit", "color": "#e67662"},
+      {"id": "onion_bundle", "shape": "cyl", "pos": [714, 438, 46], "size": [14, 17, 48], "rot": [0, 0, 12], "mat": "biscuit", "color": "#fff9ee"},
+      {"id": "onion_tie", "shape": "torus", "parent": "onion_bundle", "pos": [0, -6, 2], "size": [15, 21], "rot": [74, 0, 0], "mat": "gummy", "color": "#f06c59"},
+      {"id": "onion_leaf_l", "shape": "capsule", "parent": "onion_bundle", "pos": [-9, -42, 2], "size": [8, 60], "rot": [0, 0, -12], "mat": "leaf", "color": "#4ab258"},
+      {"id": "onion_leaf_r", "shape": "capsule", "parent": "onion_bundle", "pos": [9, -42, 2], "size": [8, 60], "rot": [0, 0, 12], "mat": "leaf", "color": "#5ec96a"},
+      {"id": "dad_basket", "shape": "cyl", "pos": [856, 444, 36], "size": [50, 38, 44], "mat": "wood", "color": "#cf8b4e", "shadow": true},
+      {"id": "dad_bask_handle", "shape": "torus", "parent": "dad_basket", "pos": [0, -24, -6], "size": [34, 42], "rot": [0, 0, 0], "mat": "wood", "color": "#b8743c"},
+      {"id": "garlic_1_puff", "shape": "oval", "pos": [796, 348, 10], "size": [24, 19, 20], "mat": "biscuit", "color": "#fff9ef"},
+      {"id": "garlic_1_tip", "shape": "cone", "parent": "garlic_1_puff", "pos": [0, -22, 0], "size": [8, 18], "mat": "biscuit", "color": "#ecd8bc"},
+      {"id": "garlic_2_puff", "shape": "oval", "pos": [914, 348, 10], "size": [24, 19, 20], "mat": "biscuit", "color": "#fff9ef"},
+      {"id": "garlic_2_tip", "shape": "cone", "parent": "garlic_2_puff", "pos": [0, -22, 0], "size": [8, 18], "mat": "biscuit", "color": "#ecd8bc"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 300,
+      "char": "茄",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦亮大紫茄子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dust_1", "dust_2", "dust_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "tint", "target": "eggplant_body", "color": "#a24ee6", "glow": 0.55, "dur": 0.4},
+        {"op": "scale", "target": "eggplant_body", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "egg_shine", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "pepper_lantern", "to": [0, -44, 30], "dur": 0.4, "ease": "bounce"},
+        {"op": "burst", "target": "eggplant_body", "style": "spark"}
+      ]
+    },
+    {
+      "card": 301,
+      "char": "椒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨正灯笼青椒",
+      "verb": "dial",
+      "goal": {
+        "node": "pepper_lantern",
+        "axis": "z",
+        "from_deg": -42,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "pepper_lobe_cl", "prop": "glow", "to": 0.85},
+          {"target": "pepper_lobe_cr", "prop": "glow", "to": 0.85}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "pepper_lantern", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "pepper_tassel", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "pepper_lantern", "loop": "sway", "amp": 4.0, "speed": 2.2},
+        {"op": "scale", "target": "mom_bag", "to": [1.08, 1.08, 1.08], "dur": 0.3, "delay": 0.12, "ease": "bounce"},
+        {"op": "burst", "target": "pepper_lantern", "style": "star"}
+      ]
+    },
+    {
+      "card": 302,
+      "char": "葱",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把大葱装进布袋",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "onion_bundle", "to": "mom_bag", "snap_r": 106, "drop_offset": [0, -34, 4]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "onion_bundle", "to": [592, 400, 36], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "onion_bundle", "to": [0, 0, -8], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "mom_bag", "to": [1.14, 1.12, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "dad_basket", "to": [1.1, 1.1, 1.1], "dur": 0.3, "delay": 0.1, "ease": "bounce"},
+        {"op": "burst", "target": "mom_bag", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 303,
+      "char": "蒜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挑出白大蒜放进菜篮",
+      "verb": "tap",
+      "goal": {
+        "targets": ["garlic_1_puff", "garlic_2_puff"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 80
+      },
+      "each_effects": [
+        {"op": "burst", "target": "dad_basket", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "garlic_1_puff", "to": [834, 418, 44], "arc": 56, "dur": 0.38, "ease": "bounce"},
+        {"op": "move", "target": "garlic_2_puff", "to": [878, 418, 44], "arc": 62, "dur": 0.38, "delay": 0.12, "ease": "bounce"},
+        {"op": "scale", "target": "dad_basket", "to": [1.16, 1.16, 1.16], "dur": 0.35, "delay": 0.2, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "egg_shine", "loop": "spin", "amp": 12.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "pepper_lantern", "style": "flower"}
+    ]
+  }
+}

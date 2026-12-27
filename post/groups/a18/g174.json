@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 174,
+  "title": "小兔病了",
+  "letters": "生病难过",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ff96a8",
+    "secondary": "#74c9c2",
+    "accent": "#ffd466",
+    "ground": "#e6b37a",
+    "sky": "#b8e6ff"
+  },
+  "summary": "拧亮床头柜大旋钮点亮小暖灯、为安睡长耳小兔拉好软被、擦开窗雾见晴天并送出问候信。",
+  "stage": {
+    "nodes": [
+      {"id": "bedside_table", "shape": "box", "pos": [358, 455, 0], "size": [182, 102, 74], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "lamp_base", "shape": "cyl", "pos": [318, 389, 6], "size": [22, 30, 30], "mat": "gummy", "color": "$secondary"},
+      {"id": "lamp_stem", "shape": "cyl", "pos": [318, 358, 6], "size": [8, 10, 38], "mat": "gold", "color": "#f2c45a"},
+      {"id": "lamp_shade", "shape": "cyl", "pos": [318, 314, 6], "size": [32, 54, 62], "mat": "biscuit", "color": "#fff1d0"},
+      {"id": "warm_cup", "shape": "cyl", "pos": [410, 387, 10], "size": [16, 14, 34], "mat": "gummy", "color": "$secondary"},
+      {"id": "lamp_knob", "shape": "group", "pos": [358, 462, 42], "rot": [0, 0, -55]},
+      {"id": "knob_disc", "shape": "cyl", "parent": "lamp_knob", "pos": [0, 0, 0], "size": [34, 34, 12], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "knob_ptr", "shape": "capsule", "parent": "lamp_knob", "pos": [0, -16, 10], "size": [8, 34], "mat": "gummy", "color": "#f25b67"},
+      {"id": "bunny_bed", "shape": "group", "pos": [674, 464, 10], "shadow": true},
+      {"id": "bed_head", "shape": "box", "parent": "bunny_bed", "pos": [-160, -21, -6], "size": [26, 126, 88], "bevel": 10, "mat": "wood", "color": "#cf8a50"},
+      {"id": "bed_foot", "shape": "box", "parent": "bunny_bed", "pos": [160, 1, -4], "size": [24, 82, 88], "bevel": 9, "mat": "wood", "color": "#cf8a50"},
+      {"id": "bed_frame", "shape": "box", "parent": "bunny_bed", "pos": [0, 26, 0], "size": [340, 32, 86], "bevel": 9, "mat": "wood", "color": "#e2a266"},
+      {"id": "bed_mattress", "shape": "box", "parent": "bunny_bed", "pos": [0, 4, 2], "size": [302, 24, 78], "bevel": 10, "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "bed_pillow", "shape": "oval", "parent": "bunny_bed", "pos": [-108, -18, 10], "size": [50, 24, 30], "rot": [0, 0, -10], "mat": "biscuit", "color": "#fffcf5"},
+      {"id": "sick_bunny", "shape": "group", "pos": [592, 424, 40], "rot": [0, 0, -5]},
+      {"id": "sbun_head", "shape": "oval", "face": "sleep", "parent": "sick_bunny", "pos": [-18, -14, 12], "size": [30, 27, 26], "mat": "biscuit", "color": "#fff7f0"},
+      {"id": "sbun_patch", "shape": "box", "parent": "sick_bunny", "pos": [-18, -31, 32], "size": [18, 8, 6], "bevel": 2, "mat": "biscuit", "color": "#98e0ff"},
+      {"id": "sbun_ear_l", "shape": "oval", "parent": "sick_bunny", "pos": [-34, -50, 6], "size": [11, 28, 9], "rot": [0, 0, -26], "mat": "biscuit", "color": "#fff5ee"},
+      {"id": "sbun_ear_li", "shape": "oval", "parent": "sick_bunny", "pos": [-34, -50, 12], "size": [6, 19, 5], "rot": [0, 0, -26], "mat": "gummy", "color": "#ffb4c7"},
+      {"id": "sbun_ear_r", "shape": "oval", "parent": "sick_bunny", "pos": [-2, -50, 6], "size": [11, 28, 9], "rot": [0, 0, 22], "mat": "biscuit", "color": "#fff5ee"},
+      {"id": "sbun_ear_ri", "shape": "oval", "parent": "sick_bunny", "pos": [-2, -50, 12], "size": [6, 19, 5], "rot": [0, 0, 22], "mat": "gummy", "color": "#ffb4c7"},
+      {"id": "sbun_body", "shape": "box", "parent": "sick_bunny", "pos": [32, 18, 2], "size": [96, 32, 46], "bevel": 12, "mat": "biscuit", "color": "#ffeef2"},
+      {"id": "sbun_paws", "shape": "capsule", "parent": "sick_bunny", "pos": [24, 8, 32], "size": [8, 30], "rot": [0, 0, 90], "mat": "biscuit", "color": "#fff7f0"},
+      {"id": "cozy_quilt", "shape": "group", "pos": [754, 444, 56], "shadow": true},
+      {"id": "quilt_main", "shape": "box", "parent": "cozy_quilt", "pos": [0, 0, 0], "size": [132, 48, 32], "bevel": 12, "mat": "biscuit", "color": "$primary"},
+      {"id": "quilt_trim", "shape": "capsule", "parent": "cozy_quilt", "pos": [-62, 0, 6], "size": [10, 48], "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "quilt_heart", "shape": "heart", "parent": "cozy_quilt", "pos": [8, -2, 19], "size": [15], "mat": "gummy", "color": "$accent"},
+      {"id": "win_frame", "shape": "box", "pos": [636, 218, -42], "size": [266, 154, 22], "bevel": 8, "mat": "wood", "color": "#d69358"},
+      {"id": "win_sill", "shape": "box", "pos": [636, 300, -32], "size": [290, 18, 34], "bevel": 6, "mat": "wood", "color": "#ebb578"},
+      {"id": "win_sky", "shape": "box", "pos": [636, 218, -30], "size": [232, 122, 6], "bevel": 2, "mat": "biscuit", "color": "#87d3fa"},
+      {"id": "win_sun", "shape": "oval", "pos": [698, 192, -20], "size": [24, 24, 8], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "win_glass", "shape": "box", "pos": [636, 218, -6], "size": [232, 122, 6], "bevel": 2, "mat": "frost", "color": "#d8f2ff"},
+      {"id": "mist_cloud_1", "shape": "oval", "pos": [550, 224, 26], "size": [36, 23, 12], "mat": "biscuit", "color": "#eef7ff", "visible": false},
+      {"id": "mist_cloud_2", "shape": "oval", "pos": [636, 200, 28], "size": [42, 25, 12], "mat": "biscuit", "color": "#f5fbff", "visible": false},
+      {"id": "mist_cloud_3", "shape": "oval", "pos": [722, 224, 26], "size": [36, 23, 12], "mat": "biscuit", "color": "#eef7ff", "visible": false},
+      {"id": "care_box", "shape": "group", "pos": [918, 264, 24], "visible": false, "shadow": true},
+      {"id": "mail_body", "shape": "box", "parent": "care_box", "pos": [0, 0, 0], "size": [96, 86, 38], "bevel": 12, "mat": "gummy", "color": "$secondary"},
+      {"id": "box_slot_cav", "shape": "box", "parent": "care_box", "pos": [0, -16, 20], "size": [64, 14, 6], "bevel": 2, "mat": "slot", "color": "#4a2722"},
+      {"id": "care_letter", "shape": "group", "pos": [918, 466, 56], "visible": false, "shadow": true},
+      {"id": "let_body", "shape": "box", "parent": "care_letter", "pos": [0, 0, 0], "size": [94, 62, 16], "bevel": 7, "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "let_seal", "shape": "heart", "parent": "care_letter", "pos": [0, 2, 12], "size": [15], "mat": "gummy", "color": "#ff5e78"},
+      {"id": "story_pic", "shape": "card", "pos": [358, 224, 34], "size": [132, 99], "tex": "illus", "card": 699, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 696,
+      "char": "生",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧亮床头小暖灯",
+      "verb": "dial",
+      "goal": {
+        "node": "lamp_knob",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 55,
+        "steps": 2,
+        "hit_r": 102,
+        "follow": [
+          {"target": "lamp_shade", "prop": "glow", "to": 1.1},
+          {"target": "lamp_base", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "lamp_knob", "to": [0, 0, 55], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "lamp_shade", "color": "#ffe484", "glow": 1.15, "dur": 0.4},
+        {"op": "scale", "target": "lamp_shade", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "warm_cup", "style": "steam"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "soft"}
+      ]
+    },
+    {
+      "card": 697,
+      "char": "病",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉好软被盖暖暖",
+      "verb": "slide",
+      "goal": {
+        "node": "cozy_quilt",
+        "axis": "left",
+        "dist": 118,
+        "threshold": 0.55,
+        "hit_r": 94,
+        "follow": [
+          {"target": "sick_bunny", "prop": "rotate", "to": [0, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "cozy_quilt", "to": [636, 444, 56], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "sick_bunny", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "sick_bunny", "style": "heart"},
+        {"op": "show", "target": "mist_cloud_1", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "mist_cloud_2", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "mist_cloud_3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "actor", "target": "right", "pose": "look"}
+      ]
+    },
+    {
+      "card": 698,
+      "char": "难",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦掉窗上的雾看晴天",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mist_cloud_1", "mist_cloud_2", "mist_cloud_3"],
+        "order": "any",
+        "hit_r": 80,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "tint", "target": "win_sky", "color": "#7dd8ff", "glow": 0.38, "dur": 0.4},
+        {"op": "show", "target": "win_sun", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "win_sun", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+        {"op": "show", "target": "care_box", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "care_letter", "pop": true, "dur": 0.35, "delay": 0.22},
+        {"op": "burst", "target": "win_sun", "style": "spark"}
+      ]
+    },
+    {
+      "card": 699,
+      "char": "过",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把问候信送过去",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "care_letter", "to": "box_slot_cav", "snap_r": 112, "drop_offset": [0, 0, 14]}
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "care_letter", "to": [918, 248, 56], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "care_letter", "to": [0.52, 0.52, 0.52], "dur": 0.3},
+        {"op": "anim", "target": "sick_bunny", "loop": "bob", "amp": 6.0, "speed": 2.4},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "care_box", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "let_seal", "loop": "pulse", "amp": 0.18, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

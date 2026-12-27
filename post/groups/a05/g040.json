@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 40,
+  "title": "早安牧场",
+  "letters": "马羊猪狗",
+  "backdrop": "land05",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e45c4a",
+    "secondary": "#66b858",
+    "accent": "#ffd152",
+    "ground": "#d49254",
+    "sky": "#88cef0"
+  },
+  "summary": "清晨牧场推开红木马厩门迎探头小马、点醒入镜小羊、掀花被叫醒小猪并拨小狗摇尾。",
+  "stage": {
+    "nodes": [
+      {"id": "barn_deck", "shape": "box", "pos": [454, 488, -14], "size": [344, 34, 108], "bevel": 7, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pasture_hill", "shape": "oval", "pos": [806, 474, -16], "size": [216, 32, 58], "mat": "leaf", "color": "$secondary", "shadow": true},
+      {"id": "barn_wall", "shape": "box", "parent": "barn_deck", "pos": [0, -112, -18], "size": [296, 192, 56], "bevel": 7, "mat": "wood", "color": "$primary"},
+      {"id": "barn_eave", "shape": "box", "parent": "barn_deck", "pos": [0, -210, -2], "size": [336, 16, 68], "bevel": 5, "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "barn_roof", "shape": "cone", "parent": "barn_deck", "pos": [0, -264, -18], "size": [178, 96], "scale": [1.0, 1.0, 0.36], "mat": "wood", "color": "#a84b34"},
+      {"id": "barn_doorway", "shape": "box", "parent": "barn_deck", "pos": [74, -92, 10], "size": [116, 154, 10], "bevel": 4, "mat": "slot", "color": "#4a2c22"},
+      {"id": "gate_rail", "shape": "box", "parent": "barn_deck", "pos": [0, -18, 46], "size": [276, 10, 14], "bevel": 3, "mat": "wood", "color": "#8c4b27"},
+      {"id": "barn_gate", "shape": "box", "pos": [528, 434, 38], "size": [112, 82, 14], "bevel": 5, "mat": "wood", "color": "#e29d54", "shadow": true},
+      {"id": "barn_gate_knob", "shape": "oval", "parent": "barn_gate", "pos": [36, -4, 10], "size": [10, 10, 8], "mat": "gold", "color": "$accent"},
+      {"id": "horse", "shape": "group", "pos": [528, 404, 18], "shadow": true},
+      {"id": "horse_body", "shape": "oval", "parent": "horse", "pos": [-6, 22, -2], "size": [34, 21, 15], "mat": "gummy", "color": "#cf763e"},
+      {"id": "horse_neck", "shape": "capsule", "parent": "horse", "pos": [8, -10, 0], "size": [13, 48], "rot": [0, 0, 12], "mat": "gummy", "color": "#d98248"},
+      {"id": "horse_mane", "shape": "capsule", "parent": "horse", "pos": [-8, -24, -4], "size": [12, 54], "rot": [0, 0, 14], "mat": "wood", "color": "#6b3822"},
+      {"id": "horse_head", "shape": "oval", "face": "eyes", "parent": "horse", "pos": [10, -48, 2], "size": [18, 23, 15], "mat": "gummy", "color": "#e08c52"},
+      {"id": "horse_bangs", "shape": "oval", "parent": "horse", "pos": [8, -66, 10], "size": [15, 9, 10], "rot": [0, 0, -14], "mat": "wood", "color": "#6b3822"},
+      {"id": "horse_snout", "shape": "oval", "parent": "horse", "pos": [11, -26, 13], "size": [16, 13, 12], "mat": "biscuit", "color": "#fae1c5"},
+      {"id": "horse_ear_l", "shape": "oval", "parent": "horse", "pos": [-4, -67, 0], "size": [6.5, 12, 5.5], "rot": [0, 0, -18], "mat": "gummy", "color": "#c46936"},
+      {"id": "horse_ear_r", "shape": "oval", "parent": "horse", "pos": [22, -67, 0], "size": [6.5, 12, 5.5], "rot": [0, 0, 18], "mat": "gummy", "color": "#e08c52"},
+      {"id": "horse_leg_f", "shape": "cyl", "parent": "horse", "pos": [14, 46, 0], "size": [7.5, 7, 34], "mat": "wood", "color": "#8f4a24"},
+      {"id": "horse_leg_b", "shape": "cyl", "parent": "horse", "pos": [-20, 46, 0], "size": [7.5, 7, 34], "mat": "wood", "color": "#8f4a24"},
+      {"id": "sheep", "shape": "group", "pos": [714, 434, 46], "visible": false, "shadow": true},
+      {"id": "sheep_puff", "shape": "oval", "parent": "sheep", "pos": [10, 6, 0], "size": [36, 28, 22], "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "sheep_head", "shape": "oval", "face": "smile", "parent": "sheep", "pos": [-20, -4, 14], "size": [19, 18, 16], "mat": "gummy", "color": "#f6d2b6"},
+      {"id": "sheep_ears", "shape": "capsule", "parent": "sheep", "pos": [-20, -4, 10], "size": [6.5, 58], "rot": [0, 0, 90], "mat": "gummy", "color": "#e6b694"},
+      {"id": "sheep_hoof_f", "shape": "cyl", "parent": "sheep", "pos": [-4, 34, 6], "size": [6.5, 5.5, 26], "mat": "wood", "color": "#8c5c3e"},
+      {"id": "sheep_hoof_b", "shape": "cyl", "parent": "sheep", "pos": [24, 34, 6], "size": [6.5, 5.5, 26], "mat": "wood", "color": "#8c5c3e"},
+      {"id": "pig_nest", "shape": "cyl", "pos": [812, 474, 36], "size": [54, 60, 20], "scale": [1.0, 1.0, 0.48], "mat": "biscuit", "color": "#f2cc72", "visible": false, "shadow": true},
+      {"id": "pig", "shape": "group", "pos": [808, 436, 44], "rot": [0, 0, -8], "visible": false, "shadow": true},
+      {"id": "pig_body", "shape": "oval", "parent": "pig", "pos": [10, 8, -2], "size": [32, 23, 19], "mat": "gummy", "color": "#ff9bb2"},
+      {"id": "pig_head", "shape": "oval", "face": "eyes", "parent": "pig", "pos": [-16, -6, 10], "size": [21, 19, 17], "mat": "gummy", "color": "#ffb0c4"},
+      {"id": "pig_snout", "shape": "cyl", "parent": "pig", "pos": [-16, 2, 25], "size": [8.5, 8.5, 9], "rot": [90, 0, 0], "mat": "gummy", "color": "#f26b8c"},
+      {"id": "pig_ears", "shape": "oval", "parent": "pig", "pos": [-16, -21, 6], "size": [27, 9, 8], "mat": "gummy", "color": "#f27898"},
+      {"id": "blanket_pad", "shape": "box", "pos": [834, 452, 74], "size": [64, 28, 26], "bevel": 8, "rot": [0, 0, -6], "mat": "biscuit", "color": "$sky", "visible": false, "shadow": true},
+      {"id": "quilt_stool", "shape": "cyl", "pos": [934, 464, 44], "size": [26, 30, 44], "scale": [1.0, 1.0, 0.85], "mat": "wood", "color": "$ground", "visible": false, "shadow": true},
+      {"id": "dog", "shape": "group", "pos": [626, 456, 78], "visible": false, "shadow": true},
+      {"id": "dog_body", "shape": "oval", "parent": "dog", "pos": [0, 6, 0], "size": [28, 19, 18], "rot": [0, 0, -10], "mat": "gummy", "color": "#f0ab52"},
+      {"id": "dog_head", "shape": "oval", "face": "muzzle", "parent": "dog", "pos": [-22, -16, 10], "size": [20, 19, 17], "mat": "gummy", "color": "#f7bf70"},
+      {"id": "dog_ears", "shape": "box", "parent": "dog", "pos": [-22, -11, 2], "size": [56, 26, 12], "bevel": 5, "mat": "wood", "color": "#96532a"},
+      {"id": "dog_tail", "shape": "group", "parent": "dog", "pos": [24, -2, 2], "rot": [0, 0, -35]},
+      {"id": "dog_tail_tip", "shape": "capsule", "parent": "dog_tail", "pos": [9, -14, 0], "size": [7.5, 34], "rot": [0, 0, 32], "mat": "gummy", "color": "#cc7a30"},
+      {"id": "ranch_pic", "shape": "card", "pos": [812, 224, -12], "size": [124, 93], "tex": "illus", "card": 160, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 160,
+      "char": "马",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开木门迎小马",
+      "verb": "slide",
+      "goal": {
+        "node": "barn_gate",
+        "axis": "left",
+        "dist": 146,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "horse", "prop": "move", "to": [534, 412, 24]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "barn_gate", "to": [382, 434, 38], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "horse", "to": [540, 422, 54], "arc": 30, "dur": 0.44, "ease": "bounce"},
+        {"op": "anim", "target": "horse", "loop": "bob", "amp": 4.5, "speed": 2.6},
+        {"op": "show", "target": "sheep", "pop": true, "dur": 0.36, "delay": 0.22},
+        {"op": "burst", "target": "horse", "style": "star"}
+      ]
+    },
+    {
+      "card": 161,
+      "char": "羊",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点小羊跟着叫",
+      "verb": "tap",
+      "goal": {
+        "targets": ["sheep"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "burst", "target": "sheep", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "sheep", "to": [714, 434, 48], "arc": 28, "dur": 0.38, "ease": "bounce"},
+        {"op": "anim", "target": "sheep", "loop": "sway", "amp": 5.0, "speed": 2.6},
+        {"op": "show", "target": "pig_nest", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "show", "target": "pig", "pop": true, "dur": 0.34, "delay": 0.18},
+        {"op": "show", "target": "blanket_pad", "pop": true, "dur": 0.34, "delay": 0.24},
+        {"op": "show", "target": "quilt_stool", "pop": true, "dur": 0.34, "delay": 0.3},
+        {"op": "burst", "target": "sheep", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 162,
+      "char": "猪",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "掀开小猪的暖花被",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "blanket_pad", "to": "quilt_stool", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "blanket_pad", "to": [934, 432, 52], "arc": 38, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "blanket_pad", "to": [0, 0, 0], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "blanket_pad", "to": [0.78, 0.72, 0.76], "dur": 0.3},
+        {"op": "rotate", "target": "pig", "to": [0, 0, 0], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "pig", "to": [808, 434, 48], "arc": 28, "dur": 0.42, "ease": "bounce"},
+        {"op": "anim", "target": "pig", "loop": "bob", "amp": 4.5, "speed": 2.8},
+        {"op": "show", "target": "dog", "pop": true, "dur": 0.36, "delay": 0.2},
+        {"op": "burst", "target": "pig", "style": "flower"}
+      ]
+    },
+    {
+      "card": 163,
+      "char": "狗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨动小狗摇尾巴",
+      "verb": "dial",
+      "goal": {
+        "node": "dog_tail",
+        "axis": "z",
+        "from_deg": -35,
+        "to_deg": 50,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "dog", "prop": "rotate", "to": [0, 0, -6]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "dog_tail", "to": [0, 0, 50], "dur": 0.28, "ease": "out"},
+        {"op": "anim", "target": "dog_tail", "loop": "sway", "amp": 24.0, "speed": 5.2},
+        {"op": "rotate", "target": "dog", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "dog", "to": [626, 454, 80], "arc": 22, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "ranch_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "dog_tail", "style": "heart"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "horse", "loop": "bob", "amp": 5.5, "speed": 3.0},
+      {"op": "anim", "target": "dog", "loop": "bob", "amp": 4.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "ranch_pic", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 157,
+  "title": "快乐合奏",
+  "letters": "欢奏跟随",
+  "backdrop": "land16",
+  "mood": "sunset",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26a7b",
+    "secondary": "#f59f56",
+    "accent": "#ffe184",
+    "ground": "#b86f54",
+    "sky": "#f7c59f"
+  },
+  "summary": "落日露天合奏台点亮暖透微笑彩灯、给小乐手送小提琴与手鼓、推小舞者上场并划过音浪一起摇摆。",
+  "stage": {
+    "nodes": [
+      {"id": "stage_floor", "shape": "box", "pos": [640, 480, -6], "size": [630, 54, 136], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "dance_carpet", "shape": "box", "pos": [640, 452, 38], "size": [488, 8, 52], "bevel": 3, "mat": "biscuit", "color": "#ffd9c9"},
+      {"id": "stage_arch", "shape": "group", "pos": [640, 328, -34]},
+      {"id": "arch_pillar_l", "shape": "cyl", "parent": "stage_arch", "pos": [-248, 12, 0], "size": [22, 24, 300], "mat": "biscuit", "color": "$sky"},
+      {"id": "arch_pillar_r", "shape": "cyl", "parent": "stage_arch", "pos": [248, 12, 0], "size": [22, 24, 300], "mat": "biscuit", "color": "$sky"},
+      {"id": "arch_beam", "shape": "box", "parent": "stage_arch", "pos": [0, -142, 4], "size": [548, 24, 34], "bevel": 10, "mat": "gummy", "color": "$secondary"},
+      {"id": "lamp_cap_1", "shape": "cyl", "parent": "stage_arch", "pos": [-166, -124, 24], "size": [14, 18, 16], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_cap_2", "shape": "cyl", "parent": "stage_arch", "pos": [0, -124, 24], "size": [14, 18, 16], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_cap_3", "shape": "cyl", "parent": "stage_arch", "pos": [166, -124, 24], "size": [14, 18, 16], "mat": "gold", "color": "$accent"},
+      {"id": "smile_lamp_1", "shape": "oval", "parent": "stage_arch", "pos": [-166, -104, 26], "size": [24, 26, 22], "mat": "frost", "color": "#ffd1c2"},
+      {"id": "smile_lamp_2", "shape": "oval", "parent": "stage_arch", "pos": [0, -104, 26], "size": [26, 28, 22], "mat": "frost", "color": "#fff0b8"},
+      {"id": "smile_lamp_3", "shape": "oval", "parent": "stage_arch", "pos": [166, -104, 26], "size": [24, 26, 22], "mat": "frost", "color": "#c7f2e4"},
+      {"id": "smile_emblem", "shape": "card", "pos": [640, 162, 28], "size": [52, 52], "tex": "icon", "card": 628, "visible": false},
+      {"id": "musician_l", "shape": "group", "pos": [484, 413, -6], "shadow": true},
+      {"id": "mus_l_body", "shape": "cone", "parent": "musician_l", "pos": [0, 8, 0], "size": [30, 64], "mat": "gummy", "color": "#8e76ba"},
+      {"id": "mus_l_arms", "shape": "capsule", "parent": "musician_l", "pos": [0, -4, 4], "size": [8, 62], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "mus_l_head", "shape": "oval", "face": "smile", "parent": "musician_l", "pos": [0, -34, 4], "size": [22, 22, 20], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "mus_l_hat", "shape": "oval", "parent": "musician_l", "pos": [-4, -52, 2], "size": [20, 10, 18], "rot": [0, 0, -14], "mat": "gummy", "color": "$primary"},
+      {"id": "musician_r", "shape": "group", "pos": [796, 413, -6], "shadow": true},
+      {"id": "mus_r_body", "shape": "cone", "parent": "musician_r", "pos": [0, 8, 0], "size": [30, 64], "mat": "gummy", "color": "#5ec2b3"},
+      {"id": "mus_r_arms", "shape": "capsule", "parent": "musician_r", "pos": [0, -4, 4], "size": [8, 62], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "mus_r_head", "shape": "oval", "face": "smile", "parent": "musician_r", "pos": [0, -34, 4], "size": [22, 22, 20], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "mus_r_hat", "shape": "oval", "parent": "musician_r", "pos": [4, -52, 2], "size": [20, 10, 18], "rot": [0, 0, 14], "mat": "gummy", "color": "$secondary"},
+      {"id": "inst_slot_l", "shape": "torus", "pos": [538, 408, 26], "size": [10, 34], "rot": [0, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "inst_slot_r", "shape": "torus", "pos": [742, 408, 26], "size": [10, 34], "rot": [0, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "mini_violin", "shape": "group", "pos": [374, 412, 32], "visible": false, "shadow": true},
+      {"id": "violin_low", "shape": "oval", "parent": "mini_violin", "pos": [0, 16, 0], "size": [22, 18, 10], "mat": "wood", "color": "#d97b38"},
+      {"id": "violin_up", "shape": "oval", "parent": "mini_violin", "pos": [0, -4, 0], "size": [17, 15, 10], "mat": "wood", "color": "#e68e4c"},
+      {"id": "violin_neck", "shape": "capsule", "parent": "mini_violin", "pos": [0, -32, 2], "size": [4.5, 42], "mat": "wood", "color": "#804528"},
+      {"id": "hand_drum", "shape": "group", "pos": [906, 412, 32], "visible": false, "shadow": true},
+      {"id": "drum_shell", "shape": "cyl", "parent": "hand_drum", "pos": [0, -6, 0], "size": [28, 28, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "drum_head", "shape": "cyl", "parent": "hand_drum", "pos": [0, -6, 7], "size": [22, 22, 6], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff5e2"},
+      {"id": "drum_handle", "shape": "capsule", "parent": "hand_drum", "pos": [0, 28, 0], "size": [6, 36], "mat": "wood", "color": "#c98146"},
+      {"id": "dancer_doll", "shape": "group", "pos": [414, 416, 46], "visible": false, "shadow": true},
+      {"id": "dancer_skirt", "shape": "cone", "parent": "dancer_doll", "pos": [0, 10, 0], "size": [28, 52], "mat": "gummy", "color": "$primary"},
+      {"id": "dancer_arms", "shape": "capsule", "parent": "dancer_doll", "pos": [0, -4, 4], "size": [7, 56], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "dancer_head", "shape": "oval", "face": "smile", "parent": "dancer_doll", "pos": [0, -26, 4], "size": [20, 20, 19], "mat": "biscuit", "color": "#ffe7cf"},
+      {"id": "dancer_bow", "shape": "heart", "parent": "dancer_doll", "pos": [0, -46, 8], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "wave_n1", "shape": "star", "pos": [444, 294, 48], "size": [22, 22, 10], "mat": "glow", "color": "#f7c68c", "visible": false},
+      {"id": "wave_n2", "shape": "star", "pos": [640, 272, 48], "size": [24, 24, 10], "mat": "glow", "color": "#f7c68c", "visible": false},
+      {"id": "wave_n3", "shape": "star", "pos": [836, 294, 48], "size": [22, 22, 10], "mat": "glow", "color": "#f7c68c", "visible": false},
+      {"id": "ensemble_pic", "shape": "card", "pos": [640, 296, 26], "size": [120, 90], "tex": "illus", "card": 631, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 628,
+      "char": "欢",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点亮微笑彩灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["smile_lamp_1", "smile_lamp_2", "smile_lamp_3"],
+        "order": "any",
+        "hit_r": 74
+      },
+      "each_effects": [
+        {"op": "burst", "target": "arch_beam", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "smile_lamp_1", "color": "#ffe57f", "glow": 1.15, "dur": 0.3},
+        {"op": "tint", "target": "smile_lamp_2", "color": "#ffe57f", "glow": 1.25, "dur": 0.3},
+        {"op": "tint", "target": "smile_lamp_3", "color": "#ffe57f", "glow": 1.15, "dur": 0.3},
+        {"op": "show", "target": "smile_emblem", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "inst_slot_l", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "inst_slot_r", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "mini_violin", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "hand_drum", "pop": true, "dur": 0.3, "delay": 0.20},
+        {"op": "burst", "target": "smile_lamp_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 629,
+      "char": "奏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把乐器送给小乐手",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "mini_violin", "to": "inst_slot_l", "snap_r": 108, "drop_offset": [0, 0, 10]},
+          {"node": "hand_drum", "to": "inst_slot_r", "snap_r": 108, "drop_offset": [0, 0, 10]}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "inst_slot_l", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "inst_slot_r", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "mini_violin", "loop": "sway", "amp": 8.0, "speed": 3.5},
+        {"op": "anim", "target": "hand_drum", "loop": "bob", "amp": 6.0, "speed": 3.8},
+        {"op": "anim", "target": "musician_l", "loop": "bob", "amp": 5.0, "speed": 3.2},
+        {"op": "anim", "target": "musician_r", "loop": "bob", "amp": 5.0, "speed": 3.2},
+        {"op": "tint", "target": "dance_carpet", "color": "#ffd98c", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "dancer_doll", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "burst", "target": "musician_l", "style": "spark"}
+      ]
+    },
+    {
+      "card": 630,
+      "char": "跟",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "推小舞者上场跳舞",
+      "verb": "slide",
+      "goal": {
+        "node": "dancer_doll",
+        "axis": "right",
+        "dist": 226,
+        "threshold": 0.52,
+        "hit_r": 86,
+        "follow": [
+          {"target": "dance_carpet", "prop": "glow", "to": 0.85}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "dancer_doll", "to": [640, 416, 46], "dur": 0.28, "ease": "bounce"},
+        {"op": "anim", "target": "dancer_doll", "loop": "bob", "amp": 4.5, "speed": 3.4},
+        {"op": "show", "target": "wave_n1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "wave_n2", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "wave_n3", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "dancer_doll", "style": "heart"}
+      ]
+    },
+    {
+      "card": 631,
+      "char": "随",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划过音浪一起摇摆",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_n1", "wave_n2", "wave_n3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe478"
+      },
+      "effects": [
+        {"op": "anim", "target": "musician_l", "loop": "sway", "amp": 10.0, "speed": 2.8},
+        {"op": "anim", "target": "musician_r", "loop": "sway", "amp": 10.0, "speed": 2.8},
+        {"op": "anim", "target": "dancer_doll", "loop": "sway", "amp": 11.0, "speed": 2.8},
+        {"op": "show", "target": "ensemble_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "ensemble_pic", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "smile_lamp_2", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "wave_n2", "style": "star"}
+    ]
+  }
+}

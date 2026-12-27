@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "area": 10,
+  "group": 98,
+  "title": "窗外风光",
+  "letters": "城村乡市",
+  "backdrop": "land10",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f28e5c",
+    "secondary": "#6bb68b",
+    "accent": "#ffd25a",
+    "ground": "#c98d56",
+    "sky": "#fbe0c2"
+  },
+  "summary": "观景木窗推走彩色积木城市，划转村落风车，把提篮送到奶奶乡下小屋并点亮集市。",
+  "stage": {
+    "nodes": [
+      {"id": "road_ledge", "shape": "box", "pos": [640, 514, -16], "size": [640, 52, 118], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "frame_col_l", "shape": "box", "pos": [332, 322, -38], "size": [24, 338, 36], "bevel": 6, "mat": "wood", "color": "#b87642"},
+      {"id": "frame_col_r", "shape": "box", "pos": [948, 322, -38], "size": [24, 338, 36], "bevel": 6, "mat": "wood", "color": "#b87642"},
+      {"id": "frame_beam_top", "shape": "box", "pos": [640, 156, -36], "size": [640, 26, 42], "bevel": 9, "mat": "wood", "color": "#c9854c"},
+      {"id": "sunset_sky", "shape": "box", "pos": [640, 328, -64], "size": [594, 328, 14], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "meadow_hill", "shape": "box", "pos": [640, 456, -46], "size": [594, 72, 28], "bevel": 12, "mat": "leaf", "color": "#6ec284"},
+      {"id": "cloud_sunset", "shape": "oval", "pos": [448, 226, -46], "size": [44, 22, 14], "mat": "biscuit", "color": "#fff5e2"},
+
+      {"id": "city_block", "shape": "group", "pos": [630, 410, 20], "shadow": true},
+      {"id": "tower_l", "shape": "box", "parent": "city_block", "pos": [-74, 24, 0], "size": [56, 114, 38], "bevel": 8, "mat": "gummy", "color": "#f08064"},
+      {"id": "win_l", "shape": "box", "parent": "city_block", "pos": [-74, 16, 20], "size": [26, 48, 8], "bevel": 3, "mat": "glow", "color": "#ffe88a"},
+      {"id": "tower_m", "shape": "box", "parent": "city_block", "pos": [0, -2, 6], "size": [68, 166, 44], "bevel": 9, "mat": "gummy", "color": "#5aa6d4"},
+      {"id": "win_m", "shape": "box", "parent": "city_block", "pos": [0, -14, 29], "size": [34, 72, 8], "bevel": 3, "mat": "glow", "color": "#ffec94"},
+      {"id": "tower_spire", "shape": "cone", "parent": "city_block", "pos": [0, -106, 6], "size": [26, 44], "mat": "gold", "color": "$accent"},
+      {"id": "tower_r", "shape": "box", "parent": "city_block", "pos": [72, 30, 0], "size": [56, 102, 36], "bevel": 8, "mat": "gummy", "color": "#64c4a8"},
+      {"id": "win_r", "shape": "box", "parent": "city_block", "pos": [72, 26, 19], "size": [26, 40, 8], "bevel": 3, "mat": "glow", "color": "#ffe88a"},
+
+      {"id": "vil_posts", "shape": "group", "pos": [625, 438, 12], "visible": false},
+      {"id": "vil_post_1", "shape": "cyl", "parent": "vil_posts", "pos": [-105, 8, 0], "size": [8, 12, 92], "mat": "wood", "color": "#b87c4c"},
+      {"id": "vil_post_2", "shape": "cyl", "parent": "vil_posts", "pos": [0, -4, 0], "size": [8, 12, 116], "mat": "wood", "color": "#b87c4c"},
+      {"id": "vil_post_3", "shape": "cyl", "parent": "vil_posts", "pos": [105, 8, 0], "size": [8, 12, 92], "mat": "wood", "color": "#b87c4c"},
+
+      {"id": "vil_wheel_1", "shape": "star", "pos": [520, 400, 28], "size": [26, 26, 10], "mat": "gummy", "color": "#ffd978", "visible": false},
+      {"id": "vil_wheel_2", "shape": "star", "pos": [625, 376, 28], "size": [28, 28, 10], "mat": "gummy", "color": "#ff9575", "visible": false},
+      {"id": "vil_wheel_3", "shape": "star", "pos": [730, 400, 28], "size": [26, 26, 10], "mat": "gummy", "color": "#7ad6bd", "visible": false},
+
+      {"id": "granny_house", "shape": "group", "pos": [856, 434, 18], "visible": false, "shadow": true},
+      {"id": "granny_wall", "shape": "box", "parent": "granny_house", "pos": [0, 16, 0], "size": [104, 82, 56], "bevel": 12, "mat": "biscuit", "color": "#fff1d4"},
+      {"id": "granny_roof", "shape": "cone", "parent": "granny_house", "pos": [0, -54, 0], "size": [70, 66], "mat": "gummy", "color": "$primary"},
+      {"id": "granny_chimney", "shape": "cyl", "parent": "granny_house", "pos": [28, -56, -8], "size": [10, 12, 34], "mat": "wood", "color": "#b56c44"},
+      {"id": "granny_win", "shape": "oval", "parent": "granny_house", "pos": [0, 14, 28], "size": [18, 18, 10], "mat": "glow", "color": "#ffdf7a"},
+      {"id": "porch_slot", "shape": "torus", "pos": [742, 464, 38], "size": [15, 42], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+
+      {"id": "gift_basket", "shape": "group", "pos": [420, 456, 48], "visible": false},
+      {"id": "basket_body", "shape": "cyl", "parent": "gift_basket", "pos": [0, 10, 0], "size": [28, 22, 34], "mat": "wood", "color": "#d9934c"},
+      {"id": "basket_handle", "shape": "torus", "parent": "gift_basket", "pos": [0, -10, 0], "size": [18, 26], "rot": [0, 0, 0], "mat": "wood", "color": "#b87336"},
+      {"id": "basket_heart", "shape": "heart", "parent": "gift_basket", "pos": [0, 4, 24], "size": [16], "mat": "gummy", "color": "#f26b6b"},
+
+      {"id": "market_base", "shape": "group", "pos": [515, 474, 34], "visible": false, "shadow": true},
+      {"id": "market_counter", "shape": "box", "parent": "market_base", "pos": [0, 2, 0], "size": [344, 32, 38], "bevel": 10, "mat": "wood", "color": "#d89758"},
+      {"id": "market_post_l", "shape": "cyl", "parent": "market_base", "pos": [-156, -42, 0], "size": [6, 7, 94], "mat": "wood", "color": "#a86a3c"},
+      {"id": "market_post_r", "shape": "cyl", "parent": "market_base", "pos": [156, -42, 0], "size": [6, 7, 94], "mat": "wood", "color": "#a86a3c"},
+      {"id": "market_banner", "shape": "capsule", "parent": "market_base", "pos": [0, -88, 0], "size": [7, 330], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+
+      {"id": "stall_1", "shape": "cone", "pos": [405, 412, 38], "size": [42, 40], "mat": "gummy", "color": "#f27c63", "visible": false},
+      {"id": "stall_2", "shape": "cone", "pos": [515, 412, 38], "size": [42, 40], "mat": "gummy", "color": "#5ec4a8", "visible": false},
+      {"id": "stall_3", "shape": "cone", "pos": [625, 412, 38], "size": [42, 40], "mat": "gummy", "color": "#ffcb52", "visible": false},
+
+      {"id": "scenic_pic", "shape": "card", "pos": [515, 224, 24], "size": [124, 93], "tex": "illus", "card": 395, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 392,
+      "char": "城",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推走高楼离开城市",
+      "verb": "slide",
+      "goal": {
+        "node": "city_block",
+        "axis": "left",
+        "dist": 215,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "city_block", "prop": "scale", "to": [0.56, 0.56, 0.56]},
+          {"target": "sunset_sky", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "city_block", "to": [415, 444, -30], "dur": 0.4, "ease": "out"},
+        {"op": "scale", "target": "city_block", "to": [0.56, 0.56, 0.56], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "vil_posts", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "vil_wheel_1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "vil_wheel_2", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "vil_wheel_3", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "vil_wheel_2", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 393,
+      "char": "村",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划动风车经过村子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["vil_wheel_1", "vil_wheel_2", "vil_wheel_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe470"
+      },
+      "effects": [
+        {"op": "anim", "target": "vil_wheel_1", "loop": "spin", "amp": 1.0, "speed": 3.4},
+        {"op": "anim", "target": "vil_wheel_2", "loop": "spin", "amp": 1.0, "speed": 3.8},
+        {"op": "anim", "target": "vil_wheel_3", "loop": "spin", "amp": 1.0, "speed": 3.2},
+        {"op": "hide", "target": "city_block", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "granny_house", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "porch_slot", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "gift_basket", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "burst", "target": "granny_house", "style": "flower"}
+      ]
+    },
+    {
+      "card": 394,
+      "char": "乡",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把提篮送去奶奶家",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "gift_basket", "to": "porch_slot", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "gift_basket", "to": [742, 460, 42], "arc": 55, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "porch_slot", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "vil_posts", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "vil_wheel_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "vil_wheel_2", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "vil_wheel_3", "pop": true, "dur": 0.2},
+        {"op": "tint", "target": "granny_win", "color": "#ffeb85", "glow": 1.4, "dur": 0.35},
+        {"op": "show", "target": "market_base", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "stall_1", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "stall_2", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "stall_3", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "burst", "target": "granny_chimney", "style": "steam"}
+      ]
+    },
+    {
+      "card": 395,
+      "char": "市",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮路旁热闹的集市",
+      "verb": "tap",
+      "goal": {
+        "targets": ["stall_1", "stall_2", "stall_3"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "scale", "target": "stall_1", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "stall_2", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "stall_3", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "stall_2", "loop": "bob", "amp": 4.5, "speed": 2.8},
+        {"op": "tint", "target": "market_banner", "color": "#ffe875", "glow": 1.25, "dur": 0.35},
+        {"op": "show", "target": "scenic_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "stall_2", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "gift_basket", "loop": "bob", "amp": 4.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "scenic_pic", "style": "flower"}
+    ]
+  }
+}

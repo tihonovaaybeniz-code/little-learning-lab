@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 36,
+  "title": "颜料盒子",
+  "letters": "红黄蓝绿",
+  "backdrop": "land04",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ee4848",
+    "secondary": "#2c96e0",
+    "accent": "#ffd84a",
+    "ground": "#cfa06c",
+    "sky": "#44be5c"
+  },
+  "summary": "暖白奶酥木画架涂红立体苹果、拨盘升圆窗黄月亮、滚刷厚实蓝浪并划绿饱满草簇。",
+  "stage": {
+    "nodes": [
+      {"id": "art_table", "shape": "box", "pos": [640, 492, 24], "size": [628, 32, 156], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_leg_l", "shape": "cyl", "pos": [370, 526, 18], "size": [18, 22, 42], "mat": "wood", "color": "#a66536", "shadow": true},
+      {"id": "table_leg_r", "shape": "cyl", "pos": [910, 526, 18], "size": [18, 22, 42], "mat": "wood", "color": "#a66536", "shadow": true},
+      {"id": "easel_back", "shape": "box", "pos": [640, 304, -52], "size": [586, 316, 20], "bevel": 8, "mat": "wood", "color": "#c27a42"},
+      {"id": "easel_board", "shape": "box", "pos": [640, 304, -38], "size": [552, 284, 14], "bevel": 6, "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "easel_tray", "shape": "box", "pos": [640, 466, -24], "size": [584, 18, 52], "bevel": 6, "mat": "wood", "color": "#d89558", "shadow": true},
+      {"id": "sky_window", "shape": "cyl", "pos": [774, 240, -24], "size": [74, 74, 12], "rot": [90, 0, 0], "mat": "biscuit", "color": "#556cb2"},
+      {"id": "sky_ring", "shape": "torus", "pos": [774, 240, -14], "size": [69, 78], "rot": [0, 0, 0], "mat": "wood", "color": "#dca060"},
+      {"id": "red_pot", "shape": "group", "pos": [392, 452, 52], "shadow": true},
+      {"id": "red_jar", "shape": "cyl", "parent": "red_pot", "pos": [0, 2, 0], "size": [25, 27, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "red_rim", "shape": "torus", "parent": "red_pot", "pos": [0, -18, 0], "size": [19, 26], "rot": [78, 0, 0], "mat": "gold", "color": "#ffcf52"},
+      {"id": "red_paint", "shape": "oval", "parent": "red_pot", "pos": [0, -18, 0], "size": [20, 8, 20], "mat": "gummy", "color": "#ff5a52"},
+      {"id": "apple_rig", "shape": "group", "pos": [544, 306, 22], "scale": [0.92, 0.92, 0.92]},
+      {"id": "apple_body", "shape": "oval", "parent": "apple_rig", "pos": [-13, 6, 0], "size": [36, 40, 34], "mat": "gummy", "color": "#f0dfc8"},
+      {"id": "apple_cheek", "shape": "oval", "parent": "apple_rig", "pos": [13, 6, 0], "size": [36, 40, 34], "mat": "gummy", "color": "#f0dfc8"},
+      {"id": "apple_stem", "shape": "capsule", "parent": "apple_rig", "pos": [0, -34, 2], "size": [5, 22], "rot": [0, 0, 14], "mat": "wood", "color": "#8c522b"},
+      {"id": "apple_leaf", "shape": "oval", "parent": "apple_rig", "pos": [22, -32, 6], "size": [20, 10, 7], "rot": [0, 0, -26], "mat": "leaf", "color": "#8bd488"},
+      {"id": "moon_orb", "shape": "oval", "pos": [778, 244, 6], "size": [34, 34, 18], "mat": "glow", "color": "#e4ecfa"},
+      {"id": "moon_star", "shape": "star", "pos": [822, 198, 18], "size": [16, 16, 9], "mat": "glow", "color": "#ffe46b", "visible": false},
+      {"id": "cloud_curtain", "shape": "group", "pos": [760, 264, 36]},
+      {"id": "cloud_c", "shape": "oval", "parent": "cloud_curtain", "pos": [0, 0, 0], "size": [34, 20, 16], "mat": "gummy", "color": "#ffffff"},
+      {"id": "cloud_l", "shape": "oval", "parent": "cloud_curtain", "pos": [-22, 6, 2], "size": [21, 15, 14], "mat": "gummy", "color": "#f5faff"},
+      {"id": "cloud_r", "shape": "oval", "parent": "cloud_curtain", "pos": [22, 6, 2], "size": [21, 15, 14], "mat": "gummy", "color": "#f5faff"},
+      {"id": "yellow_dial", "shape": "group", "pos": [882, 336, 58], "rot": [0, 0, -60], "visible": false},
+      {"id": "dial_disc", "shape": "cyl", "parent": "yellow_dial", "pos": [0, 0, 0], "size": [34, 34, 18], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_knob", "shape": "oval", "parent": "yellow_dial", "pos": [0, -20, 14], "size": [11, 11, 10], "mat": "gummy", "color": "#ff8533"},
+      {"id": "wave_1", "shape": "oval", "pos": [504, 404, 14], "size": [68, 32, 24], "scale": [1.0, 0.66, 1.0], "mat": "gummy", "color": "#9fd0ee"},
+      {"id": "wave_2", "shape": "oval", "pos": [618, 398, 18], "size": [74, 36, 26], "scale": [1.0, 0.68, 1.0], "mat": "gummy", "color": "#82c2ea"},
+      {"id": "wave_3", "shape": "oval", "pos": [732, 404, 14], "size": [68, 32, 24], "scale": [1.0, 0.66, 1.0], "mat": "gummy", "color": "#9fd0ee"},
+      {"id": "sea_boat", "shape": "group", "pos": [618, 354, 34], "visible": false},
+      {"id": "boat_hull", "shape": "box", "parent": "sea_boat", "pos": [0, 15, 0], "size": [60, 18, 24], "bevel": 6, "mat": "wood", "color": "#c9783e"},
+      {"id": "boat_sail", "shape": "cone", "parent": "sea_boat", "pos": [0, -12, 2], "size": [22, 40], "mat": "gummy", "color": "#ff7f50"},
+      {"id": "blue_roller", "shape": "group", "pos": [434, 400, 62], "visible": false, "shadow": true},
+      {"id": "roller_drum", "shape": "cyl", "parent": "blue_roller", "pos": [0, -14, 0], "size": [19, 19, 54], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "roller_stick", "shape": "capsule", "parent": "blue_roller", "pos": [0, 22, 4], "size": [7, 46], "mat": "wood", "color": "#d99354"},
+      {"id": "sprout_1", "shape": "oval", "pos": [514, 464, 68], "size": [36, 22, 22], "mat": "leaf", "color": "#bad186", "shadow": true},
+      {"id": "sprout_2", "shape": "oval", "pos": [662, 462, 68], "size": [40, 24, 24], "mat": "leaf", "color": "#c2d88e", "shadow": true},
+      {"id": "sprout_3", "shape": "oval", "pos": [810, 464, 68], "size": [36, 22, 22], "mat": "leaf", "color": "#bad186", "shadow": true},
+      {"id": "flower_l", "shape": "heart", "pos": [588, 454, 74], "size": [15], "mat": "gummy", "color": "#ff6e99", "visible": false},
+      {"id": "flower_r", "shape": "star", "pos": [736, 454, 74], "size": [16, 16, 10], "mat": "glow", "color": "#ffe159", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [418, 196, 66], "size": [116, 87], "tex": "illus", "card": 146, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 144,
+      "char": "红",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给苹果涂上红色",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "red_pot", "to": "apple_rig", "snap_r": 108, "drop_offset": [0, 0, 24]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "red_pot", "to": [468, 294, 54], "arc": 48, "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "red_pot", "to": [0, 0, 40], "dur": 0.24, "delay": 0.12, "ease": "bounce"},
+        {"op": "tint", "target": "apple_body", "color": "$primary", "glow": 0.22, "dur": 0.34, "delay": 0.16},
+        {"op": "tint", "target": "apple_cheek", "color": "$primary", "glow": 0.22, "dur": 0.34, "delay": 0.16},
+        {"op": "tint", "target": "apple_leaf", "color": "$sky", "glow": 0.18, "dur": 0.34, "delay": 0.2},
+        {"op": "scale", "target": "apple_rig", "to": [1.14, 1.14, 1.14], "dur": 0.38, "delay": 0.16, "ease": "bounce"},
+        {"op": "move", "target": "red_pot", "to": [392, 452, 52], "arc": 34, "dur": 0.34, "delay": 0.44, "ease": "out"},
+        {"op": "rotate", "target": "red_pot", "to": [0, 0, 0], "dur": 0.24, "delay": 0.5, "ease": "out"},
+        {"op": "show", "target": "yellow_dial", "pop": true, "dur": 0.35, "delay": 0.32},
+        {"op": "burst", "target": "apple_rig", "style": "spark", "delay": 0.2}
+      ]
+    },
+    {
+      "card": 145,
+      "char": "黄",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动圆盘升起黄月亮",
+      "verb": "dial",
+      "goal": {
+        "node": "yellow_dial",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "cloud_curtain", "prop": "move", "to": [692, 260, 36]},
+          {"target": "moon_orb", "prop": "move", "to": [784, 222, 16]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "yellow_dial", "to": [0, 0, 60], "dur": 0.25, "ease": "out"},
+        {"op": "move", "target": "cloud_curtain", "to": [692, 260, 36], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "moon_orb", "to": [784, 222, 16], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "moon_orb", "color": "$accent", "glow": 1.1, "dur": 0.35},
+        {"op": "scale", "target": "moon_orb", "to": [1.2, 1.2, 1.2], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "moon_star", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "blue_roller", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "moon_orb", "style": "star"}
+      ]
+    },
+    {
+      "card": 146,
+      "char": "蓝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推滚筒刷出蓝色大海",
+      "verb": "slide",
+      "goal": {
+        "node": "blue_roller",
+        "axis": "right",
+        "dist": 320,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "wave_1", "prop": "scale", "to": [1.14, 1.18, 1.12]},
+          {"target": "wave_2", "prop": "scale", "to": [1.18, 1.24, 1.14]},
+          {"target": "wave_3", "prop": "scale", "to": [1.14, 1.18, 1.12]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "blue_roller", "to": [812, 400, 60], "dur": 0.32, "ease": "out"},
+        {"op": "rotate", "target": "blue_roller", "to": [0, 0, 16], "dur": 0.32, "ease": "out"},
+        {"op": "scale", "target": "wave_1", "to": [1.14, 1.18, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "wave_1", "color": "$secondary", "glow": 0.2, "dur": 0.3},
+        {"op": "scale", "target": "wave_2", "to": [1.18, 1.24, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "wave_2", "color": "#1e7fc7", "glow": 0.22, "dur": 0.3},
+        {"op": "scale", "target": "wave_3", "to": [1.14, 1.18, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "wave_3", "color": "#38a6eb", "glow": 0.2, "dur": 0.3},
+        {"op": "anim", "target": "wave_2", "loop": "bob", "amp": 5.0, "speed": 2.2},
+        {"op": "show", "target": "sea_boat", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "wave_2", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 147,
+      "char": "绿",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过小草变翠绿",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["sprout_1", "sprout_2", "sprout_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "tint",
+        "mark_color": "#44be5c"
+      },
+      "effects": [
+        {"op": "scale", "target": "sprout_1", "to": [1.24, 1.72, 1.18], "dur": 0.38, "ease": "bounce"},
+        {"op": "move", "target": "sprout_1", "to": [514, 448, 68], "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_2", "to": [1.28, 1.82, 1.2], "dur": 0.38, "ease": "bounce"},
+        {"op": "move", "target": "sprout_2", "to": [662, 444, 68], "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_3", "to": [1.24, 1.72, 1.18], "dur": 0.38, "ease": "bounce"},
+        {"op": "move", "target": "sprout_3", "to": [810, 448, 68], "dur": 0.38, "ease": "bounce"},
+        {"op": "show", "target": "flower_l", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "flower_r", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.24},
+        {"op": "burst", "target": "sprout_2", "style": "leaf"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "moon_orb", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "moon_star", "loop": "spin", "amp": 8.0, "speed": 2.2},
+      {"op": "anim", "target": "sea_boat", "loop": "sway", "amp": 8.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

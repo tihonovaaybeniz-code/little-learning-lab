@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 184,
+  "title": "皮球滚走",
+  "letters": "拦住别急",
+  "backdrop": "meadow",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#52be7a",
+    "secondary": "#4a9ff5",
+    "accent": "#ffd147",
+    "ground": "#d6985e",
+    "sky": "#cbe9ff"
+  },
+  "summary": "拉下安全护栏、点小偶马上停住、抱回草坪安全毯并转风铃请大人帮忙。",
+  "stage": {
+    "nodes": [
+      {"id": "park_lawn", "shape": "box", "pos": [432, 515, -18], "size": [360, 58, 92], "bevel": 18, "mat": "leaf", "color": "$primary", "shadow": true},
+      {"id": "curb_stone", "shape": "box", "pos": [628, 516, -14], "size": [38, 56, 88], "bevel": 10, "mat": "biscuit", "color": "#ebd7b7"},
+      {"id": "road_edge", "shape": "box", "pos": [824, 522, -20], "size": [356, 44, 88], "bevel": 10, "mat": "biscuit", "color": "#7b8fa6", "shadow": true},
+      {"id": "road_line", "shape": "box", "pos": [830, 499, -10], "size": [140, 6, 16], "bevel": 2, "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "bush_main", "shape": "oval", "pos": [314, 466, -26], "size": [52, 34, 30], "mat": "leaf", "color": "#58c47a"},
+      {"id": "bush_side", "shape": "oval", "pos": [284, 474, -18], "size": [32, 24, 24], "mat": "leaf", "color": "#6ed48d"},
+      {"id": "bush_flower_1", "shape": "oval", "pos": [322, 446, -2], "size": [11, 11, 9], "mat": "gummy", "color": "$accent"},
+      {"id": "bush_flower_2", "shape": "oval", "pos": [286, 462, 4], "size": [9, 9, 8], "mat": "gummy", "color": "#ff8fa3"},
+      {"id": "fence_post_l", "shape": "cyl", "pos": [564, 419, -2], "size": [10, 14, 172], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "fence_post_r", "shape": "cyl", "pos": [684, 419, -2], "size": [10, 14, 172], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "fence_cap_l", "shape": "oval", "pos": [564, 330, -2], "size": [15, 13, 15], "mat": "gummy", "color": "$accent"},
+      {"id": "fence_cap_r", "shape": "oval", "pos": [684, 330, -2], "size": [15, 13, 15], "mat": "gummy", "color": "$accent"},
+      {"id": "fence_arch", "shape": "box", "pos": [624, 336, -6], "size": [146, 18, 24], "bevel": 6, "mat": "wood", "color": "#c9844c"},
+      {"id": "safety_gate", "shape": "group", "pos": [624, 360, 14], "shadow": true},
+      {"id": "gate_frame", "shape": "box", "parent": "safety_gate", "pos": [0, 0, 0], "size": [128, 42, 18], "bevel": 7, "mat": "gummy", "color": "#f47d56"},
+      {"id": "gate_stripe_l", "shape": "box", "parent": "safety_gate", "pos": [-36, 0, 9], "size": [20, 34, 6], "bevel": 2, "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "gate_stripe_r", "shape": "box", "parent": "safety_gate", "pos": [36, 0, 9], "size": [20, 34, 6], "bevel": 2, "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "gate_heart", "shape": "heart", "parent": "safety_gate", "pos": [0, 2, 14], "size": [14], "mat": "glow", "color": "#fff2ad"},
+      {"id": "stop_ring", "shape": "cyl", "pos": [468, 484, 24], "size": [36, 40, 8], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "wait_rug", "shape": "box", "pos": [326, 484, 22], "size": [96, 10, 62], "bevel": 4, "mat": "biscuit", "color": "#fff0c8", "visible": false},
+      {"id": "child_toy", "shape": "group", "pos": [468, 446, 26], "rot": [0, 35, 0], "shadow": true},
+      {"id": "child_body", "shape": "cyl", "parent": "child_toy", "pos": [0, 14, 0], "size": [18, 24, 52], "mat": "gummy", "color": "$secondary"},
+      {"id": "child_collar", "shape": "oval", "parent": "child_toy", "pos": [0, -10, 4], "size": [18, 6, 16], "mat": "gummy", "color": "$accent"},
+      {"id": "child_head", "shape": "oval", "face": "smile", "parent": "child_toy", "pos": [0, -28, 2], "size": [20, 20, 20], "mat": "biscuit", "color": "#ffe1c6"},
+      {"id": "child_cap", "shape": "oval", "parent": "child_toy", "pos": [0, -41, 0], "size": [21, 12, 21], "mat": "gummy", "color": "$accent"},
+      {"id": "child_visor", "shape": "box", "parent": "child_toy", "pos": [0, -37, 17], "size": [22, 6, 14], "bevel": 2, "mat": "gummy", "color": "#f47d56"},
+      {"id": "toy_ball", "shape": "group", "pos": [786, 468, 24], "shadow": true},
+      {"id": "ball_sphere", "shape": "oval", "parent": "toy_ball", "pos": [0, 0, 0], "size": [32, 32, 32], "mat": "gummy", "color": "#f26b5e"},
+      {"id": "ball_band", "shape": "torus", "parent": "toy_ball", "pos": [0, 0, 0], "size": [28, 35], "rot": [35, 25, 0], "mat": "biscuit", "color": "#fff9ee"},
+      {"id": "ball_star", "shape": "star", "parent": "toy_ball", "pos": [8, -6, 28], "size": [10, 10, 6], "mat": "gold", "color": "$accent"},
+      {"id": "help_bell_rig", "shape": "group", "pos": [920, 404, -18], "shadow": true},
+      {"id": "bell_post", "shape": "cyl", "parent": "help_bell_rig", "pos": [44, 0, 0], "size": [10, 20, 198], "mat": "wood", "color": "$ground"},
+      {"id": "bell_roof", "shape": "cone", "parent": "help_bell_rig", "pos": [24, -118, 4], "size": [66, 40], "mat": "gummy", "color": "$secondary"},
+      {"id": "bell_beam", "shape": "capsule", "parent": "help_bell_rig", "pos": [-8, -92, 6], "size": [7, 116], "rot": [0, 0, 90], "mat": "wood", "color": "#c9844c"},
+      {"id": "help_dial", "shape": "group", "parent": "help_bell_rig", "pos": [-58, -78, 6], "rot": [0, 0, -45]},
+      {"id": "bell_cup", "shape": "cone", "parent": "help_dial", "pos": [0, 12, 0], "size": [28, 38], "mat": "gold", "color": "$accent"},
+      {"id": "bell_rim", "shape": "cyl", "parent": "help_dial", "pos": [0, 31, 0], "size": [29, 31, 8], "mat": "gold", "color": "#ffe27a"},
+      {"id": "bell_clapper", "shape": "oval", "parent": "help_dial", "pos": [0, 40, 0], "size": [10, 10, 10], "mat": "gummy", "color": "#f47d56"},
+      {"id": "bell_ribbon", "shape": "box", "parent": "help_dial", "pos": [0, 64, 0], "size": [20, 32, 6], "bevel": 2, "mat": "glow", "color": "#ffe87a"},
+      {"id": "ball_card", "shape": "card", "pos": [445, 220, -18], "size": [132, 99], "tex": "illus", "card": 739, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 736,
+      "char": "拦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "拉上护栏把路拦住",
+      "verb": "slide",
+      "goal": {
+        "node": "safety_gate",
+        "axis": "down",
+        "dist": 100,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "gate_heart", "prop": "glow", "to": 1.15},
+          {"target": "child_toy", "prop": "scale", "to": [1.06, 1.06, 1.06]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "safety_gate", "to": [624, 460, 14], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "stop_ring", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "gate_heart", "color": "#ffe45e", "glow": 1.2, "dur": 0.35},
+        {"op": "burst", "target": "safety_gate", "style": "star"}
+      ]
+    },
+    {
+      "card": 737,
+      "char": "住",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "轻点小玩偶马上停住",
+      "verb": "tap",
+      "goal": {
+        "targets": ["child_toy"],
+        "decoys": ["toy_ball"],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "rotate", "target": "child_toy", "to": [0, -35, 0], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "child_toy", "to": [448, 446, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "stop_ring", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "wait_rug", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "wait_rug", "color": "#fff5d4", "glow": 0.3, "dur": 0.3},
+        {"op": "burst", "target": "child_toy", "style": "spark"}
+      ]
+    },
+    {
+      "card": 738,
+      "char": "别",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "抱回草坪的安全毯上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "child_toy", "to": "wait_rug", "snap_r": 100}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "child_toy", "to": [326, 440, 24], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "help_dial", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "bell_ribbon", "color": "#ffe259", "glow": 1.0, "dur": 0.35},
+        {"op": "burst", "target": "child_toy", "style": "heart"}
+      ]
+    },
+    {
+      "card": 739,
+      "char": "急",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转动风铃请大人帮忙",
+      "verb": "dial",
+      "goal": {
+        "node": "help_dial",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "toy_ball", "prop": "move", "to": [635, 320, 42]},
+          {"target": "bell_ribbon", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "help_dial", "to": [0, 0, 45], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "toy_ball", "to": [438, 456, 24], "arc": 95, "dur": 0.55, "ease": "bounce"},
+        {"op": "show", "target": "ball_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "toy_ball", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "toy_ball", "loop": "bob", "amp": 8.0, "speed": 3.4},
+      {"op": "anim", "target": "help_dial", "loop": "sway", "amp": 12.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "ball_card", "style": "flower"}
+    ]
+  }
+}

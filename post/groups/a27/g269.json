@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 269,
+  "title": "小小英雄",
+  "letters": "胆强胜利",
+  "backdrop": "land27",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f59b38",
+    "secondary": "#e85a63",
+    "accent": "#ffd247",
+    "ground": "#7ec268",
+    "sky": "#fff1cc"
+  },
+  "summary": "勇气庆典台：帮小狮子披英雄红披风、秀强壮四腿，推花车冲过凯旋拱门再划亮勋章。",
+  "stage": {
+    "nodes": [
+      {"id": "cape_stand", "shape": "cyl", "pos": [294, 396, 16], "size": [10, 26, 220], "mat": "wood", "color": "#bd824c", "shadow": true},
+      {"id": "cape_bar", "shape": "capsule", "pos": [294, 286, 18], "size": [7, 74], "rot": [0, 0, 90], "mat": "wood", "color": "#d99d62"},
+      {"id": "hero_cape", "shape": "group", "pos": [294, 326, 22]},
+      {"id": "cape_drape", "shape": "cyl", "parent": "hero_cape", "pos": [0, 4, 0], "size": [22, 44, 72], "scale": [1.0, 1.0, 0.28], "mat": "gummy", "color": "$secondary"},
+      {"id": "cape_collar", "shape": "box", "parent": "hero_cape", "pos": [0, -32, 4], "size": [48, 14, 16], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "cape_slot", "shape": "torus", "pos": [435, 404, 62], "size": [14, 24], "rot": [72, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "hero_podium", "shape": "cyl", "pos": [435, 476, -8], "size": [78, 92, 60], "mat": "biscuit", "color": "#ecdcc4", "shadow": true},
+      {"id": "lion_rig", "shape": "group", "pos": [435, 386, 32], "shadow": true},
+      {"id": "lion_body", "shape": "oval", "parent": "lion_rig", "pos": [0, 16, 0], "size": [36, 26, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "lion_mane_bg", "shape": "star", "parent": "lion_rig", "pos": [0, -30, 0], "size": [47, 46, 16], "mat": "gummy", "color": "#de6b24"},
+      {"id": "lion_head", "shape": "oval", "face": "muzzle", "parent": "lion_rig", "pos": [0, -30, 16], "size": [28, 26, 24], "mat": "gummy", "color": "#ffbe55"},
+      {"id": "lion_ear_l", "shape": "oval", "parent": "lion_rig", "pos": [-22, -52, 12], "size": [10, 10, 8], "mat": "gummy", "color": "#ffbe55"},
+      {"id": "lion_ear_r", "shape": "oval", "parent": "lion_rig", "pos": [22, -52, 12], "size": [10, 10, 8], "mat": "gummy", "color": "#ffbe55"},
+      {"id": "lion_leg_fl", "shape": "capsule", "parent": "lion_rig", "pos": [-18, 42, 12], "size": [10, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "lion_leg_fr", "shape": "capsule", "parent": "lion_rig", "pos": [18, 42, 12], "size": [10, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "lion_leg_bl", "shape": "capsule", "parent": "lion_rig", "pos": [-30, 42, -10], "size": [9, 36], "mat": "gummy", "color": "#df8326"},
+      {"id": "lion_leg_br", "shape": "capsule", "parent": "lion_rig", "pos": [30, 42, -10], "size": [9, 36], "mat": "gummy", "color": "#df8326"},
+      {"id": "lion_tail", "shape": "capsule", "parent": "lion_rig", "pos": [38, 12, -14], "size": [5, 36], "rot": [0, 0, 36], "mat": "gummy", "color": "$primary"},
+      {"id": "lion_tail_tip", "shape": "oval", "parent": "lion_rig", "pos": [48, -2, -12], "size": [10, 10, 8], "mat": "gummy", "color": "#d96622"},
+      {"id": "power_stone", "shape": "cyl", "pos": [435, 444, 34], "size": [48, 52, 14], "mat": "glow", "color": "#ffe066", "visible": false},
+      {"id": "track_lane", "shape": "box", "pos": [778, 486, -12], "size": [428, 40, 112], "bevel": 10, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "finish_arch", "shape": "group", "pos": [888, 368, -10]},
+      {"id": "finish_post_l", "shape": "cyl", "parent": "finish_arch", "pos": [-70, 14, 0], "size": [14, 18, 168], "mat": "biscuit", "color": "#f7ebd6"},
+      {"id": "finish_post_r", "shape": "cyl", "parent": "finish_arch", "pos": [70, 14, 0], "size": [14, 18, 168], "mat": "biscuit", "color": "#f7ebd6"},
+      {"id": "finish_turret_l", "shape": "cone", "parent": "finish_arch", "pos": [-70, -94, 0], "size": [22, 48], "mat": "gummy", "color": "$secondary"},
+      {"id": "finish_turret_r", "shape": "cone", "parent": "finish_arch", "pos": [70, -94, 0], "size": [22, 48], "mat": "gummy", "color": "$secondary"},
+      {"id": "finish_banner", "shape": "box", "parent": "finish_arch", "pos": [0, -60, 4], "size": [158, 30, 18], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "finish_crest", "shape": "star", "parent": "finish_arch", "pos": [0, -60, 18], "size": [17, 17, 8], "mat": "gold", "color": "$accent"},
+      {"id": "pennant_l", "shape": "cone", "parent": "finish_arch", "pos": [-40, -32, 6], "size": [14, 28], "rot": [0, 0, 180], "mat": "gold", "color": "$accent"},
+      {"id": "pennant_r", "shape": "cone", "parent": "finish_arch", "pos": [40, -32, 6], "size": [14, 28], "rot": [0, 0, 180], "mat": "gummy", "color": "#69b8f5"},
+      {"id": "trophy_cart", "shape": "group", "pos": [640, 418, 14], "visible": false, "shadow": true},
+      {"id": "cart_deck", "shape": "box", "parent": "trophy_cart", "pos": [0, 22, 0], "size": [96, 22, 54], "bevel": 6, "mat": "wood", "color": "#e3a86b"},
+      {"id": "cart_wheel_l", "shape": "cyl", "parent": "trophy_cart", "pos": [-28, 34, 16], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "cart_wheel_r", "shape": "cyl", "parent": "trophy_cart", "pos": [28, 34, 16], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "trophy_cup", "shape": "cyl", "parent": "trophy_cart", "pos": [0, -16, 4], "size": [28, 14, 54], "mat": "gold", "color": "$accent"},
+      {"id": "win_star_1", "shape": "star", "pos": [635, 224, 62], "size": [24, 24, 12], "mat": "glow", "color": "#ffe066", "visible": false},
+      {"id": "win_star_2", "shape": "star", "pos": [885, 224, 62], "size": [24, 24, 12], "mat": "glow", "color": "#ffe066", "visible": false},
+      {"id": "medal_main", "shape": "group", "pos": [760, 196, 66], "visible": false},
+      {"id": "medal_ribbon", "shape": "cone", "parent": "medal_main", "pos": [0, -24, -4], "size": [20, 32], "rot": [0, 0, 180], "mat": "gummy", "color": "$secondary"},
+      {"id": "medal_disc", "shape": "star", "parent": "medal_main", "pos": [0, 6, 4], "size": [30, 30, 12], "mat": "gold", "color": "$accent"},
+      {"id": "share_card", "shape": "card", "pos": [655, 314, 36], "size": [132, 99], "tex": "illus", "card": 1079, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1076,
+      "char": "胆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给小狮子披上披风",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "hero_cape", "to": "cape_slot", "snap_r": 110}],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "hero_cape", "to": [435, 412, 2], "arc": 34, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "hero_cape", "to": [1.28, 1.12, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "cape_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "power_stone", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "lion_rig", "style": "star"}
+      ]
+    },
+    {
+      "card": 1077,
+      "char": "强",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点踏石，看看强壮的腿",
+      "verb": "tap",
+      "goal": {
+        "targets": ["power_stone"],
+        "taps_each": 2,
+        "hit_r": 92
+      },
+      "each_effects": [
+        {"op": "move", "target": "lion_rig", "by": [0, -10, 0], "arc": 22, "dur": 0.25, "ease": "bounce"},
+        {"op": "burst", "target": "power_stone", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "lion_rig", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "lion_rig", "to": [435, 378, 34], "arc": 26, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "hero_cape", "to": [435, 404, 2], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "hero_cape", "to": [1.4, 1.24, 1.0], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "power_stone", "color": "#ffd952", "glow": 1.0, "dur": 0.35},
+        {"op": "show", "target": "trophy_cart", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "lion_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1078,
+      "char": "胜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推奖杯花车冲线",
+      "verb": "slide",
+      "goal": {
+        "node": "trophy_cart",
+        "axis": "right",
+        "dist": 248,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "finish_banner", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "trophy_cart", "to": [888, 418, 14], "arc": 20, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "trophy_cup", "to": [1.22, 1.22, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "win_star_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "medal_main", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "win_star_2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "trophy_cart", "style": "star"}
+      ]
+    },
+    {
+      "card": 1079,
+      "char": "利",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮勋章庆祝胜利",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["win_star_1", "medal_main", "win_star_2"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe464"
+      },
+      "effects": [
+        {"op": "scale", "target": "medal_main", "to": [1.28, 1.28, 1.28], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "medal_main", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "anim", "target": "win_star_1", "loop": "spin", "amp": 14.0, "speed": 2.4},
+        {"op": "anim", "target": "win_star_2", "loop": "spin", "amp": 14.0, "speed": 2.4},
+        {"op": "show", "target": "share_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "medal_main", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lion_rig", "loop": "bob", "amp": 6.0, "speed": 3.0},
+      {"op": "anim", "target": "trophy_cart", "loop": "bob", "amp": 4.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "share_card", "style": "heart"}
+    ]
+  }
+}

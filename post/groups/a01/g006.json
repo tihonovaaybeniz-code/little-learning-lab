@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 1,
+  "group": 6,
+  "title": "醒醒小熊",
+  "letters": "耳目手足",
+  "backdrop": "land02",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#c98349",
+    "secondary": "#f28c7b",
+    "accent": "#ffca4a",
+    "ground": "#c8824e",
+    "sky": "#fff2d8"
+  },
+  "summary": "晨光卧室点栖枝鸣鸟唤哑光毛绒小熊竖耳、推眼罩睁双目、挥小手打招呼并双足踏上平贴双色柔软织物圆地毯。",
+  "stage": {
+    "nodes": [
+      {"id": "perch_pole", "shape": "cyl", "pos": [338, 392, -4], "size": [10, 16, 198], "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "perch_bar", "shape": "capsule", "parent": "perch_pole", "pos": [0, -98, 8], "size": [8, 84], "rot": [0, 0, 90], "mat": "wood", "color": "#e0a56c"},
+      {"id": "perch_leaf", "shape": "oval", "parent": "perch_pole", "pos": [42, -106, 10], "size": [15, 9, 7], "rot": [0, 0, -26], "mat": "leaf", "color": "#5ac275"},
+      {"id": "song_bird", "shape": "group", "pos": [338, 270, 20]},
+      {"id": "bird_body", "shape": "oval", "parent": "song_bird", "pos": [0, 0, 0], "size": [26, 22, 22], "mat": "gummy", "color": "$accent"},
+      {"id": "bird_wing", "shape": "oval", "parent": "song_bird", "pos": [-8, 2, 16], "size": [15, 10, 8], "rot": [0, 0, -18], "mat": "gummy", "color": "#ff9e36"},
+      {"id": "bird_tail", "shape": "cone", "parent": "song_bird", "pos": [-25, 6, -2], "size": [9, 20], "rot": [0, 0, -112], "mat": "gummy", "color": "#ff9e36"},
+      {"id": "bird_beak", "shape": "cone", "parent": "song_bird", "pos": [26, -4, 4], "size": [8, 16], "rot": [0, 0, 90], "mat": "gummy", "color": "#f46e48"},
+      {"id": "bird_eye", "shape": "oval", "parent": "song_bird", "pos": [11, -6, 20], "size": [5, 5, 4], "mat": "slot", "color": "#442622"},
+      {"id": "bed_head", "shape": "box", "pos": [572, 366, -54], "size": [236, 130, 28], "bevel": 12, "mat": "wood", "color": "$ground"},
+      {"id": "bed_post_l", "shape": "cyl", "pos": [456, 396, -46], "size": [13, 14, 196], "mat": "wood", "color": "#b46c3a", "shadow": true},
+      {"id": "bed_post_r", "shape": "cyl", "pos": [688, 396, -46], "size": [13, 14, 196], "mat": "wood", "color": "#b46c3a", "shadow": true},
+      {"id": "bed_frame", "shape": "box", "pos": [572, 466, -24], "size": [248, 42, 96], "bevel": 12, "mat": "wood", "color": "#b8703e", "shadow": true},
+      {"id": "bed_quilt", "shape": "box", "pos": [572, 434, -18], "size": [224, 38, 80], "bevel": 14, "mat": "biscuit", "color": "$secondary"},
+      {"id": "quilt_fold", "shape": "box", "pos": [572, 417, 14], "size": [220, 16, 26], "bevel": 6, "mat": "biscuit", "color": "#fff6e2"},
+      {"id": "bed_pillow", "shape": "box", "pos": [572, 376, -36], "size": [158, 38, 36], "bevel": 14, "mat": "biscuit", "color": "$sky"},
+      {"id": "bear_rig", "shape": "group", "pos": [572, 370, 24], "shadow": true},
+      {"id": "bear_torso", "shape": "oval", "parent": "bear_rig", "pos": [0, 22, 0], "size": [46, 44, 34], "mat": "biscuit", "color": "#7ecae2"},
+      {"id": "bear_belly", "shape": "oval", "parent": "bear_rig", "pos": [0, 25, 24], "size": [26, 26, 14], "mat": "biscuit", "color": "$sky"},
+      {"id": "bear_head", "shape": "group", "parent": "bear_rig", "pos": [0, -38, 4], "rot": [0, 0, -8]},
+      {"id": "head_ball", "shape": "oval", "parent": "bear_head", "pos": [0, 0, 0], "size": [45, 39, 35], "mat": "biscuit", "color": "$primary"},
+      {"id": "bear_snout", "shape": "oval", "parent": "bear_head", "pos": [0, 9, 27], "size": [18, 12, 11], "mat": "biscuit", "color": "$sky"},
+      {"id": "bear_nose", "shape": "oval", "parent": "bear_head", "pos": [0, 6, 36], "size": [6, 5, 5], "mat": "slot", "color": "#482824"},
+      {"id": "ear_l", "shape": "oval", "parent": "bear_head", "pos": [-33, -32, -2], "size": [17, 17, 12], "scale": [0.82, 0.58, 0.82], "mat": "biscuit", "color": "#b26c36"},
+      {"id": "ear_r", "shape": "oval", "parent": "bear_head", "pos": [33, -32, -2], "size": [17, 17, 12], "scale": [0.82, 0.58, 0.82], "mat": "biscuit", "color": "#b26c36"},
+      {"id": "eye_l", "shape": "oval", "parent": "bear_head", "pos": [-15, -5, 32], "size": [8, 9, 6], "mat": "slot", "color": "#442622", "visible": false},
+      {"id": "eye_r", "shape": "oval", "parent": "bear_head", "pos": [15, -5, 32], "size": [8, 9, 6], "mat": "slot", "color": "#442622", "visible": false},
+      {"id": "bear_arm_l", "shape": "capsule", "parent": "bear_rig", "pos": [-50, 18, 8], "size": [13, 46], "rot": [0, 0, -24], "mat": "biscuit", "color": "#7ecae2"},
+      {"id": "arm_l_paw", "shape": "oval", "parent": "bear_rig", "pos": [-59, 36, 12], "size": [13, 12, 11], "mat": "biscuit", "color": "$primary"},
+      {"id": "bear_arm_r", "shape": "group", "parent": "bear_rig", "pos": [44, 6, 12], "rot": [0, 0, 24]},
+      {"id": "arm_r_limb", "shape": "capsule", "parent": "bear_arm_r", "pos": [10, 18, 0], "size": [13, 48], "rot": [0, 0, -16], "mat": "biscuit", "color": "#7ecae2"},
+      {"id": "arm_r_paw", "shape": "oval", "parent": "bear_arm_r", "pos": [18, 39, 4], "size": [13, 12, 11], "mat": "biscuit", "color": "$primary"},
+      {"id": "foot_l", "shape": "oval", "parent": "bear_rig", "pos": [-21, 58, 12], "size": [17, 13, 20], "mat": "biscuit", "color": "#b26c36"},
+      {"id": "foot_r", "shape": "oval", "parent": "bear_rig", "pos": [21, 58, 12], "size": [17, 13, 20], "mat": "biscuit", "color": "#b26c36"},
+      {"id": "sleep_mask", "shape": "group", "pos": [572, 325, 68]},
+      {"id": "mask_pad", "shape": "box", "parent": "sleep_mask", "pos": [0, 0, 0], "size": [86, 28, 12], "bevel": 5, "mat": "biscuit", "color": "#64bedb"},
+      {"id": "mask_star", "shape": "star", "parent": "sleep_mask", "pos": [0, 0, 8], "size": [11, 11, 6], "mat": "gold", "color": "$accent"},
+      {"id": "soft_rug", "shape": "cyl", "pos": [860, 488, -2], "size": [96, 100, 7], "mat": "biscuit", "color": "#f2a48e", "shadow": true},
+      {"id": "rug_inner", "shape": "cyl", "parent": "soft_rug", "pos": [0, -4, 1], "size": [72, 74, 5], "mat": "biscuit", "color": "#fff0cc"},
+      {"id": "rug_slot", "shape": "torus", "pos": [860, 464, 16], "size": [42, 50], "rot": [78, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [572, 206, -8], "size": [112, 84], "tex": "illus", "card": 27, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 24,
+      "char": "耳",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "听鸟叫竖起耳朵",
+      "verb": "tap",
+      "goal": {
+        "targets": ["song_bird"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "anim", "target": "song_bird", "loop": "flutter", "amp": 9.0, "speed": 4.2},
+        {"op": "scale", "target": "ear_l", "to": [1.18, 1.18, 1.18], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "ear_r", "to": [1.18, 1.18, 1.18], "dur": 0.35, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "song_bird", "style": "spark"}
+      ]
+    },
+    {
+      "card": 25,
+      "char": "目",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开眼罩睁开双目",
+      "verb": "slide",
+      "goal": {
+        "node": "sleep_mask",
+        "axis": "up",
+        "dist": 110,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "bear_head", "prop": "rotate", "to": [0, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "hide", "target": "sleep_mask", "pop": true, "dur": 0.25},
+        {"op": "rotate", "target": "bear_head", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "show", "target": "eye_l", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "eye_r", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "bear_head", "style": "star"}
+      ]
+    },
+    {
+      "card": 26,
+      "char": "手",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "摇摇小手打招呼",
+      "verb": "dial",
+      "goal": {
+        "node": "bear_arm_r",
+        "axis": "z",
+        "from_deg": 24,
+        "to_deg": -72,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bear_head", "prop": "rotate", "to": [0, 0, -10]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "bear_arm_r", "to": [0, 0, -72], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "bear_arm_r", "loop": "sway", "amp": 12.0, "speed": 4.0},
+        {"op": "show", "target": "rug_slot", "pop": true, "dur": 0.35},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "snap"},
+        {"op": "burst", "target": "bear_arm_r", "style": "heart"}
+      ]
+    },
+    {
+      "card": 27,
+      "char": "足",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "双足踏上软地毯",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bear_rig", "to": "rug_slot", "snap_r": 115}],
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "move", "target": "bear_rig", "to": [860, 412, 26], "arc": 84, "dur": 0.45, "ease": "bounce"},
+        {"op": "hide", "target": "rug_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "soft_rug", "to": [1.06, 0.9, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "soft_rug", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bear_rig", "loop": "bob", "amp": 5.5, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "bear_rig", "style": "star"}
+    ]
+  }
+}

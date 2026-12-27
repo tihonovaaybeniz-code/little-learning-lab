@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 160,
+  "title": "有人敲门",
+  "letters": "请您好客",
+  "backdrop": "land17",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e87860",
+    "secondary": "#52a898",
+    "accent": "#f6c453",
+    "ground": "#c88652",
+    "sky": "#fff3dc"
+  },
+  "summary": "暖木茶室门廊推门迎小客、端茶杯上客垫、倾壶调暖茶并点响屋檐迎客铃花。",
+  "stage": {
+    "nodes": [
+      {"id": "porch_wall", "shape": "box", "pos": [412, 376, -76], "size": [352, 312, 22], "bevel": 8, "mat": "biscuit", "color": "$sky", "shadow": false},
+      {"id": "porch_eave", "shape": "box", "pos": [420, 218, -42], "size": [380, 24, 58], "bevel": 8, "mat": "wood", "color": "#a8663a", "shadow": false},
+      {"id": "porch_step", "shape": "box", "pos": [412, 520, -34], "size": [360, 24, 62], "bevel": 8, "mat": "wood", "color": "#b47344", "shadow": true},
+      {"id": "door_frame", "shape": "box", "pos": [464, 382, -44], "size": [176, 266, 30], "bevel": 8, "mat": "wood", "color": "#9a5d36", "shadow": false},
+      {"id": "door_inner", "shape": "box", "pos": [464, 386, -32], "size": [144, 238, 10], "bevel": 4, "mat": "slot", "color": "#54362c", "shadow": false},
+      {"id": "porch_sunbeam", "shape": "box", "pos": [464, 386, -26], "size": [140, 234, 8], "bevel": 3, "mat": "glow", "color": "#ffe8ad", "visible": false, "shadow": false},
+      {"id": "door_rail", "shape": "box", "pos": [404, 256, 4], "size": [324, 12, 18], "bevel": 4, "mat": "wood", "color": "#945732", "shadow": false},
+      {"id": "guest_stool", "shape": "group", "pos": [618, 506, 16], "shadow": true},
+      {"id": "stool_pad", "shape": "box", "parent": "guest_stool", "pos": [0, -10, 0], "size": [60, 16, 42], "bevel": 6, "mat": "biscuit", "color": "$sky"},
+      {"id": "stool_leg_l", "shape": "capsule", "parent": "guest_stool", "pos": [-19, 10, 0], "size": [7, 32], "mat": "wood", "color": "#9a5d36"},
+      {"id": "stool_leg_r", "shape": "capsule", "parent": "guest_stool", "pos": [19, 10, 0], "size": [7, 32], "mat": "wood", "color": "#9a5d36"},
+      {"id": "guest_doll", "shape": "group", "pos": [464, 466, 8], "visible": false, "shadow": false},
+      {"id": "guest_body", "shape": "cyl", "parent": "guest_doll", "pos": [0, 18, 0], "size": [20, 26, 48], "mat": "gummy", "color": "$primary"},
+      {"id": "guest_head", "shape": "oval", "face": "smile", "parent": "guest_doll", "pos": [0, -22, 4], "size": [22, 21, 20], "mat": "biscuit", "color": "#ffe3c2"},
+      {"id": "guest_hat", "shape": "cone", "parent": "guest_doll", "pos": [0, -48, 4], "size": [22, 26], "mat": "gummy", "color": "$secondary"},
+      {"id": "tea_door", "shape": "group", "pos": [464, 386, 18], "shadow": false},
+      {"id": "door_leaf", "shape": "box", "parent": "tea_door", "pos": [0, 0, 0], "size": [148, 240, 20], "bevel": 6, "mat": "wood", "color": "#dc9a60"},
+      {"id": "door_window", "shape": "box", "parent": "tea_door", "pos": [0, -48, 11], "size": [92, 86, 10], "bevel": 4, "mat": "frost", "color": "#fff5dc"},
+      {"id": "door_handle", "shape": "oval", "parent": "tea_door", "pos": [48, 14, 14], "size": [10, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "tea_table", "shape": "group", "pos": [832, 486, -16], "shadow": true},
+      {"id": "table_top", "shape": "box", "parent": "tea_table", "pos": [0, -24, 0], "size": [324, 24, 62], "bevel": 8, "mat": "wood", "color": "$ground"},
+      {"id": "table_leg_l", "shape": "capsule", "parent": "tea_table", "pos": [-128, 14, 0], "size": [11, 64], "mat": "wood", "color": "#9a5d36"},
+      {"id": "table_leg_r", "shape": "capsule", "parent": "tea_table", "pos": [128, 14, 0], "size": [11, 64], "mat": "wood", "color": "#9a5d36"},
+      {"id": "tray_base", "shape": "box", "pos": [942, 445, 24], "size": [82, 10, 44], "bevel": 4, "mat": "wood", "color": "#b47244", "shadow": false},
+      {"id": "trivet_base", "shape": "cyl", "pos": [832, 436, 24], "size": [30, 34, 28], "mat": "wood", "color": "#9a5e39", "shadow": false},
+      {"id": "coaster_slot", "shape": "torus", "pos": [740, 447, 30], "size": [22, 32], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "tea_cup", "shape": "group", "pos": [942, 422, 34], "shadow": false},
+      {"id": "cup_body", "shape": "cyl", "parent": "tea_cup", "pos": [0, 0, 0], "size": [21, 17, 36], "mat": "gummy", "color": "$secondary"},
+      {"id": "cup_tea", "shape": "oval", "parent": "tea_cup", "pos": [0, -16, 4], "size": [18, 6, 15], "mat": "glow", "color": "#ffd97d", "visible": false},
+      {"id": "kettle_rig", "shape": "group", "pos": [832, 394, 34], "shadow": false},
+      {"id": "kettle_body", "shape": "oval", "parent": "kettle_rig", "pos": [0, 0, 0], "size": [34, 28, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "kettle_spout", "shape": "cone", "parent": "kettle_rig", "pos": [-35, -13, 2], "size": [9, 34], "rot": [0, 0, -58], "mat": "gold", "color": "$accent"},
+      {"id": "kettle_handle", "shape": "torus", "parent": "kettle_rig", "pos": [32, -2, 0], "size": [14, 20], "rot": [0, 0, 0], "mat": "wood", "color": "#a6633a"},
+      {"id": "kettle_lid", "shape": "cyl", "parent": "kettle_rig", "pos": [0, -28, 0], "size": [12, 18, 10], "mat": "gold", "color": "$accent"},
+      {"id": "tea_stream", "shape": "capsule", "pos": [761, 413, 42], "size": [4, 40], "rot": [0, 0, 62], "mat": "glow", "color": "#ffe082", "visible": false, "shadow": false},
+      {"id": "warm_steam", "shape": "oval", "pos": [740, 390, 46], "size": [16, 20, 14], "mat": "frost", "color": "#fff8e6", "visible": false, "shadow": false},
+      {"id": "welcome_bell", "shape": "group", "pos": [574, 248, 20], "shadow": false},
+      {"id": "bell_dome", "shape": "cone", "parent": "welcome_bell", "pos": [0, 0, 0], "size": [22, 30], "mat": "gold", "color": "$accent"},
+      {"id": "bell_flower", "shape": "star", "parent": "welcome_bell", "pos": [0, -16, 10], "size": [14, 14, 8], "mat": "gummy", "color": "#ff95a8"},
+      {"id": "bell_heart", "shape": "heart", "parent": "welcome_bell", "pos": [0, 22, 6], "size": [12], "mat": "gummy", "color": "$primary"},
+      {"id": "story_card", "shape": "card", "pos": [824, 212, -12], "size": [124, 92], "tex": "illus", "card": 643, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 640,
+      "char": "请",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开暖暖的小木门",
+      "verb": "slide",
+      "goal": {
+        "node": "tea_door",
+        "axis": "left",
+        "dist": 144,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "welcome_bell", "prop": "rotate", "to": [0, 0, 14]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "tea_door", "to": [320, 386, 18], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "porch_sunbeam", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "guest_doll", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "coaster_slot", "pop": true, "dur": 0.25, "delay": 0.14},
+        {"op": "rotate", "target": "welcome_bell", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "wave"},
+        {"op": "burst", "target": "guest_doll", "style": "spark"}
+      ]
+    },
+    {
+      "card": 641,
+      "char": "您",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把茶杯端到杯垫上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "tea_cup", "to": "coaster_slot", "snap_r": 108}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "tea_cup", "to": [740, 432, 34], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "coaster_slot", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "guest_doll", "to": [556, 476, 22], "arc": 22, "dur": 0.45, "ease": "out"},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "tea_cup", "style": "star"}
+      ]
+    },
+    {
+      "card": 642,
+      "char": "好",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动茶壶倒好暖茶",
+      "verb": "dial",
+      "goal": {
+        "node": "kettle_rig",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -34,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "kettle_lid", "prop": "scale", "to": [1.14, 1.14, 1.14]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "kettle_rig", "to": [0, 0, -34], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "tea_stream", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "cup_tea", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "warm_steam", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "anim", "target": "warm_steam", "loop": "bob", "amp": 6.0, "speed": 2.2},
+        {"op": "burst", "target": "tea_cup", "style": "steam"}
+      ]
+    },
+    {
+      "card": 643,
+      "char": "客",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点响迎客的铃铛花",
+      "verb": "tap",
+      "goal": {
+        "targets": ["welcome_bell"],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "anim", "target": "welcome_bell", "loop": "sway", "amp": 12.0, "speed": 2.8},
+        {"op": "rotate", "target": "kettle_rig", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "tea_stream", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "guest_doll", "to": [618, 444, 24], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "anim", "target": "guest_doll", "loop": "bob", "amp": 4.0, "speed": 2.4},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "welcome_bell", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "tint", "target": "porch_sunbeam", "color": "#ffefba", "glow": 1.0, "dur": 0.45},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "heart"}
+    ]
+  }
+}

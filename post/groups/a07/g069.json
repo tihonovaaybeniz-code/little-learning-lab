@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 69,
+  "title": "月光回家",
+  "letters": "落升来去",
+  "backdrop": "land07",
+  "mood": "sunset",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff8f66",
+    "secondary": "#5c70b5",
+    "accent": "#ffe078",
+    "ground": "#6ca35d",
+    "sky": "#f5a87a"
+  },
+  "summary": "暮色月亮山谷转落夕阳、推升圆月、带小白兔沿石子路回家并轻关小屋暖灯安然入睡。",
+  "stage": {
+    "nodes": [
+      {"id": "sky_frame", "shape": "box", "pos": [640, 326, -72], "size": [588, 336, 16], "bevel": 7, "mat": "wood", "color": "#a66e46"},
+      {"id": "sky_dome", "shape": "box", "pos": [640, 326, -62], "size": [556, 308, 10], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "hill_west", "shape": "oval", "pos": [452, 444, -24], "size": [104, 58, 16], "mat": "leaf", "color": "$ground"},
+      {"id": "hill_mid", "shape": "oval", "pos": [596, 456, -26], "size": [112, 50, 14], "mat": "leaf", "color": "#7db569"},
+      {"id": "hill_east", "shape": "oval", "pos": [734, 452, -26], "size": [104, 52, 14], "mat": "leaf", "color": "#619655"},
+      {"id": "hill_front_l", "shape": "oval", "pos": [406, 472, -14], "size": [58, 24, 12], "mat": "leaf", "color": "#84bd6e"},
+      {"id": "ground_path", "shape": "box", "pos": [640, 508, -8], "size": [604, 38, 126], "bevel": 12, "mat": "wood", "color": "#c48a58", "shadow": true},
+      {"id": "stone_1", "shape": "oval", "pos": [472, 488, 30], "size": [26, 7, 14], "mat": "biscuit", "color": "#efe0c6"},
+      {"id": "stone_2", "shape": "oval", "pos": [562, 488, 30], "size": [26, 7, 14], "mat": "biscuit", "color": "#efe0c6"},
+      {"id": "stone_3", "shape": "oval", "pos": [652, 488, 30], "size": [26, 7, 14], "mat": "biscuit", "color": "#efe0c6"},
+      {"id": "sunset_arm", "shape": "group", "pos": [446, 412, -46], "rot": [0, 0, 26]},
+      {"id": "sun_ring", "shape": "star", "parent": "sunset_arm", "pos": [0, -108, -2], "size": [46, 46, 6], "mat": "gold", "color": "#ff943b"},
+      {"id": "sun_orb", "shape": "oval", "parent": "sunset_arm", "pos": [0, -108, 2], "size": [30, 30, 8], "mat": "glow", "color": "#ffb84d"},
+      {"id": "moon_orb", "shape": "group", "pos": [646, 356, -42]},
+      {"id": "moon_core", "shape": "oval", "parent": "moon_orb", "pos": [0, 0, 2], "size": [34, 34, 10], "mat": "glow", "color": "#fff6cc"},
+      {"id": "moon_crater_a", "shape": "oval", "parent": "moon_orb", "pos": [-11, -7, 11], "size": [8, 8, 3], "mat": "biscuit", "color": "#e8dca8"},
+      {"id": "moon_crater_b", "shape": "oval", "parent": "moon_orb", "pos": [10, 9, 11], "size": [6, 6, 3], "mat": "biscuit", "color": "#e8dca8"},
+      {"id": "night_star_l", "shape": "star", "pos": [482, 206, -38], "size": [19, 19, 8], "mat": "glow", "color": "#ffe882", "visible": false},
+      {"id": "night_star_r", "shape": "star", "pos": [778, 198, -38], "size": [21, 21, 8], "mat": "glow", "color": "#ffe882", "visible": false},
+      {"id": "door_slot", "shape": "torus", "pos": [792, 482, 30], "size": [18, 25], "rot": [74, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "bunny", "shape": "group", "pos": [374, 462, 30], "shadow": true},
+      {"id": "bunny_body", "shape": "oval", "parent": "bunny", "pos": [0, 8, 0], "size": [23, 18, 18], "mat": "gummy", "color": "#fff6eb"},
+      {"id": "bunny_head", "shape": "oval", "face": "muzzle", "parent": "bunny", "pos": [14, -10, 5], "size": [18, 17, 17], "mat": "gummy", "color": "#fffaf2"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "bunny", "pos": [8, -32, 1], "size": [5, 26], "rot": [0, 0, -14], "mat": "gummy", "color": "#ffcfd6"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "bunny", "pos": [20, -32, 3], "size": [5, 26], "rot": [0, 0, 10], "mat": "gummy", "color": "#fff6eb"},
+      {"id": "bunny_tail", "shape": "oval", "parent": "bunny", "pos": [-22, 10, 0], "size": [10, 10, 10], "mat": "biscuit", "color": "#ffffff"},
+      {"id": "bunny_foot_b", "shape": "oval", "parent": "bunny", "pos": [-8, 22, 8], "size": [12, 7, 9], "mat": "biscuit", "color": "#f7e6d4"},
+      {"id": "bunny_foot_f", "shape": "oval", "parent": "bunny", "pos": [14, 22, 8], "size": [9, 6, 8], "mat": "biscuit", "color": "#f7e6d4"},
+      {"id": "cottage_wall", "shape": "box", "pos": [864, 434, -18], "size": [154, 114, 62], "bevel": 10, "mat": "biscuit", "color": "#fae6c8", "shadow": true},
+      {"id": "cottage_roof", "shape": "cone", "pos": [864, 342, -18], "size": [112, 82], "scale": [1.0, 1.0, 0.46], "mat": "gummy", "color": "#d96b59"},
+      {"id": "cottage_chimney", "shape": "cyl", "pos": [912, 336, -26], "size": [12, 14, 40], "mat": "wood", "color": "#b86c48"},
+      {"id": "cottage_door", "shape": "box", "pos": [820, 456, 15], "size": [42, 68, 10], "bevel": 4, "mat": "wood", "color": "#c87f47"},
+      {"id": "window_lamp", "shape": "box", "pos": [896, 438, 15], "size": [46, 42, 10], "bevel": 4, "mat": "glow", "color": "#ffe48a"},
+      {"id": "lamp_post", "shape": "cyl", "pos": [744, 456, 10], "size": [5, 7, 68], "mat": "wood", "color": "#a8673e"},
+      {"id": "porch_lamp", "shape": "oval", "pos": [744, 414, 10], "size": [16, 18, 16], "mat": "glow", "color": "#ffe075"},
+      {"id": "porch_lamp_cap", "shape": "cone", "pos": [744, 395, 10], "size": [20, 14], "mat": "wood", "color": "#b86c48"},
+      {"id": "dream_cloud", "shape": "oval", "pos": [916, 264, 22], "size": [40, 23, 18], "mat": "biscuit", "color": "#fff5e6", "visible": false},
+      {"id": "dream_heart", "shape": "heart", "pos": [916, 264, 42], "size": [17], "mat": "glow", "color": "#ff93a8", "visible": false},
+      {"id": "sleep_pic", "shape": "card", "pos": [356, 226, 24], "size": [108, 80], "tex": "illus", "card": 279, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 276,
+      "char": "落",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:soft"},
+      "cue": "转太阳让它落下西山",
+      "verb": "dial",
+      "goal": {
+        "node": "sunset_arm",
+        "axis": "z",
+        "from_deg": 26,
+        "to_deg": -104,
+        "steps": 2,
+        "hit_r": 118,
+        "follow": [
+          {"target": "porch_lamp", "prop": "glow", "to": 1.15},
+          {"target": "moon_core", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sunset_arm", "to": [0, 0, -104], "dur": 0.38, "ease": "out"},
+        {"op": "hide", "target": "sun_orb", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "hide", "target": "sun_ring", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "tint", "target": "sky_dome", "color": "#3d4e8c", "glow": 0.12, "dur": 0.5},
+        {"op": "scale", "target": "moon_orb", "to": [1.1, 1.1, 1.1], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "moon_orb", "style": "spark"}
+      ]
+    },
+    {
+      "card": 277,
+      "char": "升",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推月亮升上夜空",
+      "verb": "slide",
+      "goal": {
+        "node": "moon_orb",
+        "axis": "up",
+        "dist": 146,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "moon_core", "prop": "glow", "to": 1.3},
+          {"target": "window_lamp", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "moon_orb", "to": [646, 210, -42], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "night_star_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "night_star_r", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "door_slot", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "anim", "target": "bunny", "loop": "bob", "amp": 6.0, "speed": 3.0},
+        {"op": "burst", "target": "moon_orb", "style": "star"}
+      ]
+    },
+    {
+      "card": 278,
+      "char": "来",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "带小兔回家",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bunny", "to": "door_slot", "snap_r": 105, "drop_offset": [0, -20, 0]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bunny", "to": [792, 462, 30], "arc": 52, "dur": 0.42, "ease": "bounce"},
+        {"op": "hide", "target": "door_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "bunny", "loop": "none"},
+        {"op": "tint", "target": "window_lamp", "color": "#ffea99", "glow": 1.3, "dur": 0.35},
+        {"op": "burst", "target": "bunny", "style": "heart"}
+      ]
+    },
+    {
+      "card": 279,
+      "char": "去",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "关灯甜甜地睡觉",
+      "verb": "tap",
+      "goal": {
+        "targets": ["porch_lamp", "window_lamp"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "each_effects": [
+        {"op": "burst", "target": "cottage_roof", "style": "star"}
+      ],
+      "effects": [
+        {"op": "move", "target": "bunny", "to": [820, 460, 22], "arc": 22, "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "bunny", "pop": true, "dur": 0.25, "delay": 0.28},
+        {"op": "tint", "target": "porch_lamp", "color": "#cfa96b", "glow": 0.25, "dur": 0.4},
+        {"op": "tint", "target": "window_lamp", "color": "#ffd880", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "dream_cloud", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "show", "target": "dream_heart", "pop": true, "dur": 0.4, "delay": 0.22},
+        {"op": "anim", "target": "dream_cloud", "loop": "bob", "amp": 7.0, "speed": 1.8},
+        {"op": "anim", "target": "dream_heart", "loop": "pulse", "amp": 0.16, "speed": 2.2},
+        {"op": "show", "target": "sleep_pic", "pop": true, "dur": 0.4, "delay": 0.25},
+        {"op": "burst", "target": "dream_cloud", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "moon_orb", "loop": "bob", "amp": 6.0, "speed": 1.6},
+      {"op": "anim", "target": "night_star_l", "loop": "pulse", "amp": 0.16, "speed": 2.5},
+      {"op": "anim", "target": "night_star_r", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "sleep_pic", "style": "flower"}
+    ]
+  }
+}

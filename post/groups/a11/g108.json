@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 108,
+  "title": "小小访客",
+  "letters": "蝴蜻蜓忙",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f5769c",
+    "secondary": "#52c8de",
+    "accent": "#ffcf48",
+    "ground": "#7cd468",
+    "sky": "#d5f0e8"
+  },
+  "summary": "点醒大花上的彩翼小蝴蝶、引来池边四翼小蜻蜓停落大荷叶，再陪圆胖小蜜蜂采蜜。",
+  "stage": {
+    "nodes": [
+      {"id": "pond_basin", "shape": "box", "pos": [635, 510, -28], "size": [448, 48, 84], "bevel": 20, "mat": "wood", "color": "#d6be9c", "shadow": true},
+      {"id": "pond_water", "shape": "oval", "pos": [635, 486, -4], "size": [202, 26, 34], "mat": "gummy", "color": "$secondary"},
+      {"id": "bank_l", "shape": "oval", "pos": [375, 504, -14], "size": [112, 28, 38], "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "bank_r", "shape": "oval", "pos": [895, 504, -14], "size": [108, 26, 38], "mat": "leaf", "color": "#72ca62", "shadow": true},
+      {"id": "big_flower", "shape": "group", "pos": [375, 412, 18], "shadow": true},
+      {"id": "bf_stem", "shape": "capsule", "parent": "big_flower", "pos": [0, 52, -8], "size": [7, 86], "mat": "leaf", "color": "#4eb35f"},
+      {"id": "bf_leaf_l", "shape": "oval", "parent": "big_flower", "pos": [-26, 48, -2], "size": [24, 12, 10], "rot": [0, 0, -26], "mat": "leaf", "color": "#66cc72"},
+      {"id": "bf_leaf_r", "shape": "oval", "parent": "big_flower", "pos": [26, 54, -2], "size": [24, 12, 10], "rot": [0, 0, 24], "mat": "leaf", "color": "#76d680"},
+      {"id": "bf_p1", "shape": "oval", "parent": "big_flower", "pos": [0, -38, 0], "size": [18, 22, 11], "mat": "gummy", "color": "$primary"},
+      {"id": "bf_p2", "shape": "oval", "parent": "big_flower", "pos": [27, -19, 0], "size": [18, 22, 11], "rot": [0, 0, 72], "mat": "gummy", "color": "#ff92b4"},
+      {"id": "bf_p3", "shape": "oval", "parent": "big_flower", "pos": [17, 13, 0], "size": [18, 22, 11], "rot": [0, 0, 144], "mat": "gummy", "color": "$primary"},
+      {"id": "bf_p4", "shape": "oval", "parent": "big_flower", "pos": [-17, 13, 0], "size": [18, 22, 11], "rot": [0, 0, -144], "mat": "gummy", "color": "#ff92b4"},
+      {"id": "bf_p5", "shape": "oval", "parent": "big_flower", "pos": [-27, -19, 0], "size": [18, 22, 11], "rot": [0, 0, -72], "mat": "gummy", "color": "$primary"},
+      {"id": "bf_core", "shape": "oval", "parent": "big_flower", "pos": [0, -10, 10], "size": [18, 18, 12], "mat": "gold", "color": "$accent"},
+      {"id": "butterfly", "shape": "group", "pos": [375, 336, 62]},
+      {"id": "bty_fore_l", "shape": "oval", "parent": "butterfly", "pos": [-26, -10, 0], "size": [26, 20, 8], "rot": [0, 0, -24], "mat": "gummy", "color": "#ff8c3a"},
+      {"id": "bty_fore_r", "shape": "oval", "parent": "butterfly", "pos": [26, -10, 0], "size": [26, 20, 8], "rot": [0, 0, 24], "mat": "gummy", "color": "#ff8c3a"},
+      {"id": "bty_hind_l", "shape": "oval", "parent": "butterfly", "pos": [-18, 12, -2], "size": [19, 15, 7], "rot": [0, 0, 22], "mat": "gummy", "color": "#ffd648"},
+      {"id": "bty_hind_r", "shape": "oval", "parent": "butterfly", "pos": [18, 12, -2], "size": [19, 15, 7], "rot": [0, 0, -22], "mat": "gummy", "color": "#ffd648"},
+      {"id": "bty_body", "shape": "capsule", "parent": "butterfly", "pos": [0, 3, 6], "size": [5.5, 34], "mat": "wood", "color": "#8f5436"},
+      {"id": "bty_head", "shape": "oval", "parent": "butterfly", "pos": [0, -13.5, 8], "size": [10, 9.5, 10], "face": "eyes", "mat": "gummy", "color": "#ffe078"},
+      {"id": "lotus_leaf", "shape": "group", "pos": [615, 482, 22]},
+      {"id": "leaf_pad", "shape": "cyl", "parent": "lotus_leaf", "pos": [0, 4, 0], "size": [68, 68, 10], "rot": [20, 0, 0], "mat": "leaf", "color": "#57bd68"},
+      {"id": "lotus_bud_c", "shape": "oval", "parent": "lotus_leaf", "pos": [-40, -14, 10], "size": [11, 17, 11], "mat": "gummy", "color": "#ff7aa2"},
+      {"id": "lotus_bud_wrap", "shape": "heart", "parent": "lotus_leaf", "pos": [-40, -7, 15], "size": [15], "mat": "gummy", "color": "#ffa4c0"},
+      {"id": "dragonfly", "shape": "group", "pos": [910, 258, 72], "visible": false},
+      {"id": "df_tail", "shape": "capsule", "parent": "dragonfly", "pos": [22, 2, 0], "size": [6, 66], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "df_head", "shape": "oval", "parent": "dragonfly", "pos": [-22, 0, 6], "size": [15, 14, 14], "face": "eyes", "mat": "gummy", "color": "#38a8cc"},
+      {"id": "df_wing_ul", "shape": "oval", "parent": "dragonfly", "pos": [-4, -20, 4], "size": [12, 24, 5], "rot": [0, 0, -22], "mat": "frost", "color": "#e6fbff"},
+      {"id": "df_wing_ur", "shape": "oval", "parent": "dragonfly", "pos": [12, -17, 2], "size": [10, 20, 5], "rot": [0, 0, 14], "mat": "frost", "color": "#dcf8ff"},
+      {"id": "df_wing_dl", "shape": "oval", "parent": "dragonfly", "pos": [-4, 20, 4], "size": [11, 22, 5], "rot": [0, 0, 22], "mat": "frost", "color": "#e6fbff"},
+      {"id": "df_wing_dr", "shape": "oval", "parent": "dragonfly", "pos": [12, 17, 2], "size": [9, 18, 5], "rot": [0, 0, -14], "mat": "frost", "color": "#dcf8ff"},
+      {"id": "nectar_1", "shape": "star", "pos": [575, 212, 58], "size": [28, 28, 12], "mat": "glow", "color": "#ffd448", "visible": false},
+      {"id": "nectar_2", "shape": "star", "pos": [795, 212, 58], "size": [28, 28, 12], "mat": "glow", "color": "#ffbc48", "visible": false},
+      {"id": "honey_bee", "shape": "group", "pos": [875, 404, 76], "visible": false},
+      {"id": "bee_body", "shape": "oval", "parent": "honey_bee", "pos": [6, 2, 0], "size": [22, 17, 17], "mat": "gummy", "color": "$accent"},
+      {"id": "bee_stripe", "shape": "cyl", "parent": "honey_bee", "pos": [6, 2, 0], "size": [18, 18, 8], "rot": [0, 0, 90], "mat": "wood", "color": "#6b4328"},
+      {"id": "bee_head", "shape": "oval", "parent": "honey_bee", "pos": [-18, 0, 6], "size": [14, 13, 13], "face": "smile", "mat": "gummy", "color": "#ffe066"},
+      {"id": "bee_wing_l", "shape": "oval", "parent": "honey_bee", "pos": [2, -18, 4], "size": [13, 14, 5], "rot": [0, 0, -22], "mat": "frost", "color": "#f2fdff"},
+      {"id": "bee_wing_r", "shape": "oval", "parent": "honey_bee", "pos": [14, -17, 2], "size": [12, 13, 5], "rot": [0, 0, 18], "mat": "frost", "color": "#f2fdff"},
+      {"id": "honey_heart", "shape": "heart", "pos": [685, 316, 72], "size": [24], "mat": "glow", "color": "#ffde66", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 432,
+      "char": "蝴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点花瓣上的小蝴蝶",
+      "verb": "tap",
+      "goal": {
+        "targets": ["butterfly"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "butterfly", "to": [375, 224, 62], "arc": 44, "dur": 0.42, "ease": "out"},
+        {"op": "anim", "target": "butterfly", "loop": "flutter", "amp": 10.0, "speed": 4.5},
+        {"op": "scale", "target": "big_flower", "to": [1.1, 1.1, 1.1], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "dragonfly", "pop": true, "dur": 0.36, "delay": 0.14},
+        {"op": "burst", "target": "butterfly", "style": "flower"}
+      ]
+    },
+    {
+      "card": 433,
+      "char": "蜻",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "引来池边小蜻蜓",
+      "verb": "slide",
+      "goal": {
+        "node": "dragonfly",
+        "axis": "left",
+        "dist": 225,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "lotus_leaf", "prop": "scale", "to": [1.08, 1.08, 1.08]},
+          {"target": "pond_water", "prop": "glow", "to": 0.55}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "dragonfly", "to": [685, 258, 72], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "lotus_leaf", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "out"},
+        {"op": "burst", "target": "pond_water", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 434,
+      "char": "蜓",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "帮蜻蜓停到叶子上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "dragonfly", "to": "lotus_leaf", "snap_r": 108, "drop_offset": [10, -24, 52]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "dragonfly", "to": [625, 458, 74], "arc": 38, "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "nectar_1", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "nectar_2", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "honey_bee", "pop": true, "dur": 0.36, "delay": 0.22},
+        {"op": "burst", "target": "lotus_leaf", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 435,
+      "char": "忙",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "陪小蜜蜂采花蜜",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["nectar_1", "nectar_2"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe466"
+      },
+      "effects": [
+        {"op": "move", "target": "honey_bee", "to": [685, 246, 80], "arc": 54, "dur": 0.42, "ease": "in_out"},
+        {"op": "anim", "target": "honey_bee", "loop": "bob", "amp": 8.0, "speed": 4.0},
+        {"op": "show", "target": "honey_heart", "pop": true, "dur": 0.36, "delay": 0.1},
+        {"op": "burst", "target": "honey_heart", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lotus_leaf", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "anim", "target": "honey_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "honey_heart", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 12,
+  "title": "早安晚安",
+  "letters": "早起晚睡",
+  "backdrop": "land02",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f58a6c",
+    "secondary": "#5973b8",
+    "accent": "#ffd257",
+    "ground": "#cf905c",
+    "sky": "#cbeeff"
+  },
+  "summary": "日夜拱窗小卧室：叫醒早安小鸟、拉被陪小熊起床、旋出晚安月亮再抱小熊回床安睡。",
+  "stage": {
+    "nodes": [
+      {"id": "win_sky_bg", "shape": "oval", "pos": [640, 286, -56], "size": [122, 114, 12], "mat": "biscuit", "color": "$sky"},
+      {"id": "sky_wheel", "shape": "group", "pos": [640, 296, -30], "rot": [0, 0, 0]},
+      {"id": "wheel_rim", "shape": "torus", "parent": "sky_wheel", "pos": [0, 0, 0], "size": [62, 72], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_sun", "shape": "star", "parent": "sky_wheel", "pos": [0, -64, 8], "size": [34, 34, 12], "mat": "glow", "color": "#ffae3d"},
+      {"id": "wheel_cloud", "shape": "oval", "parent": "sky_wheel", "pos": [-54, -34, 8], "size": [26, 16, 10], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "wheel_moon", "shape": "oval", "parent": "sky_wheel", "pos": [0, 64, 8], "size": [26, 26, 12], "mat": "glow", "color": "#ffe985"},
+      {"id": "wheel_star", "shape": "star", "parent": "sky_wheel", "pos": [48, 52, 8], "size": [18, 18, 10], "mat": "glow", "color": "$accent"},
+      {"id": "arch_frame_ring", "shape": "torus", "pos": [640, 294, -4], "size": [116, 134], "rot": [90, 0, 0], "mat": "wood", "color": "#c98349"},
+      {"id": "lower_wall", "shape": "box", "pos": [640, 420, 4], "size": [608, 200, 22], "bevel": 9, "mat": "biscuit", "color": "#faedd8"},
+      {"id": "win_sill", "shape": "box", "pos": [640, 324, 20], "size": [484, 22, 48], "bevel": 8, "mat": "wood", "color": "$ground"},
+      {"id": "floor_plinth", "shape": "box", "pos": [640, 540, 10], "size": [630, 40, 158], "bevel": 14, "mat": "wood", "color": "#bd7d47", "shadow": true},
+      {"id": "bear_rug", "shape": "oval", "pos": [394, 515, 16], "size": [58, 7, 38], "mat": "biscuit", "color": "#f0b898"},
+      {"id": "bird_branch", "shape": "capsule", "pos": [456, 304, 18], "size": [7, 114], "rot": [0, 0, 82], "mat": "leaf", "color": "#6fb364"},
+      {"id": "morning_bird", "shape": "group", "pos": [452, 274, 38]},
+      {"id": "bird_body", "shape": "oval", "parent": "morning_bird", "pos": [-4, 4, 0], "size": [24, 20, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "bird_head", "shape": "oval", "face": "eyes", "parent": "morning_bird", "pos": [14, -10, 4], "size": [17, 16, 17], "mat": "gummy", "color": "#ff9c7c"},
+      {"id": "bird_beak", "shape": "cone", "parent": "morning_bird", "pos": [32, -8, 6], "size": [6, 15], "rot": [0, 0, 90], "mat": "gold", "color": "#ffbf38"},
+      {"id": "bird_wing", "shape": "oval", "parent": "morning_bird", "pos": [-8, 4, 14], "size": [16, 10, 7], "rot": [0, 0, -24], "mat": "gummy", "color": "#df6448"},
+      {"id": "bird_tail", "shape": "box", "parent": "morning_bird", "pos": [-30, -2, -2], "size": [20, 9, 10], "bevel": 3, "rot": [0, 0, 24], "mat": "gummy", "color": "#d95c42"},
+      {"id": "sun_spark", "shape": "star", "pos": [552, 218, 32], "size": [20, 20, 10], "mat": "glow", "color": "#ffdf66", "visible": false},
+      {"id": "moon_knock_star", "shape": "star", "pos": [728, 224, 34], "size": [24, 24, 10], "mat": "glow", "color": "#ffe87a", "visible": false},
+      {"id": "bed_frame", "shape": "box", "pos": [664, 492, 18], "size": [372, 54, 86], "bevel": 13, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bed_headboard", "shape": "box", "pos": [488, 444, 12], "size": [22, 108, 84], "bevel": 8, "mat": "wood", "color": "#b5723d"},
+      {"id": "bed_pillow", "shape": "oval", "pos": [542, 452, 30], "size": [52, 21, 30], "mat": "biscuit", "color": "#fff5e1"},
+      {"id": "sleep_ring", "shape": "torus", "pos": [542, 444, 46], "size": [34, 48], "rot": [68, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "teddy_bear", "shape": "group", "pos": [546, 434, 34], "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "teddy_bear", "pos": [0, 22, 0], "size": [27, 27, 22], "mat": "biscuit", "color": "#cf8248"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "teddy_bear", "pos": [0, -14, 4], "size": [25, 23, 22], "mat": "biscuit", "color": "#da8e52"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "teddy_bear", "pos": [-20, -33, 2], "size": [10, 10, 9], "mat": "biscuit", "color": "#c47740"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "teddy_bear", "pos": [20, -33, 2], "size": [10, 10, 9], "mat": "biscuit", "color": "#c47740"},
+      {"id": "bear_arm_l", "shape": "capsule", "parent": "teddy_bear", "pos": [-26, 12, 8], "size": [8, 28], "rot": [0, 0, 32], "mat": "biscuit", "color": "#cf8248"},
+      {"id": "bear_arm_r", "shape": "capsule", "parent": "teddy_bear", "pos": [26, 12, 8], "size": [8, 28], "rot": [0, 0, -32], "mat": "biscuit", "color": "#cf8248"},
+      {"id": "bed_quilt", "shape": "group", "pos": [636, 464, 72], "shadow": true},
+      {"id": "quilt_pad", "shape": "box", "parent": "bed_quilt", "pos": [0, 0, 0], "size": [216, 56, 24], "bevel": 10, "mat": "biscuit", "color": "#87cfb8"},
+      {"id": "quilt_trim", "shape": "box", "parent": "bed_quilt", "pos": [-92, 0, 8], "size": [26, 56, 12], "bevel": 5, "mat": "biscuit", "color": "#f7b29c"},
+      {"id": "quilt_heart", "shape": "heart", "parent": "bed_quilt", "pos": [12, 0, 16], "size": [15], "mat": "gold", "color": "$accent"},
+      {"id": "night_stand", "shape": "box", "pos": [900, 488, 22], "size": [74, 62, 58], "bevel": 8, "mat": "wood", "color": "#c9854d", "shadow": true},
+      {"id": "night_lamp_orb", "shape": "oval", "pos": [900, 444, 24], "size": [18, 18, 18], "mat": "glow", "color": "#ffb84d"},
+      {"id": "night_lamp_cap", "shape": "cone", "pos": [900, 424, 24], "size": [30, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "goodnight_pic", "shape": "card", "pos": [892, 266, 28], "size": [112, 84], "tex": "illus", "card": 51, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 48,
+      "char": "早",
+      "voice": {"intro": "word_line", "hint": "line", "done": "hello"},
+      "cue": "轻点小鸟说早安",
+      "verb": "tap",
+      "goal": {
+        "targets": ["morning_bird"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "morning_bird", "to": [490, 262, 44], "arc": 36, "dur": 0.36, "ease": "bounce"},
+        {"op": "anim", "target": "morning_bird", "loop": "flutter", "amp": 8.0, "speed": 5.0},
+        {"op": "show", "target": "sun_spark", "pop": true, "dur": 0.32},
+        {"op": "tint", "target": "wheel_sun", "color": "#ffcf4d", "glow": 1.25, "dur": 0.35},
+        {"op": "burst", "target": "morning_bird", "style": "star"}
+      ]
+    },
+    {
+      "card": 49,
+      "char": "起",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开被子叫小熊起床",
+      "verb": "slide",
+      "goal": {
+        "node": "bed_quilt",
+        "axis": "right",
+        "dist": 160,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bed_quilt", "prop": "scale", "to": [0.52, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bed_quilt", "to": [796, 464, 72], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "bed_quilt", "to": [0.52, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "teddy_bear", "to": [394, 466, 54], "arc": 68, "dur": 0.44, "ease": "bounce"},
+        {"op": "anim", "target": "teddy_bear", "loop": "bob", "amp": 6.0, "speed": 3.2},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "teddy_bear", "style": "flower"}
+      ]
+    },
+    {
+      "card": 50,
+      "char": "晚",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出月亮说晚安",
+      "verb": "dial",
+      "goal": {
+        "node": "sky_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 180,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "night_lamp_orb", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sky_wheel", "to": [0, 0, 180], "dur": 0.45, "ease": "in_out"},
+        {"op": "tint", "target": "win_sky_bg", "color": "#3d4e8f", "glow": 0.22, "dur": 0.45},
+        {"op": "hide", "target": "morning_bird", "pop": true, "dur": 0.28},
+        {"op": "hide", "target": "sun_spark", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "moon_knock_star", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "sleep_ring", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "moon_knock_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 51,
+      "char": "睡",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "抱小熊回枕边",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "teddy_bear", "to": "sleep_ring", "snap_r": 112, "drop_offset": [4, -10, -12]}
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "teddy_bear", "to": [546, 434, 34], "arc": 58, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "sleep_ring", "pop": true, "dur": 0.24},
+        {"op": "move", "target": "bed_quilt", "to": [636, 464, 72], "dur": 0.44, "ease": "out"},
+        {"op": "scale", "target": "bed_quilt", "to": [1.0, 1.0, 1.0], "dur": 0.44, "ease": "out"},
+        {"op": "show", "target": "goodnight_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "anim", "target": "teddy_bear", "loop": "sway", "amp": 3.5, "speed": 1.5},
+        {"op": "burst", "target": "teddy_bear", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "moon_knock_star", "loop": "pulse", "amp": 0.16, "speed": 2.4},
+      {"op": "anim", "target": "night_lamp_orb", "loop": "bob", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "goodnight_pic", "style": "star"}
+    ]
+  }
+}

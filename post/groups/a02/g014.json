@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 14,
+  "title": "自己穿衣",
+  "letters": "衣裤鞋袜",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f07b6b",
+    "secondary": "#5b8ec9",
+    "accent": "#ffd252",
+    "ground": "#cf935c",
+    "sky": "#f7ead6"
+  },
+  "summary": "暖阳原木穿衣角：扣好带领门襟上衣、拉起腰带牛仔裤、排齐同款小鞋并拿来立体彩袜。",
+  "stage": {
+    "nodes": [
+      {"id": "dress_floor", "shape": "box", "pos": [640, 540, -18], "size": [640, 42, 130], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "wardrobe_back", "shape": "box", "pos": [640, 344, -64], "size": [624, 350, 22], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "rack_post_l", "shape": "cyl", "pos": [352, 352, -22], "size": [10, 12, 332], "mat": "wood", "color": "#b57542"},
+      {"id": "rack_post_r", "shape": "cyl", "pos": [540, 352, -22], "size": [10, 12, 332], "mat": "wood", "color": "#b57542"},
+      {"id": "rack_bar", "shape": "capsule", "pos": [446, 190, -18], "size": [9, 214], "rot": [0, 0, 90], "mat": "wood", "color": "#d99d66"},
+      {"id": "hanger_hook", "shape": "torus", "pos": [446, 208, -2], "size": [9, 17], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "shirt_body", "shape": "box", "pos": [446, 356, 2], "size": [154, 242, 22], "bevel": 9, "mat": "biscuit", "color": "$primary"},
+      {"id": "shirt_placket", "shape": "box", "pos": [446, 360, 14], "size": [36, 224, 8], "bevel": 3, "mat": "biscuit", "color": "#f79e90"},
+      {"id": "shirt_collar", "shape": "oval", "pos": [446, 232, 12], "size": [44, 14, 10], "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "sleeve_l", "shape": "capsule", "pos": [356, 316, -4], "size": [20, 118], "rot": [0, 0, 22], "mat": "biscuit", "color": "#e06554"},
+      {"id": "sleeve_r", "shape": "capsule", "pos": [536, 316, -4], "size": [20, 118], "rot": [0, 0, -22], "mat": "biscuit", "color": "#e06554"},
+      {"id": "cuff_l", "shape": "cyl", "pos": [340, 368, -2], "size": [20, 20, 14], "rot": [0, 0, 22], "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "cuff_r", "shape": "cyl", "pos": [552, 368, -2], "size": [20, 20, 14], "rot": [0, 0, -22], "mat": "biscuit", "color": "#fff6e6"},
+      {"id": "btn_1", "shape": "cyl", "pos": [446, 276, 22], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "btn_2", "shape": "cyl", "pos": [446, 358, 22], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "btn_3", "shape": "cyl", "pos": [446, 440, 22], "size": [14, 14, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "pants_group", "shape": "group", "pos": [646, 452, 16], "shadow": true},
+      {"id": "pants_waist", "shape": "box", "parent": "pants_group", "pos": [0, -40, 0], "size": [108, 38, 22], "bevel": 9, "mat": "biscuit", "color": "#6696cc"},
+      {"id": "waist_belt", "shape": "box", "parent": "pants_group", "pos": [0, -52, 6], "size": [110, 14, 16], "bevel": 5, "mat": "wood", "color": "#cf8b4e"},
+      {"id": "belt_buckle", "shape": "box", "parent": "pants_group", "pos": [0, -52, 16], "size": [22, 20, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "pants_leg_l", "shape": "capsule", "parent": "pants_group", "pos": [-26, 16, 0], "size": [23, 102], "rot": [0, 0, 5], "mat": "biscuit", "color": "#6696cc"},
+      {"id": "pants_leg_r", "shape": "capsule", "parent": "pants_group", "pos": [26, 16, 0], "size": [23, 102], "rot": [0, 0, -5], "mat": "biscuit", "color": "#6696cc"},
+      {"id": "shoe_mat", "shape": "box", "pos": [834, 514, -4], "size": [216, 14, 68], "bevel": 6, "mat": "biscuit", "color": "#f2d6b3", "shadow": true},
+      {"id": "shoe_left", "shape": "group", "pos": [780, 487, 10], "rot": [0, 0, -10], "shadow": true},
+      {"id": "shoe_l_sole", "shape": "box", "parent": "shoe_left", "pos": [0, 14, 0], "size": [64, 12, 28], "bevel": 5, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "shoe_l_upper", "shape": "oval", "parent": "shoe_left", "pos": [4, 1, 2], "size": [28, 15, 14], "mat": "biscuit", "color": "$secondary"},
+      {"id": "shoe_l_cuff", "shape": "torus", "parent": "shoe_left", "pos": [-10, -10, 4], "size": [8, 15], "rot": [74, 0, 0], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "shoe_right", "shape": "group", "pos": [890, 487, 10], "rot": [0, 0, 10], "shadow": true},
+      {"id": "shoe_r_sole", "shape": "box", "parent": "shoe_right", "pos": [0, 14, 0], "size": [64, 12, 28], "bevel": 5, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "shoe_r_upper", "shape": "oval", "parent": "shoe_right", "pos": [-4, 1, 2], "size": [28, 15, 14], "mat": "biscuit", "color": "$secondary"},
+      {"id": "shoe_r_cuff", "shape": "torus", "parent": "shoe_right", "pos": [10, -10, 4], "size": [8, 15], "rot": [74, 0, 0], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "sock_shelf", "shape": "box", "pos": [844, 268, -22], "size": [164, 18, 62], "bevel": 6, "mat": "wood", "color": "#cb884f"},
+      {"id": "shelf_bracket", "shape": "box", "pos": [844, 282, -40], "size": [140, 18, 34], "bevel": 5, "mat": "wood", "color": "#a86a38"},
+      {"id": "sock_pair", "shape": "group", "pos": [844, 227, -10], "shadow": true},
+      {"id": "sock_l_leg", "shape": "capsule", "parent": "sock_pair", "pos": [-32, 0, 0], "size": [13, 46], "mat": "biscuit", "color": "#ffe074"},
+      {"id": "sock_l_foot", "shape": "capsule", "parent": "sock_pair", "pos": [-18, 20, 2], "size": [12, 44], "rot": [0, 0, 86], "mat": "biscuit", "color": "$primary"},
+      {"id": "sock_r_leg", "shape": "capsule", "parent": "sock_pair", "pos": [16, 0, 0], "size": [13, 46], "mat": "biscuit", "color": "#ffe074"},
+      {"id": "sock_r_foot", "shape": "capsule", "parent": "sock_pair", "pos": [30, 20, 2], "size": [12, 44], "rot": [0, 0, 86], "mat": "biscuit", "color": "$primary"},
+      {"id": "sock_slot", "shape": "torus", "pos": [834, 404, 16], "size": [32, 46], "rot": [68, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "outfit_pic", "shape": "card", "pos": [844, 202, 24], "size": [112, 84], "tex": "illus", "card": 56, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 56,
+      "char": "衣",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划扣好上衣扣子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["btn_1", "btn_2", "btn_3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe87a"
+      },
+      "effects": [
+        {"op": "scale", "target": "shirt_body", "to": [0.96, 1.02, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "shirt_placket", "color": "#ffd6c8", "glow": 0.35, "dur": 0.3},
+        {"op": "anim", "target": "pants_group", "loop": "bob", "amp": 5.0, "speed": 2.8},
+        {"op": "burst", "target": "btn_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 57,
+      "char": "裤",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把裤子拉到腰上",
+      "verb": "slide",
+      "goal": {
+        "node": "pants_group",
+        "axis": "up",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "belt_buckle", "prop": "scale", "to": [1.18, 1.18, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "pants_group", "to": [646, 332, 16], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "pants_group", "loop": "none"},
+        {"op": "tint", "target": "belt_buckle", "color": "#ffe578", "glow": 1.1, "dur": 0.3},
+        {"op": "anim", "target": "shoe_left", "loop": "sway", "amp": 6.0, "speed": 2.6},
+        {"op": "anim", "target": "shoe_right", "loop": "sway", "amp": 6.0, "speed": 2.6},
+        {"op": "burst", "target": "belt_buckle", "style": "star"}
+      ]
+    },
+    {
+      "card": 58,
+      "char": "鞋",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点点小鞋排齐",
+      "verb": "tap",
+      "goal": {
+        "targets": ["shoe_left", "shoe_right"],
+        "order": "any",
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "anim", "target": "shoe_left", "loop": "none"},
+        {"op": "anim", "target": "shoe_right", "loop": "none"},
+        {"op": "rotate", "target": "shoe_left", "to": [0, 0, 0], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "shoe_left", "to": [796, 487, 10], "arc": 40, "dur": 0.34, "ease": "bounce"},
+        {"op": "rotate", "target": "shoe_right", "to": [0, 0, 0], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "shoe_right", "to": [874, 487, 10], "arc": 40, "dur": 0.34, "ease": "bounce"},
+        {"op": "show", "target": "sock_slot", "pop": true, "dur": 0.34, "delay": 0.1},
+        {"op": "burst", "target": "shoe_mat", "style": "star"}
+      ]
+    },
+    {
+      "card": 59,
+      "char": "袜",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拿来彩色袜子穿好",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "sock_pair", "to": "sock_slot", "snap_r": 110, "drop_offset": [0, -6, 4]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "sock_pair", "to": [834, 398, 20], "arc": 42, "dur": 0.36, "ease": "bounce"},
+        {"op": "hide", "target": "sock_slot", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "outfit_pic", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "anim", "target": "shoe_left", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "anim", "target": "shoe_right", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "burst", "target": "sock_pair", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "belt_buckle", "loop": "pulse", "amp": 0.16, "speed": 2.6},
+      {"op": "anim", "target": "sock_pair", "loop": "bob", "amp": 4.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "outfit_pic", "style": "flower"}
+    ]
+  }
+}

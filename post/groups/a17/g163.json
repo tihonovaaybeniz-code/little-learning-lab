@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 163,
+  "title": "找杯子",
+  "letters": "没有几事",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#58a8bc",
+    "secondary": "#f29688",
+    "accent": "#f6c654",
+    "ground": "#c99262",
+    "sky": "#fff7e8"
+  },
+  "summary": "明快书房茶台掀开奶油薄荷小布巾、转动镂空原木转轮茶柜、数出三只彩杯并放回杯垫。",
+  "stage": {
+    "nodes": [
+      {"id": "study_desk", "shape": "box", "pos": [640, 514, -36], "size": [640, 48, 62], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "desk_runner", "shape": "box", "pos": [640, 485, -30], "size": [604, 10, 52], "bevel": 4, "mat": "biscuit", "color": "$sky", "shadow": false},
+      {"id": "empty_coaster", "shape": "torus", "pos": [418, 474, 34], "size": [24, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "cloth_cover", "shape": "group", "pos": [418, 458, 44], "shadow": false},
+      {"id": "cloth_base", "shape": "oval", "parent": "cloth_cover", "pos": [0, 8, 0], "size": [54, 22, 38], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "cloth_stripe", "shape": "box", "parent": "cloth_cover", "pos": [0, 4, 8], "size": [76, 12, 34], "bevel": 5, "mat": "biscuit", "color": "#b7e4dc"},
+      {"id": "cloth_pleat", "shape": "oval", "parent": "cloth_cover", "pos": [0, -10, 2], "size": [36, 14, 26], "mat": "biscuit", "color": "#fff4df"},
+      {"id": "cloth_knot", "shape": "heart", "parent": "cloth_cover", "pos": [0, -24, 10], "size": [13], "mat": "gummy", "color": "$secondary"},
+      {"id": "cabinet_base", "shape": "box", "pos": [762, 466, -24], "size": [358, 28, 56], "bevel": 8, "mat": "wood", "color": "#b57b4a", "shadow": false},
+      {"id": "cabinet_body", "shape": "box", "pos": [762, 336, -54], "size": [348, 232, 24], "bevel": 10, "mat": "wood", "color": "#cc9360", "shadow": false},
+      {"id": "cabinet_back", "shape": "box", "pos": [762, 338, -38], "size": [308, 198, 8], "bevel": 3, "mat": "biscuit", "color": "#fff8eb", "shadow": false},
+      {"id": "cabinet_top", "shape": "box", "pos": [762, 214, -22], "size": [372, 22, 58], "bevel": 8, "mat": "wood", "color": "#b57b4a", "shadow": false},
+      {"id": "cabinet_shelf", "shape": "box", "pos": [762, 366, -16], "size": [314, 16, 48], "bevel": 5, "mat": "wood", "color": "#be8352", "shadow": false},
+      {"id": "cabinet_side_l", "shape": "box", "pos": [598, 338, -22], "size": [18, 226, 48], "bevel": 5, "mat": "wood", "color": "#c98f5c", "shadow": false},
+      {"id": "cabinet_side_r", "shape": "box", "pos": [926, 338, -22], "size": [18, 226, 48], "bevel": 5, "mat": "wood", "color": "#c98f5c", "shadow": false},
+      {"id": "turntable_wheel", "shape": "group", "pos": [762, 326, 44], "shadow": false},
+      {"id": "wheel_rim", "shape": "torus", "parent": "turntable_wheel", "pos": [0, 0, 0], "size": [48, 58], "rot": [0, 0, 0], "mat": "wood", "color": "#b87b4a"},
+      {"id": "wheel_spoke_a", "shape": "capsule", "parent": "turntable_wheel", "pos": [0, 0, 4], "size": [7, 108], "rot": [0, 0, 45], "mat": "wood", "color": "#d9a26e"},
+      {"id": "wheel_spoke_b", "shape": "capsule", "parent": "turntable_wheel", "pos": [0, 0, 4], "size": [7, 108], "rot": [0, 0, -45], "mat": "wood", "color": "#d9a26e"},
+      {"id": "wheel_knob", "shape": "oval", "parent": "turntable_wheel", "pos": [0, 0, 12], "size": [18, 18, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "wheel_pin", "shape": "star", "parent": "turntable_wheel", "pos": [0, -48, 10], "size": [11, 11, 7], "mat": "gold", "color": "$accent"},
+      {"id": "shelf_cup_1", "shape": "group", "pos": [658, 336, 26], "visible": false, "shadow": false},
+      {"id": "cup1_body", "shape": "cyl", "parent": "shelf_cup_1", "pos": [0, 0, 0], "size": [22, 18, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "shelf_cup_2", "shape": "group", "pos": [762, 336, 26], "visible": false, "shadow": false},
+      {"id": "cup2_body", "shape": "cyl", "parent": "shelf_cup_2", "pos": [0, 0, 0], "size": [22, 18, 44], "mat": "gummy", "color": "#f5c256"},
+      {"id": "shelf_cup_3", "shape": "group", "pos": [866, 336, 26], "visible": false, "shadow": false},
+      {"id": "cup3_body", "shape": "cyl", "parent": "shelf_cup_3", "pos": [0, 0, 0], "size": [22, 18, 44], "mat": "gummy", "color": "#f28e9c"},
+      {"id": "warm_fill", "shape": "oval", "pos": [418, 430, 52], "size": [20, 7, 16], "mat": "glow", "color": "#ffe17a", "visible": false, "shadow": false},
+      {"id": "comfort_star", "shape": "star", "pos": [418, 382, 56], "size": [18, 18, 10], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "shelf_card", "shape": "card", "pos": [418, 224, 16], "size": [120, 90], "tex": "illus", "card": 655, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 652,
+      "char": "没",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "掀开桌上的小布巾",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cloth_cover"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "cloth_cover", "to": [318, 466, 20], "arc": 48, "dur": 0.4, "ease": "out"},
+        {"op": "scale", "target": "cloth_cover", "to": [0.76, 0.65, 0.85], "dur": 0.35},
+        {"op": "rotate", "target": "cloth_cover", "to": [0, 0, -14], "dur": 0.35},
+        {"op": "show", "target": "empty_coaster", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "tint", "target": "wheel_knob", "color": "#ffbe52", "glow": 0.7, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "look"},
+        {"op": "burst", "target": "empty_coaster", "style": "spark"}
+      ]
+    },
+    {
+      "card": 653,
+      "char": "有",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动木头茶柜",
+      "verb": "dial",
+      "goal": {
+        "node": "turntable_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 94,
+        "follow": [
+          {"target": "cabinet_shelf", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "turntable_wheel", "to": [0, 0, 120], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "turntable_wheel", "to": [762, 206, 44], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "turntable_wheel", "to": [0.42, 0.42, 0.42], "dur": 0.35},
+        {"op": "show", "target": "shelf_cup_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "shelf_cup_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "shelf_cup_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "shelf_cup_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 654,
+      "char": "几",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过茶杯数一数",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["shelf_cup_1", "shelf_cup_2", "shelf_cup_3"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe478"
+      },
+      "effects": [
+        {"op": "scale", "target": "shelf_cup_1", "to": [1.10, 1.10, 1.10], "dur": 0.25, "ease": "bounce"},
+        {"op": "scale", "target": "shelf_cup_2", "to": [1.10, 1.10, 1.10], "dur": 0.25, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "shelf_cup_3", "to": [1.10, 1.10, 1.10], "dur": 0.25, "delay": 0.16, "ease": "bounce"},
+        {"op": "tint", "target": "cup1_body", "color": "#73c2d4", "glow": 0.55, "dur": 0.3},
+        {"op": "anim", "target": "shelf_cup_1", "loop": "bob", "amp": 6.0, "speed": 2.5},
+        {"op": "burst", "target": "shelf_cup_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 655,
+      "char": "事",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把暖暖的杯子放回杯垫",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "shelf_cup_1", "to": "empty_coaster", "snap_r": 108}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "shelf_cup_1", "to": [418, 452, 46], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "anim", "target": "shelf_cup_1", "loop": "none"},
+        {"op": "show", "target": "warm_fill", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "comfort_star", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "anim", "target": "comfort_star", "loop": "pulse", "amp": 0.15, "speed": 2.6},
+        {"op": "show", "target": "shelf_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "shelf_cup_1", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "turntable_wheel", "loop": "spin", "amp": 18.0, "speed": 1.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "shelf_card", "style": "flower"}
+    ]
+  }
+}

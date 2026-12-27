@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 263,
+  "title": "秘密小门",
+  "letters": "锁堡宫厅",
+  "backdrop": "land27",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f2845c",
+    "secondary": "#7d6bc2",
+    "accent": "#ffd452",
+    "ground": "#d9a97c",
+    "sky": "#f6b88e"
+  },
+  "summary": "拧开秘密大门金锁、推门展开通往城堡小路、划亮宫殿并点亮迎宾大厅。",
+  "stage": {
+    "nodes": [
+      {"id": "terrace_base", "shape": "box", "pos": [640, 544, -26], "size": [636, 40, 140], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "arch_pillar_l", "shape": "cyl", "pos": [344, 412, 8], "size": [16, 18, 224], "mat": "biscuit", "color": "#e8c49e", "shadow": true},
+      {"id": "arch_pillar_r", "shape": "cyl", "pos": [596, 412, 8], "size": [16, 18, 224], "mat": "biscuit", "color": "#e8c49e", "shadow": true},
+      {"id": "arch_lintel", "shape": "box", "pos": [470, 294, 12], "size": [288, 34, 48], "bevel": 10, "mat": "wood", "color": "#b8744c"},
+      {"id": "secret_door", "shape": "group", "pos": [470, 416, 26], "shadow": true},
+      {"id": "door_panel", "shape": "box", "parent": "secret_door", "pos": [0, 0, 0], "size": [212, 216, 22], "bevel": 8, "mat": "wood", "color": "#a8613a"},
+      {"id": "door_band_top", "shape": "box", "parent": "secret_door", "pos": [0, -64, 11], "size": [196, 16, 8], "bevel": 3, "mat": "wood", "color": "#7d4528"},
+      {"id": "door_band_bot", "shape": "box", "parent": "secret_door", "pos": [0, 64, 11], "size": [196, 16, 8], "bevel": 3, "mat": "wood", "color": "#7d4528"},
+      {"id": "door_hinge_t", "shape": "cyl", "parent": "secret_door", "pos": [-88, -64, 15], "size": [9, 9, 10], "rot": [90, 0, 0], "mat": "gold", "color": "#d49b3b"},
+      {"id": "door_hinge_b", "shape": "cyl", "parent": "secret_door", "pos": [-88, 64, 15], "size": [9, 9, 10], "rot": [90, 0, 0], "mat": "gold", "color": "#d49b3b"},
+      {"id": "door_plate", "shape": "cyl", "parent": "secret_door", "pos": [72, 0, 13], "size": [18, 18, 6], "rot": [90, 0, 0], "mat": "wood", "color": "#7d4528"},
+      {"id": "door_handle", "shape": "oval", "parent": "secret_door", "pos": [72, 0, 19], "size": [13, 13, 13], "mat": "gold", "color": "$accent"},
+      {"id": "door_lock", "shape": "group", "pos": [460, 420, 56]},
+      {"id": "lock_shackle", "shape": "torus", "parent": "door_lock", "pos": [0, -24, 0], "size": [14, 21], "rot": [90, 0, 0], "mat": "gold", "color": "#e8b83a"},
+      {"id": "lock_body", "shape": "box", "parent": "door_lock", "pos": [0, 8, 4], "size": [54, 48, 22], "bevel": 9, "mat": "gold", "color": "$accent"},
+      {"id": "lock_keyhole", "shape": "heart", "parent": "door_lock", "pos": [0, 8, 16], "size": [12], "mat": "slot", "color": "#4a2e2b"},
+      {"id": "castle_step_1", "shape": "box", "pos": [535, 514, 10], "size": [116, 20, 56], "bevel": 6, "mat": "biscuit", "color": "#f5d8b2", "visible": false},
+      {"id": "castle_step_2", "shape": "box", "pos": [670, 502, -4], "size": [134, 44, 56], "bevel": 6, "mat": "biscuit", "color": "#fae6cc", "visible": false},
+      {"id": "path_lamp_1", "shape": "star", "pos": [485, 446, 56], "size": [22, 22, 10], "mat": "glow", "color": "#ffd978", "visible": false},
+      {"id": "path_lamp_2", "shape": "star", "pos": [595, 392, 56], "size": [22, 22, 10], "mat": "glow", "color": "#ffd978", "visible": false},
+      {"id": "path_lamp_3", "shape": "star", "pos": [705, 338, 56], "size": [22, 22, 10], "mat": "glow", "color": "#ffd978", "visible": false},
+      {"id": "palace_plinth", "shape": "box", "pos": [845, 502, -30], "size": [220, 44, 78], "bevel": 8, "mat": "biscuit", "color": "#e3c5a6", "shadow": true},
+      {"id": "palace_group", "shape": "group", "pos": [845, 384, -34]},
+      {"id": "palace_wall", "shape": "box", "parent": "palace_group", "pos": [0, 34, 0], "size": [156, 126, 52], "bevel": 8, "mat": "biscuit", "color": "#fff0de"},
+      {"id": "palace_arch", "shape": "box", "parent": "palace_group", "pos": [0, 66, 26], "size": [48, 62, 10], "bevel": 4, "mat": "wood", "color": "#8f5338"},
+      {"id": "palace_win", "shape": "oval", "parent": "palace_group", "pos": [0, 6, 27], "size": [16, 20, 6], "mat": "glow", "color": "#ffe49e"},
+      {"id": "tower_left", "shape": "cyl", "parent": "palace_group", "pos": [-76, 12, 8], "size": [20, 22, 170], "mat": "biscuit", "color": "#ffe0c7"},
+      {"id": "roof_left", "shape": "cone", "parent": "palace_group", "pos": [-76, -104, 8], "size": [28, 64], "mat": "gummy", "color": "$secondary"},
+      {"id": "tower_right", "shape": "cyl", "parent": "palace_group", "pos": [76, 12, 8], "size": [20, 22, 170], "mat": "biscuit", "color": "#ffe0c7"},
+      {"id": "roof_right", "shape": "cone", "parent": "palace_group", "pos": [76, -104, 8], "size": [28, 64], "mat": "gummy", "color": "$secondary"},
+      {"id": "palace_drum", "shape": "cyl", "parent": "palace_group", "pos": [0, -40, 4], "size": [42, 48, 30], "mat": "gold", "color": "#f2c85b"},
+      {"id": "palace_dome", "shape": "cone", "parent": "palace_group", "pos": [0, -90, 4], "size": [48, 72], "mat": "gummy", "color": "$primary"},
+      {"id": "hall_lamp", "shape": "group", "pos": [845, 198, 64], "visible": false},
+      {"id": "lamp_chain", "shape": "capsule", "parent": "hall_lamp", "pos": [0, -22, 0], "size": [5, 34], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_crystal", "shape": "oval", "parent": "hall_lamp", "pos": [0, 8, 4], "size": [30, 22, 22], "mat": "frost", "color": "#fff0c4"},
+      {"id": "hall_sofa", "shape": "group", "pos": [845, 488, 56], "visible": false, "shadow": true},
+      {"id": "sofa_seat", "shape": "box", "parent": "hall_sofa", "pos": [0, 14, 4], "size": [138, 44, 62], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "sofa_back", "shape": "box", "parent": "hall_sofa", "pos": [0, -16, -16], "size": [130, 42, 24], "bevel": 10, "mat": "gummy", "color": "$secondary"},
+      {"id": "hall_card", "shape": "card", "pos": [525, 212, 34], "size": [132, 99], "tex": "illus", "card": 1054, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1052,
+      "char": "锁",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "拧开大门上的金色锁",
+      "verb": "dial",
+      "goal": {
+        "node": "door_lock",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 135,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "lock_shackle", "prop": "move", "to": [0, -34, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "door_lock", "to": [0, 0, 135], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "door_lock", "pop": true, "dur": 0.25, "delay": 0.15},
+        {"op": "tint", "target": "door_handle", "color": "#ffe873", "glow": 1.1, "dur": 0.35},
+        {"op": "anim", "target": "door_handle", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "burst", "target": "door_lock", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 1053,
+      "char": "堡",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "推开小门找城堡",
+      "verb": "slide",
+      "goal": {
+        "node": "secret_door",
+        "axis": "left",
+        "dist": 90,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "palace_dome", "prop": "glow", "to": 0.65}
+        ]
+      },
+      "effects": [
+        {"op": "scale", "target": "secret_door", "to": [0.16, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "castle_step_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "castle_step_2", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "path_lamp_1", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "show", "target": "path_lamp_2", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "path_lamp_3", "pop": true, "dur": 0.3, "delay": 0.3},
+        {"op": "burst", "target": "castle_step_1", "style": "star"}
+      ]
+    },
+    {
+      "card": 1054,
+      "char": "宫",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划亮小路去宫殿",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["path_lamp_1", "path_lamp_2", "path_lamp_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe675"
+      },
+      "effects": [
+        {"op": "scale", "target": "palace_dome", "to": [1.14, 1.14, 1.14], "dur": 0.4, "ease": "bounce"},
+        {"op": "tint", "target": "palace_wall", "color": "#fff5e3", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "hall_lamp", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "show", "target": "hall_sofa", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "palace_group", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 1055,
+      "char": "厅",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点亮吊灯进大厅",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hall_lamp", "hall_sofa"],
+        "order": "any",
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "tint", "target": "lamp_crystal", "color": "#fff8c4", "glow": 1.4, "dur": 0.4},
+        {"op": "anim", "target": "hall_lamp", "loop": "sway", "amp": 5.0, "speed": 2.0},
+        {"op": "scale", "target": "hall_sofa", "to": [1.1, 1.1, 1.1], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hall_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "hall_sofa", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "palace_dome", "loop": "pulse", "amp": 0.1, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "hall_card", "style": "star"}
+    ]
+  }
+}

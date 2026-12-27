@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 139,
+  "title": "暖暖拥抱",
+  "letters": "搂抱怀和",
+  "backdrop": "room",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#d48c58",
+    "secondary": "#6b9bd1",
+    "accent": "#ffd569",
+    "ground": "#f2d6b3",
+    "sky": "#edd2bc"
+  },
+  "summary": "温馨沙发角搂拢暖毛衣臂、抱紧立体毛绒小熊、盖毯拥怀并翻书听故事。",
+  "stage": {
+    "nodes": [
+      {"id": "cozy_carpet", "shape": "box", "pos": [640, 520, -40], "size": [560, 24, 96], "bevel": 10, "mat": "gummy", "color": "$ground", "shadow": true},
+      {"id": "win_frame", "shape": "box", "pos": [648, 224, -56], "size": [140, 102, 12], "bevel": 4, "mat": "wood", "color": "#b87e52"},
+      {"id": "win_glass", "shape": "box", "parent": "win_frame", "pos": [0, 0, 6], "size": [120, 82, 6], "bevel": 2, "mat": "frost", "color": "#b8ddf5"},
+      {"id": "win_mullion", "shape": "box", "parent": "win_frame", "pos": [0, 0, 9], "size": [8, 84, 6], "bevel": 2, "mat": "wood", "color": "#c99062"},
+      {"id": "lamp_base", "shape": "cyl", "pos": [302, 514, -20], "size": [30, 34, 24], "mat": "wood", "color": "#8f5d38", "shadow": true},
+      {"id": "lamp_pole", "shape": "cyl", "parent": "lamp_base", "pos": [0, -134, 0], "size": [8, 10, 250], "mat": "wood", "color": "#b07648"},
+      {"id": "lamp_shade", "shape": "cone", "parent": "lamp_base", "pos": [0, -264, 0], "size": [44, 62], "mat": "gummy", "color": "#ffe1a3"},
+      {"id": "lamp_bulb", "shape": "oval", "parent": "lamp_base", "pos": [0, -234, 6], "size": [18, 16, 14], "mat": "glow", "color": "$accent"},
+      {"id": "sofa_back", "shape": "box", "pos": [648, 376, -26], "size": [464, 154, 28], "bevel": 12, "mat": "gummy", "color": "#d98276", "shadow": true},
+      {"id": "sofa_seat", "shape": "box", "parent": "sofa_back", "pos": [0, 74, 18], "size": [472, 62, 40], "bevel": 12, "mat": "gummy", "color": "#f7dac3"},
+      {"id": "sofa_arm_l", "shape": "box", "parent": "sofa_back", "pos": [-240, 44, 20], "size": [56, 114, 42], "bevel": 12, "mat": "gummy", "color": "#c96f66"},
+      {"id": "sofa_arm_r", "shape": "box", "parent": "sofa_back", "pos": [240, 44, 20], "size": [56, 114, 42], "bevel": 12, "mat": "gummy", "color": "#c96f66"},
+      {"id": "sofa_leg_l", "shape": "cyl", "parent": "sofa_back", "pos": [-222, 126, 14], "size": [13, 10, 46], "mat": "wood", "color": "#8f5b38"},
+      {"id": "sofa_leg_r", "shape": "cyl", "parent": "sofa_back", "pos": [222, 126, 14], "size": [13, 10, 46], "mat": "wood", "color": "#8f5b38"},
+      {"id": "sofa_cushion_bg", "shape": "box", "parent": "sofa_back", "pos": [-112, 10, 26], "size": [108, 86, 30], "bevel": 13, "mat": "gummy", "color": "#ffe394"},
+      {"id": "hug_arm", "shape": "group", "pos": [452, 396, 36], "rot": [0, 0, -36]},
+      {"id": "hug_arm_shoulder", "shape": "oval", "parent": "hug_arm", "pos": [-16, 6, -2], "size": [26, 24, 22], "mat": "gummy", "color": "#5f8dc4"},
+      {"id": "hug_arm_sleeve", "shape": "capsule", "parent": "hug_arm", "pos": [14, -12, 2], "size": [17, 74], "rot": [0, 0, 54], "mat": "gummy", "color": "$secondary"},
+      {"id": "hug_arm_cuff", "shape": "cyl", "parent": "hug_arm", "pos": [36, -28, 2], "size": [19.5, 19.5, 14], "rot": [0, 0, 54], "mat": "gummy", "color": "#fff7e8"},
+      {"id": "hug_arm_hand", "shape": "oval", "parent": "hug_arm", "pos": [48, -37, 3], "size": [15, 13, 13], "mat": "gummy", "color": "#ffd3b6"},
+      {"id": "hug_slot", "shape": "torus", "pos": [548, 390, 24], "size": [28, 40], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "teddy_bear", "shape": "group", "pos": [792, 388, 50], "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "teddy_bear", "pos": [0, 20, 0], "size": [34, 34, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_belly", "shape": "oval", "parent": "teddy_bear", "pos": [0, 22, 12], "size": [22, 22, 10], "mat": "gummy", "color": "#fce9cf"},
+      {"id": "bear_head", "shape": "oval", "parent": "teddy_bear", "pos": [0, -24, 2], "size": [32, 29, 20], "mat": "gummy", "color": "$primary", "face": "muzzle"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "teddy_bear", "pos": [-25, -47, 0], "size": [11, 11, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "teddy_bear", "pos": [25, -47, 0], "size": [11, 11, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_paw_l", "shape": "capsule", "parent": "teddy_bear", "pos": [-32, 16, 7], "size": [8, 30], "rot": [0, 0, 28], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_paw_r", "shape": "capsule", "parent": "teddy_bear", "pos": [32, 16, 7], "size": [8, 30], "rot": [0, 0, -28], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_heart", "shape": "heart", "parent": "teddy_bear", "pos": [0, 22, 20], "size": [10], "mat": "gummy", "color": "#f06474"},
+      {"id": "warm_blanket", "shape": "box", "pos": [765, 422, 68], "size": [94, 44, 12], "bevel": 5, "mat": "gummy", "color": "#f08d94", "visible": false, "shadow": true},
+      {"id": "heart_pillow", "shape": "heart", "pos": [406, 404, 52], "size": [28], "mat": "gummy", "color": "#f57888", "visible": false, "shadow": true},
+      {"id": "tale_book", "shape": "box", "pos": [786, 406, 56], "size": [80, 52, 10], "bevel": 4, "mat": "gummy", "color": "#fff8ea", "visible": false, "shadow": true},
+      {"id": "tale_hinge", "shape": "group", "parent": "tale_book", "pos": [-42, 0, 4]},
+      {"id": "tale_cover", "shape": "box", "parent": "tale_hinge", "pos": [42, 0, 5], "size": [84, 56, 8], "bevel": 3, "mat": "gummy", "color": "#5d99be"},
+      {"id": "story_star_1", "shape": "star", "pos": [515, 228, 104], "size": [22, 22, 7], "mat": "glow", "color": "#ffe578", "visible": false},
+      {"id": "story_star_2", "shape": "star", "pos": [645, 198, 104], "size": [24, 24, 7], "mat": "glow", "color": "#ffe578", "visible": false},
+      {"id": "story_star_3", "shape": "star", "pos": [775, 228, 104], "size": [22, 22, 7], "mat": "glow", "color": "#ffe578", "visible": false},
+      {"id": "story_illus", "shape": "card", "pos": [835, 295, 86], "size": [136, 102], "tex": "illus", "card": 559, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 556,
+      "char": "搂",
+      "voice": {"intro": "word_line", "hint": "line", "done": "soft"},
+      "cue": "搂住暖暖的抱枕",
+      "verb": "dial",
+      "goal": {
+        "node": "hug_arm",
+        "axis": "z",
+        "from_deg": -36,
+        "to_deg": 46,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "lamp_bulb", "prop": "glow", "to": 1.25}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "hug_arm", "to": [0, 0, 46], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hug_slot", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "lamp_bulb", "color": "#ffe07d", "glow": 1.25, "dur": 0.4},
+        {"op": "burst", "target": "hug_arm", "style": "heart"}
+      ]
+    },
+    {
+      "card": 557,
+      "char": "抱",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "抱紧小熊熊",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "teddy_bear", "to": "hug_slot", "snap_r": 105}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "teddy_bear", "to": [548, 384, 52], "arc": 52, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "hug_slot", "pop": true, "dur": 0.25},
+        {"op": "rotate", "target": "bear_paw_l", "to": [0, 0, -18], "dur": 0.3},
+        {"op": "rotate", "target": "bear_paw_r", "to": [0, 0, 18], "dur": 0.3},
+        {"op": "show", "target": "warm_blanket", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "heart_pillow", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "teddy_bear", "style": "heart"}
+      ]
+    },
+    {
+      "card": 558,
+      "char": "怀",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "盖好毯子抱进怀里",
+      "verb": "tap",
+      "goal": {
+        "targets": ["warm_blanket", "heart_pillow"],
+        "order": "any",
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "warm_blanket", "to": [552, 418, 72], "arc": 36, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "warm_blanket", "to": [1.34, 1.04, 1.0], "dur": 0.35},
+        {"op": "move", "target": "heart_pillow", "to": [468, 412, 64], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "tale_book", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "rotate", "target": "tale_hinge", "to": [0, -135, 0], "dur": 0.4, "delay": 0.18, "ease": "out"},
+        {"op": "show", "target": "story_star_1", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "story_star_2", "pop": true, "dur": 0.3, "delay": 0.24},
+        {"op": "show", "target": "story_star_3", "pop": true, "dur": 0.3, "delay": 0.32},
+        {"op": "burst", "target": "teddy_bear", "style": "heart"}
+      ]
+    },
+    {
+      "card": 559,
+      "char": "和",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "一起听故事",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["story_star_1", "story_star_2", "story_star_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#fff2a6"
+      },
+      "effects": [
+        {"op": "anim", "target": "teddy_bear", "loop": "sway", "amp": 5.0, "speed": 2.0},
+        {"op": "anim", "target": "story_star_2", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "show", "target": "story_illus", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "win_glass", "color": "#d4ecff", "glow": 0.45, "dur": 0.45},
+        {"op": "burst", "target": "story_illus", "style": "heart"},
+        {"op": "burst", "target": "tale_book", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bear_heart", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "teddy_bear", "style": "heart"}
+    ]
+  }
+}

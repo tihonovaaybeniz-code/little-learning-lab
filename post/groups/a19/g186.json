@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 186,
+  "title": "有人帮忙",
+  "letters": "警察叔护",
+  "backdrop": "land19",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#3f8de8",
+    "secondary": "#ff8c66",
+    "accent": "#ffd147",
+    "ground": "#778ba3",
+    "sky": "#eef6ff"
+  },
+  "summary": "点亮交通岗亭指挥台警察、转动三脚瞭望镜观察、划出热情挥手并推稳守护大盾。",
+  "stage": {
+    "nodes": [
+      {"id": "cross_road", "shape": "box", "pos": [640, 514, -18], "size": [638, 36, 126], "bevel": 10, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "curb_left", "shape": "box", "pos": [378, 496, -8], "size": [164, 34, 108], "bevel": 9, "mat": "wood", "color": "#dfb88a", "shadow": true},
+      {"id": "curb_right", "shape": "box", "pos": [872, 496, -8], "size": [216, 34, 108], "bevel": 9, "mat": "wood", "color": "#dfb88a", "shadow": true},
+      {"id": "podium_base", "shape": "cyl", "pos": [640, 490, -16], "size": [92, 104, 32], "mat": "wood", "color": "#d4945e", "shadow": true},
+      {"id": "podium_step", "shape": "cyl", "pos": [640, 466, -16], "size": [76, 84, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "booth_pillar_l", "shape": "cyl", "pos": [572, 345, -36], "size": [11, 13, 226], "mat": "wood", "color": "#637f9e"},
+      {"id": "booth_pillar_r", "shape": "cyl", "pos": [708, 345, -36], "size": [11, 13, 226], "mat": "wood", "color": "#637f9e"},
+      {"id": "booth_fence", "shape": "box", "pos": [640, 428, -34], "size": [146, 56, 16], "bevel": 6, "mat": "biscuit", "color": "#eef6ff"},
+      {"id": "canopy_eave", "shape": "box", "pos": [640, 224, -22], "size": [208, 22, 86], "bevel": 8, "mat": "biscuit", "color": "#f4f9ff"},
+      {"id": "canopy_top", "shape": "cone", "pos": [640, 188, -22], "size": [116, 52], "mat": "gummy", "color": "$primary"},
+      {"id": "canopy_star", "shape": "star", "pos": [640, 152, -8], "size": [20, 20, 12], "mat": "gold", "color": "$accent"},
+      {"id": "officer_rig", "shape": "group", "pos": [640, 394, 22], "shadow": true},
+      {"id": "officer_torso", "shape": "cyl", "parent": "officer_rig", "pos": [0, 22, 0], "size": [30, 38, 76], "mat": "gummy", "color": "$primary"},
+      {"id": "officer_belt", "shape": "cyl", "parent": "officer_rig", "pos": [0, 34, 0], "size": [36, 37, 12], "mat": "wood", "color": "#6b4730"},
+      {"id": "officer_shoulders", "shape": "box", "parent": "officer_rig", "pos": [0, -12, 2], "size": [62, 8, 22], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "officer_badge", "shape": "star", "parent": "officer_rig", "pos": [0, 10, 35], "size": [15, 15, 9], "mat": "gold", "color": "$accent"},
+      {"id": "officer_arm_l", "shape": "capsule", "parent": "officer_rig", "pos": [-38, 16, 6], "size": [10, 42], "rot": [0, 0, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "officer_head", "shape": "oval", "face": "smile", "parent": "officer_rig", "pos": [0, -38, 2], "size": [30, 28, 28], "mat": "gummy", "color": "#ffe0bd"},
+      {"id": "officer_cap", "shape": "cyl", "parent": "officer_rig", "pos": [0, -64, 4], "size": [34, 27, 20], "mat": "gummy", "color": "#2f68bd"},
+      {"id": "officer_visor", "shape": "box", "parent": "officer_rig", "pos": [0, -54, 18], "size": [48, 8, 18], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "officer_arm", "shape": "group", "parent": "officer_rig", "pos": [34, 4, 10], "rot": [0, 0, 24]},
+      {"id": "arm_sleeve", "shape": "capsule", "parent": "officer_arm", "pos": [14, 10, 0], "size": [10, 42], "rot": [0, 0, -52], "mat": "gummy", "color": "$primary"},
+      {"id": "wand_baton", "shape": "capsule", "parent": "officer_arm", "pos": [32, -8, 4], "size": [8, 46], "rot": [0, 0, -18], "mat": "glow", "color": "$secondary"},
+      {"id": "tripod_leg_l", "shape": "capsule", "pos": [360, 420, 12], "size": [8, 120], "rot": [0, 0, 16], "mat": "wood", "color": "#c9854c", "shadow": true},
+      {"id": "tripod_leg_r", "shape": "capsule", "pos": [396, 420, 12], "size": [8, 120], "rot": [0, 0, -16], "mat": "wood", "color": "#c9854c", "shadow": true},
+      {"id": "tripod_head", "shape": "cyl", "pos": [378, 356, 16], "size": [18, 22, 28], "mat": "gold", "color": "#e8b954"},
+      {"id": "watch_scope", "shape": "group", "pos": [378, 330, 26], "rot": [0, 0, -45]},
+      {"id": "scope_barrel", "shape": "cyl", "parent": "watch_scope", "pos": [0, 0, 0], "size": [18, 24, 96], "rot": [0, 0, 90], "mat": "gummy", "color": "#4db4e6"},
+      {"id": "scope_collar", "shape": "cyl", "parent": "watch_scope", "pos": [46, 0, 2], "size": [27, 25, 22], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "scope_glass", "shape": "oval", "parent": "watch_scope", "pos": [57, 0, 2], "size": [8, 21, 21], "mat": "frost", "color": "#c2eeff"},
+      {"id": "scan_beam", "shape": "cone", "pos": [498, 352, -8], "size": [42, 148], "rot": [0, 0, -65], "mat": "glow", "color": "#ffe68a", "visible": false},
+      {"id": "wave_arc_1", "shape": "oval", "pos": [748, 326, 54], "size": [21, 21, 14], "mat": "glow", "color": "#ffab73", "visible": false},
+      {"id": "wave_arc_2", "shape": "oval", "pos": [838, 262, 54], "size": [21, 21, 14], "mat": "glow", "color": "#ffab73", "visible": false},
+      {"id": "wave_arc_3", "shape": "oval", "pos": [930, 322, 54], "size": [21, 21, 14], "mat": "glow", "color": "#ffab73", "visible": false},
+      {"id": "shield_post", "shape": "cyl", "pos": [946, 434, 18], "size": [12, 16, 92], "mat": "wood", "color": "#c4824c", "shadow": true},
+      {"id": "shield_track", "shape": "box", "pos": [868, 474, 24], "size": [196, 12, 36], "bevel": 4, "mat": "gummy", "color": "$accent"},
+      {"id": "guard_shield", "shape": "group", "pos": [918, 434, 52], "visible": false, "shadow": true},
+      {"id": "shield_body", "shape": "box", "parent": "guard_shield", "pos": [0, 0, 0], "size": [96, 88, 24], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "shield_heart", "shape": "heart", "parent": "guard_shield", "pos": [0, 2, 18], "size": [22], "mat": "gold", "color": "$accent"},
+      {"id": "guard_pic", "shape": "card", "pos": [360, 200, 30], "size": [128, 96], "tex": "illus", "card": 747, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 744,
+      "char": "警",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点路口的警察",
+      "verb": "tap",
+      "goal": {
+        "targets": ["officer_rig"],
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "move", "target": "officer_rig", "to": [640, 393, 22], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "watch_scope", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "canopy_star", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "tint", "target": "officer_badge", "color": "#ffe26a", "glow": 1.2, "dur": 0.35},
+        {"op": "burst", "target": "officer_rig", "style": "star"}
+      ]
+    },
+    {
+      "card": 745,
+      "char": "察",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动镜筒观察",
+      "verb": "dial",
+      "goal": {
+        "node": "watch_scope",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 25,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "canopy_star", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "watch_scope", "to": [0, 0, 25], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "scan_beam", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "wave_arc_1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "wave_arc_2", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "wave_arc_3", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "watch_scope", "style": "spark"}
+      ]
+    },
+    {
+      "card": 746,
+      "char": "叔",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划让叔叔挥挥手",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_arc_1", "wave_arc_2", "wave_arc_3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffd147"
+      },
+      "effects": [
+        {"op": "rotate", "target": "officer_arm", "to": [0, 0, -35], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "officer_arm", "loop": "sway", "amp": 12.0, "speed": 4.2},
+        {"op": "tint", "target": "wand_baton", "color": "#ffd147", "glow": 1.25, "dur": 0.35},
+        {"op": "show", "target": "guard_shield", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "wave_arc_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 747,
+      "char": "护",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推稳守护大盾牌",
+      "verb": "slide",
+      "goal": {
+        "node": "guard_shield",
+        "axis": "left",
+        "dist": 158,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "officer_badge", "prop": "glow", "to": 1.4}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "guard_shield", "to": [760, 434, 52], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "guard_shield", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "guard_pic", "pop": true, "dur": 0.38, "delay": 0.08},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "guard_shield", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "shield_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "anim", "target": "officer_rig", "loop": "bob", "amp": 4.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "guard_pic", "style": "flower"}
+    ]
+  }
+}

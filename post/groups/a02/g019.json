@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 19,
+  "title": "小熊学我",
+  "letters": "坐站躺走",
+  "backdrop": "land02",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff7a88",
+    "secondary": "#a892f0",
+    "accent": "#ffd154",
+    "ground": "#e0ac74",
+    "sky": "#fff3cf"
+  },
+  "summary": "暖暖客厅木地板动作小剧场：毛绒小熊依次在紫椅坐好、身高尺前站起、小床躺下、踩脚印走路。",
+  "stage": {
+    "nodes": [
+      {"id": "play_floor", "shape": "box", "pos": [640, 496, -10], "size": [640, 28, 152], "bevel": 8, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "room_wall", "shape": "box", "pos": [640, 326, -78], "size": [616, 312, 18], "bevel": 7, "mat": "biscuit", "color": "#fcf0dc"},
+      {"id": "cozy_chair", "shape": "group", "pos": [388, 434, 14], "shadow": true},
+      {"id": "chair_seat", "shape": "box", "parent": "cozy_chair", "pos": [0, 0, 0], "size": [92, 18, 68], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "chair_back", "shape": "box", "parent": "cozy_chair", "pos": [-36, -42, -8], "size": [20, 86, 66], "bevel": 7, "mat": "gummy", "color": "#927be6"},
+      {"id": "chair_leg_l", "shape": "cyl", "parent": "cozy_chair", "pos": [-32, 28, 0], "size": [9, 9, 40], "mat": "wood", "color": "#b06c3c"},
+      {"id": "chair_leg_r", "shape": "cyl", "parent": "cozy_chair", "pos": [32, 28, 0], "size": [9, 9, 40], "mat": "wood", "color": "#b06c3c"},
+      {"id": "chair_cushion", "shape": "box", "pos": [388, 421, 18], "size": [68, 10, 54], "bevel": 4, "mat": "biscuit", "color": "#fff6e2"},
+      {"id": "stand_pad", "shape": "cyl", "pos": [628, 475, -18], "size": [54, 58, 14], "mat": "wood", "color": "#f0bc74", "shadow": true},
+      {"id": "ruler_post", "shape": "box", "pos": [672, 344, -36], "size": [22, 260, 16], "bevel": 5, "mat": "wood", "color": "#e09d58"},
+      {"id": "ruler_top", "shape": "star", "pos": [672, 202, -26], "size": [18, 18, 9], "mat": "gold", "color": "$accent"},
+      {"id": "ruler_arrow", "shape": "cone", "pos": [650, 386, -24], "size": [11, 24], "rot": [0, 0, -90], "mat": "gummy", "color": "$primary"},
+      {"id": "nap_cot", "shape": "group", "pos": [834, 444, 4], "shadow": true},
+      {"id": "cot_base", "shape": "box", "parent": "nap_cot", "pos": [0, 12, 0], "size": [196, 26, 82], "bevel": 9, "mat": "wood", "color": "#d69054"},
+      {"id": "cot_head", "shape": "box", "parent": "nap_cot", "pos": [-92, -14, 0], "size": [16, 62, 82], "bevel": 6, "mat": "wood", "color": "#c47c44"},
+      {"id": "cot_mattress", "shape": "box", "parent": "nap_cot", "pos": [6, -8, 4], "size": [180, 22, 74], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "cot_pillow", "shape": "oval", "parent": "nap_cot", "pos": [-60, -22, 10], "size": [24, 12, 20], "mat": "biscuit", "color": "#a5e0cf"},
+      {"id": "cot_blanket", "shape": "box", "parent": "nap_cot", "pos": [40, -12, 12], "size": [76, 16, 68], "bevel": 7, "mat": "biscuit", "color": "#ffb4be"},
+      {"id": "cot_foot_l", "shape": "cyl", "parent": "nap_cot", "pos": [-78, 30, 0], "size": [10, 10, 16], "mat": "wood", "color": "#a86432"},
+      {"id": "cot_foot_r", "shape": "cyl", "parent": "nap_cot", "pos": [78, 30, 0], "size": [10, 10, 16], "mat": "wood", "color": "#a86432"},
+      {"id": "hero_bear", "shape": "group", "pos": [516, 432, 34], "rot": [0, 0, 0], "shadow": true},
+      {"id": "hbear_body", "shape": "oval", "parent": "hero_bear", "pos": [0, 14, 0], "size": [26, 28, 24], "mat": "biscuit", "color": "#c97e46"},
+      {"id": "hbear_belly", "shape": "oval", "parent": "hero_bear", "pos": [0, 16, 18], "size": [15, 18, 9], "mat": "biscuit", "color": "#ffe6c2"},
+      {"id": "hbear_head", "shape": "oval", "face": "muzzle", "parent": "hero_bear", "pos": [0, -24, 4], "size": [25, 23, 23], "mat": "biscuit", "color": "#d48950"},
+      {"id": "hbear_ear_l", "shape": "oval", "parent": "hero_bear", "pos": [-19, -43, 0], "size": [9, 9, 7], "mat": "biscuit", "color": "#b3642e"},
+      {"id": "hbear_ear_r", "shape": "oval", "parent": "hero_bear", "pos": [19, -43, 0], "size": [9, 9, 7], "mat": "biscuit", "color": "#b3642e"},
+      {"id": "hbear_bow", "shape": "heart", "parent": "hero_bear", "pos": [0, -4, 22], "size": [9], "mat": "gummy", "color": "$primary"},
+      {"id": "hbear_arm_l", "shape": "capsule", "parent": "hero_bear", "pos": [-28, 10, 6], "size": [7, 26], "rot": [0, 0, 28], "mat": "biscuit", "color": "#bd7038"},
+      {"id": "hbear_arm_r", "shape": "capsule", "parent": "hero_bear", "pos": [28, 10, 6], "size": [7, 26], "rot": [0, 0, -28], "mat": "biscuit", "color": "#bd7038"},
+      {"id": "hbear_foot_l", "shape": "oval", "parent": "hero_bear", "pos": [-13, 42, 6], "size": [10, 8, 12], "mat": "biscuit", "color": "#b3642e"},
+      {"id": "hbear_foot_r", "shape": "oval", "parent": "hero_bear", "pos": [13, 42, 6], "size": [10, 8, 12], "mat": "biscuit", "color": "#b3642e"},
+      {"id": "step_p1", "shape": "oval", "pos": [420, 470, 50], "size": [24, 12, 10], "rot": [0, 0, -12], "mat": "gummy", "color": "#ff7e8a", "visible": false},
+      {"id": "step_p2", "shape": "oval", "pos": [550, 464, 50], "size": [24, 12, 10], "rot": [0, 0, 12], "mat": "gummy", "color": "#ffc947", "visible": false},
+      {"id": "step_p3", "shape": "oval", "pos": [680, 470, 50], "size": [24, 12, 10], "rot": [0, 0, -12], "mat": "gummy", "color": "#66d1a8", "visible": false},
+      {"id": "step_p4", "shape": "oval", "pos": [810, 464, 50], "size": [24, 12, 10], "rot": [0, 0, 12], "mat": "gummy", "color": "#6bb8ff", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [856, 232, -16], "size": [120, 90], "tex": "illus", "card": 79, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 76,
+      "char": "坐",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "抱小熊去小椅子上坐好",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "hero_bear", "to": "chair_cushion", "snap_r": 110, "drop_offset": [0, -35, 22]}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "hero_bear", "to": [388, 386, 40], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "hero_bear", "to": [1.04, 0.9, 1.0], "dur": 0.28, "ease": "bounce"},
+        {"op": "tint", "target": "chair_cushion", "glow": 0.55, "dur": 0.3},
+        {"op": "tint", "target": "stand_pad", "glow": 0.6, "dur": 0.35},
+        {"op": "burst", "target": "hero_bear", "style": "star"}
+      ]
+    },
+    {
+      "card": 77,
+      "char": "站",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉起小熊神气地站起来",
+      "verb": "slide",
+      "goal": {
+        "node": "hero_bear",
+        "axis": "up",
+        "dist": 100,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "hero_bear", "prop": "scale", "to": [0.96, 1.14, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "hero_bear", "to": [628, 412, 38], "arc": 38, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "hero_bear", "to": [1.0, 1.08, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "ruler_arrow", "to": [650, 358, -24], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "cot_pillow", "glow": 0.7, "dur": 0.35},
+        {"op": "burst", "target": "ruler_top", "style": "spark"}
+      ]
+    },
+    {
+      "card": 78,
+      "char": "躺",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一下让小熊躺到小床上",
+      "verb": "dial",
+      "goal": {
+        "node": "hero_bear",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -90,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "cot_pillow", "prop": "glow", "to": 1.25},
+          {"target": "cot_mattress", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "hero_bear", "to": [0, 0, -90], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "hero_bear", "to": [818, 404, 46], "arc": 36, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "hero_bear", "to": [0.96, 0.96, 1.0], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "step_p1", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "step_p2", "pop": true, "dur": 0.24, "delay": 0.06},
+        {"op": "show", "target": "step_p3", "pop": true, "dur": 0.24, "delay": 0.12},
+        {"op": "show", "target": "step_p4", "pop": true, "dur": 0.24, "delay": 0.18},
+        {"op": "burst", "target": "nap_cot", "style": "star"}
+      ]
+    },
+    {
+      "card": 79,
+      "char": "走",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "顺着脚印划，让小熊走路",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["step_p1", "step_p2", "step_p3", "step_p4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe066"
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "hero_bear", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "hero_bear", "to": [0, 0, 0], "dur": 0.26, "ease": "out"},
+        {"op": "move", "target": "hero_bear", "to": [560, 432, 38], "arc": 42, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "hero_bear", "to": [1.0, 1.0, 1.0], "dur": 0.26, "ease": "out"},
+        {"op": "anim", "target": "hero_bear", "loop": "sway", "amp": 12.0, "speed": 4.2},
+        {"op": "anim", "target": "ruler_top", "loop": "spin", "amp": 10.0, "speed": 2.4},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.36},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "hero_bear", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "hbear_bow", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

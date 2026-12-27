@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 27,
+  "group": 260,
+  "title": "国王的新衣",
+  "letters": "王皇冠袍",
+  "backdrop": "land27",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#d64958",
+    "secondary": "#3f6ec9",
+    "accent": "#f5c542",
+    "ground": "#b57449",
+    "sky": "#f7e2c6"
+  },
+  "summary": "穿衣镜前拉开帷幕见国王，送礼帽、转金轮变皇冠、划扣披长袍。",
+  "stage": {
+    "nodes": [
+      {"id": "stage_plinth", "shape": "box", "pos": [640, 532, -20], "size": [636, 40, 146], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "royal_carpet", "shape": "box", "pos": [640, 509, -8], "size": [586, 10, 118], "bevel": 4, "mat": "biscuit", "color": "#c93f4e"},
+      {"id": "mirror_frame", "shape": "group", "pos": [525, 344, -22]},
+      {"id": "mirror_outer", "shape": "box", "parent": "mirror_frame", "pos": [0, 0, -8], "size": [248, 286, 26], "bevel": 11, "mat": "gold", "color": "#e6b43c"},
+      {"id": "mirror_glass", "shape": "box", "parent": "mirror_frame", "pos": [0, 0, 8], "size": [204, 242, 8], "bevel": 3, "mat": "frost", "color": "#dff2ff"},
+      {"id": "mirror_leg_l", "shape": "cyl", "parent": "mirror_frame", "pos": [-98, 146, -4], "size": [14, 22, 32], "mat": "wood", "color": "#8c5234"},
+      {"id": "mirror_leg_r", "shape": "cyl", "parent": "mirror_frame", "pos": [98, 146, -4], "size": [14, 22, 32], "mat": "wood", "color": "#8c5234"},
+      {"id": "mirror_crest", "shape": "heart", "parent": "mirror_frame", "pos": [0, -158, 12], "size": [20], "mat": "gummy", "color": "$primary"},
+      {"id": "curtain_rod", "shape": "capsule", "pos": [525, 206, 18], "size": [6, 336], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "drape_curtain", "shape": "group", "pos": [525, 344, 14]},
+      {"id": "curtain_pleat_l", "shape": "cyl", "parent": "drape_curtain", "pos": [-54, 4, 0], "size": [56, 60, 270], "scale": [1.0, 1.0, 0.14], "mat": "biscuit", "color": "#c43647"},
+      {"id": "curtain_pleat_r", "shape": "cyl", "parent": "drape_curtain", "pos": [54, 4, 1], "size": [56, 60, 270], "scale": [1.0, 1.0, 0.14], "mat": "biscuit", "color": "#db4a5b"},
+      {"id": "curtain_ring_l", "shape": "torus", "parent": "drape_curtain", "pos": [-54, -138, 13], "size": [9, 15], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_ring_r", "shape": "torus", "parent": "drape_curtain", "pos": [54, -138, 13], "size": [9, 15], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_hem", "shape": "box", "parent": "drape_curtain", "pos": [0, 136, 12], "size": [226, 14, 14], "bevel": 5, "mat": "gold", "color": "#f2c144"},
+      {"id": "king_figure", "shape": "group", "pos": [525, 426, 24], "visible": false, "shadow": true},
+      {"id": "king_body", "shape": "cyl", "parent": "king_figure", "pos": [0, 32, 0], "size": [28, 42, 92], "scale": [1.0, 1.0, 0.55], "mat": "gummy", "color": "$secondary"},
+      {"id": "king_head", "shape": "oval", "face": "eyes", "parent": "king_figure", "pos": [0, -40, 4], "size": [32, 32, 22], "mat": "biscuit", "color": "#ffe0c4"},
+      {"id": "king_beard", "shape": "oval", "parent": "king_figure", "pos": [0, -22, 22], "size": [22, 13, 10], "mat": "biscuit", "color": "#fff6e8"},
+      {"id": "king_arm_l", "shape": "capsule", "parent": "king_figure", "pos": [-36, 16, 6], "size": [10, 40], "rot": [0, 0, 28], "mat": "gummy", "color": "$secondary"},
+      {"id": "king_arm_r", "shape": "capsule", "parent": "king_figure", "pos": [36, 16, 6], "size": [10, 40], "rot": [0, 0, -28], "mat": "gummy", "color": "$secondary"},
+      {"id": "stand_pillar", "shape": "cyl", "pos": [852, 452, 14], "size": [22, 48, 106], "mat": "wood", "color": "#b06e42", "shadow": true},
+      {"id": "stand_top", "shape": "cyl", "pos": [852, 402, 14], "size": [68, 62, 18], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "hat_slot", "shape": "torus", "pos": [525, 338, 52], "size": [10, 38], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "prince_hat", "shape": "group", "pos": [852, 369, 40], "shadow": true},
+      {"id": "hat_brim", "shape": "cyl", "parent": "prince_hat", "pos": [0, 18, 0], "size": [56, 58, 12], "mat": "gummy", "color": "#365eb5"},
+      {"id": "hat_top", "shape": "cyl", "parent": "prince_hat", "pos": [0, -10, 0], "size": [38, 34, 48], "mat": "gummy", "color": "#5288e3"},
+      {"id": "hat_band", "shape": "cyl", "parent": "prince_hat", "pos": [0, 8, 0], "size": [37, 36, 12], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_stand", "shape": "cyl", "pos": [718, 418, 28], "size": [12, 34, 174], "mat": "wood", "color": "#9e623d", "shadow": true},
+      {"id": "magic_wheel", "shape": "group", "pos": [718, 326, 38]},
+      {"id": "wheel_rim", "shape": "torus", "parent": "magic_wheel", "pos": [0, 0, 0], "size": [26, 42], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_star", "shape": "star", "parent": "magic_wheel", "pos": [0, 0, 10], "size": [26, 26, 12], "mat": "glow", "color": "#ffe678"},
+      {"id": "royal_crown", "shape": "group", "pos": [525, 340, 48], "visible": false},
+      {"id": "crown_ring", "shape": "cyl", "parent": "royal_crown", "pos": [0, 12, 0], "size": [38, 34, 22], "mat": "gold", "color": "$accent"},
+      {"id": "crown_tip_m", "shape": "cone", "parent": "royal_crown", "pos": [0, -14, 0], "size": [15, 36], "mat": "gold", "color": "#ffe26a"},
+      {"id": "crown_tip_l", "shape": "cone", "parent": "royal_crown", "pos": [-22, -8, 0], "size": [12, 28], "rot": [0, 0, -16], "mat": "gold", "color": "#f5c542"},
+      {"id": "crown_tip_r", "shape": "cone", "parent": "royal_crown", "pos": [22, -8, 0], "size": [12, 28], "rot": [0, 0, 16], "mat": "gold", "color": "#f5c542"},
+      {"id": "clasp_1", "shape": "star", "pos": [430, 404, 74], "size": [20, 20, 10], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "clasp_2", "shape": "star", "pos": [525, 456, 74], "size": [20, 20, 10], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "clasp_3", "shape": "star", "pos": [620, 404, 74], "size": [20, 20, 10], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "royal_robe", "shape": "cone", "pos": [525, 448, 6], "size": [70, 112], "scale": [1.0, 1.0, 0.2], "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [855, 226, 26], "size": [132, 99], "tex": "illus", "card": 1042, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1040,
+      "char": "王",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "拉开镜子前的红幕布",
+      "verb": "slide",
+      "goal": {
+        "node": "drape_curtain",
+        "axis": "left",
+        "dist": 132,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "mirror_crest", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "scale", "target": "drape_curtain", "to": [0.3, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "king_figure", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "hat_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "tint", "target": "mirror_glass", "color": "#fff7dc", "glow": 0.45, "dur": 0.4},
+        {"op": "burst", "target": "king_figure", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 1041,
+      "char": "皇",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "给国王戴上礼帽",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "prince_hat", "to": "hat_slot", "snap_r": 105}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "prince_hat", "to": [525, 338, 46], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "hat_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "wheel_star", "color": "#ffe86b", "glow": 1.0, "dur": 0.35},
+        {"op": "anim", "target": "magic_wheel", "loop": "pulse", "amp": 0.1, "speed": 2.4},
+        {"op": "burst", "target": "prince_hat", "style": "star"}
+      ]
+    },
+    {
+      "card": 1042,
+      "char": "冠",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转金轮变出皇冠",
+      "verb": "dial",
+      "goal": {
+        "node": "magic_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "prince_hat", "prop": "scale", "to": [1.22, 1.22, 1.22]},
+          {"target": "mirror_glass", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "magic_wheel", "to": [0, 0, 120], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "prince_hat", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "royal_crown", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "show", "target": "clasp_1", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "clasp_2", "pop": true, "dur": 0.3, "delay": 0.3},
+        {"op": "show", "target": "clasp_3", "pop": true, "dur": 0.3, "delay": 0.38},
+        {"op": "burst", "target": "royal_crown", "style": "star"}
+      ]
+    },
+    {
+      "card": 1043,
+      "char": "袍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划亮金扣披长袍",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["clasp_1", "clasp_2", "clasp_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe470"
+      },
+      "effects": [
+        {"op": "show", "target": "royal_robe", "pop": true, "dur": 0.45},
+        {"op": "anim", "target": "royal_crown", "loop": "bob", "amp": 4.0, "speed": 2.2},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "royal_robe", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "royal_robe", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "star"}
+    ]
+  }
+}

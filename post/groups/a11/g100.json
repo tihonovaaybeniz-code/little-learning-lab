@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 100,
+  "title": "柳条醒了",
+  "letters": "杨丝柔嫩",
+  "backdrop": "stream",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#58be76",
+    "secondary": "#66ddf0",
+    "accent": "#ffd059",
+    "ground": "#c78b56",
+    "sky": "#9ae870"
+  },
+  "summary": "河岸台地栽稳带篮小杨树、拉长垂柳丝线、拂过柔风摇曳并点醒枝头嫩芽。",
+  "stage": {
+    "nodes": [
+      {"id": "river_base", "shape": "box", "pos": [640, 518, -34], "size": [620, 32, 68], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stream_strip", "shape": "box", "pos": [704, 500, -22], "size": [256, 14, 52], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "stream_shimmer", "shape": "oval", "pos": [762, 492, 18], "size": [52, 10, 14], "mat": "frost", "color": "#d4faff", "visible": false},
+      {"id": "bank_l_wood", "shape": "box", "pos": [452, 490, -22], "size": [288, 34, 60], "bevel": 14, "mat": "wood", "color": "#ba7d49", "shadow": true},
+      {"id": "bank_l_grass_a", "shape": "oval", "pos": [370, 472, -6], "size": [84, 22, 24], "mat": "leaf", "color": "#6ed16b"},
+      {"id": "bank_l_grass_b", "shape": "oval", "pos": [516, 472, -18], "size": [92, 24, 24], "mat": "leaf", "color": "#55bd68"},
+      {"id": "bank_r_wood", "shape": "box", "pos": [876, 490, -22], "size": [164, 34, 60], "bevel": 14, "mat": "wood", "color": "#ba7d49", "shadow": true},
+      {"id": "bank_r_grass_a", "shape": "oval", "pos": [876, 470, -6], "size": [86, 26, 24], "mat": "leaf", "color": "#58c269"},
+      {"id": "pit_rim", "shape": "torus", "pos": [520, 474, 20], "size": [26, 40], "rot": [-72, 0, 0], "mat": "wood", "color": "#9e663d"},
+      {"id": "pit_hole", "shape": "oval", "pos": [520, 474, 22], "size": [28, 10, 12], "mat": "slot", "color": "#45281c"},
+      {"id": "poplar_tree", "shape": "group", "pos": [356, 392, 36], "shadow": true},
+      {"id": "poplar_basket", "shape": "cyl", "parent": "poplar_tree", "pos": [0, 52, 0], "size": [26, 20, 30], "mat": "wood", "color": "#d4985a"},
+      {"id": "poplar_soil", "shape": "oval", "parent": "poplar_tree", "pos": [0, 38, 2], "size": [24, 10, 16], "mat": "wood", "color": "#7a4d30"},
+      {"id": "poplar_trunk", "shape": "cyl", "parent": "poplar_tree", "pos": [0, 4, 0], "size": [8, 13, 74], "mat": "wood", "color": "#d9b384"},
+      {"id": "poplar_branch_l", "shape": "capsule", "parent": "poplar_tree", "pos": [-13, -16, 2], "size": [4, 28], "rot": [0, 0, -34], "mat": "wood", "color": "#cfa574"},
+      {"id": "poplar_branch_r", "shape": "capsule", "parent": "poplar_tree", "pos": [13, -14, 2], "size": [4, 28], "rot": [0, 0, 36], "mat": "wood", "color": "#cfa574"},
+      {"id": "poplar_crown_c", "shape": "oval", "parent": "poplar_tree", "pos": [0, -42, 4], "size": [26, 28, 18], "mat": "gummy", "color": "#86e074"},
+      {"id": "poplar_crown_l", "shape": "oval", "parent": "poplar_tree", "pos": [-22, -26, 0], "size": [22, 22, 16], "mat": "leaf", "color": "#58c46c"},
+      {"id": "poplar_crown_r", "shape": "oval", "parent": "poplar_tree", "pos": [22, -24, 0], "size": [22, 22, 16], "mat": "leaf", "color": "#6ad470"},
+      {"id": "willow_body", "shape": "group", "pos": [876, 376, -6], "shadow": true},
+      {"id": "willow_root_flare", "shape": "cone", "parent": "willow_body", "pos": [10, 82, 0], "size": [34, 48], "mat": "wood", "color": "#8a5433"},
+      {"id": "willow_trunk", "shape": "cyl", "parent": "willow_body", "pos": [2, 22, -2], "size": [16, 26, 134], "rot": [0, 0, -14], "mat": "wood", "color": "#9c623d"},
+      {"id": "willow_limb_l", "shape": "capsule", "parent": "willow_body", "pos": [-64, -58, 0], "size": [11, 126], "rot": [0, 0, -70], "mat": "wood", "color": "#ab6e45"},
+      {"id": "willow_canopy_r", "shape": "oval", "parent": "willow_body", "pos": [18, -88, -6], "size": [60, 40, 26], "mat": "leaf", "color": "#44aa60"},
+      {"id": "willow_canopy_m", "shape": "oval", "parent": "willow_body", "pos": [-44, -100, -2], "size": [66, 42, 26], "mat": "leaf", "color": "#57c26d"},
+      {"id": "willow_canopy_l", "shape": "oval", "parent": "willow_body", "pos": [-106, -84, 4], "size": [56, 38, 24], "mat": "leaf", "color": "#6ad173"},
+      {"id": "willow_canopy_hi", "shape": "oval", "parent": "willow_body", "pos": [-42, -114, 12], "size": [48, 24, 18], "mat": "gummy", "color": "#8ce27c"},
+      {"id": "willow_curtain", "shape": "group", "pos": [792, 330, 24]},
+      {"id": "silk_drape", "shape": "group", "parent": "willow_curtain", "pos": [0, 0, 0], "scale": [1.0, 0.46, 1.0]},
+      {"id": "silk_l", "shape": "capsule", "parent": "silk_drape", "pos": [-54, -62, -2], "size": [6, 126], "mat": "leaf", "color": "#7be082"},
+      {"id": "silk_m", "shape": "capsule", "parent": "silk_drape", "pos": [0, -64, 4], "size": [7, 130], "mat": "leaf", "color": "#5ed072"},
+      {"id": "silk_r", "shape": "capsule", "parent": "silk_drape", "pos": [54, -60, -2], "size": [6, 122], "mat": "leaf", "color": "#8ce884"},
+      {"id": "willow_pull_bead", "shape": "oval", "parent": "willow_curtain", "pos": [0, 6, 12], "size": [16, 16, 14], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "breeze_1", "shape": "oval", "pos": [640, 380, 62], "size": [26, 15, 12], "rot": [0, 0, -10], "mat": "glow", "color": "#d4f7ff", "visible": false},
+      {"id": "breeze_2", "shape": "oval", "pos": [755, 405, 66], "size": [28, 16, 12], "rot": [0, 0, 8], "mat": "glow", "color": "#c6f4ff", "visible": false},
+      {"id": "breeze_3", "shape": "oval", "pos": [865, 365, 62], "size": [26, 15, 12], "rot": [0, 0, -12], "mat": "glow", "color": "#d4f7ff", "visible": false},
+      {"id": "bud_1", "shape": "heart", "pos": [520, 346, 62], "size": [18], "rot": [0, 0, -12], "mat": "gummy", "color": "$sky", "visible": false},
+      {"id": "bud_2", "shape": "heart", "pos": [764, 306, 62], "size": [18], "rot": [0, 0, 10], "mat": "gummy", "color": "#a8ef72", "visible": false},
+      {"id": "bud_3", "shape": "heart", "pos": [850, 396, 62], "size": [18], "rot": [0, 0, -8], "mat": "gummy", "color": "$sky", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 400,
+      "char": "杨",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把杨树栽在河边",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "poplar_tree", "to": "pit_hole", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "poplar_tree", "to": [520, 424, 24], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "poplar_tree", "to": [1.12, 1.15, 1.12], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "poplar_basket", "pop": true, "dur": 0.24},
+        {"op": "hide", "target": "pit_hole", "pop": false, "dur": 0.24},
+        {"op": "show", "target": "willow_pull_bead", "pop": true, "dur": 0.34, "delay": 0.14},
+        {"op": "tint", "target": "willow_pull_bead", "color": "#ffe470", "glow": 0.85, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "poplar_tree", "style": "leaf"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 401,
+      "char": "丝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉长垂下来的柳丝",
+      "verb": "slide",
+      "goal": {
+        "node": "willow_curtain",
+        "axis": "down",
+        "dist": 114,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "silk_drape", "prop": "scale", "to": [1.0, 1.28, 1.0]},
+          {"target": "willow_pull_bead", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "willow_curtain", "to": [792, 444, 24], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "silk_drape", "to": [1.0, 1.28, 1.0], "dur": 0.32, "ease": "out"},
+        {"op": "hide", "target": "willow_pull_bead", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "stream_shimmer", "pop": true, "dur": 0.34},
+        {"op": "anim", "target": "stream_shimmer", "loop": "pulse", "amp": 0.14, "speed": 2.0},
+        {"op": "show", "target": "breeze_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "breeze_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "breeze_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "willow_curtain", "style": "spark"}
+      ]
+    },
+    {
+      "card": 402,
+      "char": "柔",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻轻划过柳丝",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["breeze_1", "breeze_2", "breeze_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "willow_curtain", "style": "leaf"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "willow_curtain", "loop": "sway", "amp": 6.5, "speed": 1.8},
+        {"op": "anim", "target": "poplar_tree", "loop": "sway", "amp": 4.0, "speed": 1.4},
+        {"op": "show", "target": "bud_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "bud_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "bud_3", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "willow_curtain", "style": "spark"}
+      ]
+    },
+    {
+      "card": 403,
+      "char": "嫩",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点醒树枝上的嫩芽",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bud_1", "bud_2", "bud_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "scale", "target": "bud_1", "to": [1.45, 1.45, 1.45], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "bud_2", "to": [1.45, 1.45, 1.45], "dur": 0.32, "delay": 0.08, "ease": "bounce"},
+        {"op": "scale", "target": "bud_3", "to": [1.45, 1.45, 1.45], "dur": 0.32, "delay": 0.16, "ease": "bounce"},
+        {"op": "anim", "target": "bud_1", "loop": "bob", "amp": 5.0, "speed": 2.2},
+        {"op": "burst", "target": "bud_2", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "willow_canopy_hi", "loop": "pulse", "amp": 0.07, "speed": 2.0},
+      {"op": "anim", "target": "bud_2", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "bud_3", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "burst", "target": "poplar_tree", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

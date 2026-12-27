@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 216,
+  "title": "值日帮手",
+  "letters": "板凳擦净",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#389167",
+    "secondary": "#7ce0ff",
+    "accent": "#ffcb47",
+    "ground": "#dfa268",
+    "sky": "#fff8e8"
+  },
+  "summary": "明亮值日教室横推黑板擦、放好圆润小木凳、擦掉清透桌水并点亮洁净星光。",
+  "stage": {
+    "nodes": [
+      {"id": "board_frame", "shape": "box", "pos": [640, 214, -64], "size": [548, 174, 22], "bevel": 9, "mat": "wood", "color": "#cc8449"},
+      {"id": "board_face", "shape": "box", "pos": [640, 214, -48], "size": [510, 140, 14], "bevel": 4, "mat": "biscuit", "color": "$primary"},
+      {"id": "chalk_ledge", "shape": "box", "pos": [640, 298, -36], "size": [532, 18, 36], "bevel": 6, "mat": "wood", "color": "#e29f60"},
+      {"id": "chalk_pink", "shape": "capsule", "pos": [520, 286, -24], "size": [4, 28], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ff9eb5"},
+      {"id": "chalk_yellow", "shape": "capsule", "pos": [568, 286, -24], "size": [4, 28], "rot": [0, 0, 90], "mat": "biscuit", "color": "#ffe47a"},
+      {"id": "chalk_mark_l", "shape": "box", "pos": [574, 206, -38], "size": [78, 6, 6], "rot": [0, 0, -5], "bevel": 2, "mat": "biscuit", "color": "#fffcf0"},
+      {"id": "chalk_mark_r", "shape": "box", "pos": [696, 226, -38], "size": [68, 6, 6], "rot": [0, 0, 4], "bevel": 2, "mat": "biscuit", "color": "#fff7d6"},
+      {"id": "board_flower", "shape": "heart", "pos": [640, 214, -24], "size": [26], "mat": "gummy", "color": "#f5687a", "visible": false},
+      {"id": "board_star", "shape": "star", "pos": [764, 200, -24], "size": [20, 20, 10], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "board_eraser", "shape": "group", "pos": [442, 218, 10]},
+      {"id": "eraser_felt", "shape": "box", "parent": "board_eraser", "pos": [0, 4, -4], "size": [76, 48, 16], "bevel": 7, "mat": "biscuit", "color": "#fff6e5"},
+      {"id": "eraser_wood", "shape": "box", "parent": "board_eraser", "pos": [0, -4, 8], "size": [66, 34, 18], "bevel": 7, "mat": "wood", "color": "#e6a35e"},
+      {"id": "eraser_grip", "shape": "capsule", "parent": "board_eraser", "pos": [0, -6, 18], "size": [7, 46], "rot": [0, 0, 90], "mat": "gummy", "color": "#f27862"},
+      {"id": "school_desk", "shape": "group", "pos": [692, 418, 0], "shadow": true},
+      {"id": "desk_top", "shape": "box", "parent": "school_desk", "pos": [0, -32, 0], "size": [352, 28, 102], "bevel": 10, "mat": "wood", "color": "$ground"},
+      {"id": "desk_drawer", "shape": "box", "parent": "school_desk", "pos": [0, -2, -6], "size": [298, 28, 76], "bevel": 8, "mat": "wood", "color": "#c48048"},
+      {"id": "drawer_knob", "shape": "oval", "parent": "school_desk", "pos": [0, -2, 34], "size": [11, 8, 8], "mat": "gold", "color": "$accent"},
+      {"id": "desk_leg_l", "shape": "capsule", "parent": "school_desk", "pos": [-138, 34, -8], "size": [11, 108], "mat": "wood", "color": "#ad6936"},
+      {"id": "desk_leg_r", "shape": "capsule", "parent": "school_desk", "pos": [138, 34, -8], "size": [11, 108], "mat": "wood", "color": "#ad6936"},
+      {"id": "desk_brace", "shape": "capsule", "parent": "school_desk", "pos": [0, 62, -24], "size": [6, 266], "rot": [0, 0, 90], "mat": "wood", "color": "#b97440"},
+      {"id": "stool_ring", "shape": "torus", "pos": [692, 488, 22], "size": [34, 48], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "wood_stool", "shape": "group", "pos": [388, 470, 42], "shadow": true},
+      {"id": "stool_seat", "shape": "cyl", "parent": "wood_stool", "pos": [0, -18, 0], "size": [48, 50, 18], "mat": "wood", "color": "#f2b974"},
+      {"id": "stool_cushion", "shape": "oval", "parent": "wood_stool", "pos": [0, -28, 0], "size": [40, 8, 40], "mat": "gummy", "color": "#ff917a"},
+      {"id": "stool_leg_l", "shape": "capsule", "parent": "wood_stool", "pos": [-26, 10, 0], "size": [10, 54], "rot": [0, 0, 8], "mat": "wood", "color": "#ba703c"},
+      {"id": "stool_leg_r", "shape": "capsule", "parent": "wood_stool", "pos": [26, 10, 0], "size": [10, 54], "rot": [0, 0, -8], "mat": "wood", "color": "#ba703c"},
+      {"id": "clean_sponge", "shape": "box", "pos": [838, 357, 46], "size": [56, 30, 24], "bevel": 10, "mat": "gummy", "color": "#ffe066", "visible": false},
+      {"id": "drop_1", "shape": "oval", "pos": [548, 364, 42], "size": [18, 12, 14], "mat": "frost", "color": "#8ce8ff"},
+      {"id": "drop_2", "shape": "oval", "pos": [632, 362, 46], "size": [21, 13, 15], "mat": "frost", "color": "$secondary"},
+      {"id": "drop_3", "shape": "oval", "pos": [716, 365, 40], "size": [17, 11, 13], "mat": "frost", "color": "#94ecff"},
+      {"id": "drop_4", "shape": "oval", "pos": [800, 363, 44], "size": [20, 12, 14], "mat": "frost", "color": "$secondary"},
+      {"id": "shine_1", "shape": "star", "pos": [572, 350, 66], "size": [20, 20, 10], "mat": "glow", "color": "#fff08a", "visible": false},
+      {"id": "shine_2", "shape": "star", "pos": [692, 334, 66], "size": [22, 22, 10], "mat": "glow", "color": "#fff08a", "visible": false},
+      {"id": "shine_3", "shape": "star", "pos": [812, 350, 66], "size": [20, 20, 10], "mat": "glow", "color": "#fff08a", "visible": false},
+      {"id": "duty_medal", "shape": "group", "pos": [692, 324, 78], "visible": false},
+      {"id": "medal_rim", "shape": "torus", "parent": "duty_medal", "pos": [0, 0, 0], "size": [24, 34], "mat": "gold", "color": "$accent"},
+      {"id": "medal_core", "shape": "heart", "parent": "duty_medal", "pos": [0, 0, 10], "size": [20], "mat": "gummy", "color": "#f5687a"},
+      {"id": "clean_pic", "shape": "card", "pos": [934, 214, 22], "size": [128, 96], "tex": "illus", "card": 867, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 864,
+      "char": "板",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推着黑板擦把黑板擦干净",
+      "verb": "slide",
+      "goal": {
+        "node": "board_eraser",
+        "axis": "right",
+        "dist": 340,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "chalk_mark_l", "prop": "scale", "to": [0.08, 0.08, 0.08]},
+          {"target": "chalk_mark_r", "prop": "scale", "to": [0.08, 0.08, 0.08]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "board_eraser", "to": [820, 261, -24], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "chalk_mark_l", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "chalk_mark_r", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "board_flower", "pop": true, "dur": 0.32, "delay": 0.1},
+        {"op": "show", "target": "board_star", "pop": true, "dur": 0.32, "delay": 0.18},
+        {"op": "show", "target": "stool_ring", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "board_flower", "style": "flower"}
+      ]
+    },
+    {
+      "card": 865,
+      "char": "凳",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "把小木凳放回桌下",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "wood_stool", "to": "stool_ring", "snap_r": 105}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "wood_stool", "to": [692, 470, 22], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "stool_ring", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "clean_sponge", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "burst", "target": "wood_stool", "style": "star"}
+      ]
+    },
+    {
+      "card": 866,
+      "char": "擦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "擦掉桌上的小水珠",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["drop_1", "drop_2", "drop_3", "drop_4"],
+        "order": "any",
+        "hit_r": 68,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "move", "target": "clean_sponge", "to": [548, 357, 46], "dur": 0.35, "ease": "in_out"},
+        {"op": "hide", "target": "clean_sponge", "pop": true, "dur": 0.22, "delay": 0.35},
+        {"op": "show", "target": "shine_1", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "shine_2", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "shine_3", "pop": true, "dur": 0.28, "delay": 0.26},
+        {"op": "burst", "target": "desk_top", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 867,
+      "char": "净",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮干净的小星星",
+      "verb": "tap",
+      "goal": {
+        "targets": ["shine_1", "shine_2", "shine_3"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "effects": [
+        {"op": "hide", "target": "shine_2", "pop": true, "dur": 0.22},
+        {"op": "tint", "target": "desk_top", "color": "#f5c584", "glow": 0.38, "dur": 0.45},
+        {"op": "show", "target": "duty_medal", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "duty_medal", "loop": "bob", "amp": 5.0, "speed": 2.2},
+        {"op": "show", "target": "clean_pic", "pop": true, "dur": 0.38, "delay": 0.14},
+        {"op": "burst", "target": "duty_medal", "style": "spark"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "shine_1", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+      {"op": "anim", "target": "shine_3", "loop": "pulse", "amp": 0.18, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "clean_pic", "style": "star"}
+    ]
+  }
+}

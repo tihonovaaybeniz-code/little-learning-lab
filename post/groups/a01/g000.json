@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 1,
+  "group": 0,
+  "title": "心愿邮局",
+  "letters": "一二三口",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f05c54",
+    "secondary": "#38c2b0",
+    "accent": "#ffbf38",
+    "ground": "#cf844b",
+    "sky": "#8fd8ff"
+  },
+  "summary": "邮局双扇晴空窗推开迎彩蝶翩飞花盆旁、稳固木架夹稳明信片、连平紧扣三板木桥并点开拱顶邮筒呈心愿信。",
+  "stage": {
+    "nodes": [
+      {"id": "win_frame_grp", "shape": "group", "pos": [426, 214, -46], "shadow": false},
+      {"id": "win_outer_frame", "shape": "box", "parent": "win_frame_grp", "pos": [0, 0, -18], "size": [294, 162, 24], "bevel": 8, "mat": "wood", "color": "#bf703d"},
+      {"id": "win_sill", "shape": "box", "parent": "win_frame_grp", "pos": [0, 84, 18], "size": [314, 18, 76], "bevel": 6, "mat": "wood", "color": "#e8af6e"},
+      {"id": "win_sky_bg", "shape": "box", "parent": "win_frame_grp", "pos": [0, 0, -7], "size": [268, 136, 6], "bevel": 2, "mat": "biscuit", "color": "$sky"},
+      {"id": "win_sun", "shape": "oval", "parent": "win_frame_grp", "pos": [-94, -36, 0], "size": [17, 17, 4], "mat": "glow", "color": "#ffe15e"},
+      {"id": "win_cloud", "shape": "oval", "parent": "win_frame_grp", "pos": [-22, -38, 1], "size": [28, 12, 4.5], "mat": "biscuit", "color": "#fffcf4"},
+      {"id": "win_fixed_pane", "shape": "box", "parent": "win_frame_grp", "pos": [66, 0, 14], "size": [134, 136, 7], "bevel": 3, "mat": "frost", "color": "#dff6ff"},
+      {"id": "win_sash", "shape": "group", "parent": "win_frame_grp", "pos": [-66, 0, 23]},
+      {"id": "sash_glass", "shape": "box", "parent": "win_sash", "pos": [0, 0, 0], "size": [134, 136, 7], "bevel": 3, "mat": "frost", "color": "#eaf9ff"},
+      {"id": "sash_knob", "shape": "capsule", "parent": "win_sash", "pos": [46, 0, 6], "size": [5, 24], "mat": "gold", "color": "$accent"},
+      {"id": "sill_pot", "shape": "cyl", "parent": "win_frame_grp", "pos": [-92, 62, 42], "size": [15, 11, 26], "mat": "gummy", "color": "#e27a4c"},
+      {"id": "sill_bloom", "shape": "star", "parent": "win_frame_grp", "pos": [-92, 43, 44], "size": [14, 14, 7], "mat": "gummy", "color": "#ffd84d"},
+      {"id": "butterfly", "shape": "group", "parent": "win_frame_grp", "pos": [-66, -6, 6], "rot": [0, 0, -10], "scale": [0.82, 0.82, 0.82]},
+      {"id": "bf_wing_l", "shape": "oval", "parent": "butterfly", "pos": [-16, -2, 0], "size": [23, 26, 3.5], "rot": [0, 14, -14], "mat": "gummy", "color": "#ff8ab8"},
+      {"id": "bf_wing_r", "shape": "oval", "parent": "butterfly", "pos": [16, -2, 0], "size": [23, 26, 3.5], "rot": [0, -14, 14], "mat": "gummy", "color": "#ff8ab8"},
+      {"id": "bf_body", "shape": "capsule", "parent": "butterfly", "pos": [0, 1, 3.5], "size": [3.6, 20], "mat": "gummy", "color": "#9c603e"},
+      {"id": "rack_stand", "shape": "group", "pos": [804, 326, -34], "shadow": false},
+      {"id": "rack_post_l", "shape": "cyl", "parent": "rack_stand", "pos": [-112, 0, 0], "size": [9, 11, 264], "mat": "wood", "color": "#b36c3c"},
+      {"id": "rack_post_r", "shape": "cyl", "parent": "rack_stand", "pos": [112, 0, 0], "size": [9, 11, 264], "mat": "wood", "color": "#b36c3c"},
+      {"id": "rack_bar", "shape": "capsule", "parent": "rack_stand", "pos": [0, -124, 4], "size": [7, 250], "rot": [0, 0, 90], "mat": "wood", "color": "#d48d52"},
+      {"id": "clip_one", "shape": "box", "parent": "rack_stand", "pos": [-56, -124, 22], "size": [34, 40, 18], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "letter_art", "shape": "card", "parent": "rack_stand", "pos": [0, -68, 10], "size": [132, 96], "rot": [0, 0, 9], "tex": "illus", "card": 0},
+      {"id": "clip_two", "shape": "box", "pos": [906, 433, 32], "size": [34, 42, 20], "bevel": 7, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "post_desk", "shape": "box", "pos": [630, 466, -16], "size": [634, 24, 118], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": false},
+      {"id": "desk_leg_l", "shape": "box", "pos": [356, 496, -14], "size": [30, 48, 74], "bevel": 6, "mat": "wood", "color": "#a86234", "shadow": true},
+      {"id": "desk_leg_r", "shape": "box", "pos": [904, 496, -14], "size": [30, 48, 74], "bevel": 6, "mat": "wood", "color": "#a86234", "shadow": true},
+      {"id": "stream_water", "shape": "box", "pos": [524, 448, 6], "size": [338, 12, 78], "bevel": 4, "mat": "frost", "color": "#44bee8", "shadow": false},
+      {"id": "bank_l", "shape": "oval", "pos": [356, 444, 12], "size": [44, 15, 40], "mat": "leaf", "color": "#58bd6c", "shadow": false},
+      {"id": "bank_r", "shape": "oval", "pos": [692, 445, 12], "size": [40, 13, 36], "mat": "leaf", "color": "#68c976", "shadow": false},
+      {"id": "plank_1", "shape": "box", "pos": [418, 429, 20], "size": [108, 15, 58], "bevel": 4, "rot": [0, 0, -13], "mat": "wood", "color": "#b87142", "shadow": false},
+      {"id": "plank_2", "shape": "box", "pos": [524, 424, 20], "size": [108, 15, 58], "bevel": 4, "rot": [0, 0, 11], "mat": "wood", "color": "#b87142", "shadow": false},
+      {"id": "plank_3", "shape": "box", "pos": [630, 429, 20], "size": [108, 15, 58], "bevel": 4, "rot": [0, 0, -13], "mat": "wood", "color": "#b87142", "shadow": false},
+      {"id": "mailbox", "shape": "group", "pos": [802, 410, 10], "shadow": false},
+      {"id": "mb_body", "shape": "box", "parent": "mailbox", "pos": [0, 7, 0], "size": [94, 74, 64], "bevel": 13, "mat": "gummy", "color": "$primary"},
+      {"id": "mb_dome", "shape": "cyl", "parent": "mailbox", "pos": [0, -30, 0], "size": [46, 46, 62], "rot": [90, 0, 0], "mat": "gummy", "color": "#e24d45"},
+      {"id": "mb_mouth_frame", "shape": "box", "parent": "mailbox", "pos": [0, 3, 33], "size": [66, 44, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "mb_mouth_slot", "shape": "box", "parent": "mailbox", "pos": [0, 3, 37], "size": [50, 30, 8], "bevel": 3, "mat": "slot", "color": "#3d1e20"},
+      {"id": "mb_mouth_flap", "shape": "box", "parent": "mailbox", "pos": [0, 3, 41], "size": [54, 34, 8], "bevel": 3, "mat": "biscuit", "color": "#fff3d6"},
+      {"id": "mb_flag", "shape": "box", "parent": "mailbox", "pos": [52, -3, 4], "size": [12, 36, 10], "bevel": 4, "rot": [0, 0, 78], "mat": "gold", "color": "$accent"},
+      {"id": "mb_wish_letter", "shape": "group", "parent": "mailbox", "pos": [0, 3, 41], "visible": false},
+      {"id": "mb_env", "shape": "box", "parent": "mb_wish_letter", "pos": [0, 0, 0], "size": [42, 26, 8], "bevel": 3, "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "mb_env_heart", "shape": "heart", "parent": "mb_wish_letter", "pos": [0, 0, 6], "size": [9], "mat": "gummy", "color": "$primary"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 0,
+      "char": "一",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开窗迎接一只蝴蝶",
+      "verb": "slide",
+      "goal": {
+        "node": "win_sash",
+        "axis": "right",
+        "dist": 132,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [{"target": "win_sun", "prop": "glow", "to": 1.35}]
+      },
+      "effects": [
+        {"op": "move", "target": "win_sash", "to": [66, 0, 23], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "butterfly", "to": [-52, 16, 54], "arc": 34, "dur": 0.52, "delay": 0.08, "ease": "out"},
+        {"op": "rotate", "target": "butterfly", "to": [0, 0, -16], "dur": 0.44, "delay": 0.1, "ease": "out"},
+        {"op": "scale", "target": "butterfly", "to": [1.08, 1.08, 1.08], "dur": 0.42, "delay": 0.1, "ease": "bounce"},
+        {"op": "tint", "target": "win_sun", "color": "#ffe978", "glow": 1.35, "dur": 0.35},
+        {"op": "anim", "target": "butterfly", "loop": "flutter", "amp": 6.0, "speed": 4.2, "delay": 0.54},
+        {"op": "burst", "target": "butterfly", "style": "flower", "delay": 0.24}
+      ]
+    },
+    {
+      "card": 1,
+      "char": "二",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pinned"},
+      "cue": "夹好第二个夹子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "clip_two", "to": [860, 202, -12], "snap_r": 100}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "clip_two", "to": [860, 202, -12], "arc": 44, "dur": 0.36, "ease": "bounce"},
+        {"op": "rotate", "target": "letter_art", "to": [0, 0, 0], "dur": 0.34, "ease": "bounce"},
+        {"op": "swap_tex", "target": "letter_art", "tex": "illus", "card": 1, "delay": 0.14},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "letter_art", "style": "heart", "delay": 0.2}
+      ]
+    },
+    {
+      "card": 2,
+      "char": "三",
+      "voice": {"intro": "word_line", "hint": "line", "done": "bridge"},
+      "cue": "连起三块木板搭桥",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["plank_1", "plank_2", "plank_3"],
+        "order": "seq",
+        "hit_r": 68,
+        "mark": "tint",
+        "mark_color": "#ffca45"
+      },
+      "effects": [
+        {"op": "move", "target": "plank_1", "to": [418, 434, 20], "dur": 0.26, "ease": "bounce"},
+        {"op": "rotate", "target": "plank_1", "to": [0, 0, 0], "dur": 0.26, "ease": "bounce"},
+        {"op": "move", "target": "plank_2", "to": [524, 434, 20], "dur": 0.26, "delay": 0.06, "ease": "bounce"},
+        {"op": "rotate", "target": "plank_2", "to": [0, 0, 0], "dur": 0.26, "delay": 0.06, "ease": "bounce"},
+        {"op": "move", "target": "plank_3", "to": [630, 434, 20], "dur": 0.26, "delay": 0.12, "ease": "bounce"},
+        {"op": "rotate", "target": "plank_3", "to": [0, 0, 0], "dur": 0.26, "delay": 0.12, "ease": "bounce"},
+        {"op": "rotate", "target": "mb_flag", "to": [0, 0, 0], "dur": 0.3, "delay": 0.16, "ease": "bounce"},
+        {"op": "tint", "target": "mb_mouth_frame", "color": "#ffe166", "glow": 0.95, "dur": 0.35, "delay": 0.16},
+        {"op": "burst", "target": "mb_body", "style": "star", "delay": 0.18}
+      ]
+    },
+    {
+      "card": 3,
+      "char": "口",
+      "voice": {"intro": "word_line", "hint": "line", "done": "mouth"},
+      "cue": "轻点邮筒让它开口",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mb_mouth_flap"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "mb_mouth_flap", "to": [0, -21, 45], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "mb_mouth_flap", "to": [1.0, 0.24, 1.0], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "mb_wish_letter", "pop": true, "dur": 0.34, "delay": 0.1},
+        {"op": "move", "target": "mb_wish_letter", "to": [0, 6, 50], "arc": 12, "dur": 0.36, "delay": 0.12, "ease": "bounce"},
+        {"op": "tint", "target": "mb_mouth_frame", "color": "#ffe675", "glow": 1.15, "dur": 0.35},
+        {"op": "burst", "target": "mb_wish_letter", "style": "heart", "delay": 0.18}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "complete",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "mb_wish_letter", "loop": "pulse", "amp": 0.1, "speed": 2.8},
+      {"op": "anim", "target": "sill_bloom", "loop": "sway", "amp": 6.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "mb_wish_letter", "style": "star"},
+      {"op": "burst", "target": "butterfly", "style": "flower", "delay": 0.16}
+    ]
+  }
+}

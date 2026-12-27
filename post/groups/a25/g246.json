@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 246,
+  "title": "小溪寻源",
+  "letters": "泉瀑潭溪",
+  "backdrop": "land25",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4ec5f4",
+    "secondary": "#c7b69f",
+    "accent": "#ffcf5c",
+    "ground": "#6fc677",
+    "sky": "#b8eeff"
+  },
+  "summary": "点开暖石泉眼涌清泉、转木闸流下瀑布、放水车荷叶入池潭并划通清溪。",
+  "stage": {
+    "nodes": [
+      {"id": "cliff_base", "shape": "box", "pos": [396, 444, -26], "size": [264, 132, 86], "bevel": 24, "mat": "biscuit", "color": "#c0ac92", "shadow": true},
+      {"id": "cliff_upper", "shape": "box", "pos": [384, 304, -24], "size": [244, 152, 78], "bevel": 26, "mat": "biscuit", "color": "#d4c3ab"},
+      {"id": "cliff_moss", "shape": "oval", "pos": [348, 224, -18], "size": [112, 26, 46], "mat": "leaf", "color": "#6ec972"},
+      {"id": "valley_floor", "shape": "box", "pos": [714, 488, -14], "size": [580, 44, 96], "bevel": 16, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "pine_tree", "shape": "group", "pos": [286, 186, -12]},
+      {"id": "pine_trunk", "shape": "cyl", "parent": "pine_tree", "pos": [0, 20, 0], "size": [8, 10, 34], "mat": "wood", "color": "#9e6238"},
+      {"id": "pine_low", "shape": "cone", "parent": "pine_tree", "pos": [0, -4, 0], "size": [32, 40], "mat": "leaf", "color": "#4da862"},
+      {"id": "pine_top", "shape": "cone", "parent": "pine_tree", "pos": [0, -28, 0], "size": [22, 32], "mat": "leaf", "color": "#66c274"},
+      {"id": "spring_basin", "shape": "cyl", "pos": [388, 232, 12], "size": [44, 48, 22], "mat": "biscuit", "color": "#b4a189"},
+      {"id": "spring_pool", "shape": "cyl", "pos": [388, 222, 12], "size": [36, 36, 8], "mat": "glow", "color": "#7ce4ff"},
+      {"id": "moss_rock", "shape": "group", "pos": [388, 212, 22]},
+      {"id": "moss_stone", "shape": "oval", "parent": "moss_rock", "pos": [0, 2, 0], "size": [34, 24, 26], "mat": "biscuit", "color": "#928b7c"},
+      {"id": "moss_cap", "shape": "oval", "parent": "moss_rock", "pos": [-6, -10, 6], "size": [24, 12, 18], "mat": "leaf", "color": "#5ec468"},
+      {"id": "spring_jet", "shape": "group", "pos": [388, 198, 24], "visible": false},
+      {"id": "spring_drop_1", "shape": "oval", "parent": "spring_jet", "pos": [0, -10, 4], "size": [18, 26, 18], "mat": "frost", "color": "#8ee6ff"},
+      {"id": "spring_drop_2", "shape": "oval", "parent": "spring_jet", "pos": [22, -2, 6], "size": [14, 18, 14], "mat": "glow", "color": "#ccf7ff"},
+      {"id": "sluice_mount", "shape": "box", "pos": [484, 274, 14], "size": [48, 44, 38], "bevel": 8, "mat": "wood", "color": "#b06e3c"},
+      {"id": "sluice_gate", "shape": "group", "pos": [484, 274, 26], "rot": [0, 0, -40]},
+      {"id": "sluice_chute", "shape": "box", "parent": "sluice_gate", "pos": [30, 0, -4], "size": [84, 20, 26], "bevel": 5, "mat": "wood", "color": "#d48d4e"},
+      {"id": "gate_knob", "shape": "cyl", "parent": "sluice_gate", "pos": [0, 0, 12], "size": [22, 22, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "gate_arm", "shape": "capsule", "parent": "sluice_gate", "pos": [0, -24, 18], "size": [8, 44], "mat": "gummy", "color": "#f27858"},
+      {"id": "waterfall_col", "shape": "box", "pos": [556, 378, 12], "size": [44, 158, 18], "bevel": 7, "mat": "frost", "color": "#8ce8ff", "visible": false},
+      {"id": "mist_spray", "shape": "oval", "pos": [556, 454, 22], "size": [54, 22, 22], "mat": "glow", "color": "#e6fbff", "visible": false},
+      {"id": "pond_rim", "shape": "cyl", "pos": [590, 464, 6], "size": [92, 98, 18], "scale": [1.0, 1.0, 0.65], "mat": "biscuit", "color": "#c9bba6"},
+      {"id": "pond_water", "shape": "cyl", "pos": [590, 456, 8], "size": [80, 80, 8], "scale": [0.68, 1.0, 0.56], "mat": "frost", "color": "#5ed6f7"},
+      {"id": "pond_slot", "shape": "cyl", "pos": [548, 452, 26], "size": [26, 26, 4], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "lotus_slot", "shape": "cyl", "pos": [636, 456, 28], "size": [24, 24, 4], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "waterwheel", "shape": "group", "pos": [334, 450, 48], "shadow": true},
+      {"id": "wheel_rim", "shape": "torus", "parent": "waterwheel", "pos": [0, 0, 0], "size": [26, 36], "rot": [90, 0, 0], "mat": "wood", "color": "#d18a49"},
+      {"id": "wheel_hub", "shape": "cyl", "parent": "waterwheel", "pos": [0, 0, 0], "size": [13, 13, 20], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_bar_a", "shape": "box", "parent": "waterwheel", "pos": [0, 0, 0], "size": [70, 11, 14], "bevel": 3, "mat": "wood", "color": "#b56e35"},
+      {"id": "wheel_bar_b", "shape": "box", "parent": "waterwheel", "pos": [0, 0, 0], "size": [11, 70, 14], "bevel": 3, "mat": "wood", "color": "#b56e35"},
+      {"id": "lotus_pad", "shape": "group", "pos": [442, 460, 46], "shadow": true},
+      {"id": "lotus_leaf", "shape": "cyl", "parent": "lotus_pad", "pos": [0, 6, 0], "size": [34, 32, 10], "mat": "leaf", "color": "#55bf72"},
+      {"id": "lotus_bloom", "shape": "oval", "parent": "lotus_pad", "pos": [0, -8, 4], "size": [18, 16, 18], "mat": "gummy", "color": "#ff9eb8"},
+      {"id": "creek_s1", "shape": "oval", "pos": [718, 462, 24], "size": [24, 14, 18], "mat": "biscuit", "color": "#cfc4b2"},
+      {"id": "creek_s2", "shape": "oval", "pos": [802, 454, 16], "size": [24, 14, 18], "mat": "biscuit", "color": "#c7bca9"},
+      {"id": "creek_s3", "shape": "oval", "pos": [886, 462, 24], "size": [24, 14, 18], "mat": "biscuit", "color": "#cfc4b2"},
+      {"id": "creek_s4", "shape": "oval", "pos": [970, 454, 16], "size": [24, 14, 18], "mat": "biscuit", "color": "#c7bca9"},
+      {"id": "creek_water", "shape": "box", "pos": [842, 460, 14], "size": [304, 14, 42], "bevel": 6, "mat": "frost", "color": "#5edcff", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [864, 224, 44], "size": [132, 99], "tex": "illus", "card": 987, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 984,
+      "char": "泉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "点开石缝涌出泉水",
+      "verb": "tap",
+      "goal": {
+        "targets": ["moss_rock"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "burst", "target": "moss_rock", "style": "bubble"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "moss_rock", "to": [318, 224, 26], "arc": 36, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "moss_rock", "to": [0, 0, -40], "dur": 0.35},
+        {"op": "show", "target": "spring_jet", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "spring_jet", "loop": "bob", "amp": 7.0, "speed": 3.6},
+        {"op": "tint", "target": "gate_knob", "color": "#5ad7ff", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "spring_jet", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 985,
+      "char": "瀑",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转动水闸流下瀑布",
+      "verb": "dial",
+      "goal": {
+        "node": "sluice_gate",
+        "axis": "z",
+        "from_deg": -40,
+        "to_deg": 22,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "pond_water", "prop": "scale", "to": [1.0, 1.0, 0.62]},
+          {"target": "spring_pool", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sluice_gate", "to": [0, 0, 22], "dur": 0.3},
+        {"op": "show", "target": "waterfall_col", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "pond_water", "to": [1.0, 1.0, 0.62], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "mist_spray", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "anim", "target": "mist_spray", "loop": "pulse", "amp": 0.14, "speed": 3.4},
+        {"op": "show", "target": "pond_slot", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "lotus_slot", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "burst", "target": "mist_spray", "style": "drop"}
+      ]
+    },
+    {
+      "card": 986,
+      "char": "潭",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "把水车放到水潭里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "waterwheel", "to": "pond_slot", "snap_r": 102, "drop_offset": [0, -18, 8]},
+          {"node": "lotus_pad", "to": "lotus_slot", "snap_r": 102, "drop_offset": [0, -6, 8]}
+        ],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "waterwheel", "to": [548, 434, 34], "arc": 44, "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "lotus_pad", "to": [636, 450, 36], "arc": 38, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "pond_slot", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "lotus_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "waterwheel", "loop": "spin", "amp": 20.0, "speed": 2.2},
+        {"op": "anim", "target": "lotus_pad", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "tint", "target": "creek_s1", "color": "#78d9f5", "glow": 0.5, "dur": 0.35},
+        {"op": "burst", "target": "waterwheel", "style": "drop"}
+      ]
+    },
+    {
+      "card": 987,
+      "char": "溪",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "划一划，让小溪流向远方",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["creek_s1", "creek_s2", "creek_s3", "creek_s4"],
+        "order": "seq",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#6ce0ff"
+      },
+      "effects": [
+        {"op": "show", "target": "creek_water", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "creek_water", "loop": "pulse", "amp": 0.05, "speed": 2.6},
+        {"op": "scale", "target": "creek_s4", "to": [1.24, 1.24, 1.24], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.18},
+        {"op": "burst", "target": "creek_s4", "style": "drop"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "spring_jet", "loop": "bob", "amp": 9.0, "speed": 4.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "spark"}
+    ]
+  }
+}

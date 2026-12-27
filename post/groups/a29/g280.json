@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "area": 29,
+  "group": 280,
+  "title": "小演员",
+  "letters": "玲珑肩膀",
+  "backdrop": "land29",
+  "mood": "cool",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f28db2",
+    "secondary": "#5b6bc0",
+    "accent": "#ffd15c",
+    "ground": "#b57548",
+    "sky": "#38437a"
+  },
+  "summary": "星光木偶戏台拉开奶油推拉门迎出玲珑仙子，划响铃铛挂上肩膀并展开双翅起舞。",
+  "stage": {
+    "nodes": [
+      {"id": "stage_frame", "shape": "group", "pos": [640, 340, 0]},
+      {"id": "box_pedestal", "shape": "box", "parent": "stage_frame", "pos": [0, 174, -18], "size": [584, 58, 126], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pedestal_lip", "shape": "box", "parent": "stage_frame", "pos": [0, 140, -10], "size": [540, 16, 112], "bevel": 6, "mat": "biscuit", "color": "#f7e0bd"},
+      {"id": "box_back", "shape": "box", "parent": "stage_frame", "pos": [0, -14, -72], "size": [472, 296, 22], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "pillar_l", "shape": "cyl", "parent": "stage_frame", "pos": [-232, -8, -28], "size": [17, 21, 286], "mat": "wood", "color": "#d9965f"},
+      {"id": "pillar_r", "shape": "cyl", "parent": "stage_frame", "pos": [232, -8, -28], "size": [17, 21, 286], "mat": "wood", "color": "#d9965f"},
+      {"id": "box_cornice", "shape": "box", "parent": "stage_frame", "pos": [0, -162, -26], "size": [518, 28, 54], "bevel": 9, "mat": "wood", "color": "#c9814d"},
+      {"id": "cap_l", "shape": "star", "parent": "stage_frame", "pos": [-232, -184, -18], "size": [16, 16, 9], "mat": "gold", "color": "$accent"},
+      {"id": "cap_r", "shape": "star", "parent": "stage_frame", "pos": [232, -184, -18], "size": [16, 16, 9], "mat": "gold", "color": "$accent"},
+      {"id": "crest_star", "shape": "star", "parent": "stage_frame", "pos": [0, -186, -12], "size": [26, 26, 12], "mat": "glow", "color": "$accent"},
+      {"id": "lamp_l", "shape": "oval", "parent": "stage_frame", "pos": [-192, 122, 34], "size": [15, 19, 15], "mat": "glow", "color": "#ffe184"},
+      {"id": "lamp_r", "shape": "oval", "parent": "stage_frame", "pos": [192, 122, 34], "size": [15, 19, 15], "mat": "glow", "color": "#ffe184"},
+
+      {"id": "stage_disc", "shape": "cyl", "pos": [640, 466, 8], "size": [140, 150, 20], "mat": "gummy", "color": "#f5b5ce", "shadow": true},
+
+      {"id": "box_door", "shape": "group", "pos": [640, 338, 48], "shadow": true},
+      {"id": "door_frame", "shape": "box", "parent": "box_door", "pos": [0, 0, 0], "size": [228, 240, 18], "bevel": 7, "mat": "wood", "color": "#d69058"},
+      {"id": "door_panel", "shape": "box", "parent": "box_door", "pos": [0, 0, 6], "size": [194, 206, 12], "bevel": 5, "mat": "biscuit", "color": "#fff3de"},
+      {"id": "door_handle", "shape": "torus", "parent": "box_door", "pos": [-68, 0, 16], "size": [9, 17], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "door_gem", "shape": "heart", "parent": "box_door", "pos": [6, -6, 16], "size": [28], "mat": "glow", "color": "$primary"},
+
+      {"id": "fairy_rig", "shape": "group", "pos": [640, 386, 22], "visible": false, "shadow": true},
+      {"id": "fairy_skirt", "shape": "cone", "parent": "fairy_rig", "pos": [0, 34, 0], "size": [42, 78], "mat": "gummy", "color": "$primary"},
+      {"id": "fairy_waist", "shape": "torus", "parent": "fairy_rig", "pos": [0, -1, 2], "size": [14, 22], "rot": [75, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "fairy_bodice", "shape": "oval", "parent": "fairy_rig", "pos": [0, -15, 2], "size": [20, 22, 18], "mat": "gummy", "color": "#ffbdd6"},
+      {"id": "fairy_hair", "shape": "oval", "parent": "fairy_rig", "pos": [0, -48, -6], "size": [27, 25, 22], "mat": "gummy", "color": "#7b52a1"},
+      {"id": "fairy_head", "shape": "oval", "face": "smile", "parent": "fairy_rig", "pos": [0, -44, 6], "size": [23, 23, 22], "mat": "biscuit", "color": "#ffe5d1"},
+      {"id": "fairy_crown", "shape": "star", "parent": "fairy_rig", "pos": [0, -76, 6], "size": [13, 13, 8], "mat": "gold", "color": "$accent"},
+
+      {"id": "wing_l_pivot", "shape": "group", "parent": "fairy_rig", "pos": [-18, -16, -8], "rot": [0, 0, -58], "scale": [0.76, 0.76, 0.8]},
+      {"id": "wing_l_upper", "shape": "oval", "parent": "wing_l_pivot", "pos": [-28, -12, 0], "size": [34, 22, 6], "rot": [0, 0, 22], "mat": "frost", "color": "#b8e8ff"},
+      {"id": "wing_l_lower", "shape": "oval", "parent": "wing_l_pivot", "pos": [-22, 14, -2], "size": [24, 18, 5], "rot": [0, 0, -18], "mat": "gummy", "color": "#ffd4ea"},
+
+      {"id": "wing_r_pivot", "shape": "group", "parent": "fairy_rig", "pos": [18, -16, -8], "rot": [0, 0, 58], "scale": [0.76, 0.76, 0.8]},
+      {"id": "wing_r_upper", "shape": "oval", "parent": "wing_r_pivot", "pos": [28, -12, 0], "size": [34, 22, 6], "rot": [0, 0, -22], "mat": "frost", "color": "#b8e8ff"},
+      {"id": "wing_r_lower", "shape": "oval", "parent": "wing_r_pivot", "pos": [22, 14, -2], "size": [24, 18, 5], "rot": [0, 0, 18], "mat": "gummy", "color": "#ffd4ea"},
+
+      {"id": "bell_rack", "shape": "group", "pos": [640, 226, -12], "visible": false},
+      {"id": "bell_bar", "shape": "capsule", "parent": "bell_rack", "pos": [0, -16, 0], "size": [6, 468], "rot": [0, 0, 90], "mat": "gold", "color": "#e8b85a"},
+      {"id": "bell_1", "shape": "cone", "parent": "bell_rack", "pos": [-130, 0, 0], "size": [20, 34], "mat": "gold", "color": "$accent"},
+      {"id": "bell_2", "shape": "cone", "parent": "bell_rack", "pos": [0, 0, 0], "size": [22, 36], "mat": "gold", "color": "#ffe28a"},
+      {"id": "bell_3", "shape": "cone", "parent": "bell_rack", "pos": [130, 0, 0], "size": [20, 34], "mat": "gold", "color": "$accent"},
+
+      {"id": "bell_charm", "shape": "group", "pos": [524, 444, 48], "visible": false},
+      {"id": "charm_bell_a", "shape": "cone", "parent": "bell_charm", "pos": [-12, 6, 0], "size": [13, 22], "mat": "gold", "color": "$accent"},
+      {"id": "charm_bell_b", "shape": "cone", "parent": "bell_charm", "pos": [12, 6, 0], "size": [13, 22], "mat": "gold", "color": "#ffe48c"},
+      {"id": "charm_ribbon", "shape": "oval", "parent": "bell_charm", "pos": [0, -8, 4], "size": [18, 9, 8], "mat": "gummy", "color": "$primary"},
+
+      {"id": "shoulder_slot", "shape": "torus", "pos": [616, 366, 44], "size": [10, 24], "rot": [0, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "fairy_halo", "shape": "torus", "pos": [640, 332, -4], "size": [68, 82], "rot": [0, 0, 0], "mat": "glow", "color": "#ffe894", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1120,
+      "char": "玲",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开星光舞台盒",
+      "verb": "slide",
+      "goal": {
+        "node": "box_door",
+        "axis": "right",
+        "dist": 196,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "crest_star", "prop": "glow", "to": 1.3},
+          {"target": "box_door", "prop": "scale", "to": [0.34, 0.94, 0.9]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "box_door", "to": [836, 338, -8], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "box_door", "to": [0.34, 0.94, 0.9], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "fairy_rig", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "bell_rack", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "fairy_rig", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 1121,
+      "char": "珑",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划响玲珑小铃铛",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bell_1", "bell_2", "bell_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#fff099"
+      },
+      "effects": [
+        {"op": "anim", "target": "bell_rack", "loop": "sway", "amp": 7.0, "speed": 3.6},
+        {"op": "show", "target": "bell_charm", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "shoulder_slot", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "burst", "target": "bell_2", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1122,
+      "char": "肩",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把铃铛挂上肩膀",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bell_charm", "to": "shoulder_slot", "snap_r": 100}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bell_charm", "to": [616, 366, 46], "arc": 60, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "shoulder_slot", "pop": true, "dur": 0.25},
+        {"op": "rotate", "target": "stage_disc", "by": [0, 60, 0], "dur": 0.45, "ease": "out"},
+        {"op": "tint", "target": "fairy_skirt", "color": "#ffa3c4", "glow": 0.42, "dur": 0.35},
+        {"op": "burst", "target": "bell_charm", "style": "star"}
+      ]
+    },
+    {
+      "card": 1123,
+      "char": "膀",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "展开仙子的小翅膀",
+      "verb": "dial",
+      "goal": {
+        "node": "wing_r_pivot",
+        "axis": "z",
+        "from_deg": 58,
+        "to_deg": -12,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "wing_l_pivot", "prop": "rotate", "to": [0, 0, 12]},
+          {"target": "wing_r_pivot", "prop": "scale", "to": [1.32, 1.32, 1.15]},
+          {"target": "wing_l_pivot", "prop": "scale", "to": [1.32, 1.32, 1.15]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wing_r_pivot", "to": [0, 0, -12], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "wing_l_pivot", "to": [0, 0, 12], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "fairy_rig", "to": [640, 344, 34], "arc": 24, "dur": 0.5, "ease": "out"},
+        {"op": "move", "target": "bell_charm", "to": [616, 324, 58], "arc": 24, "dur": 0.5, "ease": "out"},
+        {"op": "show", "target": "fairy_halo", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "fairy_rig", "loop": "flutter", "amp": 8.0, "speed": 3.2},
+        {"op": "burst", "target": "fairy_rig", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "fairy_halo", "loop": "spin", "amp": 12.0, "speed": 1.6},
+      {"op": "anim", "target": "bell_charm", "loop": "flutter", "amp": 8.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "crest_star", "style": "flower"}
+    ]
+  }
+}

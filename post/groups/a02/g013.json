@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 13,
+  "title": "泡泡飞啦",
+  "letters": "毛巾刷洗",
+  "backdrop": "land02",
+  "mood": "cool",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#5cc7d6",
+    "secondary": "#f59b6e",
+    "accent": "#ffe066",
+    "ground": "#d9b48c",
+    "sky": "#eaf8fc"
+  },
+  "summary": "奶油暖屋盥洗台：抚顺柔绒坐姿小熊、拿下墙托毛巾、推刷搓出皂沫再拧阀冒出彩泡。",
+  "stage": {
+    "nodes": [
+      {"id": "tile_wall", "shape": "box", "pos": [640, 316, -62], "size": [620, 312, 22], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "vanity_top", "shape": "box", "pos": [640, 494, -4], "size": [634, 96, 138], "bevel": 18, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "mirror_rim", "shape": "torus", "pos": [662, 224, -38], "size": [66, 78], "rot": [90, 0, 0], "mat": "wood", "color": "#d4975e"},
+      {"id": "mirror_glass", "shape": "oval", "pos": [662, 224, -46], "size": [68, 68, 8], "mat": "frost", "color": "#cbeeff"},
+      {"id": "plush_bear", "shape": "group", "pos": [408, 382, 18], "shadow": true},
+      {"id": "bear_wool_trunk", "shape": "oval", "parent": "plush_bear", "pos": [0, 26, 0], "size": [48, 42, 28], "mat": "biscuit", "color": "#e69b6c"},
+      {"id": "bear_wool_belly", "shape": "oval", "parent": "plush_bear", "pos": [0, 28, 22], "size": [26, 23, 9], "mat": "biscuit", "color": "#fff0d8"},
+      {"id": "bear_wool_head", "shape": "oval", "face": "muzzle", "parent": "plush_bear", "pos": [0, -28, 4], "size": [38, 34, 28], "mat": "biscuit", "color": "#f0aa7c"},
+      {"id": "bear_wool_ear_l", "shape": "oval", "parent": "plush_bear", "pos": [-30, -54, 2], "size": [14, 14, 10], "mat": "biscuit", "color": "#de9062"},
+      {"id": "bear_wool_ear_r", "shape": "oval", "parent": "plush_bear", "pos": [30, -54, 2], "size": [14, 14, 10], "mat": "biscuit", "color": "#de9062"},
+      {"id": "bear_wool_arm_l", "shape": "capsule", "parent": "plush_bear", "pos": [-54, 8, 8], "size": [15, 56], "rot": [0, 0, 68], "mat": "biscuit", "color": "#e69b6c"},
+      {"id": "bear_wool_arm_r", "shape": "capsule", "parent": "plush_bear", "pos": [54, 8, 8], "size": [15, 56], "rot": [0, 0, -68], "mat": "biscuit", "color": "#e69b6c"},
+      {"id": "bear_wool_foot_l", "shape": "oval", "parent": "plush_bear", "pos": [-28, 56, 20], "size": [18, 13, 14], "mat": "biscuit", "color": "#d9895b"},
+      {"id": "bear_wool_foot_r", "shape": "oval", "parent": "plush_bear", "pos": [28, 56, 20], "size": [18, 13, 14], "mat": "biscuit", "color": "#d9895b"},
+      {"id": "fluff_1", "shape": "oval", "parent": "plush_bear", "pos": [-66, 12, 24], "size": [11, 8, 6], "mat": "biscuit", "color": "#ffe9cc"},
+      {"id": "fluff_2", "shape": "oval", "parent": "plush_bear", "pos": [0, 60, 28], "size": [11, 8, 6], "mat": "biscuit", "color": "#ffe9cc"},
+      {"id": "fluff_3", "shape": "oval", "parent": "plush_bear", "pos": [66, 12, 24], "size": [11, 8, 6], "mat": "biscuit", "color": "#ffe9cc"},
+      {"id": "basin_rim", "shape": "torus", "pos": [662, 404, 10], "size": [68, 80], "rot": [78, 0, 0], "mat": "biscuit", "color": "#fffdf6"},
+      {"id": "basin_bowl", "shape": "cyl", "pos": [662, 428, 2], "size": [80, 56, 48], "scale": [1.0, 1.0, 0.36], "mat": "biscuit", "color": "#f5efe6", "shadow": true},
+      {"id": "basin_water", "shape": "oval", "pos": [662, 406, 12], "size": [64, 14, 14], "scale": [0.25, 0.25, 0.25], "mat": "frost", "color": "#8ce3ff"},
+      {"id": "foam_puff", "shape": "oval", "pos": [662, 408, 26], "size": [48, 24, 18], "scale": [0.18, 0.18, 0.18], "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "faucet_neck", "shape": "cyl", "pos": [662, 368, 2], "size": [11, 15, 70], "mat": "gold", "color": "#e2b866"},
+      {"id": "faucet_spout", "shape": "capsule", "pos": [662, 336, 14], "size": [9, 40], "rot": [75, 0, 0], "mat": "gold", "color": "#ecc87c"},
+      {"id": "water_stream", "shape": "cyl", "pos": [662, 372, 16], "size": [9, 13, 64], "mat": "frost", "color": "#9ae7ff", "visible": false},
+      {"id": "faucet_knob", "shape": "group", "pos": [692, 388, 12], "rot": [0, 0, 0]},
+      {"id": "knob_disc", "shape": "cyl", "parent": "faucet_knob", "pos": [0, 0, 0], "size": [15, 16, 12], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff5e4"},
+      {"id": "knob_spoke", "shape": "capsule", "parent": "faucet_knob", "pos": [0, 0, 7], "size": [6, 36], "mat": "gold", "color": "#e6b355"},
+      {"id": "towel_backplate", "shape": "box", "pos": [876, 214, -46], "size": [134, 24, 16], "bevel": 5, "mat": "wood", "color": "#b06e3c"},
+      {"id": "towel_bar", "shape": "capsule", "pos": [876, 214, -26], "size": [7, 128], "rot": [0, 0, 90], "mat": "wood", "color": "#cf8f56"},
+      {"id": "towel_item", "shape": "group", "pos": [876, 274, -12], "shadow": true},
+      {"id": "towel_roll", "shape": "capsule", "parent": "towel_item", "pos": [0, -58, -10], "size": [11, 86], "rot": [0, 0, 90], "mat": "biscuit", "color": "#f7d86c"},
+      {"id": "towel_body", "shape": "box", "parent": "towel_item", "pos": [0, -4, 0], "size": [82, 96, 18], "bevel": 7, "mat": "biscuit", "color": "#ffe178"},
+      {"id": "towel_stripe", "shape": "box", "parent": "towel_item", "pos": [0, 24, 8], "size": [78, 16, 7], "bevel": 3, "mat": "biscuit", "color": "$secondary"},
+      {"id": "towel_slot", "shape": "torus", "pos": [856, 434, 34], "size": [32, 46], "rot": [68, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "soap_brush", "shape": "group", "pos": [552, 428, 38], "shadow": true},
+      {"id": "brush_handle", "shape": "capsule", "parent": "soap_brush", "pos": [-22, 0, 0], "size": [10, 68], "rot": [0, 0, 90], "mat": "wood", "color": "#d68c4c"},
+      {"id": "brush_head", "shape": "box", "parent": "soap_brush", "pos": [20, -5, 2], "size": [46, 22, 26], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "brush_bristle", "shape": "box", "parent": "soap_brush", "pos": [20, 12, 2], "size": [42, 14, 22], "bevel": 4, "mat": "biscuit", "color": "#fff7e6"},
+      {"id": "bubble_1", "shape": "oval", "pos": [584, 232, 48], "size": [30, 30, 26], "mat": "frost", "color": "#b8f0ff", "visible": false},
+      {"id": "bubble_2", "shape": "oval", "pos": [736, 214, 48], "size": [34, 34, 28], "mat": "frost", "color": "#ffd6f0", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 52,
+      "char": "毛",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻轻摸摸小熊的绒毛",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["fluff_1", "fluff_2", "fluff_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe69e"
+      },
+      "effects": [
+        {"op": "scale", "target": "plush_bear", "to": [1.06, 1.06, 1.06], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "plush_bear", "loop": "sway", "amp": 4.5, "speed": 2.2},
+        {"op": "show", "target": "towel_slot", "pop": true, "dur": 0.32, "delay": 0.1},
+        {"op": "burst", "target": "plush_bear", "style": "heart"}
+      ]
+    },
+    {
+      "card": 53,
+      "char": "巾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拿来一条毛巾",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "towel_item", "to": "towel_slot", "snap_r": 108, "drop_offset": [0, -24, 6]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "towel_item", "to": [856, 410, 40], "arc": 46, "dur": 0.36, "ease": "bounce"},
+        {"op": "scale", "target": "towel_item", "to": [1.0, 0.72, 1.0], "dur": 0.32, "ease": "out"},
+        {"op": "hide", "target": "towel_slot", "pop": true, "dur": 0.24},
+        {"op": "anim", "target": "soap_brush", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "burst", "target": "towel_item", "style": "spark"}
+      ]
+    },
+    {
+      "card": 54,
+      "char": "刷",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推着小刷子轻轻刷",
+      "verb": "slide",
+      "goal": {
+        "node": "soap_brush",
+        "axis": "right",
+        "dist": 110,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "foam_puff", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "soap_brush", "to": [662, 428, 38], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "soap_brush", "loop": "none"},
+        {"op": "scale", "target": "foam_puff", "to": [1.08, 1.08, 1.08], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "faucet_knob", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+        {"op": "burst", "target": "foam_puff", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 55,
+      "char": "洗",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拧开水龙头冒泡泡",
+      "verb": "dial",
+      "goal": {
+        "node": "faucet_knob",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 135,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "basin_water", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "faucet_knob", "loop": "none"},
+        {"op": "rotate", "target": "faucet_knob", "to": [0, 0, 135], "dur": 0.34, "ease": "out"},
+        {"op": "show", "target": "water_stream", "pop": true, "dur": 0.28},
+        {"op": "scale", "target": "basin_water", "to": [1.0, 1.0, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "bubble_1", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "show", "target": "bubble_2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "basin_bowl", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bubble_1", "loop": "bob", "amp": 9.0, "speed": 2.2},
+      {"op": "anim", "target": "bubble_2", "loop": "bob", "amp": 11.0, "speed": 1.9},
+      {"op": "anim", "target": "foam_puff", "loop": "pulse", "amp": 0.08, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "bubble_2", "style": "bubble"}
+    ]
+  }
+}

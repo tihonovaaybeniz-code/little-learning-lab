@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 57,
+  "title": "谁住这里",
+  "letters": "洞穴窝巢",
+  "backdrop": "land06",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#c97a42",
+    "secondary": "#5ac26e",
+    "accent": "#ffba49",
+    "ground": "#a86f44",
+    "sky": "#fff2cc"
+  },
+  "summary": "立式大树家园推叶帘看松鼠、划路送蚂蚁入穴、点鸟窝唤雏鸟并送鸟妈妈回巢。",
+  "stage": {
+    "nodes": [
+      {"id": "earth_mound", "shape": "box", "pos": [640, 502, -36], "size": [636, 72, 78], "bevel": 18, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "mound_grass", "shape": "oval", "pos": [788, 468, -14], "size": [148, 22, 34], "mat": "leaf", "color": "#69c46c"},
+      {"id": "oak_tree", "shape": "group", "pos": [640, 355, -48], "shadow": true},
+      {"id": "oak_trunk", "shape": "cyl", "parent": "oak_tree", "pos": [0, 8, 0], "size": [46, 72, 232], "mat": "wood", "color": "$primary"},
+      {"id": "branch_left", "shape": "capsule", "parent": "oak_tree", "pos": [-112, -38, 12], "size": [14, 168], "rot": [0, 0, -76], "mat": "wood", "color": "#b36836"},
+      {"id": "branch_right", "shape": "capsule", "parent": "oak_tree", "pos": [116, -74, 12], "size": [15, 180], "rot": [0, 0, 72], "mat": "wood", "color": "#b36836"},
+      {"id": "canopy_c", "shape": "oval", "parent": "oak_tree", "pos": [0, -162, -10], "size": [118, 68, 38], "mat": "leaf", "color": "#52bd68"},
+      {"id": "canopy_l", "shape": "oval", "parent": "oak_tree", "pos": [-138, -130, -16], "size": [106, 58, 34], "mat": "leaf", "color": "$secondary"},
+      {"id": "canopy_r", "shape": "oval", "parent": "oak_tree", "pos": [138, -138, -16], "size": [108, 58, 34], "mat": "leaf", "color": "#47ad5f"},
+      {"id": "tree_hollow", "shape": "oval", "pos": [640, 358, 12], "size": [42, 46, 12], "mat": "slot", "color": "#42251d"},
+      {"id": "hollow_rim", "shape": "torus", "pos": [640, 358, 18], "size": [36, 46], "rot": [0, 0, 0], "mat": "wood", "color": "#a86030"},
+      {"id": "squirrel", "shape": "group", "pos": [640, 360, 36], "visible": false},
+      {"id": "sq_body", "shape": "oval", "parent": "squirrel", "pos": [-6, 12, 0], "size": [18, 20, 16], "mat": "gummy", "color": "#e38440"},
+      {"id": "sq_head", "shape": "oval", "face": "muzzle", "parent": "squirrel", "pos": [-6, -12, 6], "size": [17, 15, 16], "mat": "gummy", "color": "#ee944e"},
+      {"id": "sq_ear_l", "shape": "cone", "parent": "squirrel", "pos": [-16, -28, 6], "size": [6, 14], "rot": [0, 0, -14], "mat": "gummy", "color": "#d97536"},
+      {"id": "sq_ear_r", "shape": "cone", "parent": "squirrel", "pos": [4, -28, 6], "size": [6, 14], "rot": [0, 0, 14], "mat": "gummy", "color": "#d97536"},
+      {"id": "sq_tail", "shape": "oval", "parent": "squirrel", "pos": [20, -4, -4], "size": [15, 28, 14], "rot": [0, 0, 22], "mat": "gummy", "color": "#f5ad62"},
+      {"id": "leaf_curtain", "shape": "group", "pos": [640, 358, 60]},
+      {"id": "leaf_c_l", "shape": "oval", "parent": "leaf_curtain", "pos": [-18, 4, 0], "size": [38, 46, 12], "rot": [0, 0, -16], "mat": "leaf", "color": "#4cb860"},
+      {"id": "leaf_c_r", "shape": "oval", "parent": "leaf_curtain", "pos": [18, -4, 4], "size": [38, 46, 12], "rot": [0, 0, 18], "mat": "leaf", "color": "#6ad475"},
+      {"id": "curtain_knob", "shape": "oval", "parent": "leaf_curtain", "pos": [24, 2, 14], "size": [11, 11, 8], "mat": "gold", "color": "#ffcb47"},
+      {"id": "ant_burrow", "shape": "oval", "pos": [560, 496, 10], "size": [34, 26, 12], "mat": "slot", "color": "#47291e"},
+      {"id": "ant", "shape": "group", "pos": [362, 502, 42], "shadow": true},
+      {"id": "ant_head", "shape": "oval", "face": "smile", "parent": "ant", "pos": [18, -3, 4], "size": [11, 10, 10], "mat": "gummy", "color": "#6b3f35"},
+      {"id": "ant_mid", "shape": "oval", "parent": "ant", "pos": [2, 2, 2], "size": [10, 8, 9], "mat": "gummy", "color": "#7d4a3d"},
+      {"id": "ant_rear", "shape": "oval", "parent": "ant", "pos": [-14, 0, 0], "size": [13, 10, 11], "mat": "gummy", "color": "#6b3f35"},
+      {"id": "ant_dot1", "shape": "star", "pos": [390, 496, 26], "size": [18, 18, 8], "mat": "glow", "color": "#ffd275", "visible": false},
+      {"id": "ant_dot2", "shape": "star", "pos": [474, 496, 26], "size": [18, 18, 8], "mat": "glow", "color": "#ffd275", "visible": false},
+      {"id": "ant_dot3", "shape": "star", "pos": [558, 496, 26], "size": [20, 20, 8], "mat": "glow", "color": "#ffe275", "visible": false},
+      {"id": "bird_nest_small", "shape": "cyl", "pos": [452, 286, 18], "size": [42, 28, 30], "mat": "wood", "color": "#c48042", "shadow": true},
+      {"id": "nest_s_rim", "shape": "torus", "parent": "bird_nest_small", "pos": [0, -14, 0], "size": [34, 44], "rot": [78, 0, 0], "mat": "wood", "color": "#e0a563"},
+      {"id": "baby_bird", "shape": "group", "pos": [452, 254, 52], "visible": false},
+      {"id": "baby_body", "shape": "oval", "parent": "baby_bird", "pos": [0, 10, 0], "size": [16, 14, 15], "mat": "gummy", "color": "#ffd654"},
+      {"id": "baby_head", "shape": "oval", "face": "beak", "parent": "baby_bird", "pos": [0, -8, 4], "size": [15, 14, 15], "mat": "gummy", "color": "#ffe06b"},
+      {"id": "big_nest", "shape": "cyl", "pos": [834, 240, 18], "size": [52, 34, 34], "mat": "wood", "color": "#b57038", "shadow": true},
+      {"id": "nest_b_rim", "shape": "torus", "parent": "big_nest", "pos": [0, -17, 0], "size": [44, 55], "rot": [78, 0, 0], "mat": "wood", "color": "#dba05c"},
+      {"id": "nest_heart", "shape": "heart", "parent": "big_nest", "pos": [0, 8, 54], "size": [14], "mat": "gummy", "color": "#ff7a8a", "visible": false},
+      {"id": "mama_bird", "shape": "group", "pos": [332, 198, 72], "visible": false},
+      {"id": "mama_body", "shape": "oval", "parent": "mama_bird", "pos": [0, 10, 0], "size": [22, 16, 17], "mat": "gummy", "color": "#f26f5a"},
+      {"id": "mama_head", "shape": "oval", "face": "beak", "parent": "mama_bird", "pos": [4, -10, 6], "size": [18, 16, 17], "mat": "gummy", "color": "#ff826c"},
+      {"id": "mama_wing", "shape": "oval", "parent": "mama_bird", "pos": [-18, 2, 6], "size": [16, 10, 7], "rot": [0, 0, -24], "mat": "gummy", "color": "#ffad6e"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 228,
+      "char": "洞",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开树叶看松鼠",
+      "verb": "slide",
+      "goal": {
+        "node": "leaf_curtain",
+        "axis": "right",
+        "dist": 135,
+        "threshold": 0.55,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "leaf_curtain", "to": [775, 358, 60], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "squirrel", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "squirrel", "loop": "bob", "amp": 5.0, "speed": 3.4},
+        {"op": "show", "target": "ant_dot1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "ant_dot2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "ant_dot3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "squirrel", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 229,
+      "char": "穴",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划亮小路送蚂蚁",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["ant_dot1", "ant_dot2", "ant_dot3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe275"
+      },
+      "effects": [
+        {"op": "move", "target": "ant", "to": [558, 496, 18], "dur": 0.45, "ease": "in_out"},
+        {"op": "hide", "target": "ant", "pop": true, "dur": 0.25, "delay": 0.42},
+        {"op": "rotate", "target": "bird_nest_small", "to": [0, 0, -6], "dur": 0.25, "ease": "bounce", "delay": 0.35},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "ant_burrow", "style": "spark"}
+      ]
+    },
+    {
+      "card": 230,
+      "char": "窝",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点点鸟窝叫小鸟",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bird_nest_small"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "bird_nest_small", "by": [0, 0, 5], "dur": 0.2, "ease": "bounce"},
+        {"op": "burst", "target": "bird_nest_small", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "bird_nest_small", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "show", "target": "baby_bird", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "baby_bird", "loop": "bob", "amp": 5.0, "speed": 4.2},
+        {"op": "show", "target": "mama_bird", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "anim", "target": "mama_bird", "loop": "flutter", "amp": 6.0, "speed": 4.0},
+        {"op": "burst", "target": "baby_bird", "style": "heart"}
+      ]
+    },
+    {
+      "card": 231,
+      "char": "巢",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "送鸟妈妈回鸟巢",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "mama_bird", "to": "big_nest", "snap_r": 112, "drop_offset": [0, -34, 54]}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "mama_bird", "to": [834, 206, 72], "arc": 64, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "mama_bird", "loop": "sway", "amp": 5.0, "speed": 2.8},
+        {"op": "show", "target": "nest_heart", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "big_nest", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "big_nest", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "nest_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "oak_trunk", "style": "flower"}
+    ]
+  }
+}

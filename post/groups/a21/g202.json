@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 202,
+  "title": "小小拼图",
+  "letters": "字拼段篇",
+  "backdrop": "land21",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#5ec293",
+    "secondary": "#f27c5c",
+    "accent": "#ffd24c",
+    "ground": "#d89b62",
+    "sky": "#fff8ea"
+  },
+  "summary": "拂去画纸星尘显汉字图，放彩块拼好图框，点亮段灯并转轮展开故事卷。",
+  "stage": {
+    "nodes": [
+      {"id": "craft_desk", "shape": "group", "pos": [640, 444, 0], "shadow": true},
+      {"id": "easel_leg_l", "shape": "capsule", "parent": "craft_desk", "pos": [-168, 19, -8], "size": [14, 86], "rot": [0, 0, 12], "mat": "wood", "color": "#c47e45"},
+      {"id": "easel_leg_r", "shape": "capsule", "parent": "craft_desk", "pos": [168, 19, -8], "size": [14, 86], "rot": [0, 0, -12], "mat": "wood", "color": "#c47e45"},
+      {"id": "easel_brace", "shape": "capsule", "parent": "craft_desk", "pos": [0, 34, -10], "size": [10, 346], "rot": [0, 0, 90], "mat": "wood", "color": "#d69254"},
+      {"id": "desk_top", "shape": "box", "parent": "craft_desk", "pos": [0, -16, 12], "size": [466, 26, 76], "bevel": 10, "mat": "wood", "color": "$ground"},
+      {"id": "tray_trim", "shape": "box", "parent": "craft_desk", "pos": [0, -30, 32], "size": [440, 14, 20], "bevel": 5, "mat": "gummy", "color": "$primary"},
+      {"id": "paper_frame", "shape": "box", "parent": "craft_desk", "pos": [0, -142, 0], "size": [426, 232, 22], "bevel": 8, "mat": "wood", "color": "#e4a464"},
+      {"id": "paper_stack", "shape": "box", "parent": "craft_desk", "pos": [5, -138, 13], "size": [372, 194, 6], "bevel": 2, "mat": "gummy", "color": "#fae6c2"},
+      {"id": "paper_sheet", "shape": "box", "parent": "craft_desk", "pos": [0, -142, 19], "size": [370, 194, 8], "bevel": 3, "mat": "glow", "color": "$sky"},
+      {"id": "paper_clip", "shape": "box", "pos": [640, 196, 26], "size": [52, 28, 14], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "dust_1", "shape": "star", "pos": [504, 318, 36], "size": [38, 38, 12], "rot": [0, 0, -12], "mat": "glow", "color": "#ffe34d"},
+      {"id": "dust_2", "shape": "star", "pos": [594, 286, 36], "size": [31, 31, 11], "rot": [0, 0, 14], "mat": "glow", "color": "#ffef7a"},
+      {"id": "dust_3", "shape": "star", "pos": [686, 314, 36], "size": [33, 33, 11], "rot": [0, 0, -10], "mat": "glow", "color": "#ffe559"},
+      {"id": "dust_4", "shape": "star", "pos": [776, 284, 36], "size": [29, 29, 10], "rot": [0, 0, 16], "mat": "glow", "color": "#fff082"},
+      {"id": "spark_a", "shape": "star", "pos": [548, 338, 34], "size": [11, 11, 6], "rot": [0, 0, 22], "mat": "glow", "color": "#fff39c"},
+      {"id": "spark_b", "shape": "star", "pos": [732, 268, 34], "size": [11, 11, 6], "rot": [0, 0, -18], "mat": "glow", "color": "#fff39c"},
+      {"id": "print_card", "shape": "card", "pos": [640, 302, 36], "size": [148, 111], "tex": "illus", "card": 808, "visible": false},
+      {"id": "slot_l", "shape": "torus", "pos": [504, 302, 36], "size": [14, 30], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "slot_r", "shape": "torus", "pos": [776, 302, 36], "size": [14, 30], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "piece_a", "shape": "group", "pos": [454, 414, 48], "visible": false},
+      {"id": "pa_base", "shape": "box", "parent": "piece_a", "pos": [0, 0, 0], "size": [58, 54, 16], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "pa_knob", "shape": "oval", "parent": "piece_a", "pos": [30, 0, 1], "size": [13, 13, 8], "mat": "gummy", "color": "$secondary"},
+      {"id": "pa_badge", "shape": "heart", "parent": "piece_a", "pos": [-2, 0, 10], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "piece_b", "shape": "group", "pos": [826, 414, 48], "visible": false},
+      {"id": "pb_base", "shape": "box", "parent": "piece_b", "pos": [0, 0, 0], "size": [58, 54, 16], "bevel": 6, "mat": "gummy", "color": "#5fa8dc"},
+      {"id": "pb_knob", "shape": "oval", "parent": "piece_b", "pos": [-30, 0, 1], "size": [13, 13, 8], "mat": "gummy", "color": "#5fa8dc"},
+      {"id": "pb_badge", "shape": "star", "parent": "piece_b", "pos": [2, 0, 10], "size": [12, 12, 6], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_bar", "shape": "box", "pos": [640, 188, 12], "size": [332, 12, 18], "bevel": 4, "mat": "gold", "color": "#ebb84e", "visible": false},
+      {"id": "lamp_s1", "shape": "oval", "pos": [510, 166, 16], "size": [20, 22, 18], "mat": "gummy", "color": "#f59676", "visible": false},
+      {"id": "lamp_s2", "shape": "oval", "pos": [640, 166, 16], "size": [20, 22, 18], "mat": "gummy", "color": "#ffd059", "visible": false},
+      {"id": "lamp_s3", "shape": "oval", "pos": [770, 166, 16], "size": [20, 22, 18], "mat": "gummy", "color": "#6ec4e3", "visible": false},
+      {"id": "scroll_roller", "shape": "cyl", "pos": [654, 212, 50], "size": [14, 14, 396], "rot": [0, 0, 90], "mat": "wood", "color": "#d99250", "visible": false},
+      {"id": "scroll_wheel", "shape": "group", "pos": [864, 212, 56], "visible": false},
+      {"id": "wheel_ring", "shape": "torus", "parent": "scroll_wheel", "pos": [0, 0, 0], "size": [16, 36], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_spoke", "shape": "box", "parent": "scroll_wheel", "pos": [0, 0, -1], "size": [56, 12, 10], "bevel": 4, "mat": "wood", "color": "#c77b40"},
+      {"id": "wheel_hub", "shape": "oval", "parent": "scroll_wheel", "pos": [0, 0, 6], "size": [13, 13, 10], "mat": "wood", "color": "#b06632"},
+      {"id": "wheel_handle", "shape": "oval", "parent": "scroll_wheel", "pos": [28, -14, 12], "size": [14, 14, 14], "mat": "gummy", "color": "$secondary"},
+      {"id": "scroll_paper", "shape": "box", "pos": [640, 228, 47], "size": [336, 178, 8], "bevel": 3, "scale": [1.0, 0.16, 1.0], "mat": "glow", "color": "$sky", "visible": false},
+      {"id": "scroll_rod_b", "shape": "cyl", "pos": [640, 242, 53], "size": [9, 9, 366], "rot": [0, 0, 90], "mat": "wood", "color": "#d99250", "visible": false},
+      {"id": "scroll_pic", "shape": "card", "pos": [640, 308, 64], "size": [152, 114], "tex": "illus", "card": 811, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 808,
+      "char": "字",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "擦掉纸上闪闪的星尘",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dust_1", "dust_2", "dust_3", "dust_4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "spark_a", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "spark_b", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "print_card", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "slot_l", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "slot_r", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "piece_a", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "piece_b", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "print_card", "style": "spark"}
+      ]
+    },
+    {
+      "card": 809,
+      "char": "拼",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把彩色小块放进拼图框",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "piece_a", "to": "slot_l", "snap_r": 96, "hide_on_drop": true},
+          {"node": "piece_b", "to": "slot_r", "snap_r": 96, "hide_on_drop": true}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "slot_l", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "slot_r", "pop": true, "dur": 0.2},
+        {"op": "swap_tex", "target": "print_card", "tex": "illus", "card": 809, "dur": 0.3},
+        {"op": "scale", "target": "print_card", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "lamp_bar", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "lamp_s1", "pop": true, "dur": 0.25, "delay": 0.06},
+        {"op": "show", "target": "lamp_s2", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "lamp_s3", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "burst", "target": "print_card", "style": "star"}
+      ]
+    },
+    {
+      "card": 810,
+      "char": "段",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "按顺序点亮每段的小灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["lamp_s1", "lamp_s2", "lamp_s3"],
+        "order": "seq",
+        "hit_r": 68
+      },
+      "each_effects": [
+        {"op": "burst", "target": "paper_frame", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "lamp_s1", "color": "#ffe566", "glow": 1.1, "dur": 0.3},
+        {"op": "tint", "target": "lamp_s2", "color": "#ffe566", "glow": 1.1, "dur": 0.3},
+        {"op": "tint", "target": "lamp_s3", "color": "#ffe566", "glow": 1.1, "dur": 0.3},
+        {"op": "anim", "target": "lamp_s2", "loop": "pulse", "amp": 0.1, "speed": 2.5},
+        {"op": "hide", "target": "paper_clip", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "scroll_roller", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "scroll_paper", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "scroll_rod_b", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "scroll_wheel", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "burst", "target": "scroll_wheel", "style": "star"}
+      ]
+    },
+    {
+      "card": 811,
+      "char": "篇",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动木轮展开故事卷",
+      "verb": "dial",
+      "goal": {
+        "node": "scroll_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "scroll_paper", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "scroll_paper", "prop": "move", "to": [640, 310, 47]},
+          {"target": "scroll_rod_b", "prop": "move", "to": [640, 399, 53]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "scroll_wheel", "to": [0, 0, 150], "dur": 0.4, "ease": "out"},
+        {"op": "move", "target": "scroll_paper", "to": [640, 310, 47], "dur": 0.45, "ease": "out"},
+        {"op": "scale", "target": "scroll_paper", "to": [1.0, 1.0, 1.0], "dur": 0.45, "ease": "out"},
+        {"op": "move", "target": "scroll_rod_b", "to": [640, 399, 53], "dur": 0.45, "ease": "out"},
+        {"op": "hide", "target": "print_card", "dur": 0.2},
+        {"op": "show", "target": "scroll_pic", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "anim", "target": "scroll_pic", "loop": "bob", "amp": 5.0, "speed": 1.8},
+        {"op": "burst", "target": "scroll_pic", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_s1", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "lamp_s3", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "scroll_pic", "style": "star"}
+    ]
+  }
+}

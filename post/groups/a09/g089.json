@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 89,
+  "title": "比赛以后",
+  "letters": "喊哭乐闹",
+  "backdrop": "land09",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26457",
+    "secondary": "#8f6ee6",
+    "accent": "#ffc942",
+    "ground": "#d99259",
+    "sky": "#7ad4f7"
+  },
+  "summary": "暖阳操场赛后转喇叭加油、轻擦小熊泪珠、送礼盒礼物并展开点亮彩灯。",
+  "stage": {
+    "nodes": [
+      {"id": "fest_deck", "shape": "box", "pos": [640, 482, -20], "size": [640, 52, 144], "bevel": 14, "mat": "biscuit", "color": "#fff3db", "shadow": true},
+      {"id": "horn_stand", "shape": "group", "pos": [372, 392, 16], "shadow": true},
+      {"id": "horn_base", "shape": "cyl", "parent": "horn_stand", "pos": [0, 56, 0], "size": [36, 42, 18], "mat": "gummy", "color": "$accent"},
+      {"id": "horn_post", "shape": "cyl", "parent": "horn_stand", "pos": [0, -2, 0], "size": [12, 16, 106], "mat": "wood", "color": "#c98048"},
+      {"id": "megaphone", "shape": "group", "parent": "horn_stand", "pos": [0, -56, 12], "rot": [0, 0, 20]},
+      {"id": "horn_cone", "shape": "cyl", "parent": "megaphone", "pos": [30, 0, 0], "size": [38, 14, 78], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "horn_lip", "shape": "cyl", "parent": "megaphone", "pos": [70, 0, 0], "size": [41, 38, 12], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "horn_handle", "shape": "capsule", "parent": "megaphone", "pos": [-4, 24, 0], "size": [7.5, 36], "rot": [0, 0, 12], "mat": "wood", "color": "#e6b37d"},
+      {"id": "wave_1", "shape": "torus", "pos": [468, 294, 24], "size": [16, 24], "rot": [0, 62, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "bear_cushion", "shape": "oval", "pos": [640, 444, 2], "size": [94, 22, 58], "mat": "gummy", "color": "#d4b5f7", "shadow": true},
+      {"id": "plush_bear", "shape": "group", "pos": [640, 386, 26], "rot": [0, 0, -14], "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "plush_bear", "pos": [0, 24, 0], "size": [40, 36, 34], "mat": "gummy", "color": "#d9904e"},
+      {"id": "bear_belly", "shape": "oval", "parent": "plush_bear", "pos": [0, 26, 22], "size": [24, 21, 14], "mat": "biscuit", "color": "#ffebd0"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "plush_bear", "pos": [0, -26, 4], "size": [36, 33, 33], "mat": "gummy", "color": "#e69f5c"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "plush_bear", "pos": [-28, -50, 2], "size": [13, 13, 10], "mat": "gummy", "color": "#c4793c"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "plush_bear", "pos": [28, -50, 2], "size": [13, 13, 10], "mat": "gummy", "color": "#c4793c"},
+      {"id": "bear_arm_l", "shape": "capsule", "parent": "plush_bear", "pos": [-36, 16, 10], "size": [10, 34], "rot": [0, 0, 32], "mat": "gummy", "color": "#d9904e"},
+      {"id": "bear_arm_r", "shape": "capsule", "parent": "plush_bear", "pos": [36, 16, 10], "size": [10, 34], "rot": [0, 0, -32], "mat": "gummy", "color": "#d9904e"},
+      {"id": "bear_leg_l", "shape": "oval", "parent": "plush_bear", "pos": [-24, 48, 22], "size": [15, 13, 16], "mat": "biscuit", "color": "#f2c896"},
+      {"id": "bear_leg_r", "shape": "oval", "parent": "plush_bear", "pos": [24, 48, 22], "size": [15, 13, 16], "mat": "biscuit", "color": "#f2c896"},
+      {"id": "bear_bowtie", "shape": "box", "parent": "plush_bear", "pos": [0, 4, 28], "size": [22, 10, 8], "bevel": 3.5, "mat": "gummy", "color": "$primary"},
+      {"id": "bear_heart", "shape": "heart", "parent": "plush_bear", "pos": [0, 26, 36], "size": [15], "mat": "glow", "color": "#ff7490", "visible": false},
+      {"id": "tear_1", "shape": "oval", "pos": [596, 368, 56], "size": [9, 13, 8], "mat": "frost", "color": "#b8eaff", "visible": false},
+      {"id": "tear_2", "shape": "oval", "pos": [684, 368, 56], "size": [9, 13, 8], "mat": "frost", "color": "#b8eaff", "visible": false},
+      {"id": "tear_3", "shape": "oval", "pos": [640, 438, 56], "size": [9, 13, 8], "mat": "frost", "color": "#a8e4ff", "visible": false},
+      {"id": "gift_box", "shape": "box", "pos": [874, 422, 16], "size": [132, 68, 72], "bevel": 10, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "gift_lid", "shape": "box", "pos": [874, 382, 16], "size": [144, 18, 78], "bevel": 7, "mat": "gummy", "color": "#b18ff2"},
+      {"id": "gift_ribbon", "shape": "box", "pos": [874, 416, 18], "size": [22, 86, 76], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "gift_bow", "shape": "heart", "pos": [874, 358, 18], "size": [18], "mat": "gummy", "color": "$primary"},
+      {"id": "happy_pop", "shape": "group", "pos": [828, 330, 36], "visible": false, "shadow": true},
+      {"id": "pop_stick", "shape": "capsule", "parent": "happy_pop", "pos": [0, 24, 0], "size": [5, 40], "mat": "biscuit", "color": "#fff2d6"},
+      {"id": "pop_candy", "shape": "oval", "parent": "happy_pop", "pos": [0, -6, 2], "size": [24, 24, 12], "mat": "gummy", "color": "#ff7fa3"},
+      {"id": "happy_star", "shape": "star", "pos": [920, 349, 36], "size": [24, 24, 14], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "fest_pole_l", "shape": "cyl", "pos": [416, 316, -34], "size": [8, 10, 286], "mat": "wood", "color": "$ground", "visible": false, "shadow": true},
+      {"id": "fest_pole_r", "shape": "cyl", "pos": [894, 316, -34], "size": [8, 10, 286], "mat": "wood", "color": "$ground", "visible": false, "shadow": true},
+      {"id": "fest_wire", "shape": "capsule", "pos": [655, 174, -34], "size": [5, 484], "rot": [0, 0, 90], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "party_l", "shape": "cyl", "pos": [465, 198, -30], "size": [26, 26, 48], "mat": "gummy", "color": "#ff738a", "visible": false},
+      {"id": "party_c", "shape": "oval", "pos": [655, 200, -30], "size": [34, 28, 26], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "party_r", "shape": "cone", "pos": [845, 199, -30], "size": [28, 52], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "fest_pic", "shape": "card", "pos": [895, 294, -14], "size": [120, 90], "tex": "illus", "card": 359, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 356,
+      "char": "喊",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转动喇叭，大声喊加油",
+      "verb": "dial",
+      "goal": {
+        "node": "megaphone",
+        "axis": "z",
+        "from_deg": 20,
+        "to_deg": -28,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "fest_deck", "prop": "glow", "to": 0.4}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "megaphone", "to": [0, 0, -28], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "wave_1", "pop": true, "dur": 0.28},
+        {"op": "anim", "target": "wave_1", "loop": "pulse", "amp": 0.16, "speed": 3.4},
+        {"op": "show", "target": "tear_1", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "tear_2", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "tear_3", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "burst", "target": "megaphone", "style": "spark"}
+      ]
+    },
+    {
+      "card": 357,
+      "char": "哭",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "轻轻擦干小泪珠",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["tear_1", "tear_2", "tear_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "rotate", "target": "plush_bear", "to": [0, 0, 0], "dur": 0.45, "ease": "bounce"},
+        {"op": "move", "target": "plush_bear", "to": [640, 378, 26], "arc": 22, "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "bear_heart", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "happy_pop", "pop": true, "dur": 0.32, "delay": 0.08},
+        {"op": "show", "target": "happy_star", "pop": true, "dur": 0.32, "delay": 0.16},
+        {"op": "burst", "target": "plush_bear", "style": "heart"}
+      ]
+    },
+    {
+      "card": 358,
+      "char": "乐",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "送礼物陪小熊找快乐",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "happy_pop", "to": "plush_bear", "snap_r": 115, "drop_offset": [62, 6, 20]},
+          {"node": "happy_star", "to": "plush_bear", "snap_r": 115, "drop_offset": [-62, 6, 20]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "happy_pop", "to": [702, 384, 46], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "happy_star", "to": [578, 384, 46], "arc": 44, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "plush_bear", "loop": "bob", "amp": 7.0, "speed": 3.0},
+        {"op": "scale", "target": "bear_heart", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "fest_pole_l", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "fest_pole_r", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "fest_wire", "pop": true, "dur": 0.25, "delay": 0.05},
+        {"op": "show", "target": "party_l", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "party_c", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "party_r", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "plush_bear", "style": "flower"}
+      ]
+    },
+    {
+      "card": 359,
+      "char": "闹",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点亮彩灯，又热闹啦",
+      "verb": "tap",
+      "goal": {
+        "targets": ["party_l", "party_c", "party_r"],
+        "order": "any",
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "burst", "target": "party_c", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "party_l", "loop": "sway", "amp": 14.0, "speed": 3.6},
+        {"op": "anim", "target": "party_c", "loop": "pulse", "amp": 0.16, "speed": 3.4},
+        {"op": "anim", "target": "party_r", "loop": "bob", "amp": 10.0, "speed": 3.8},
+        {"op": "tint", "target": "party_l", "color": "#ff92a8", "glow": 1.15, "dur": 0.35},
+        {"op": "tint", "target": "party_c", "color": "#ffe875", "glow": 1.25, "dur": 0.35},
+        {"op": "tint", "target": "party_r", "color": "#ba99ff", "glow": 1.15, "dur": 0.35},
+        {"op": "show", "target": "fest_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "party_r", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "wave_1", "loop": "pulse", "amp": 0.15, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "fest_pic", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 243,
+  "title": "山河名字",
+  "letters": "祖汉族华",
+  "backdrop": "desk",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#d94b43",
+    "secondary": "#4ea87b",
+    "accent": "#ffcf4d",
+    "ground": "#c98c55",
+    "sky": "#fff4dc"
+  },
+  "summary": "暖木手工画案：木画架稳托山河卷、笔搁毛笔与印盒盖金印、民族娃娃团聚圆台、转中华花灯。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_top", "shape": "box", "pos": [640, 490, -24], "size": [636, 36, 108], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "easel_leg_l", "shape": "box", "pos": [382, 436, -22], "size": [22, 76, 24], "bevel": 5, "mat": "wood", "color": "#965432"},
+      {"id": "easel_leg_r", "shape": "box", "pos": [602, 436, -22], "size": [22, 76, 24], "bevel": 5, "mat": "wood", "color": "#965432"},
+      {"id": "easel_ledge", "shape": "box", "pos": [492, 406, -14], "size": [354, 18, 32], "bevel": 5, "mat": "wood", "color": "#b0683c"},
+      {"id": "scroll_paper", "shape": "box", "pos": [492, 294, -16], "size": [316, 198, 12], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "scroll_rod_l", "shape": "cyl", "pos": [330, 294, -10], "size": [13, 13, 208], "mat": "wood", "color": "#8f492b"},
+      {"id": "scroll_rod_r", "shape": "cyl", "pos": [654, 294, -10], "size": [13, 13, 208], "mat": "wood", "color": "#8f492b"},
+      {"id": "trace_1", "shape": "star", "pos": [374, 336, 10], "size": [18, 18, 10], "mat": "glow", "color": "#ffea70"},
+      {"id": "trace_2", "shape": "star", "pos": [450, 256, 10], "size": [18, 18, 10], "mat": "glow", "color": "#ffea70"},
+      {"id": "trace_3", "shape": "star", "pos": [532, 320, 10], "size": [18, 18, 10], "mat": "glow", "color": "#ffea70"},
+      {"id": "trace_4", "shape": "star", "pos": [606, 242, 10], "size": [18, 18, 10], "mat": "glow", "color": "#ffea70"},
+      {"id": "scroll_mtn_l", "shape": "cone", "pos": [430, 292, 0], "size": [58, 92], "scale": [1.0, 1.0, 0.32], "mat": "leaf", "color": "$secondary", "visible": false},
+      {"id": "scroll_mtn_r", "shape": "cone", "pos": [516, 282, 4], "size": [68, 108], "scale": [1.0, 1.0, 0.32], "mat": "leaf", "color": "#3f946d", "visible": false},
+      {"id": "scroll_river", "shape": "capsule", "pos": [484, 356, 10], "size": [11, 214], "rot": [0, 0, 84], "mat": "frost", "color": "#7cd2ff", "visible": false},
+      {"id": "brush_rest", "shape": "box", "pos": [384, 464, 26], "size": [74, 16, 28], "bevel": 6, "mat": "biscuit", "color": "#e8d5b8", "shadow": true},
+      {"id": "ink_brush", "shape": "group", "pos": [392, 448, 32]},
+      {"id": "brush_stem", "shape": "capsule", "parent": "ink_brush", "pos": [-10, 0, 0], "size": [7, 88], "rot": [0, 0, 84], "mat": "wood", "color": "#6b9954"},
+      {"id": "brush_tip", "shape": "cone", "parent": "ink_brush", "pos": [42, -5, 0], "size": [9, 24], "rot": [0, 0, 84], "mat": "slot", "color": "#452e2a"},
+      {"id": "seal_pad", "shape": "cyl", "pos": [540, 465, 26], "size": [30, 32, 14], "mat": "gold", "color": "#e6b85c", "shadow": true},
+      {"id": "red_seal", "shape": "group", "pos": [540, 441, 32]},
+      {"id": "seal_cube", "shape": "box", "parent": "red_seal", "pos": [0, 0, 0], "size": [36, 34, 34], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "seal_knob", "shape": "cyl", "parent": "red_seal", "pos": [0, -23, 0], "size": [8, 13, 16], "mat": "gold", "color": "$accent"},
+      {"id": "gold_emblem", "shape": "card", "pos": [602, 346, 16], "size": [52, 52], "tex": "icon", "card": 973, "visible": false},
+      {"id": "unity_stage", "shape": "cyl", "pos": [808, 421, -6], "size": [110, 118, 102], "scale": [1.0, 1.0, 0.34], "mat": "wood", "color": "#e6b87c", "shadow": true, "visible": false},
+      {"id": "unity_ring", "shape": "cyl", "pos": [808, 370, -6], "size": [112, 112, 10], "scale": [1.0, 1.0, 0.34], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "doll_red", "shape": "group", "pos": [696, 452, 38]},
+      {"id": "doll_r_body", "shape": "cyl", "parent": "doll_red", "pos": [0, 0, 0], "size": [14, 20, 40], "mat": "gummy", "color": "#e8544f"},
+      {"id": "doll_r_head", "shape": "oval", "face": "smile", "parent": "doll_red", "pos": [0, -30, 0], "size": [18, 18, 18], "mat": "biscuit", "color": "#ffe2be"},
+      {"id": "doll_r_hat", "shape": "cone", "parent": "doll_red", "pos": [0, -52, 0], "size": [20, 20], "mat": "gold", "color": "$accent"},
+      {"id": "doll_teal", "shape": "group", "pos": [808, 452, 38]},
+      {"id": "doll_t_body", "shape": "cyl", "parent": "doll_teal", "pos": [0, 0, 0], "size": [14, 20, 40], "mat": "gummy", "color": "#43b5a0"},
+      {"id": "doll_t_head", "shape": "oval", "face": "smile", "parent": "doll_teal", "pos": [0, -30, 0], "size": [18, 18, 18], "mat": "biscuit", "color": "#ffe2be"},
+      {"id": "doll_t_hat", "shape": "oval", "parent": "doll_teal", "pos": [0, -47, 0], "size": [21, 10, 19], "mat": "gummy", "color": "#ff88a2"},
+      {"id": "doll_gold", "shape": "group", "pos": [920, 452, 38]},
+      {"id": "doll_g_body", "shape": "cyl", "parent": "doll_gold", "pos": [0, 0, 0], "size": [14, 20, 40], "mat": "gummy", "color": "#9a6bc7"},
+      {"id": "doll_g_head", "shape": "oval", "face": "smile", "parent": "doll_gold", "pos": [0, -30, 0], "size": [18, 18, 18], "mat": "biscuit", "color": "#ffe2be"},
+      {"id": "doll_g_hat", "shape": "cyl", "parent": "doll_gold", "pos": [0, -49, 0], "size": [13, 17, 16], "mat": "gold", "color": "$accent"},
+      {"id": "china_lantern", "shape": "group", "pos": [848, 212, 34], "rot": [0, -60, 0], "visible": false},
+      {"id": "lantern_core", "shape": "oval", "parent": "china_lantern", "pos": [0, 0, 0], "size": [42, 34, 42], "mat": "glow", "color": "$primary"},
+      {"id": "lantern_cap", "shape": "cyl", "parent": "china_lantern", "pos": [0, -34, 0], "size": [20, 24, 12], "mat": "gold", "color": "$accent"},
+      {"id": "lantern_tassel", "shape": "capsule", "parent": "china_lantern", "pos": [0, 42, 0], "size": [6, 30], "mat": "gold", "color": "$accent"},
+      {"id": "huaxia_card", "shape": "card", "pos": [704, 198, 40], "size": [128, 96], "tex": "illus", "card": 975, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 972,
+      "char": "祖",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划出画卷上的山河图",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["trace_1", "trace_2", "trace_3", "trace_4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide",
+        "mark_color": "#ffe275"
+      },
+      "effects": [
+        {"op": "show", "target": "scroll_mtn_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "scroll_mtn_r", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "scroll_river", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "tint", "target": "scroll_paper", "color": "#fff8e6", "glow": 0.25, "dur": 0.4},
+        {"op": "burst", "target": "scroll_mtn_r", "style": "spark"}
+      ]
+    },
+    {
+      "card": 973,
+      "char": "汉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "点印章盖上金印",
+      "verb": "tap",
+      "goal": {
+        "targets": ["ink_brush", "red_seal"],
+        "order": "seq",
+        "taps_each": 1,
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "rotate", "target": "ink_brush", "to": [0, 0, -18], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "red_seal", "to": [606, 386, 20], "arc": 48, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "gold_emblem", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "unity_stage", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "unity_ring", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "gold_emblem", "style": "star"}
+      ]
+    },
+    {
+      "card": 974,
+      "char": "族",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "把娃娃放到台上聚在一起",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "doll_red", "to": [736, 350, 26], "snap_r": 100},
+          {"node": "doll_teal", "to": [808, 348, 28], "snap_r": 100},
+          {"node": "doll_gold", "to": [880, 350, 26], "snap_r": 100}
+        ],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "anim", "target": "doll_red", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "anim", "target": "doll_teal", "loop": "bob", "amp": 5.0, "speed": 3.3},
+        {"op": "anim", "target": "doll_gold", "loop": "bob", "amp": 5.0, "speed": 2.8},
+        {"op": "show", "target": "china_lantern", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "unity_stage", "style": "heart"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 975,
+      "char": "华",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转转花灯照亮满屋子",
+      "verb": "dial",
+      "goal": {
+        "node": "china_lantern",
+        "axis": "y",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 95,
+        "follow": [
+          {"target": "lantern_core", "prop": "glow", "to": 1.4},
+          {"target": "scroll_paper", "prop": "glow", "to": 0.65},
+          {"target": "unity_ring", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "china_lantern", "to": [0, 60, 0], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "china_lantern", "loop": "spin", "amp": 16.0, "speed": 1.8},
+        {"op": "show", "target": "huaxia_card", "pop": true, "dur": 0.4},
+        {"op": "tint", "target": "lantern_core", "color": "#ffdf6b", "glow": 1.4, "dur": 0.4},
+        {"op": "burst", "target": "china_lantern", "style": "spark"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "unity_stage", "loop": "pulse", "amp": 0.06, "speed": 2.0},
+      {"op": "anim", "target": "lantern_tassel", "loop": "sway", "amp": 10.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "huaxia_card", "style": "flower"}
+    ]
+  }
+}

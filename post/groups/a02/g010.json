@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 10,
+  "title": "阳光来信",
+  "letters": "门窗墙房",
+  "backdrop": "land02",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f07c58",
+    "secondary": "#59bfa8",
+    "accent": "#ffd04d",
+    "ground": "#cf8d56",
+    "sky": "#fff2d6"
+  },
+  "summary": "立体木梁暖暖小屋：沿墙轨推开大门、旋开窗扇迎晨光、划亮暖墙画作并点亮全屋暖灯。",
+  "stage": {
+    "nodes": [
+      {"id": "house_floor", "shape": "box", "pos": [640, 536, -24], "size": [640, 44, 118], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "house_wall", "shape": "box", "pos": [640, 356, -54], "size": [620, 320, 26], "bevel": 10, "mat": "biscuit", "color": "$sky"},
+      {"id": "pillar_l", "shape": "cyl", "pos": [344, 354, -36], "size": [12, 13, 318], "mat": "wood", "color": "#b56e3d"},
+      {"id": "pillar_r", "shape": "cyl", "pos": [936, 354, -36], "size": [12, 13, 318], "mat": "wood", "color": "#b56e3d"},
+      {"id": "roof_eave", "shape": "box", "pos": [640, 182, -22], "size": [640, 34, 96], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "chimney", "shape": "cyl", "pos": [876, 148, -38], "size": [22, 24, 50], "mat": "gummy", "color": "#e06a4c"},
+      {"id": "roof_heart", "shape": "heart", "pos": [640, 182, 30], "size": [18], "mat": "gold", "color": "$accent"},
+      {"id": "door_frame", "shape": "box", "pos": [416, 428, -30], "size": [132, 172, 22], "bevel": 7, "mat": "wood", "color": "#b06a3b"},
+      {"id": "door_opening", "shape": "box", "pos": [416, 432, -16], "size": [104, 162, 10], "bevel": 4, "mat": "glow", "color": "#ffdc8a"},
+      {"id": "door_track", "shape": "capsule", "pos": [502, 342, 10], "size": [7, 276], "rot": [0, 0, 90], "mat": "wood", "color": "#9e5c32"},
+      {"id": "door_leaf", "shape": "group", "pos": [416, 432, 26], "shadow": true},
+      {"id": "door_panel", "shape": "box", "parent": "door_leaf", "pos": [0, 0, 0], "size": [106, 164, 18], "bevel": 7, "mat": "wood", "color": "#df9450"},
+      {"id": "door_inset", "shape": "box", "parent": "door_leaf", "pos": [0, -28, 9], "size": [68, 56, 8], "bevel": 3, "mat": "biscuit", "color": "#ffebd0"},
+      {"id": "door_knob", "shape": "oval", "parent": "door_leaf", "pos": [34, 12, 16], "size": [12, 12, 12], "mat": "gold", "color": "$accent"},
+      {"id": "door_heart", "shape": "heart", "parent": "door_leaf", "pos": [0, -28, 17], "size": [14], "mat": "gummy", "color": "$primary"},
+      {"id": "sun_letter", "shape": "box", "pos": [416, 488, 20], "size": [60, 38, 10], "bevel": 4, "rot": [0, 0, -8], "mat": "biscuit", "color": "#fff5d6", "visible": false},
+      {"id": "win_frame", "shape": "box", "pos": [838, 282, -32], "size": [164, 134, 20], "bevel": 7, "mat": "wood", "color": "#c47d45"},
+      {"id": "win_sun", "shape": "oval", "pos": [860, 262, -16], "size": [24, 24, 8], "mat": "glow", "color": "#ffae3d"},
+      {"id": "win_glass", "shape": "box", "pos": [838, 282, -6], "size": [132, 102, 8], "bevel": 3, "mat": "frost", "color": "#bce7ff"},
+      {"id": "win_shutter_l", "shape": "group", "pos": [772, 282, 12], "rot": [0, 0, 0]},
+      {"id": "shutter_l_board", "shape": "box", "parent": "win_shutter_l", "pos": [33, 0, 0], "size": [64, 106, 14], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "win_shutter_r", "shape": "group", "pos": [904, 282, 12], "rot": [0, 0, 0]},
+      {"id": "shutter_r_board", "shape": "box", "parent": "win_shutter_r", "pos": [-33, 0, 0], "size": [64, 106, 14], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "win_knob", "shape": "group", "pos": [838, 282, 40], "rot": [0, 0, 0]},
+      {"id": "win_knob_ring", "shape": "torus", "parent": "win_knob", "pos": [0, 0, 0], "size": [17, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "win_knob_bar", "shape": "capsule", "parent": "win_knob", "pos": [0, 0, 4], "size": [7, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "sun_beam", "shape": "cone", "pos": [736, 284, -26], "size": [58, 190], "rot": [0, 0, 84], "scale": [1.0, 1.0, 0.14], "mat": "frost", "color": "#ffe994", "visible": false},
+      {"id": "wall_frame", "shape": "box", "pos": [618, 274, -22], "size": [148, 108, 14], "bevel": 6, "mat": "wood", "color": "#c9854a"},
+      {"id": "wall_canvas", "shape": "box", "pos": [618, 274, -14], "size": [122, 84, 6], "bevel": 2, "mat": "biscuit", "color": "#fff8e8"},
+      {"id": "wall_pic", "shape": "card", "pos": [618, 274, -4], "size": [116, 87], "tex": "illus", "card": 42, "visible": false},
+      {"id": "wall_ray_1", "shape": "star", "pos": [710, 274, 32], "size": [20, 20, 10], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "wall_ray_2", "shape": "star", "pos": [618, 274, 32], "size": [22, 22, 10], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "wall_ray_3", "shape": "star", "pos": [526, 274, 32], "size": [20, 20, 10], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "room_lamp", "shape": "group", "pos": [446, 252, 30]},
+      {"id": "lamp_cord", "shape": "capsule", "parent": "room_lamp", "pos": [0, -34, -4], "size": [4, 48], "mat": "wood", "color": "#9e6238"},
+      {"id": "lamp_shade", "shape": "cone", "parent": "room_lamp", "pos": [0, -2, 0], "size": [44, 34], "mat": "gummy", "color": "$primary"},
+      {"id": "lamp_bulb", "shape": "oval", "parent": "room_lamp", "pos": [0, 16, 2], "size": [15, 15, 14], "mat": "glow", "color": "#ffca5c"},
+      {"id": "lamp_glow", "shape": "cone", "pos": [446, 322, -10], "size": [92, 128], "scale": [1.0, 1.0, 0.10], "mat": "frost", "color": "#ffe58a", "visible": false},
+      {"id": "warm_hearth", "shape": "group", "pos": [836, 456, 18], "shadow": true},
+      {"id": "hearth_base", "shape": "box", "parent": "warm_hearth", "pos": [0, 26, 0], "size": [96, 62, 54], "bevel": 9, "mat": "wood", "color": "#c97e48"},
+      {"id": "hearth_orb", "shape": "oval", "parent": "warm_hearth", "pos": [0, -18, 4], "size": [21, 21, 20], "mat": "glow", "color": "#ffbd52"},
+      {"id": "hearth_shade", "shape": "cone", "parent": "warm_hearth", "pos": [0, -30, 4], "size": [36, 24], "mat": "gummy", "color": "$primary"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 40,
+      "char": "门",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开暖暖的大门",
+      "verb": "slide",
+      "goal": {
+        "node": "door_leaf",
+        "axis": "right",
+        "dist": 162,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "door_opening", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "door_leaf", "to": [578, 432, 26], "dur": 0.34, "ease": "out"},
+        {"op": "show", "target": "sun_letter", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "sun_letter", "to": [436, 492, 28], "arc": 34, "dur": 0.4, "delay": 0.1, "ease": "bounce"},
+        {"op": "anim", "target": "win_knob", "loop": "pulse", "amp": 0.12, "speed": 3.0},
+        {"op": "burst", "target": "door_opening", "style": "spark"}
+      ]
+    },
+    {
+      "card": 41,
+      "char": "窗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动旋钮打开小窗",
+      "verb": "dial",
+      "goal": {
+        "node": "win_knob",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 90,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "win_shutter_l", "prop": "rotate", "to": [0, -125, 0]},
+          {"target": "win_shutter_r", "prop": "rotate", "to": [0, 125, 0]},
+          {"target": "win_sun", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "win_shutter_l", "to": [0, -125, 0], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "win_shutter_r", "to": [0, 125, 0], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "win_knob", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "sun_beam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "wall_ray_1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "wall_ray_2", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "wall_ray_3", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "win_sun", "style": "star"}
+      ]
+    },
+    {
+      "card": 42,
+      "char": "墙",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮墙上的暖光",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wall_ray_1", "wall_ray_2", "wall_ray_3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#ffe97a"
+      },
+      "effects": [
+        {"op": "show", "target": "wall_pic", "pop": true, "dur": 0.4},
+        {"op": "hide", "target": "wall_ray_2", "pop": true, "dur": 0.2},
+        {"op": "anim", "target": "wall_ray_1", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "anim", "target": "wall_ray_3", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "anim", "target": "room_lamp", "loop": "sway", "amp": 5.0, "speed": 2.2},
+        {"op": "burst", "target": "wall_pic", "style": "spark"}
+      ]
+    },
+    {
+      "card": 43,
+      "char": "房",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮房间里的暖灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["room_lamp", "warm_hearth"],
+        "order": "any",
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "show", "target": "lamp_glow", "pop": true, "dur": 0.38},
+        {"op": "tint", "target": "house_wall", "color": "#ffe4b5", "glow": 0.24, "dur": 0.45},
+        {"op": "tint", "target": "lamp_bulb", "color": "#ffdf78", "glow": 1.35, "dur": 0.35},
+        {"op": "tint", "target": "hearth_orb", "color": "#ffd86e", "glow": 1.3, "dur": 0.35},
+        {"op": "scale", "target": "roof_heart", "to": [1.3, 1.3, 1.3], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "warm_hearth", "loop": "pulse", "amp": 0.06, "speed": 2.4},
+        {"op": "burst", "target": "room_lamp", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "roof_heart", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "wall_pic", "style": "flower"}
+    ]
+  }
+}

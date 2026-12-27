@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 61,
+  "title": "雨要来啦",
+  "letters": "天云风雨",
+  "backdrop": "meadow",
+  "mood": "cool",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#5b8ec4",
+    "secondary": "#56b874",
+    "accent": "#8be0ff",
+    "ground": "#cf8c54",
+    "sky": "#8cd0f5"
+  },
+  "summary": "山谷气象木框舞台：拨转晴雨转轮让天色变暗、推来乌云、划风吹转彩叶风车与小树，再点雨滴落在树叶上。",
+  "stage": {
+    "nodes": [
+      {"id": "slope_base", "shape": "box", "pos": [640, 494, -12], "size": [634, 44, 96], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "sky_frame", "shape": "box", "pos": [666, 260, -50], "size": [536, 240, 24], "bevel": 10, "mat": "wood", "color": "#b87642"},
+      {"id": "sky_post_l", "shape": "cyl", "pos": [412, 422, -46], "size": [11, 13, 104], "mat": "wood", "color": "#c9854c"},
+      {"id": "sky_post_r", "shape": "cyl", "pos": [920, 422, -46], "size": [11, 13, 104], "mat": "wood", "color": "#c9854c"},
+      {"id": "valley_sky", "shape": "box", "pos": [666, 260, -36], "size": [498, 206, 12], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "sun_peek", "shape": "oval", "pos": [506, 206, -24], "size": [30, 30, 12], "mat": "glow", "color": "#ffea6e"},
+      {"id": "hill_far", "shape": "oval", "pos": [662, 424, -28], "size": [176, 68, 12], "mat": "leaf", "color": "#62b27c"},
+      {"id": "hill_l", "shape": "oval", "pos": [492, 448, -18], "size": [148, 48, 14], "mat": "leaf", "color": "#76c972"},
+      {"id": "hill_r", "shape": "oval", "pos": [818, 446, -18], "size": [132, 50, 14], "mat": "leaf", "color": "#58b068"},
+      {"id": "dial_post", "shape": "cyl", "pos": [348, 378, 10], "size": [11, 20, 192], "mat": "wood", "color": "#c8824a", "shadow": true},
+      {"id": "weather_wheel", "shape": "group", "pos": [348, 272, 22], "rot": [0, 0, 0]},
+      {"id": "wheel_disc", "shape": "cyl", "parent": "weather_wheel", "pos": [0, 0, 0], "size": [54, 54, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "#6baae0"},
+      {"id": "wheel_rim", "shape": "torus", "parent": "weather_wheel", "pos": [0, 0, 6], "size": [48, 58], "rot": [0, 0, 0], "mat": "gold", "color": "#f5c24f"},
+      {"id": "wheel_sun", "shape": "oval", "parent": "weather_wheel", "pos": [0, -25, 11], "size": [15, 15, 8], "mat": "glow", "color": "#ffea6e"},
+      {"id": "wheel_rain", "shape": "oval", "parent": "weather_wheel", "pos": [0, 25, 11], "size": [17, 13, 8], "mat": "gummy", "color": "#4e709e"},
+      {"id": "dark_cloud", "shape": "group", "pos": [895, 224, 26]},
+      {"id": "dc_mid", "shape": "oval", "parent": "dark_cloud", "pos": [0, -4, 2], "size": [60, 38, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "dc_l", "shape": "oval", "parent": "dark_cloud", "pos": [-46, 10, -2], "size": [42, 28, 20], "mat": "gummy", "color": "#4b73a1"},
+      {"id": "dc_r", "shape": "oval", "parent": "dark_cloud", "pos": [46, 10, -2], "size": [42, 28, 20], "mat": "gummy", "color": "#4b73a1"},
+      {"id": "wind_ribbon", "shape": "capsule", "pos": [645, 304, -2], "size": [9, 340], "rot": [0, 0, 86], "mat": "frost", "color": "#c4eeff", "visible": false},
+      {"id": "windmill_stand", "shape": "cyl", "pos": [462, 461, 12], "size": [18, 26, 26], "scale": [1.0, 1.0, 0.65], "mat": "wood", "color": "#b87240", "shadow": true},
+      {"id": "windmill_pole", "shape": "cyl", "pos": [462, 412, 12], "size": [7, 11, 86], "mat": "wood", "color": "#dc985c"},
+      {"id": "windmill_hub", "shape": "group", "pos": [462, 368, 20], "rot": [0, 0, 0]},
+      {"id": "blade_a", "shape": "oval", "parent": "windmill_hub", "pos": [6, -24, 1], "size": [13, 24, 5], "rot": [0, 0, 16], "mat": "gummy", "color": "#ff856e"},
+      {"id": "blade_b", "shape": "oval", "parent": "windmill_hub", "pos": [24, 6, 1], "size": [24, 13, 5], "rot": [0, 0, 16], "mat": "gummy", "color": "#ffd859"},
+      {"id": "blade_c", "shape": "oval", "parent": "windmill_hub", "pos": [-6, 24, 1], "size": [13, 24, 5], "rot": [0, 0, 16], "mat": "gummy", "color": "#56d4c0"},
+      {"id": "blade_d", "shape": "oval", "parent": "windmill_hub", "pos": [-24, -6, 1], "size": [24, 13, 5], "rot": [0, 0, 16], "mat": "gummy", "color": "#82c4ff"},
+      {"id": "hub_pin", "shape": "cyl", "parent": "windmill_hub", "pos": [0, 0, -2], "size": [10, 10, 22], "rot": [90, 0, 0], "mat": "gold", "color": "#ffe270"},
+      {"id": "tree_trunk", "shape": "cyl", "pos": [655, 438, 16], "size": [12, 19, 72], "mat": "wood", "color": "#9e623a", "shadow": true},
+      {"id": "tree_crown", "shape": "group", "pos": [655, 376, 22]},
+      {"id": "crown_l", "shape": "oval", "parent": "tree_crown", "pos": [-36, 12, -2], "size": [36, 32, 22], "mat": "leaf", "color": "#4cb56a"},
+      {"id": "crown_r", "shape": "oval", "parent": "tree_crown", "pos": [36, 12, -2], "size": [36, 32, 22], "mat": "leaf", "color": "#46ab64"},
+      {"id": "crown_top", "shape": "oval", "parent": "tree_crown", "pos": [0, -14, 4], "size": [44, 36, 24], "mat": "leaf", "color": "#62cc78"},
+      {"id": "bush_trunk", "shape": "cyl", "pos": [822, 448, 16], "size": [9, 15, 52], "mat": "wood", "color": "#9e623a", "shadow": true},
+      {"id": "bush_leaf", "shape": "group", "pos": [822, 404, 24]},
+      {"id": "leaf_b_main", "shape": "oval", "parent": "bush_leaf", "pos": [0, 0, 0], "size": [44, 32, 22], "mat": "leaf", "color": "$secondary"},
+      {"id": "leaf_b_side", "shape": "oval", "parent": "bush_leaf", "pos": [-24, 10, 4], "size": [28, 22, 18], "mat": "leaf", "color": "#76d884"},
+      {"id": "drop_1", "shape": "oval", "pos": [558, 290, 42], "size": [16, 24, 14], "mat": "frost", "color": "$accent", "visible": false},
+      {"id": "drop_2", "shape": "oval", "pos": [676, 282, 42], "size": [18, 26, 14], "mat": "frost", "color": "$accent", "visible": false},
+      {"id": "drop_3", "shape": "oval", "pos": [796, 292, 42], "size": [16, 24, 14], "mat": "frost", "color": "$accent", "visible": false},
+      {"id": "splash_ring", "shape": "torus", "pos": [658, 354, 46], "size": [26, 38], "rot": [76, 0, 0], "mat": "frost", "color": "#c4f0ff", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 244,
+      "char": "天",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "转动转轮让天色变暗",
+      "verb": "dial",
+      "goal": {
+        "node": "weather_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -120,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "sun_peek", "prop": "move", "to": [506, 336, -32]},
+          {"target": "valley_sky", "prop": "glow", "to": 0.02}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "weather_wheel", "to": [0, 0, -120], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "valley_sky", "color": "#557196", "glow": 0.05, "dur": 0.55},
+        {"op": "move", "target": "sun_peek", "to": [506, 336, -32], "dur": 0.35},
+        {"op": "hide", "target": "sun_peek", "dur": 0.25, "delay": 0.3},
+        {"op": "scale", "target": "dark_cloud", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "weather_wheel", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 245,
+      "char": "云",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "把乌云推过来",
+      "verb": "slide",
+      "goal": {
+        "node": "dark_cloud",
+        "axis": "left",
+        "dist": 245,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "windmill_hub", "prop": "rotate", "to": [0, 0, 50]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "dark_cloud", "to": [650, 224, 26], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "valley_sky", "color": "#43597a", "glow": 0.04, "dur": 0.45},
+        {"op": "show", "target": "wind_ribbon", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "dark_cloud", "loop": "bob", "amp": 5.0, "speed": 1.8},
+        {"op": "burst", "target": "dark_cloud", "style": "steam"},
+        {"op": "actor", "target": "left", "pose": "look", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 246,
+      "char": "风",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划过山谷起风啦",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["windmill_hub", "tree_crown", "bush_leaf"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop",
+        "mark_color": "#a8e8ff"
+      },
+      "effects": [
+        {"op": "anim", "target": "windmill_hub", "loop": "spin", "amp": 1.0, "speed": 4.5},
+        {"op": "rotate", "target": "tree_crown", "to": [0, 0, 12], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "bush_leaf", "to": [0, 0, 14], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "tree_crown", "loop": "sway", "amp": 8.0, "speed": 3.4},
+        {"op": "show", "target": "drop_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "drop_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "drop_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "windmill_hub", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 247,
+      "char": "雨",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点小雨点落到树叶上",
+      "verb": "tap",
+      "goal": {
+        "targets": ["drop_1", "drop_2", "drop_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "move", "target": "drop_1", "to": [616, 376, 42], "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "drop_2", "to": [662, 354, 42], "dur": 0.42, "delay": 0.08, "ease": "bounce"},
+        {"op": "move", "target": "drop_3", "to": [822, 388, 42], "dur": 0.44, "delay": 0.16, "ease": "bounce"},
+        {"op": "rotate", "target": "tree_crown", "to": [0, 0, -8], "dur": 0.3, "delay": 0.28, "ease": "bounce"},
+        {"op": "rotate", "target": "bush_leaf", "to": [0, 0, -10], "dur": 0.3, "delay": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "splash_ring", "pop": true, "dur": 0.35, "delay": 0.3},
+        {"op": "burst", "target": "tree_crown", "style": "drop", "delay": 0.3},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bush_leaf", "loop": "sway", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "drop_2", "loop": "bob", "amp": 4.0, "speed": 3.0},
+      {"op": "burst", "target": "bush_leaf", "style": "drop"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

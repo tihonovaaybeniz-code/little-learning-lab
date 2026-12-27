@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 86,
+  "title": "早操开始",
+  "letters": "操场步体",
+  "backdrop": "land09",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#52c47a",
+    "secondary": "#ff7a5c",
+    "accent": "#ffd042",
+    "ground": "#e09a62",
+    "sky": "#4fc3e8"
+  },
+  "summary": "阳光操场摇铃做早操、划亮彩旗门架、顺序踏步并挂好体操彩环。",
+  "stage": {
+    "nodes": [
+      {"id": "lawn_base", "shape": "box", "pos": [640, 488, -26], "size": [640, 40, 128], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "lawn_top", "shape": "box", "pos": [640, 466, -12], "size": [616, 16, 120], "bevel": 6, "mat": "leaf", "color": "$primary"},
+      {"id": "podium_step", "shape": "box", "pos": [622, 450, 0], "size": [306, 16, 86], "bevel": 7, "mat": "biscuit", "color": "#fff5dc"},
+      {"id": "podium_trim", "shape": "box", "pos": [622, 453, 41], "size": [290, 9, 6], "bevel": 2.5, "mat": "gummy", "color": "$secondary"},
+      {"id": "bell_stand", "shape": "group", "pos": [356, 362, 10], "shadow": true},
+      {"id": "bell_base", "shape": "box", "parent": "bell_stand", "pos": [0, 87, 0], "size": [80, 18, 56], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "bell_pillar", "shape": "cyl", "parent": "bell_stand", "pos": [-22, 0, 0], "size": [13, 16, 160], "mat": "wood", "color": "#d48a52"},
+      {"id": "bell_cap", "shape": "oval", "parent": "bell_stand", "pos": [-22, -84, 0], "size": [17, 13, 17], "mat": "gold", "color": "$accent"},
+      {"id": "bell_arm", "shape": "capsule", "parent": "bell_stand", "pos": [12, -68, 2], "size": [9, 76], "rot": [0, 0, 90], "mat": "wood", "color": "#e6ae73"},
+      {"id": "bell_joint", "shape": "oval", "parent": "bell_stand", "pos": [40, -68, 4], "size": [13, 13, 13], "mat": "gold", "color": "$accent"},
+      {"id": "bell_rig", "shape": "group", "parent": "bell_stand", "pos": [40, -64, 10], "rot": [0, 0, -28]},
+      {"id": "bell_crown", "shape": "cyl", "parent": "bell_rig", "pos": [0, 12, 0], "size": [11, 18, 16], "mat": "gold", "color": "#f5be3d"},
+      {"id": "bell_dome", "shape": "cyl", "parent": "bell_rig", "pos": [0, 36, 0], "size": [18, 34, 38], "mat": "gold", "color": "$accent"},
+      {"id": "bell_lip", "shape": "cyl", "parent": "bell_rig", "pos": [0, 57, 0], "size": [34, 38, 9], "mat": "gold", "color": "#e89f2c"},
+      {"id": "bell_clapper", "shape": "oval", "parent": "bell_rig", "pos": [0, 66, 2], "size": [12, 12, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "arch_gate", "shape": "group", "pos": [632, 336, -24], "shadow": true},
+      {"id": "arch_post_l", "shape": "cyl", "parent": "arch_gate", "pos": [-144, 0, 0], "size": [11, 12, 246], "mat": "gummy", "color": "$sky"},
+      {"id": "arch_post_r", "shape": "cyl", "parent": "arch_gate", "pos": [144, 0, 0], "size": [11, 12, 246], "mat": "gummy", "color": "$sky"},
+      {"id": "arch_beam", "shape": "box", "parent": "arch_gate", "pos": [0, -122, 2], "size": [326, 22, 26], "bevel": 9, "mat": "gummy", "color": "#ff9a76"},
+      {"id": "arch_knob_l", "shape": "oval", "parent": "arch_gate", "pos": [-144, -122, 8], "size": [15, 15, 13], "mat": "gold", "color": "$accent"},
+      {"id": "arch_knob_r", "shape": "oval", "parent": "arch_gate", "pos": [144, -122, 8], "size": [15, 15, 13], "mat": "gold", "color": "$accent"},
+      {"id": "morning_sun", "shape": "star", "parent": "arch_gate", "pos": [0, -150, 8], "size": [34, 34, 14], "mat": "glow", "color": "#ffe066"},
+      {"id": "flag_1", "shape": "cone", "pos": [512, 247, -14], "size": [20, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "#ff746c", "visible": false},
+      {"id": "flag_2", "shape": "cone", "pos": [592, 247, -14], "size": [20, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "flag_3", "shape": "cone", "pos": [672, 247, -14], "size": [20, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "$sky", "visible": false},
+      {"id": "flag_4", "shape": "cone", "pos": [752, 247, -14], "size": [20, 44], "rot": [0, 0, 180], "mat": "gummy", "color": "#a882f5", "visible": false},
+      {"id": "step_pad_1", "shape": "cyl", "pos": [512, 434, 2], "size": [36, 40, 16], "rot": [16, 0, 0], "mat": "gummy", "color": "#ff9671", "visible": false, "shadow": true},
+      {"id": "step_pad_2", "shape": "cyl", "pos": [622, 434, 2], "size": [36, 40, 16], "rot": [16, 0, 0], "mat": "gummy", "color": "$accent", "visible": false, "shadow": true},
+      {"id": "step_pad_3", "shape": "cyl", "pos": [732, 434, 2], "size": [36, 40, 16], "rot": [16, 0, 0], "mat": "gummy", "color": "$sky", "visible": false, "shadow": true},
+      {"id": "gym_rack", "shape": "group", "pos": [894, 396, 4], "shadow": true},
+      {"id": "rack_base", "shape": "box", "parent": "gym_rack", "pos": [0, 56, 0], "size": [132, 22, 68], "bevel": 8, "mat": "gummy", "color": "$sky"},
+      {"id": "rack_pole_l", "shape": "cyl", "parent": "gym_rack", "pos": [-44, -8, 0], "size": [9, 10, 122], "mat": "wood", "color": "#e6ae73"},
+      {"id": "rack_pole_r", "shape": "cyl", "parent": "gym_rack", "pos": [44, -8, 0], "size": [9, 10, 122], "mat": "wood", "color": "#e6ae73"},
+      {"id": "rack_bar", "shape": "capsule", "parent": "gym_rack", "pos": [0, -68, 0], "size": [9, 122], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "hoop_slot_l", "shape": "star", "parent": "gym_rack", "pos": [-44, -68, 16], "size": [16, 16, 9], "mat": "glow", "color": "#ffe169"},
+      {"id": "hoop_slot_r", "shape": "star", "parent": "gym_rack", "pos": [44, -68, 16], "size": [16, 16, 9], "mat": "glow", "color": "#ffe169"},
+      {"id": "hoop_a", "shape": "torus", "pos": [512, 392, 6], "size": [22, 34], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff738a", "visible": false},
+      {"id": "hoop_b", "shape": "torus", "pos": [732, 392, 6], "size": [22, 34], "rot": [0, 0, 0], "mat": "gummy", "color": "#4fc9d9", "visible": false},
+      {"id": "gym_pic", "shape": "card", "pos": [356, 200, -24], "size": [120, 90], "tex": "illus", "card": 347, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 344,
+      "char": "操",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "摇响早操的金铃铛",
+      "verb": "dial",
+      "goal": {
+        "node": "bell_rig",
+        "axis": "z",
+        "from_deg": -28,
+        "to_deg": 28,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "morning_sun", "prop": "scale", "to": [1.22, 1.22, 1.22]},
+          {"target": "morning_sun", "prop": "glow", "to": 1.3}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "bell_rig", "to": [0, 0, 10], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "bell_rig", "loop": "sway", "amp": 12.0, "speed": 4.2},
+        {"op": "show", "target": "flag_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "flag_2", "pop": true, "dur": 0.25, "delay": 0.06},
+        {"op": "show", "target": "flag_3", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "flag_4", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "burst", "target": "bell_rig", "style": "spark"}
+      ]
+    },
+    {
+      "card": 345,
+      "char": "场",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划亮操场小彩旗",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["flag_1", "flag_2", "flag_3", "flag_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe478"
+      },
+      "effects": [
+        {"op": "anim", "target": "flag_2", "loop": "flutter", "amp": 10.0, "speed": 3.6},
+        {"op": "anim", "target": "flag_3", "loop": "flutter", "amp": 10.0, "speed": 3.8},
+        {"op": "show", "target": "step_pad_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "step_pad_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "step_pad_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "flag_3", "style": "flower"}
+      ]
+    },
+    {
+      "card": 346,
+      "char": "步",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "按顺序踩垫子踏步",
+      "verb": "tap",
+      "goal": {
+        "targets": ["step_pad_1", "step_pad_2", "step_pad_3"],
+        "order": "seq",
+        "hit_r": 80
+      },
+      "each_effects": [
+        {"op": "burst", "target": "morning_sun", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "tap"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "step_pad_1", "to": [1.1, 1.04, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "step_pad_2", "to": [1.1, 1.04, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "step_pad_3", "to": [1.1, 1.04, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "step_pad_1", "color": "#ffab8a", "glow": 0.75, "dur": 0.3},
+        {"op": "tint", "target": "step_pad_2", "color": "#ffe170", "glow": 0.75, "dur": 0.3},
+        {"op": "tint", "target": "step_pad_3", "color": "#7dd6f5", "glow": 0.75, "dur": 0.3},
+        {"op": "show", "target": "hoop_a", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "hoop_b", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "step_pad_2", "style": "spark"}
+      ]
+    },
+    {
+      "card": 347,
+      "char": "体",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "把体操彩环挂好",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "hoop_a", "to": "hoop_slot_l", "snap_r": 105, "drop_offset": [0, 0, 8]},
+          {"node": "hoop_b", "to": "hoop_slot_r", "snap_r": 105, "drop_offset": [0, 0, 8]}
+        ],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "hoop_a", "to": [850, 328, 28], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "hoop_b", "to": [938, 328, 28], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "hoop_a", "loop": "spin", "amp": 12.0, "speed": 2.4},
+        {"op": "anim", "target": "hoop_b", "loop": "spin", "amp": 12.0, "speed": 2.4},
+        {"op": "show", "target": "gym_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "hoop_b", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "morning_sun", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "gym_pic", "style": "star"}
+    ]
+  }
+}

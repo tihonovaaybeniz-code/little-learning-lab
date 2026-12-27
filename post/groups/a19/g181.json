@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 19,
+  "group": 181,
+  "title": "看懂门牌",
+  "letters": "禁止内入",
+  "backdrop": "land19",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#4f9ef0",
+    "secondary": "#e8634f",
+    "accent": "#ffd452",
+    "ground": "#dfc49b",
+    "sky": "#bfe5ff"
+  },
+  "summary": "点亮禁止门牌、拉出停止杆、转开圆窗看室内修理并搬路标到新入口。",
+  "stage": {
+    "nodes": [
+      {"id": "plaza_base", "shape": "box", "pos": [640, 518, -12], "size": [640, 52, 108], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "left_facade", "shape": "box", "pos": [432, 344, -44], "size": [216, 300, 34], "bevel": 10, "mat": "biscuit", "color": "#f7ebd4"},
+      {"id": "left_eave", "shape": "box", "pos": [432, 190, -38], "size": [236, 24, 48], "bevel": 8, "mat": "gummy", "color": "#e07458"},
+      {"id": "center_wall", "shape": "box", "pos": [640, 408, -50], "size": [212, 172, 28], "bevel": 8, "mat": "biscuit", "color": "#fff4e0"},
+      {"id": "center_cap", "shape": "box", "pos": [640, 322, -44], "size": [218, 16, 36], "bevel": 5, "mat": "wood", "color": "#cf8a52"},
+      {"id": "right_facade", "shape": "box", "pos": [848, 344, -44], "size": [216, 300, 34], "bevel": 10, "mat": "biscuit", "color": "#edf6ff"},
+      {"id": "right_eave", "shape": "box", "pos": [848, 190, -38], "size": [236, 24, 48], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "left_awning", "shape": "box", "pos": [432, 290, -16], "size": [166, 18, 42], "bevel": 6, "mat": "gummy", "color": "#eb7b5a"},
+      {"id": "left_frame", "shape": "box", "pos": [432, 396, -24], "size": [140, 196, 18], "bevel": 7, "mat": "wood", "color": "#b86b3a"},
+      {"id": "left_door", "shape": "box", "pos": [432, 400, -14], "size": [114, 184, 14], "bevel": 5, "mat": "biscuit", "color": "#ebd0a7"},
+      {"id": "forbid_sign", "shape": "group", "pos": [432, 372, 6]},
+      {"id": "forbid_disc", "shape": "cyl", "parent": "forbid_sign", "pos": [0, 0, -4], "size": [36, 36, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fffdf5"},
+      {"id": "forbid_ring", "shape": "torus", "parent": "forbid_sign", "pos": [0, 0, 4], "size": [28, 38], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "forbid_slash", "shape": "capsule", "parent": "forbid_sign", "pos": [0, 0, 10], "size": [6, 62], "rot": [0, 0, 45], "mat": "gummy", "color": "$secondary"},
+      {"id": "cone_l", "shape": "cone", "pos": [344, 464, 22], "size": [22, 58], "mat": "gummy", "color": "$accent", "shadow": true},
+      {"id": "cone_r", "shape": "cone", "pos": [520, 464, 22], "size": [22, 58], "mat": "gummy", "color": "$accent", "shadow": true},
+      {"id": "stop_tape", "shape": "box", "pos": [348, 428, 22], "size": [172, 14, 10], "bevel": 4, "scale": [0.1, 1.0, 1.0], "mat": "gummy", "color": "$accent"},
+      {"id": "stop_bar", "shape": "group", "pos": [344, 428, 22]},
+      {"id": "stop_knob", "shape": "cyl", "parent": "stop_bar", "pos": [0, 0, 0], "size": [14, 16, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "peep_wheel", "shape": "group", "pos": [432, 238, -20], "rot": [0, 0, 0]},
+      {"id": "peep_rim", "shape": "torus", "parent": "peep_wheel", "pos": [0, 0, 0], "size": [26, 34], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "peep_glass", "shape": "oval", "parent": "peep_wheel", "pos": [0, 0, -2], "size": [27, 27, 10], "mat": "frost", "color": "#b7e8ff"},
+      {"id": "peep_spoke", "shape": "capsule", "parent": "peep_wheel", "pos": [0, 0, 7], "size": [4, 52], "rot": [0, 0, 35], "mat": "wood", "color": "#c97a49"},
+      {"id": "repair_card", "shape": "card", "pos": [640, 214, 14], "size": [132, 99], "tex": "illus", "card": 726, "visible": false},
+      {"id": "repair_tool", "shape": "group", "pos": [640, 294, 26], "visible": false},
+      {"id": "tool_handle", "shape": "capsule", "parent": "repair_tool", "pos": [0, 14, 0], "size": [7, 50], "mat": "wood", "color": "#cf864e"},
+      {"id": "tool_head", "shape": "box", "parent": "repair_tool", "pos": [0, -14, 0], "size": [44, 20, 20], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "right_awning", "shape": "box", "pos": [848, 290, -16], "size": [166, 18, 42], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "lamp_bracket", "shape": "cyl", "pos": [848, 224, -20], "size": [14, 24, 16], "mat": "wood", "color": "#c97d49"},
+      {"id": "entry_lamp", "shape": "oval", "pos": [848, 244, -18], "size": [18, 18, 16], "mat": "glow", "color": "#ffe28a"},
+      {"id": "right_frame", "shape": "box", "pos": [848, 396, -24], "size": [140, 196, 18], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "right_door", "shape": "box", "pos": [848, 400, -12], "size": [114, 184, 14], "bevel": 5, "mat": "biscuit", "color": "#e8f4ff"},
+      {"id": "right_knob", "shape": "oval", "parent": "right_door", "pos": [-34, 8, 10], "size": [8, 8, 8], "mat": "gold", "color": "$accent"},
+      {"id": "leaf_badge", "shape": "oval", "pos": [848, 360, 6], "size": [28, 28, 12], "mat": "leaf", "color": "#45c47b"},
+      {"id": "welcome_star", "shape": "star", "pos": [848, 372, 34], "size": [24, 24, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "door_mat", "shape": "box", "pos": [848, 488, 20], "size": [108, 12, 44], "bevel": 5, "mat": "gummy", "color": "$accent"},
+      {"id": "guide_arrow", "shape": "group", "pos": [640, 456, 26], "shadow": true},
+      {"id": "guide_post", "shape": "cyl", "parent": "guide_arrow", "pos": [0, 14, 0], "size": [8, 22, 46], "mat": "wood", "color": "#d48c53"},
+      {"id": "guide_board", "shape": "box", "parent": "guide_arrow", "pos": [0, -18, 4], "size": [76, 44, 16], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "guide_heart", "shape": "heart", "parent": "guide_arrow", "pos": [0, -18, 15], "size": [15], "mat": "glow", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 724,
+      "char": "禁",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点亮门上的禁止牌",
+      "verb": "tap",
+      "goal": {
+        "targets": ["forbid_sign"],
+        "decoys": ["leaf_badge"],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "scale", "target": "forbid_sign", "to": [1.16, 1.16, 1.16], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "forbid_ring", "color": "#ff6a54", "glow": 0.85, "dur": 0.35},
+        {"op": "scale", "target": "stop_bar", "to": [1.16, 1.16, 1.16], "dur": 0.25, "ease": "bounce"},
+        {"op": "burst", "target": "forbid_sign", "style": "spark"}
+      ]
+    },
+    {
+      "card": 725,
+      "char": "止",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "拉出黄色停止杆",
+      "verb": "slide",
+      "goal": {
+        "node": "stop_bar",
+        "axis": "right",
+        "dist": 176,
+        "threshold": 0.55,
+        "hit_r": 82,
+        "follow": [
+          {"target": "stop_tape", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "stop_tape", "prop": "move", "to": [432, 428, 22]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "stop_bar", "to": [520, 428, 22], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "stop_tape", "to": [1.0, 1.0, 1.0], "dur": 0.25},
+        {"op": "move", "target": "stop_tape", "to": [432, 428, 22], "dur": 0.25},
+        {"op": "tint", "target": "peep_rim", "color": "#ffe15c", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "stop_bar", "style": "star"}
+      ]
+    },
+    {
+      "card": 726,
+      "char": "内",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "转开圆窗看室内",
+      "verb": "dial",
+      "goal": {
+        "node": "peep_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "entry_lamp", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "peep_wheel", "to": [0, 0, 120], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "repair_card", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "repair_tool", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "anim", "target": "repair_tool", "loop": "sway", "amp": 16.0, "speed": 3.4},
+        {"op": "scale", "target": "guide_arrow", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "repair_card", "style": "spark"}
+      ]
+    },
+    {
+      "card": 727,
+      "char": "入",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把路标放到新入口",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "guide_arrow", "to": "door_mat", "snap_r": 100}],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "guide_arrow", "to": [774, 456, 26], "arc": 50, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "door_mat", "pop": true, "dur": 0.25},
+        {"op": "rotate", "target": "right_door", "to": [0, 56, 0], "dur": 0.45, "ease": "out"},
+        {"op": "move", "target": "right_door", "to": [886, 400, -16], "dur": 0.45, "ease": "out"},
+        {"op": "hide", "target": "leaf_badge", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "welcome_star", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "welcome_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "welcome_star", "loop": "pulse", "amp": 0.16, "speed": 3.2},
+      {"op": "anim", "target": "entry_lamp", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "guide_arrow", "style": "flower"}
+    ]
+  }
+}

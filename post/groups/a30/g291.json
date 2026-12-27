@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 291,
+  "title": "最后一封信",
+  "letters": "寄信邮局",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e35949",
+    "secondary": "#3b8c82",
+    "accent": "#f5b638",
+    "ground": "#b87640",
+    "sky": "#fff6e3"
+  },
+  "summary": "暖木书桌双层写字台与铰链小邮局：解带折封寄信、落笔写书信、贴牢邮票、推入邮局升旗亮灯。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_base", "shape": "box", "pos": [474, 474, -14], "size": [376, 28, 128], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "writing_board", "shape": "box", "pos": [474, 388, -26], "size": [344, 152, 20], "bevel": 8, "mat": "gummy", "color": "$secondary", "shadow": false},
+      {"id": "desk_shelf", "shape": "box", "parent": "writing_board", "pos": [0, -80, 14], "size": [356, 20, 62], "bevel": 7, "mat": "wood", "color": "#c9884e"},
+      {"id": "stamp_tray", "shape": "box", "parent": "writing_board", "pos": [-100, -100, 26], "size": [94, 20, 44], "bevel": 5, "mat": "wood", "color": "#a86939"},
+      {"id": "inkwell", "shape": "cyl", "parent": "writing_board", "pos": [82, -112, 26], "size": [15, 24, 44], "mat": "gummy", "color": "#335e8c"},
+      {"id": "stamp_piece", "shape": "group", "pos": [374, 258, 18], "shadow": false},
+      {"id": "stamp_base", "shape": "box", "parent": "stamp_piece", "pos": [0, 0, 0], "size": [58, 50, 10], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "stamp_trim", "shape": "box", "parent": "stamp_piece", "pos": [0, 0, 6], "size": [44, 36, 6], "bevel": 2, "mat": "gummy", "color": "$primary"},
+      {"id": "stamp_star", "shape": "star", "parent": "stamp_piece", "pos": [0, 0, 12], "size": [13, 13, 8], "mat": "gold", "color": "$accent"},
+      {"id": "feather_pen", "shape": "group", "pos": [566, 236, 12], "shadow": false},
+      {"id": "pen_shaft", "shape": "capsule", "parent": "feather_pen", "pos": [0, 0, 0], "size": [6, 76], "rot": [0, 0, 22], "mat": "gold", "color": "$accent"},
+      {"id": "pen_plume", "shape": "oval", "parent": "feather_pen", "pos": [15, -28, 0], "size": [13, 26, 8], "rot": [0, 0, 22], "mat": "gummy", "color": "#f28866"},
+      {"id": "mail_pack", "shape": "group", "pos": [474, 398, 22], "shadow": true},
+      {"id": "letter_paper", "shape": "box", "parent": "mail_pack", "pos": [0, 0, 0], "size": [228, 124, 18], "bevel": 7, "mat": "biscuit", "color": "$sky"},
+      {"id": "letter_flap_l", "shape": "box", "parent": "mail_pack", "pos": [-52, -26, 10], "size": [116, 10, 6], "bevel": 2, "rot": [0, 0, 26], "mat": "wood", "color": "#e3c08f"},
+      {"id": "letter_flap_r", "shape": "box", "parent": "mail_pack", "pos": [52, -26, 10], "size": [116, 10, 6], "bevel": 2, "rot": [0, 0, -26], "mat": "wood", "color": "#e3c08f"},
+      {"id": "letter_ribbon", "shape": "box", "parent": "mail_pack", "pos": [0, 4, 13], "size": [234, 18, 8], "bevel": 3, "mat": "gummy", "color": "$primary"},
+      {"id": "letter_seal", "shape": "heart", "parent": "mail_pack", "pos": [0, 4, 21], "size": [21], "mat": "gummy", "color": "#d93a4b"},
+      {"id": "letter_line1", "shape": "capsule", "parent": "mail_pack", "pos": [20, 14, 14], "size": [5, 102], "rot": [0, 0, 90], "mat": "wood", "color": "#8f5c3a", "visible": false},
+      {"id": "written_heart", "shape": "heart", "parent": "mail_pack", "pos": [-62, 14, 16], "size": [18], "mat": "gummy", "color": "#eb5263", "visible": false},
+      {"id": "stamped_badge", "shape": "box", "parent": "mail_pack", "pos": [74, -30, 16], "size": [48, 40, 8], "bevel": 3, "mat": "gummy", "color": "$primary", "visible": false},
+      {"id": "stamped_star", "shape": "star", "parent": "mail_pack", "pos": [74, -30, 22], "size": [11, 11, 6], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "ink_dot1", "shape": "oval", "pos": [386, 406, 42], "size": [15, 15, 10], "mat": "gummy", "color": "#3c5f99", "visible": false, "shadow": false},
+      {"id": "ink_dot2", "shape": "oval", "pos": [474, 406, 42], "size": [15, 15, 10], "mat": "gummy", "color": "#3c5f99", "visible": false, "shadow": false},
+      {"id": "ink_dot3", "shape": "oval", "pos": [562, 406, 42], "size": [15, 15, 10], "mat": "gummy", "color": "#3c5f99", "visible": false, "shadow": false},
+      {"id": "stamp_slot", "shape": "torus", "pos": [548, 366, 44], "size": [20, 26], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "post_plinth", "shape": "box", "pos": [834, 474, -22], "size": [196, 28, 114], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "post_wall", "shape": "box", "pos": [834, 392, -22], "size": [168, 138, 96], "bevel": 14, "mat": "gummy", "color": "$secondary", "shadow": false},
+      {"id": "post_roof", "shape": "cone", "parent": "post_wall", "pos": [0, -102, 0], "size": [108, 68], "scale": [1.0, 1.0, 0.58], "mat": "gummy", "color": "$primary"},
+      {"id": "post_lamp_core", "shape": "oval", "parent": "post_wall", "pos": [0, -144, 0], "size": [14, 15, 13], "mat": "gummy", "color": "#a88754"},
+      {"id": "post_lamp_cap", "shape": "cone", "parent": "post_wall", "pos": [0, -161, 0], "size": [22, 16], "mat": "gold", "color": "$accent"},
+      {"id": "post_slot_hood", "shape": "box", "parent": "post_wall", "pos": [-36, 3, 52], "size": [78, 10, 22], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "post_slot_rim", "shape": "box", "parent": "post_wall", "pos": [-36, 20, 49], "size": [74, 30, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "post_slot", "shape": "box", "parent": "post_wall", "pos": [-36, 20, 53], "size": [58, 16, 6], "bevel": 2, "mat": "slot", "color": "#3e1e25"},
+      {"id": "post_sign", "shape": "card", "parent": "post_wall", "pos": [0, -30, 50], "size": [46, 46], "tex": "icon", "card": 1167},
+      {"id": "flag_hinge", "shape": "cyl", "parent": "post_wall", "pos": [86, 6, 16], "size": [10, 10, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "post_flag", "shape": "group", "parent": "post_wall", "pos": [86, 6, 16], "rot": [0, 0, 74]},
+      {"id": "flag_pole", "shape": "capsule", "parent": "post_flag", "pos": [0, -24, 0], "size": [5, 52], "mat": "gold", "color": "$accent"},
+      {"id": "flag_tab", "shape": "box", "parent": "post_flag", "pos": [18, -38, 2], "size": [30, 20, 8], "bevel": 3, "mat": "gummy", "color": "$primary"},
+      {"id": "post_pic", "shape": "card", "pos": [648, 206, 22], "size": [124, 93], "tex": "illus", "card": 1167, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1164,
+      "char": "寄",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "解开带子去寄信",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mail_pack"],
+        "taps_each": 1,
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "hide", "target": "letter_ribbon", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "letter_seal", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "feather_pen", "to": [536, 352, 48], "arc": 28, "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "ink_dot1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "ink_dot2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "ink_dot3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "mail_pack", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1165,
+      "char": "信",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "写封暖暖的书信",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["ink_dot1", "ink_dot2", "ink_dot3"],
+        "order": "seq",
+        "hit_r": 70,
+        "mark": "tint",
+        "mark_color": "#e65849"
+      },
+      "effects": [
+        {"op": "move", "target": "feather_pen", "to": [566, 236, 12], "arc": 30, "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "ink_dot1", "dur": 0.2},
+        {"op": "hide", "target": "ink_dot2", "dur": 0.2},
+        {"op": "hide", "target": "ink_dot3", "dur": 0.2},
+        {"op": "show", "target": "letter_line1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "written_heart", "pop": true, "dur": 0.34, "delay": 0.1},
+        {"op": "show", "target": "stamp_slot", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "written_heart", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1166,
+      "char": "邮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "给信贴上小邮票",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "stamp_piece", "to": "stamp_slot", "snap_r": 108, "hide_on_drop": true}],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "stamp_slot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "stamped_badge", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "stamped_star", "pop": true, "dur": 0.32, "delay": 0.06},
+        {"op": "scale", "target": "mail_pack", "to": [1.05, 1.05, 1.05], "dur": 0.28, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "stamped_badge", "style": "star"}
+      ]
+    },
+    {
+      "card": 1167,
+      "char": "局",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把信送进小邮局",
+      "verb": "slide",
+      "goal": {
+        "node": "mail_pack",
+        "axis": "right",
+        "dist": 324,
+        "threshold": 0.52,
+        "hit_r": 90,
+        "follow": [
+          {"target": "post_flag", "prop": "rotate", "to": [0, 0, 0]},
+          {"target": "post_lamp_core", "prop": "glow", "to": 0.90}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "mail_pack", "to": [798, 412, 16], "dur": 0.26, "ease": "in_out"},
+        {"op": "scale", "target": "mail_pack", "to": [0.32, 0.32, 0.32], "dur": 0.26, "ease": "in_out"},
+        {"op": "hide", "target": "mail_pack", "pop": true, "dur": 0.2, "delay": 0.24},
+        {"op": "rotate", "target": "post_flag", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "post_lamp_core", "color": "#ffbc30", "glow": 0.90, "dur": 0.32},
+        {"op": "show", "target": "post_pic", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "post_lamp_core", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_send",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "post_lamp_core", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+      {"op": "anim", "target": "post_flag", "loop": "sway", "amp": 6.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "wave"},
+      {"op": "burst", "target": "post_pic", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 164,
+  "title": "换个位置",
+  "letters": "让会帮谁",
+  "backdrop": "land17",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#eb7b6c",
+    "secondary": "#66b59f",
+    "accent": "#ffd15c",
+    "ground": "#cf9460",
+    "sky": "#fff6e3"
+  },
+  "summary": "花园茶屋花窗下推软包扶手大椅至暖阳垫、倾壶倒茶、摆茶点抱枕并轻点屋檐花环。",
+  "stage": {
+    "nodes": [
+      {"id": "gazebo_wall", "shape": "box", "pos": [576, 360, -68], "size": [284, 344, 20], "bevel": 8, "mat": "biscuit", "color": "#fff5e2", "shadow": false},
+      {"id": "gazebo_eave", "shape": "box", "pos": [576, 184, -44], "size": [324, 22, 52], "bevel": 8, "mat": "wood", "color": "#a8693e", "shadow": false},
+      {"id": "sunny_window", "shape": "box", "pos": [576, 276, -54], "size": [252, 158, 20], "bevel": 8, "mat": "wood", "color": "$secondary", "shadow": false},
+      {"id": "window_pane", "shape": "box", "pos": [576, 276, -42], "size": [216, 126, 10], "bevel": 4, "mat": "frost", "color": "#fff9e0", "shadow": false},
+      {"id": "window_sill", "shape": "box", "pos": [576, 358, -32], "size": [284, 16, 44], "bevel": 5, "mat": "wood", "color": "#b37446", "shadow": false},
+      {"id": "sun_zone", "shape": "box", "pos": [556, 524, -14], "size": [142, 12, 72], "bevel": 5, "mat": "glow", "color": "#ffe985", "shadow": false},
+      {"id": "armchair", "shape": "group", "pos": [358, 466, 20], "shadow": true},
+      {"id": "chair_back", "shape": "box", "parent": "armchair", "pos": [0, -34, -14], "size": [104, 82, 26], "bevel": 11, "mat": "gummy", "color": "$primary"},
+      {"id": "chair_cushion", "shape": "box", "parent": "armchair", "pos": [0, 14, 4], "size": [106, 30, 44], "bevel": 10, "mat": "biscuit", "color": "$sky"},
+      {"id": "chair_arm_l", "shape": "box", "parent": "armchair", "pos": [-54, -2, 8], "size": [20, 44, 44], "bevel": 8, "mat": "gummy", "color": "#dc6c5e"},
+      {"id": "chair_arm_r", "shape": "box", "parent": "armchair", "pos": [54, -2, 8], "size": [20, 44, 44], "bevel": 8, "mat": "gummy", "color": "#dc6c5e"},
+      {"id": "chair_leg_l", "shape": "capsule", "parent": "armchair", "pos": [-38, 44, 4], "size": [9, 44], "mat": "wood", "color": "#9e6238"},
+      {"id": "chair_leg_r", "shape": "capsule", "parent": "armchair", "pos": [38, 44, 4], "size": [9, 44], "mat": "wood", "color": "#9e6238"},
+      {"id": "host_table", "shape": "group", "pos": [776, 488, -14], "shadow": true},
+      {"id": "htable_top", "shape": "box", "parent": "host_table", "pos": [0, -24, 0], "size": [274, 24, 58], "bevel": 8, "mat": "wood", "color": "$ground"},
+      {"id": "htable_leg_l", "shape": "capsule", "parent": "host_table", "pos": [-102, 14, 0], "size": [10, 60], "mat": "wood", "color": "#9e6238"},
+      {"id": "htable_leg_r", "shape": "capsule", "parent": "host_table", "pos": [102, 14, 0], "size": [10, 60], "mat": "wood", "color": "#9e6238"},
+      {"id": "host_cup", "shape": "cyl", "pos": [676, 435, 26], "size": [20, 16, 34], "mat": "gummy", "color": "$secondary", "shadow": false},
+      {"id": "host_tea", "shape": "oval", "pos": [676, 419, 34], "size": [17, 6, 14], "mat": "glow", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "trivet_pad", "shape": "cyl", "pos": [774, 440, 24], "size": [26, 30, 24], "mat": "wood", "color": "#9a5f39", "shadow": false},
+      {"id": "host_teapot", "shape": "group", "pos": [774, 402, 32], "shadow": false},
+      {"id": "hpot_body", "shape": "oval", "parent": "host_teapot", "pos": [0, 0, 0], "size": [30, 26, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "hpot_spout", "shape": "cone", "parent": "host_teapot", "pos": [-32, -12, 2], "size": [9, 32], "rot": [0, 0, -58], "mat": "gold", "color": "$accent"},
+      {"id": "hpot_handle", "shape": "torus", "parent": "host_teapot", "pos": [27, -2, 0], "size": [12, 17], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "hpot_lid", "shape": "cyl", "parent": "host_teapot", "pos": [0, -26, 0], "size": [10, 16, 9], "mat": "gold", "color": "$accent"},
+      {"id": "pour_arc", "shape": "capsule", "pos": [703, 417, 42], "size": [4, 44], "rot": [0, 0, 72], "mat": "glow", "color": "#ffe082", "visible": false, "shadow": false},
+      {"id": "side_stand", "shape": "group", "pos": [976, 478, -8], "shadow": true},
+      {"id": "sstand_top", "shape": "box", "parent": "side_stand", "pos": [0, -62, 0], "size": [104, 16, 52], "bevel": 6, "mat": "wood", "color": "$ground"},
+      {"id": "sstand_shelf", "shape": "box", "parent": "side_stand", "pos": [0, 42, 0], "size": [90, 12, 44], "bevel": 4, "mat": "wood", "color": "#ba7c4d"},
+      {"id": "sstand_leg_l", "shape": "capsule", "parent": "side_stand", "pos": [-38, -4, 0], "size": [8, 116], "mat": "wood", "color": "#9e6238"},
+      {"id": "sstand_leg_r", "shape": "capsule", "parent": "side_stand", "pos": [38, -4, 0], "size": [8, 116], "mat": "wood", "color": "#9e6238"},
+      {"id": "snack_dish", "shape": "group", "pos": [976, 394, 34], "shadow": false},
+      {"id": "sdish_plate", "shape": "cyl", "parent": "snack_dish", "pos": [0, 10, 0], "size": [34, 28, 8], "mat": "biscuit", "color": "$sky"},
+      {"id": "sdish_tart", "shape": "oval", "parent": "snack_dish", "pos": [0, -2, 6], "size": [20, 12, 16], "mat": "gummy", "color": "#f5b05e"},
+      {"id": "soft_pillow", "shape": "heart", "pos": [976, 492, 44], "size": [24], "mat": "gummy", "color": "#ff9eb3", "shadow": false},
+      {"id": "dish_slot", "shape": "torus", "pos": [872, 449, 36], "size": [22, 31], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "pillow_slot", "shape": "torus", "pos": [556, 456, 56], "size": [22, 32], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "welcome_wreath", "shape": "group", "pos": [576, 214, 8], "shadow": false},
+      {"id": "wreath_ring", "shape": "torus", "parent": "welcome_wreath", "pos": [0, 0, 0], "size": [21, 30], "rot": [0, 0, 0], "mat": "leaf", "color": "#69be82"},
+      {"id": "wreath_bloom", "shape": "star", "parent": "welcome_wreath", "pos": [0, -24, 10], "size": [16, 16, 9], "mat": "gold", "color": "$accent"},
+      {"id": "guest_cushion", "shape": "box", "pos": [358, 521, 30], "size": [86, 22, 46], "bevel": 9, "mat": "biscuit", "color": "#9ad8c8", "visible": false, "shadow": false},
+      {"id": "seat_card", "shape": "card", "pos": [358, 224, 16], "size": [120, 90], "tex": "illus", "card": 659, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 656,
+      "char": "让",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把大椅子推到阳光下",
+      "verb": "slide",
+      "goal": {
+        "node": "armchair",
+        "axis": "right",
+        "dist": 198,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "sun_zone", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "armchair", "to": [556, 466, 20], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "sun_zone", "to": [1.08, 1.05, 1.05], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "sun_zone", "color": "#ffef96", "glow": 1.1, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "armchair", "style": "star"}
+      ]
+    },
+    {
+      "card": 657,
+      "char": "会",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动茶壶倒满暖茶",
+      "verb": "dial",
+      "goal": {
+        "node": "host_teapot",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -34,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "host_cup", "prop": "scale", "to": [1.08, 1.08, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "host_teapot", "to": [0, 0, -34], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "pour_arc", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "host_tea", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "dish_slot", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "pillow_slot", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "burst", "target": "host_cup", "style": "steam"}
+      ]
+    },
+    {
+      "card": 658,
+      "char": "帮",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "摆好茶点和抱枕",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "snack_dish", "to": "dish_slot", "snap_r": 106},
+          {"node": "soft_pillow", "to": "pillow_slot", "snap_r": 110}
+        ],
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "snack_dish", "to": [872, 438, 42], "arc": 34, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "soft_pillow", "to": [556, 444, 56], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "dish_slot", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "pillow_slot", "pop": true, "dur": 0.2},
+        {"op": "rotate", "target": "host_teapot", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "pour_arc", "pop": true, "dur": 0.2},
+        {"op": "burst", "target": "armchair", "style": "flower"}
+      ]
+    },
+    {
+      "card": 659,
+      "char": "谁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点迎客花环",
+      "verb": "tap",
+      "goal": {
+        "targets": ["welcome_wreath"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "scale", "target": "welcome_wreath", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "welcome_wreath", "loop": "pulse", "amp": 0.08, "speed": 2.2},
+        {"op": "tint", "target": "wreath_bloom", "color": "#ffe87a", "glow": 1.15, "dur": 0.35},
+        {"op": "show", "target": "guest_cushion", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "guest_cushion", "loop": "bob", "amp": 4.0, "speed": 2.0},
+        {"op": "show", "target": "seat_card", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "guest_cushion", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "tint", "target": "window_pane", "color": "#fffbe6", "glow": 0.9, "dur": 0.45},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "seat_card", "style": "star"}
+    ]
+  }
+}

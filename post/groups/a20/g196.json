@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 20,
+  "group": 196,
+  "title": "现在出发",
+  "letters": "时间今在",
+  "backdrop": "land20",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f26a5b",
+    "secondary": "#5fb49c",
+    "accent": "#ffcf56",
+    "ground": "#eedbc0",
+    "sky": "#6ecbf5"
+  },
+  "summary": "奇妙车站拱门钟楼拨针指星、架稳跨溪小桥、点亮早安太阳并推圆润小巴过桥出发。",
+  "stage": {
+    "nodes": [
+      {"id": "clock_gate", "shape": "group", "pos": [640, 340, -32]},
+      {"id": "arch_pier_l", "shape": "box", "parent": "clock_gate", "pos": [-118, 84, -22], "size": [36, 168, 44], "bevel": 9, "mat": "biscuit", "color": "#fff2dc"},
+      {"id": "arch_pier_r", "shape": "box", "parent": "clock_gate", "pos": [118, 84, -22], "size": [36, 168, 44], "bevel": 9, "mat": "biscuit", "color": "#fff2dc"},
+      {"id": "arch_beam", "shape": "box", "parent": "clock_gate", "pos": [0, 4, -22], "size": [288, 34, 48], "bevel": 12, "mat": "gummy", "color": "#e87a64"},
+      {"id": "clock_face", "shape": "cyl", "parent": "clock_gate", "pos": [0, -80, 14], "size": [74, 74, 22], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fffcf4"},
+      {"id": "clock_rim", "shape": "torus", "parent": "clock_gate", "pos": [0, -80, 22], "size": [70, 86], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "clock_bell", "shape": "cyl", "parent": "clock_gate", "pos": [0, -176, 16], "size": [11, 20, 24], "mat": "gold", "color": "$accent"},
+      {"id": "tick_12", "shape": "box", "parent": "clock_gate", "pos": [0, -138, 28], "size": [10, 18, 6], "bevel": 2, "mat": "wood", "color": "#6b4432"},
+      {"id": "tick_3_star", "shape": "star", "parent": "clock_gate", "pos": [56, -80, 31], "size": [18, 18, 8], "mat": "glow", "color": "#ff6e4a"},
+      {"id": "tick_6", "shape": "box", "parent": "clock_gate", "pos": [0, -22, 28], "size": [10, 16, 6], "bevel": 2, "mat": "wood", "color": "#6b4432"},
+      {"id": "tick_9", "shape": "box", "parent": "clock_gate", "pos": [-58, -80, 28], "size": [16, 10, 6], "bevel": 2, "mat": "wood", "color": "#6b4432"},
+      {"id": "hour_hand", "shape": "capsule", "parent": "clock_gate", "pos": [-16, -88, 32], "size": [6, 38], "rot": [0, 0, -60], "scale": [1.0, 1.0, 0.55], "mat": "gummy", "color": "#3e5673"},
+      {"id": "clock_hand", "shape": "group", "pos": [640, 260, 9], "rot": [0, 0, 30]},
+      {"id": "hand_bar", "shape": "capsule", "parent": "clock_hand", "pos": [0, -24, 0], "size": [6.5, 48], "scale": [1.0, 1.0, 0.6], "mat": "gummy", "color": "#f2554c"},
+      {"id": "hand_knob", "shape": "oval", "parent": "clock_hand", "pos": [0, -54, 3], "size": [13, 13, 10], "mat": "glow", "color": "#ff6a52"},
+      {"id": "hand_hub", "shape": "cyl", "parent": "clock_hand", "pos": [0, 0, 4], "size": [12, 12, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "plat_l", "shape": "box", "pos": [380, 480, 0], "size": [268, 56, 76], "bevel": 12, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "plat_r", "shape": "box", "pos": [900, 480, 0], "size": [268, 56, 76], "bevel": 12, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "valley_water", "shape": "box", "pos": [640, 494, -4], "size": [262, 28, 62], "bevel": 10, "mat": "frost", "color": "$sky"},
+      {"id": "bridge_slot", "shape": "torus", "pos": [640, 456, 18], "size": [14, 48], "rot": [72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "mini_bridge", "shape": "group", "pos": [895, 436, 12], "visible": false, "shadow": true},
+      {"id": "bridge_deck", "shape": "box", "parent": "mini_bridge", "pos": [0, 6, 0], "size": [264, 20, 66], "bevel": 7, "mat": "wood", "color": "#cc8247"},
+      {"id": "bridge_rail_l", "shape": "capsule", "parent": "mini_bridge", "pos": [-102, -16, -26], "size": [6, 36], "mat": "gold", "color": "$accent"},
+      {"id": "bridge_rail_r", "shape": "capsule", "parent": "mini_bridge", "pos": [102, -16, -26], "size": [6, 36], "mat": "gold", "color": "$accent"},
+      {"id": "bridge_bar", "shape": "capsule", "parent": "mini_bridge", "pos": [0, -30, -26], "size": [6.5, 214], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "morning_sun", "shape": "oval", "pos": [926, 204, 14], "size": [40, 40, 18], "mat": "glow", "color": "#ffd94a", "visible": false},
+      {"id": "sun_rays", "shape": "star", "pos": [926, 204, 6], "size": [62, 62, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "sun_cloud", "shape": "group", "pos": [806, 224, 28], "visible": false},
+      {"id": "cloud_mid", "shape": "oval", "parent": "sun_cloud", "pos": [0, -4, 0], "size": [34, 22, 16], "mat": "biscuit", "color": "#fffbf5"},
+      {"id": "cloud_left", "shape": "oval", "parent": "sun_cloud", "pos": [-24, 6, 2], "size": [22, 16, 14], "mat": "biscuit", "color": "#fff6ec"},
+      {"id": "cloud_right", "shape": "oval", "parent": "sun_cloud", "pos": [24, 6, 2], "size": [24, 17, 14], "mat": "biscuit", "color": "#fff6ec"},
+      {"id": "trip_bus", "shape": "group", "pos": [375, 410, 10], "shadow": true},
+      {"id": "bus_body", "shape": "box", "parent": "trip_bus", "pos": [0, 6, 0], "size": [122, 42, 46], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "bus_roof", "shape": "box", "parent": "trip_bus", "pos": [-4, -18, 0], "size": [106, 24, 42], "bevel": 10, "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "bus_win", "shape": "box", "parent": "trip_bus", "pos": [6, -16, 20], "size": [86, 16, 10], "bevel": 4, "mat": "frost", "color": "#bcecff"},
+      {"id": "bus_lamp", "shape": "oval", "parent": "trip_bus", "pos": [60, 10, 10], "size": [9, 9, 9], "mat": "glow", "color": "#ffe066"},
+      {"id": "wheel_f", "shape": "cyl", "parent": "trip_bus", "pos": [34, 28, 18], "size": [16, 16, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#523a2e"},
+      {"id": "wheel_b", "shape": "cyl", "parent": "trip_bus", "pos": [-34, 28, 18], "size": [16, 16, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#523a2e"},
+      {"id": "goal_flag", "shape": "group", "pos": [970, 452, 10], "visible": false},
+      {"id": "flag_pole", "shape": "capsule", "parent": "goal_flag", "pos": [0, -34, 0], "size": [4.5, 68], "mat": "gold", "color": "$accent"},
+      {"id": "flag_cloth", "shape": "box", "parent": "goal_flag", "pos": [-22, -52, 2], "size": [40, 26, 8], "bevel": 3, "mat": "gummy", "color": "$primary"},
+      {"id": "day_pic", "shape": "card", "pos": [370, 226, 22], "size": [128, 96], "tex": "illus", "card": 786, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 784,
+      "char": "时",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨好出发时钟",
+      "verb": "dial",
+      "goal": {
+        "node": "clock_hand",
+        "axis": "z",
+        "from_deg": 30,
+        "to_deg": 90,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "clock_bell", "prop": "scale", "to": [1.22, 1.22, 1.22]},
+          {"target": "clock_rim", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "clock_hand", "to": [0, 0, 90], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "tick_3_star", "color": "#ffe159", "glow": 1.3, "dur": 0.25},
+        {"op": "anim", "target": "clock_bell", "loop": "sway", "amp": 12.0, "speed": 4.2},
+        {"op": "show", "target": "bridge_slot", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "mini_bridge", "pop": true, "dur": 0.38, "delay": 0.08},
+        {"op": "burst", "target": "clock_hand", "style": "star"}
+      ]
+    },
+    {
+      "card": 785,
+      "char": "间",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把小桥架在中间",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "mini_bridge", "to": "bridge_slot", "snap_r": 110}],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "mini_bridge", "to": [640, 454, 4], "arc": 56, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "bridge_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "morning_sun", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "sun_cloud", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "anim", "target": "sun_cloud", "loop": "bob", "amp": 4.5, "speed": 2.2},
+        {"op": "burst", "target": "mini_bridge", "style": "spark"}
+      ]
+    },
+    {
+      "card": 786,
+      "char": "今",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮早安太阳",
+      "verb": "tap",
+      "goal": {
+        "targets": ["sun_cloud", "morning_sun"],
+        "order": "any",
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "sun_cloud", "to": [792, 172, 14], "dur": 0.4, "ease": "out"},
+        {"op": "scale", "target": "morning_sun", "to": [1.18, 1.18, 1.18], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "sun_rays", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "sun_rays", "loop": "spin", "amp": 8.0, "speed": 1.6},
+        {"op": "tint", "target": "bus_lamp", "color": "#fff08a", "glow": 1.2, "dur": 0.3},
+        {"op": "show", "target": "goal_flag", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "burst", "target": "morning_sun", "style": "star"}
+      ]
+    },
+    {
+      "card": 787,
+      "char": "在",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推小车过小桥",
+      "verb": "slide",
+      "goal": {
+        "node": "trip_bus",
+        "axis": "right",
+        "dist": 360,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "wheel_f", "prop": "rotate", "to": [90, 0, 180]},
+          {"target": "wheel_b", "prop": "rotate", "to": [90, 0, 180]},
+          {"target": "goal_flag", "prop": "rotate", "to": [0, 0, 12]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "trip_bus", "to": [855, 410, 10], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "trip_bus", "loop": "bob", "amp": 3.5, "speed": 3.0},
+        {"op": "show", "target": "day_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "trip_bus", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "goal_flag", "loop": "sway", "amp": 10.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "day_pic", "style": "star"}
+    ]
+  }
+}

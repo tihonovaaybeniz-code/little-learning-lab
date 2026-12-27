@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 2,
+  "group": 11,
+  "title": "小猫找窝",
+  "letters": "桌椅床灯",
+  "backdrop": "land02",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f29b5e",
+    "secondary": "#6c8fd4",
+    "accent": "#ffd45e",
+    "ground": "#c98b55",
+    "sky": "#f7e8d0"
+  },
+  "summary": "暖木角落卧室：推出桌下柔绒毛线球引出小猫、翻开椅旁绘本、抱小猫上床并关灯安睡。",
+  "stage": {
+    "nodes": [
+      {"id": "room_floor", "shape": "box", "pos": [640, 536, -6], "size": [640, 44, 154], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "room_wall", "shape": "box", "pos": [640, 346, -62], "size": [624, 336, 22], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "floor_rug", "shape": "oval", "pos": [546, 512, -10], "size": [182, 11, 52], "mat": "biscuit", "color": "#f5cfb0"},
+      {"id": "desk_top", "shape": "box", "pos": [410, 382, -6], "size": [132, 22, 74], "bevel": 7, "mat": "wood", "color": "#d99254", "shadow": true},
+      {"id": "desk_leg_l", "shape": "capsule", "pos": [360, 452, -8], "size": [9, 124], "mat": "wood", "color": "#b06d3c"},
+      {"id": "desk_leg_r", "shape": "capsule", "pos": [460, 452, -8], "size": [9, 124], "mat": "wood", "color": "#b06d3c"},
+      {"id": "desk_cup", "shape": "cyl", "pos": [374, 354, 4], "size": [14, 11, 34], "mat": "gummy", "color": "#6ec4b4"},
+      {"id": "yarn_ball", "shape": "group", "pos": [410, 484, 36], "shadow": true},
+      {"id": "yarn_wool_core", "shape": "oval", "parent": "yarn_ball", "pos": [0, 0, 0], "size": [28, 27, 26], "mat": "biscuit", "color": "#e87d8a"},
+      {"id": "yarn_wool_wrap1", "shape": "torus", "parent": "yarn_ball", "pos": [0, 0, 2], "size": [20, 29], "rot": [62, 34, 18], "mat": "biscuit", "color": "#f7b2ba"},
+      {"id": "yarn_wool_wrap2", "shape": "torus", "parent": "yarn_ball", "pos": [0, 0, 2], "size": [20, 29], "rot": [58, -42, -24], "mat": "biscuit", "color": "#d16070"},
+      {"id": "kitten", "shape": "group", "pos": [416, 478, 48], "visible": false, "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "kitten", "pos": [0, 14, 0], "size": [28, 22, 22], "mat": "biscuit", "color": "$primary"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "kitten", "pos": [4, -14, 4], "size": [24, 22, 22], "mat": "biscuit", "color": "#f7b377"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "kitten", "pos": [-11, -36, 4], "size": [9, 18], "rot": [0, 0, -18], "mat": "biscuit", "color": "$primary"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "kitten", "pos": [19, -36, 4], "size": [9, 18], "rot": [0, 0, 18], "mat": "biscuit", "color": "$primary"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "kitten", "pos": [-28, 6, -4], "size": [6, 34], "rot": [0, 0, -35], "mat": "biscuit", "color": "$primary"},
+      {"id": "chair_back", "shape": "box", "pos": [554, 402, -22], "size": [74, 74, 16], "bevel": 7, "mat": "wood", "color": "#cf874a"},
+      {"id": "chair_seat", "shape": "box", "pos": [554, 444, -2], "size": [82, 22, 66], "bevel": 8, "mat": "wood", "color": "#e2a264", "shadow": true},
+      {"id": "chair_leg_l", "shape": "capsule", "pos": [524, 480, -4], "size": [8, 68], "mat": "wood", "color": "#b06d3c"},
+      {"id": "chair_leg_r", "shape": "capsule", "pos": [584, 480, -4], "size": [8, 68], "mat": "wood", "color": "#b06d3c"},
+      {"id": "story_book", "shape": "group", "pos": [638, 492, 38], "shadow": true},
+      {"id": "book_pages", "shape": "box", "parent": "story_book", "pos": [2, 4, 0], "size": [64, 24, 46], "bevel": 4, "mat": "biscuit", "color": "#fff7e4"},
+      {"id": "book_cover", "shape": "box", "parent": "story_book", "pos": [0, -10, 4], "size": [68, 10, 50], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "book_spine", "shape": "box", "parent": "story_book", "pos": [-33, 0, 2], "size": [10, 30, 50], "bevel": 4, "mat": "gummy", "color": "#5373b8"},
+      {"id": "book_art", "shape": "card", "pos": [606, 314, 24], "size": [108, 81], "tex": "illus", "card": 45, "visible": false},
+      {"id": "bed_base", "shape": "box", "pos": [774, 488, -6], "size": [164, 52, 92], "bevel": 12, "mat": "wood", "color": "#cc864d", "shadow": true},
+      {"id": "bed_head", "shape": "box", "pos": [774, 412, -30], "size": [158, 108, 22], "bevel": 9, "mat": "wood", "color": "#b8733d"},
+      {"id": "bed_quilt", "shape": "box", "pos": [774, 464, 8], "size": [148, 34, 78], "bevel": 12, "mat": "biscuit", "color": "$secondary"},
+      {"id": "bed_pillow", "shape": "oval", "pos": [774, 438, 18], "size": [54, 22, 28], "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "bed_slot", "shape": "torus", "pos": [774, 432, 30], "size": [34, 46], "rot": [68, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "nightstand", "shape": "box", "pos": [905, 456, -4], "size": [78, 116, 72], "bevel": 10, "mat": "wood", "color": "#c68049", "shadow": true},
+      {"id": "lamp_stand", "shape": "cyl", "pos": [905, 356, 14], "size": [10, 22, 84], "mat": "wood", "color": "#d89a5c"},
+      {"id": "lamp_shade", "shape": "cyl", "pos": [905, 294, 16], "size": [30, 48, 50], "mat": "biscuit", "color": "#f5c66c"},
+      {"id": "lamp_bulb", "shape": "oval", "pos": [905, 322, 18], "size": [14, 14, 14], "mat": "glow", "color": "#ffcf66"},
+      {"id": "lamp_glow", "shape": "cone", "pos": [905, 366, -12], "size": [86, 118], "scale": [1.0, 1.0, 0.14], "mat": "frost", "color": "#ffea94"},
+      {"id": "lamp_switch", "shape": "group", "pos": [905, 362, 34], "rot": [0, 0, 0]},
+      {"id": "switch_knob", "shape": "cyl", "parent": "lamp_switch", "pos": [0, 0, 0], "size": [15, 15, 10], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "switch_pointer", "shape": "box", "parent": "lamp_switch", "pos": [0, -10, 6], "size": [6, 18, 6], "bevel": 2, "mat": "wood", "color": "#8f5129"},
+      {"id": "dream_star", "shape": "star", "pos": [774, 324, 34], "size": [26, 26, 12], "mat": "glow", "color": "#ffe066", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 44,
+      "char": "桌",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推出桌子下面的线球",
+      "verb": "slide",
+      "goal": {
+        "node": "yarn_ball",
+        "axis": "right",
+        "dist": 130,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "yarn_ball", "prop": "rotate", "to": [0, 0, 180]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "yarn_ball", "to": [540, 484, 36], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "kitten", "pop": true, "dur": 0.28},
+        {"op": "move", "target": "kitten", "to": [476, 478, 48], "arc": 30, "dur": 0.38, "delay": 0.12, "ease": "bounce"},
+        {"op": "burst", "target": "yarn_ball", "style": "spark"}
+      ]
+    },
+    {
+      "card": 45,
+      "char": "椅",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "翻开椅子旁边的绘本",
+      "verb": "tap",
+      "goal": {
+        "targets": ["story_book"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "rotate", "target": "book_cover", "to": [0, 0, -35], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "book_cover", "to": [-18, -20, 4], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "book_art", "pop": true, "dur": 0.38},
+        {"op": "show", "target": "bed_slot", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "anim", "target": "kitten", "loop": "bob", "amp": 6.0, "speed": 3.4},
+        {"op": "burst", "target": "story_book", "style": "star"}
+      ]
+    },
+    {
+      "card": 46,
+      "char": "床",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "抱小猫上小床",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "kitten", "to": "bed_slot", "snap_r": 110, "drop_offset": [0, -8, 18]}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "kitten", "to": [774, 424, 48], "arc": 88, "dur": 0.44, "ease": "bounce"},
+        {"op": "hide", "target": "bed_slot", "pop": true, "dur": 0.24},
+        {"op": "scale", "target": "bed_pillow", "to": [1.08, 0.86, 1.04], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "kitten", "loop": "sway", "amp": 4.0, "speed": 1.6},
+        {"op": "anim", "target": "lamp_switch", "loop": "pulse", "amp": 0.12, "speed": 2.8},
+        {"op": "burst", "target": "kitten", "style": "heart"}
+      ]
+    },
+    {
+      "card": 47,
+      "char": "灯",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转一下关掉台灯",
+      "verb": "dial",
+      "goal": {
+        "node": "lamp_switch",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "lamp_bulb", "prop": "glow", "to": 0.05},
+          {"target": "lamp_glow", "prop": "scale", "to": [0.15, 0.15, 0.08]}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "lamp_switch", "loop": "none"},
+        {"op": "rotate", "target": "lamp_switch", "to": [0, 0, 120], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "lamp_glow", "pop": true, "dur": 0.28},
+        {"op": "tint", "target": "lamp_bulb", "color": "#b8a898", "glow": 0.05, "dur": 0.35},
+        {"op": "tint", "target": "room_wall", "color": "#616b9c", "glow": 0.0, "dur": 0.5},
+        {"op": "show", "target": "dream_star", "pop": true, "dur": 0.38},
+        {"op": "burst", "target": "dream_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "dream_star", "loop": "bob", "amp": 6.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "kitten", "style": "heart"}
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 84,
+  "title": "沙地城堡",
+  "letters": "滑梯沙坑",
+  "backdrop": "land09",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f57667",
+    "secondary": "#4ec7be",
+    "accent": "#ffd24c",
+    "ground": "#f2cb85",
+    "sky": "#fff5de"
+  },
+  "summary": "暖阳沙地游乐场：沿滑梯滑下、靠稳小梯子、堆起沙地城堡再挖出小沙坑。",
+  "stage": {
+    "nodes": [
+      {"id": "sandbox_rim", "shape": "box", "pos": [744, 488, -22], "size": [460, 40, 96], "bevel": 10, "mat": "wood", "color": "#c97e46", "shadow": true},
+      {"id": "sand_bed", "shape": "oval", "pos": [744, 458, -4], "size": [212, 26, 44], "mat": "biscuit", "color": "#f6d48a"},
+      {"id": "sand_base", "shape": "cyl", "pos": [754, 440, 12], "size": [48, 66, 52], "scale": [0.65, 0.55, 0.65], "mat": "biscuit", "color": "#f7d790", "shadow": false},
+      {"id": "slide_tower", "shape": "group", "pos": [376, 368, -4], "shadow": true},
+      {"id": "slide_post_l", "shape": "cyl", "parent": "slide_tower", "pos": [-36, 2, -16], "size": [11, 13, 272], "mat": "wood", "color": "#c27840"},
+      {"id": "slide_post_r", "shape": "cyl", "parent": "slide_tower", "pos": [36, 2, -16], "size": [11, 13, 272], "mat": "wood", "color": "#c27840"},
+      {"id": "slide_guard", "shape": "capsule", "parent": "slide_tower", "pos": [0, -132, -16], "size": [9, 92], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "slide_deck", "shape": "box", "parent": "slide_tower", "pos": [0, -96, 0], "size": [104, 22, 82], "bevel": 7, "mat": "wood", "color": "#de9557"},
+      {"id": "slide_chute_grp", "shape": "group", "parent": "slide_tower", "pos": [104, -14, 6], "rot": [0, -22, -40]},
+      {"id": "slide_chute", "shape": "box", "parent": "slide_chute_grp", "pos": [0, 0, 0], "size": [26, 218, 72], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "slide_rail_f", "shape": "capsule", "parent": "slide_chute_grp", "pos": [18, 0, 32], "size": [8, 214], "mat": "gold", "color": "$accent"},
+      {"id": "slide_rail_b", "shape": "capsule", "parent": "slide_chute_grp", "pos": [18, 0, -32], "size": [8, 214], "mat": "gold", "color": "#f2ba40"},
+      {"id": "slide_lip", "shape": "box", "parent": "slide_tower", "pos": [182, 82, 26], "size": [52, 18, 72], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "slider_carrier", "shape": "group", "pos": [406, 232, 20], "shadow": false},
+      {"id": "slider_doll", "shape": "group", "parent": "slider_carrier", "pos": [0, 0, 0]},
+      {"id": "doll_body", "shape": "oval", "parent": "slider_doll", "pos": [0, 6, 0], "size": [21, 22, 21], "mat": "gummy", "color": "$secondary"},
+      {"id": "doll_arm_l", "shape": "capsule", "parent": "slider_doll", "pos": [-22, 2, 6], "size": [7, 26], "rot": [0, 0, -48], "mat": "gummy", "color": "#7ae0d7"},
+      {"id": "doll_arm_r", "shape": "capsule", "parent": "slider_doll", "pos": [22, 2, 6], "size": [7, 26], "rot": [0, 0, 48], "mat": "gummy", "color": "#7ae0d7"},
+      {"id": "doll_foot_l", "shape": "oval", "parent": "slider_doll", "pos": [-11, 24, 14], "size": [10, 8, 15], "mat": "gummy", "color": "$primary"},
+      {"id": "doll_foot_r", "shape": "oval", "parent": "slider_doll", "pos": [11, 24, 14], "size": [10, 8, 15], "mat": "gummy", "color": "$primary"},
+      {"id": "doll_head", "shape": "oval", "face": "smile", "parent": "slider_doll", "pos": [0, -22, 4], "size": [21, 20, 20], "mat": "biscuit", "color": "#ffe4c4"},
+      {"id": "doll_hat", "shape": "cone", "parent": "slider_doll", "pos": [0, -44, 4], "size": [17, 22], "mat": "gold", "color": "$accent"},
+      {"id": "ladder_slot", "shape": "torus", "pos": [304, 390, 24], "size": [22, 32], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "mini_ladder", "shape": "group", "pos": [870, 356, 46], "rot": [0, 0, -24], "visible": false, "shadow": false},
+      {"id": "lad_rail_l", "shape": "capsule", "parent": "mini_ladder", "pos": [-22, 0, 0], "size": [7, 222], "mat": "wood", "color": "#d4894d"},
+      {"id": "lad_rail_r", "shape": "capsule", "parent": "mini_ladder", "pos": [22, 0, 0], "size": [7, 222], "mat": "wood", "color": "#d4894d"},
+      {"id": "lad_rung_1", "shape": "capsule", "parent": "mini_ladder", "pos": [0, -54, 4], "size": [6, 48], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "lad_rung_2", "shape": "capsule", "parent": "mini_ladder", "pos": [0, 0, 4], "size": [6, 48], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "lad_rung_3", "shape": "capsule", "parent": "mini_ladder", "pos": [0, 54, 4], "size": [6, 48], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "sand_bucket", "shape": "cyl", "pos": [754, 392, 44], "size": [28, 22, 46], "mat": "gummy", "color": "$secondary", "visible": false, "shadow": false},
+      {"id": "bucket_rim", "shape": "torus", "parent": "sand_bucket", "pos": [0, -22, 0], "size": [24, 31], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "castle_top", "shape": "cyl", "pos": [754, 354, 16], "size": [30, 36, 56], "mat": "biscuit", "color": "#ffe4a3", "visible": false, "shadow": false},
+      {"id": "tower_roof", "shape": "cone", "parent": "castle_top", "pos": [0, -46, 0], "size": [36, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "tower_flag", "shape": "star", "parent": "castle_top", "pos": [0, -76, 6], "size": [16, 16, 8], "mat": "gold", "color": "$accent"},
+      {"id": "sand_shovel", "shape": "capsule", "pos": [918, 434, 34], "size": [6, 52], "rot": [0, 0, -22], "mat": "gummy", "color": "$primary", "shadow": false},
+      {"id": "shovel_blade", "shape": "box", "parent": "sand_shovel", "pos": [0, 28, 2], "size": [22, 24, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+      {"id": "dig_s1", "shape": "oval", "pos": [674, 452, 48], "size": [30, 20, 20], "mat": "biscuit", "color": "#ffe2a0", "visible": false, "shadow": false},
+      {"id": "dig_s2", "shape": "oval", "pos": [834, 452, 48], "size": [30, 20, 20], "mat": "biscuit", "color": "#ffe2a0", "visible": false, "shadow": false},
+      {"id": "sand_pit", "shape": "oval", "pos": [754, 456, 38], "size": [50, 16, 24], "mat": "slot", "color": "#7a4d2e", "visible": false, "shadow": false},
+      {"id": "pit_rim", "shape": "torus", "parent": "sand_pit", "pos": [0, -2, 2], "size": [48, 66], "rot": [76, 0, 0], "mat": "biscuit", "color": "#f2c679"},
+      {"id": "pit_star", "shape": "star", "pos": [754, 448, 54], "size": [22, 22, 10], "mat": "gold", "color": "$accent", "visible": false, "shadow": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 336,
+      "char": "滑",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "沿滑梯滑下来",
+      "verb": "slide",
+      "goal": {
+        "node": "slider_carrier",
+        "axis": "down",
+        "dist": 176,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "slider_doll", "prop": "move", "to": [146, 0, 12]},
+          {"target": "slider_doll", "prop": "rotate", "to": [0, 0, -24]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "slider_doll", "to": [150, 2, 12], "arc": 22, "dur": 0.34, "ease": "bounce"},
+        {"op": "rotate", "target": "slider_doll", "to": [0, 0, 0], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "mini_ladder", "pop": true, "dur": 0.34, "delay": 0.14},
+        {"op": "show", "target": "ladder_slot", "pop": true, "dur": 0.32, "delay": 0.2},
+        {"op": "burst", "target": "slide_lip", "style": "spark"}
+      ]
+    },
+    {
+      "card": 337,
+      "char": "梯",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把小梯子靠在滑梯旁",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "mini_ladder", "to": "ladder_slot", "snap_r": 110}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "mini_ladder", "to": [304, 390, 24], "arc": 58, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "mini_ladder", "to": [0, 0, 14], "dur": 0.28, "ease": "out"},
+        {"op": "hide", "target": "ladder_slot", "pop": true, "dur": 0.24},
+        {"op": "show", "target": "sand_bucket", "pop": true, "dur": 0.34, "delay": 0.16},
+        {"op": "burst", "target": "mini_ladder", "style": "star"}
+      ]
+    },
+    {
+      "card": 338,
+      "char": "沙",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拍桶堆起沙堡",
+      "verb": "tap",
+      "goal": {
+        "targets": ["sand_bucket"],
+        "taps_each": 3,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "sand_bucket", "by": [0, 0, -18], "dur": 0.16, "ease": "bounce"},
+        {"op": "burst", "target": "sand_base", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "sand_bucket", "to": [876, 430, 24], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "sand_bucket", "to": [0, 0, 0], "dur": 0.26, "ease": "out"},
+        {"op": "move", "target": "sand_base", "to": [754, 416, 12], "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "sand_base", "to": [1.15, 1.32, 1.15], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "castle_top", "pop": true, "dur": 0.38, "delay": 0.18},
+        {"op": "show", "target": "dig_s1", "pop": true, "dur": 0.26, "delay": 0.28},
+        {"op": "show", "target": "dig_s2", "pop": true, "dur": 0.26, "delay": 0.36},
+        {"op": "burst", "target": "castle_top", "style": "star", "delay": 0.2}
+      ]
+    },
+    {
+      "card": 339,
+      "char": "坑",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划沙挖个沙坑",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dig_s1", "dig_s2"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "sand_shovel", "by": [0, 0, 18], "dur": 0.18, "ease": "bounce"},
+        {"op": "burst", "target": "sand_shovel", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "sand_pit", "pop": true, "dur": 0.36},
+        {"op": "show", "target": "pit_star", "pop": true, "dur": 0.34, "delay": 0.16},
+        {"op": "anim", "target": "pit_star", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "anim", "target": "castle_top", "loop": "sway", "amp": 4.0, "speed": 2.2},
+        {"op": "burst", "target": "pit_star", "style": "flower", "delay": 0.16}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "slider_doll", "loop": "bob", "amp": 8.0, "speed": 2.8},
+      {"op": "anim", "target": "tower_flag", "loop": "spin", "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "castle_top", "style": "star"}
+    ]
+  }
+}

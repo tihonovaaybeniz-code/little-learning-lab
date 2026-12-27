@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 42,
+  "title": "树梢合唱",
+  "letters": "鸟鸦燕雀",
+  "backdrop": "meadow",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#5ab5e6",
+    "secondary": "#69bd66",
+    "accent": "#ffcf52",
+    "ground": "#9c6742",
+    "sky": "#8ad8f0"
+  },
+  "summary": "高枝浅溪舞台放小鸟上枝、点乌鸦叫两声、划水伴燕子贴水飞并转风铃迎麻雀合唱。",
+  "stage": {
+    "nodes": [
+      {"id": "tree_root", "shape": "group", "pos": [580, 340, 0]},
+      {"id": "canopy_puff_l", "shape": "oval", "parent": "tree_root", "pos": [-150, -148, -50], "size": [150, 86, 40], "mat": "leaf", "color": "$secondary"},
+      {"id": "canopy_puff_m", "shape": "oval", "parent": "tree_root", "pos": [56, -168, -56], "size": [168, 88, 42], "mat": "leaf", "color": "#76c96e"},
+      {"id": "canopy_puff_r", "shape": "oval", "parent": "tree_root", "pos": [248, -148, -48], "size": [144, 80, 38], "mat": "leaf", "color": "$secondary"},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "tree_root", "pos": [-260, 36, -28], "size": [32, 48, 232], "mat": "wood", "color": "$ground"},
+      {"id": "sub_branch", "shape": "capsule", "parent": "tree_root", "pos": [-186, -104, -22], "size": [14, 152], "rot": [0, 0, 50], "mat": "wood", "color": "#a86e44"},
+      {"id": "main_branch", "shape": "capsule", "parent": "tree_root", "pos": [34, -62, -16], "size": [17, 566], "rot": [0, 0, 84], "mat": "wood", "color": "#b0764a"},
+      {"id": "perch_slot", "shape": "torus", "parent": "tree_root", "pos": [-108, -66, 26], "size": [26, 38], "rot": [68, 0, 0], "mat": "wood", "color": "#d6985a"},
+      {"id": "tree_mound", "shape": "oval", "pos": [318, 474, -16], "size": [104, 32, 38], "mat": "leaf", "color": "#57a855", "shadow": true},
+      {"id": "brook_bank_r", "shape": "oval", "pos": [946, 474, -14], "size": [64, 30, 32], "mat": "leaf", "color": "#64ba62", "shadow": true},
+      {"id": "brook_bed", "shape": "box", "pos": [664, 486, -32], "size": [552, 42, 52], "bevel": 14, "mat": "wood", "color": "#dbb888", "shadow": true},
+      {"id": "brook_water", "shape": "box", "pos": [664, 478, 12], "size": [516, 32, 24], "bevel": 8, "mat": "frost", "color": "$sky"},
+      {"id": "bird", "shape": "group", "pos": [298, 450, 68], "shadow": true},
+      {"id": "bird_body", "shape": "oval", "parent": "bird", "pos": [0, 4, 0], "size": [28, 21, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "bird_head", "shape": "oval", "face": "eyes", "parent": "bird", "pos": [16, -14, 6], "size": [18, 17, 16], "rot": [0, 18, 0], "mat": "gummy", "color": "#7bc8f2"},
+      {"id": "bird_beak", "shape": "cone", "parent": "bird", "pos": [34, -12, 8], "size": [5.5, 14], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "bird_wing", "shape": "oval", "parent": "bird", "pos": [-7, 4, 16], "size": [17, 12, 7], "rot": [0, 0, -16], "mat": "gummy", "color": "#3d93c9"},
+      {"id": "note_1", "shape": "star", "pos": [472, 198, 48], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "crow", "shape": "group", "parent": "tree_root", "pos": [92, -104, 48]},
+      {"id": "crow_body", "shape": "oval", "parent": "crow", "pos": [0, 5, 0], "size": [32, 23, 22], "mat": "gummy", "color": "#58628c"},
+      {"id": "crow_head", "shape": "oval", "face": "eyes", "parent": "crow", "pos": [-18, -16, 6], "size": [20, 18, 17], "rot": [0, -18, 0], "mat": "gummy", "color": "#6a76a8"},
+      {"id": "crow_beak", "shape": "cone", "parent": "crow", "pos": [-38, -14, 8], "size": [7, 18], "rot": [0, 0, -90], "mat": "gold", "color": "#f5be4e"},
+      {"id": "crow_wing", "shape": "oval", "parent": "crow", "pos": [10, 5, 17], "size": [20, 13, 7], "rot": [0, 0, 18], "mat": "gummy", "color": "#7e8cc2"},
+      {"id": "note_2", "shape": "star", "pos": [672, 166, 48], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "skim_1", "shape": "oval", "pos": [520, 486, 54], "size": [17, 13, 12], "mat": "frost", "color": "#b8f0ff", "visible": false},
+      {"id": "skim_2", "shape": "oval", "pos": [670, 458, 54], "size": [17, 13, 12], "mat": "frost", "color": "#b8f0ff", "visible": false},
+      {"id": "skim_3", "shape": "oval", "pos": [820, 484, 54], "size": [17, 13, 12], "mat": "frost", "color": "#b8f0ff", "visible": false},
+      {"id": "swallow", "shape": "group", "pos": [392, 464, 74], "shadow": true},
+      {"id": "swallow_body", "shape": "oval", "parent": "swallow", "pos": [0, 2, 0], "size": [27, 15, 17], "mat": "gummy", "color": "#43629e"},
+      {"id": "swallow_belly", "shape": "oval", "parent": "swallow", "pos": [5, 7, 11], "size": [18, 9, 8], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "swallow_head", "shape": "oval", "face": "eyes", "parent": "swallow", "pos": [22, -8, 6], "size": [14, 13, 13], "rot": [0, 18, 0], "mat": "gummy", "color": "#4d70b5"},
+      {"id": "swallow_tail", "shape": "cone", "parent": "swallow", "pos": [-30, 2, 2], "size": [9, 26], "rot": [0, 0, -90], "mat": "gummy", "color": "#3d588f"},
+      {"id": "swallow_wing", "shape": "oval", "parent": "swallow", "pos": [2, -12, 13], "size": [22, 9, 6], "rot": [0, 0, -24], "mat": "gummy", "color": "#587dc2"},
+      {"id": "chime_wheel", "shape": "group", "parent": "tree_root", "pos": [298, -46, 46], "rot": [0, 0, 0]},
+      {"id": "chime_rim", "shape": "torus", "parent": "chime_wheel", "pos": [0, 0, 0], "size": [26, 33], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "chime_spoke", "shape": "capsule", "parent": "chime_wheel", "pos": [0, -2, 2], "size": [4.5, 74], "mat": "wood", "color": "#c9854c"},
+      {"id": "chime_bell", "shape": "cyl", "parent": "chime_wheel", "pos": [0, 42, 4], "size": [8, 13, 18], "mat": "gold", "color": "#ffbe3d"},
+      {"id": "sparrow", "shape": "group", "pos": [834, 198, 72], "visible": false, "shadow": true},
+      {"id": "sparrow_body", "shape": "oval", "parent": "sparrow", "pos": [0, 4, 0], "size": [26, 21, 20], "mat": "gummy", "color": "#c98850"},
+      {"id": "sparrow_head", "shape": "oval", "face": "eyes", "parent": "sparrow", "pos": [-14, -14, 6], "size": [17, 16, 15], "rot": [0, -18, 0], "mat": "biscuit", "color": "#f2d6b3"},
+      {"id": "sparrow_beak", "shape": "cone", "parent": "sparrow", "pos": [-30, -12, 8], "size": [5.5, 13], "rot": [0, 0, -90], "mat": "gold", "color": "$accent"},
+      {"id": "note_3", "shape": "star", "pos": [782, 170, 50], "size": [18, 18, 10], "mat": "glow", "color": "#ff9cb8", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 168,
+      "char": "鸟",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "帮小鸟站上枝头",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bird", "to": "perch_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bird", "to": [472, 254, 62], "arc": 44, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "perch_slot", "to": [1.06, 0.92, 1.06], "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "note_1", "pop": true, "dur": 0.35},
+        {"op": "rotate", "target": "crow", "to": [0, 0, -8], "dur": 0.28},
+        {"op": "burst", "target": "bird", "style": "star"}
+      ]
+    },
+    {
+      "card": 169,
+      "char": "鸦",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点乌鸦叫两声",
+      "verb": "tap",
+      "goal": {
+        "targets": ["crow"],
+        "taps_each": 2,
+        "hit_r": 92
+      },
+      "each_effects": [
+        {"op": "burst", "target": "crow", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "crow", "to": [92, -108, 50], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "crow", "to": [0, 0, 0], "dur": 0.22},
+        {"op": "show", "target": "note_2", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "skim_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "skim_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "skim_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 170,
+      "char": "燕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过水面燕子飞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["skim_1", "skim_2", "skim_3"],
+        "order": "seq",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#a8f2ff"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "swallow", "style": "drop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "swallow", "to": [845, 448, 76], "arc": 44, "dur": 0.62, "ease": "in_out"},
+        {"op": "anim", "target": "swallow", "loop": "flutter", "amp": 8.0, "speed": 4.6},
+        {"op": "tint", "target": "chime_rim", "color": "#ffe270", "glow": 0.6, "dur": 0.35},
+        {"op": "burst", "target": "skim_2", "style": "drop"}
+      ]
+    },
+    {
+      "card": 171,
+      "char": "雀",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转响风铃迎麻雀",
+      "verb": "dial",
+      "goal": {
+        "node": "chime_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 120,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "note_1", "prop": "scale", "to": [1.28, 1.28, 1.28]},
+          {"target": "note_2", "prop": "scale", "to": [1.28, 1.28, 1.28]},
+          {"target": "canopy_puff_r", "prop": "rotate", "to": [0, 0, 8]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "chime_wheel", "to": [0, 0, 120], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "chime_wheel", "loop": "spin", "amp": 10.0, "speed": 1.6},
+        {"op": "show", "target": "sparrow", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "sparrow", "to": [782, 224, 72], "arc": 28, "dur": 0.42, "ease": "bounce"},
+        {"op": "show", "target": "note_3", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "anim", "target": "bird", "loop": "bob", "amp": 4.5, "speed": 2.8},
+        {"op": "burst", "target": "sparrow", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "crow", "loop": "sway", "amp": 6.0, "speed": 2.8},
+      {"op": "anim", "target": "sparrow", "loop": "bob", "amp": 5.0, "speed": 3.2},
+      {"op": "anim", "target": "note_3", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "crow", "style": "star"}
+    ]
+  }
+}

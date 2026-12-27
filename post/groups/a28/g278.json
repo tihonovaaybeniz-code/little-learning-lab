@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 278,
+  "title": "调皮小猫",
+  "letters": "淘偷丢掉",
+  "backdrop": "land28",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#eb5e55",
+    "secondary": "#f3a252",
+    "accent": "#ffd25a",
+    "ground": "#b97942",
+    "sky": "#f7ebd5"
+  },
+  "summary": "小院里淘气橘猫打翻线筐偷藏毛线球到木框屏风后，寻踪开盖找到编织竹篮。",
+  "stage": {
+    "nodes": [
+      {"id": "floor_rug", "shape": "box", "pos": [640, 548, -16], "size": [636, 16, 136], "bevel": 6, "mat": "biscuit", "color": "#ebd4b5", "shadow": true},
+      {"id": "screen_frame_l", "shape": "box", "pos": [586, 400, -26], "size": [118, 280, 14], "bevel": 5, "mat": "wood", "color": "#a85c36"},
+      {"id": "screen_paper_l", "shape": "box", "pos": [586, 400, -21], "size": [98, 254, 8], "bevel": 2, "mat": "biscuit", "color": "$sky"},
+      {"id": "screen_frame_r", "shape": "box", "pos": [702, 400, -29], "size": [118, 280, 14], "bevel": 5, "rot": [0, -12, 0], "mat": "wood", "color": "#98502e"},
+      {"id": "screen_paper_r", "shape": "box", "pos": [702, 400, -24], "size": [98, 254, 8], "bevel": 2, "rot": [0, -12, 0], "mat": "biscuit", "color": "#f2e4c8"},
+      {"id": "screen_motif_a", "shape": "torus", "pos": [586, 356, -14], "size": [20, 26], "rot": [90, 0, 0], "mat": "leaf", "color": "#69b078"},
+      {"id": "screen_motif_b", "shape": "oval", "pos": [702, 356, -17], "size": [16, 16, 6], "mat": "gummy", "color": "#f28c99"},
+      {"id": "screen_hinge", "shape": "heart", "pos": [644, 260, -18], "size": [15], "mat": "gold", "color": "$accent"},
+      {"id": "wood_stool", "shape": "group", "pos": [315, 504, 10], "shadow": true},
+      {"id": "stool_seat", "shape": "box", "parent": "wood_stool", "pos": [0, -14, 0], "size": [110, 20, 68], "bevel": 7, "mat": "wood", "color": "$ground"},
+      {"id": "stool_leg_fl", "shape": "capsule", "parent": "wood_stool", "pos": [-36, 12, 8], "size": [8, 48], "mat": "wood", "color": "#9e5c32"},
+      {"id": "stool_leg_fr", "shape": "capsule", "parent": "wood_stool", "pos": [36, 12, 8], "size": [8, 48], "mat": "wood", "color": "#9e5c32"},
+      {"id": "yarn_tray", "shape": "cyl", "pos": [315, 472, 14], "size": [36, 26, 18], "mat": "wood", "color": "#dca564"},
+      {"id": "naughty_cat", "shape": "group", "pos": [452, 496, 38], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "naughty_cat", "pos": [0, 14, 0], "size": [32, 28, 26], "mat": "gummy", "color": "$secondary"},
+      {"id": "cat_head", "shape": "oval", "parent": "naughty_cat", "pos": [2, -20, 6], "size": [28, 25, 25], "mat": "gummy", "color": "#ffc578", "face": "muzzle"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "naughty_cat", "pos": [-16, -42, 4], "size": [11, 18], "rot": [0, 0, -22], "mat": "gummy", "color": "#eb8e42"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "naughty_cat", "pos": [20, -42, 4], "size": [11, 18], "rot": [0, 0, 22], "mat": "gummy", "color": "#eb8e42"},
+      {"id": "cat_paw_l", "shape": "oval", "parent": "naughty_cat", "pos": [-14, 36, 16], "size": [11, 8, 12], "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "cat_paw_r", "shape": "oval", "parent": "naughty_cat", "pos": [16, 36, 16], "size": [11, 8, 12], "mat": "biscuit", "color": "#fff0d6"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "naughty_cat", "pos": [-28, 8, -4], "size": [8, 40], "rot": [0, 0, -32], "mat": "gummy", "color": "#eb8e42"},
+      {"id": "yarn_ball", "shape": "group", "pos": [315, 446, 20]},
+      {"id": "yarn_core", "shape": "oval", "parent": "yarn_ball", "pos": [0, 0, 0], "size": [28, 28, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "yarn_band_a", "shape": "torus", "parent": "yarn_ball", "pos": [0, 0, 0], "size": [24, 30], "rot": [74, 28, 0], "mat": "gummy", "color": "#ff8c80"},
+      {"id": "yarn_band_b", "shape": "torus", "parent": "yarn_ball", "pos": [0, 0, 0], "size": [24, 30], "rot": [74, -34, 0], "mat": "gummy", "color": "#cc3c36"},
+      {"id": "yarn_band_c", "shape": "torus", "parent": "yarn_ball", "pos": [0, 0, 0], "size": [24, 30], "rot": [18, 0, 42], "mat": "gummy", "color": "#f5685e"},
+      {"id": "trail_1", "shape": "oval", "pos": [480, 522, 36], "size": [18, 12, 8], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "trail_2", "shape": "oval", "pos": [580, 494, 36], "size": [18, 12, 8], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "trail_3", "shape": "oval", "pos": [680, 522, 36], "size": [18, 12, 8], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "trail_4", "shape": "oval", "pos": [782, 494, 36], "size": [18, 12, 8], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "bamboo_basket", "shape": "cyl", "pos": [895, 482, -10], "size": [72, 56, 116], "mat": "wood", "color": "#dba760", "shadow": true},
+      {"id": "basket_rim", "shape": "torus", "pos": [895, 426, -10], "size": [66, 76], "rot": [78, 0, 0], "mat": "wood", "color": "#b37636"},
+      {"id": "basket_weave_a", "shape": "torus", "pos": [895, 468, -10], "size": [61, 69], "rot": [78, 0, 0], "mat": "wood", "color": "#c28744"},
+      {"id": "basket_weave_b", "shape": "torus", "pos": [895, 510, -10], "size": [55, 63], "rot": [78, 0, 0], "mat": "wood", "color": "#b37636"},
+      {"id": "basket_lid", "shape": "group", "pos": [895, 412, -10], "rot": [0, 0, 0]},
+      {"id": "lid_disc", "shape": "cyl", "parent": "basket_lid", "pos": [0, 0, 0], "size": [72, 76, 16], "mat": "wood", "color": "#e8bd7b"},
+      {"id": "lid_knob", "shape": "torus", "parent": "basket_lid", "pos": [0, -14, 0], "size": [10, 20], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cat_card", "shape": "card", "pos": [418, 256, 56], "size": [132, 99], "tex": "illus", "card": 1115, "visible": false},
+      {"id": "peek_star", "shape": "star", "pos": [895, 294, 54], "size": [22, 22, 10], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1112,
+      "char": "淘",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点点调皮小猫",
+      "verb": "tap",
+      "goal": {
+        "targets": ["naughty_cat"],
+        "taps_each": 1,
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "naughty_cat", "to": [404, 496, 42], "arc": 52, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "yarn_tray", "to": [0, 0, 48], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "yarn_ball", "to": [486, 512, 42], "arc": 44, "dur": 0.42, "ease": "bounce"},
+        {"op": "rotate", "target": "yarn_ball", "by": [0, 0, 160], "dur": 0.42, "ease": "out"},
+        {"op": "burst", "target": "yarn_ball", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1113,
+      "char": "偷",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推球溜到屏风后面",
+      "verb": "slide",
+      "goal": {
+        "node": "yarn_ball",
+        "axis": "right",
+        "dist": 205,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "naughty_cat", "prop": "move", "to": [644, 496, -54]}]
+      },
+      "effects": [
+        {"op": "hide", "target": "yarn_ball", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "naughty_cat", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "trail_1", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "trail_2", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "trail_3", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "trail_4", "pop": true, "dur": 0.28, "delay": 0.26},
+        {"op": "actor", "target": "left", "pose": "look", "fx": "soft"}
+      ]
+    },
+    {
+      "card": 1114,
+      "char": "丢",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "划过印子找毛线球",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["trail_1", "trail_2", "trail_3", "trail_4"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ff9e7d"
+      },
+      "effects": [
+        {"op": "anim", "target": "basket_lid", "loop": "sway", "amp": 8.0, "speed": 4.2},
+        {"op": "tint", "target": "lid_knob", "color": "#ffec80", "glow": 1.1, "dur": 0.35},
+        {"op": "scale", "target": "bamboo_basket", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "basket_lid", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1115,
+      "char": "掉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转开竹篮的圆盖子",
+      "verb": "dial",
+      "goal": {
+        "node": "basket_lid",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 76,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [{"target": "lid_knob", "prop": "glow", "to": 1.3}]
+      },
+      "effects": [
+        {"op": "anim", "target": "basket_lid", "loop": "none"},
+        {"op": "rotate", "target": "basket_lid", "to": [0, 0, 76], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "basket_lid", "to": [974, 436, -20], "arc": 28, "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "naughty_cat", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "move", "target": "naughty_cat", "to": [895, 396, 20], "arc": 36, "dur": 0.38, "ease": "bounce", "delay": 0.08},
+        {"op": "show", "target": "yarn_ball", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "move", "target": "yarn_ball", "to": [816, 512, 48], "arc": 38, "dur": 0.38, "ease": "bounce", "delay": 0.14}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "show", "target": "peek_star", "pop": true, "dur": 0.35},
+      {"op": "show", "target": "cat_card", "pop": true, "dur": 0.4, "delay": 0.1},
+      {"op": "anim", "target": "naughty_cat", "loop": "bob", "amp": 7.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "peek_star", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 22,
+  "title": "午餐开锅",
+  "letters": "鱼肉鸡蛋",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#e86352",
+    "secondary": "#5cbbe8",
+    "accent": "#ffcb45",
+    "ground": "#c98146",
+    "sky": "#9fe0ff"
+  },
+  "summary": "野餐备菜长木桌上逗游活水小鱼、摆好带骨牛肉、轻点母鸡咯咯唱并拨草找鸡蛋。",
+  "stage": {
+    "nodes": [
+      {"id": "picnic_stage", "shape": "group", "pos": [640, 494, -22], "shadow": true},
+      {"id": "table_top", "shape": "box", "parent": "picnic_stage", "pos": [0, -16, 0], "size": [638, 28, 126], "bevel": 10, "mat": "wood", "color": "#d99252"},
+      {"id": "table_leg_l", "shape": "cyl", "parent": "picnic_stage", "pos": [-266, 18, -6], "size": [15, 17, 56], "mat": "wood", "color": "#b8713c"},
+      {"id": "table_leg_r", "shape": "cyl", "parent": "picnic_stage", "pos": [266, 18, -6], "size": [15, 17, 56], "mat": "wood", "color": "#b8713c"},
+      {"id": "table_apron", "shape": "box", "parent": "picnic_stage", "pos": [0, 4, -8], "size": [536, 18, 86], "bevel": 6, "mat": "wood", "color": "#c67e46"},
+      {"id": "rack_board", "shape": "box", "parent": "picnic_stage", "pos": [-6, -158, -20], "size": [154, 18, 76], "bevel": 6, "mat": "wood", "color": "#e6b274"},
+      {"id": "rack_leg_l", "shape": "capsule", "parent": "picnic_stage", "pos": [-64, -92, -24], "size": [7, 134], "mat": "wood", "color": "#b56e39"},
+      {"id": "rack_leg_r", "shape": "capsule", "parent": "picnic_stage", "pos": [52, -92, -24], "size": [7, 134], "mat": "wood", "color": "#b56e39"},
+      {"id": "prep_board", "shape": "box", "parent": "picnic_stage", "pos": [-6, -35, 14], "size": [148, 16, 86], "bevel": 6, "mat": "biscuit", "color": "#f4dfba"},
+      {"id": "basin_rim", "shape": "cyl", "pos": [412, 444, 16], "size": [92, 80, 42], "mat": "gummy", "color": "#69c7d8", "shadow": true},
+      {"id": "basin_water", "shape": "oval", "pos": [412, 426, 22], "size": [84, 15, 62], "mat": "frost", "color": "#84dcff"},
+      {"id": "fish_toy", "shape": "group", "pos": [412, 418, 34]},
+      {"id": "fish_body", "shape": "oval", "parent": "fish_toy", "pos": [4, 0, 0], "size": [30, 17, 16], "mat": "gummy", "color": "#ff7e47"},
+      {"id": "fish_tail", "shape": "cone", "parent": "fish_toy", "pos": [-28, 0, 0], "size": [16, 24], "rot": [0, 0, 90], "mat": "gummy", "color": "#ffae52"},
+      {"id": "fish_fin", "shape": "oval", "parent": "fish_toy", "pos": [2, -16, 0], "size": [13, 8, 6], "rot": [0, 0, -18], "mat": "gummy", "color": "#ffb454"},
+      {"id": "fish_eye", "shape": "oval", "parent": "fish_toy", "pos": [20, -4, 14], "size": [4.5, 4.5, 4.5], "mat": "slot", "color": "#3e2218"},
+      {"id": "ripple_1", "shape": "oval", "pos": [330, 414, 42], "size": [13, 10, 8], "mat": "frost", "color": "#d6f4ff"},
+      {"id": "ripple_2", "shape": "oval", "pos": [412, 396, 44], "size": [14, 10, 8], "mat": "frost", "color": "#d6f4ff"},
+      {"id": "ripple_3", "shape": "oval", "pos": [494, 414, 42], "size": [13, 10, 8], "mat": "frost", "color": "#d6f4ff"},
+      {"id": "beef_slot", "shape": "torus", "pos": [634, 448, 22], "size": [26, 42], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "beef_box", "shape": "group", "pos": [634, 304, 30], "shadow": true},
+      {"id": "beef_plate", "shape": "cyl", "parent": "beef_box", "pos": [0, 20, 0], "size": [48, 40, 8], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "beef_fat_rim", "shape": "oval", "parent": "beef_box", "pos": [2, 2, -2], "size": [42, 25, 22], "mat": "biscuit", "color": "#f7e0c2"},
+      {"id": "beef_cut", "shape": "oval", "parent": "beef_box", "pos": [2, 2, 2], "size": [37, 21, 23], "mat": "gummy", "color": "#d44b3e"},
+      {"id": "beef_bone", "shape": "oval", "parent": "beef_box", "pos": [-15, 2, 23], "size": [11, 10, 6], "mat": "biscuit", "color": "#fffbf2"},
+      {"id": "beef_marbling", "shape": "capsule", "parent": "beef_box", "pos": [12, 0, 23], "size": [3.5, 22], "rot": [0, 0, 32], "mat": "biscuit", "color": "#fdebd2"},
+      {"id": "nest_base", "shape": "cyl", "pos": [866, 452, 22], "size": [54, 46, 24], "mat": "wood", "color": "#e6b85c", "shadow": true},
+      {"id": "nest_rim", "shape": "oval", "pos": [866, 442, 24], "size": [56, 15, 42], "mat": "biscuit", "color": "#f2c96b"},
+      {"id": "hen_bird", "shape": "group", "pos": [866, 398, 34], "shadow": true},
+      {"id": "hen_body", "shape": "oval", "parent": "hen_bird", "pos": [4, 14, 0], "size": [40, 30, 32], "mat": "biscuit", "color": "#fff4dc"},
+      {"id": "hen_head", "shape": "oval", "parent": "hen_bird", "pos": [-20, -16, 10], "size": [22, 22, 22], "mat": "biscuit", "color": "#fff8e8", "face": "beak"},
+      {"id": "hen_comb", "shape": "oval", "parent": "hen_bird", "pos": [-20, -39, 10], "size": [11, 9, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "hen_wing", "shape": "oval", "parent": "hen_bird", "pos": [12, 16, 24], "size": [23, 14, 10], "rot": [0, 0, -12], "mat": "gummy", "color": "#f0be7a"},
+      {"id": "hen_tail", "shape": "cone", "parent": "hen_bird", "pos": [44, -2, -2], "size": [15, 28], "rot": [0, 0, 52], "mat": "gummy", "color": "#eab068"},
+      {"id": "straw_cover", "shape": "group", "pos": [866, 428, 44], "visible": false},
+      {"id": "straw_mound", "shape": "oval", "parent": "straw_cover", "pos": [0, 4, 0], "size": [40, 20, 28], "mat": "biscuit", "color": "#f3cb72"},
+      {"id": "straw_tuft", "shape": "cone", "parent": "straw_cover", "pos": [12, -14, 4], "size": [13, 20], "rot": [0, 0, 18], "mat": "wood", "color": "#dda652"},
+      {"id": "fresh_egg", "shape": "oval", "pos": [866, 422, 34], "size": [22, 29, 22], "mat": "biscuit", "color": "#fff6e3", "visible": false},
+      {"id": "egg_star", "shape": "star", "pos": [866, 378, 48], "size": [18, 18, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [410, 224, -18], "size": [120, 90], "tex": "illus", "card": 91, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 88,
+      "char": "鱼",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过水面逗小鱼",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["ripple_1", "ripple_2", "ripple_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#a8eeff"
+      },
+      "effects": [
+        {"op": "move", "target": "fish_toy", "to": [412, 400, 36], "arc": 46, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "fish_toy", "loop": "bob", "amp": 5.5, "speed": 3.0},
+        {"op": "show", "target": "beef_slot", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "fish_toy", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 89,
+      "char": "肉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把牛肉放到备菜台上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "beef_box", "to": "beef_slot", "snap_r": 108, "drop_offset": [0, -18, 12]}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "beef_box", "to": [634, 428, 32], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "beef_slot", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "hen_bird", "loop": "sway", "amp": 5.0, "speed": 3.2},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "beef_box", "style": "spark"}
+      ]
+    },
+    {
+      "card": 90,
+      "char": "鸡",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点母鸡咯咯唱",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hen_bird"],
+        "taps_each": 2,
+        "hit_r": 90
+      },
+      "each_effects": [
+        {"op": "scale", "target": "hen_bird", "to": [1.12, 0.92, 1.08], "dur": 0.22, "ease": "bounce"},
+        {"op": "burst", "target": "hen_bird", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "hen_bird", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "move", "target": "hen_bird", "to": [634, 286, 28], "arc": 64, "dur": 0.45, "ease": "bounce"},
+        {"op": "anim", "target": "hen_bird", "loop": "bob", "amp": 4.0, "speed": 2.6},
+        {"op": "show", "target": "straw_cover", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "hen_bird", "style": "heart"}
+      ]
+    },
+    {
+      "card": 91,
+      "char": "蛋",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨开草窝看鸡蛋",
+      "verb": "slide",
+      "goal": {
+        "node": "straw_cover",
+        "axis": "left",
+        "dist": 100,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "straw_cover", "prop": "rotate", "to": [0, 0, -20]}]
+      },
+      "effects": [
+        {"op": "move", "target": "straw_cover", "to": [758, 444, 36], "arc": 20, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "fresh_egg", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "egg_star", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "fresh_egg", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "egg_star", "loop": "spin", "amp": 20.0, "speed": 2.2},
+      {"op": "anim", "target": "fresh_egg", "loop": "pulse", "amp": 0.08, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

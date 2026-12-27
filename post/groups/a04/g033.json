@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 33,
+  "title": "大小篮子",
+  "letters": "大小多少",
+  "backdrop": "land04",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f27c4e",
+    "secondary": "#4da896",
+    "accent": "#ffbe3b",
+    "ground": "#d4985b",
+    "sky": "#7693e6"
+  },
+  "summary": "工坊软垫上把皮球装进带柄大编织篮，点小编织篮装满积木，划亮积木山并拨天平比多少。",
+  "stage": {
+    "nodes": [
+      {"id": "room_rug", "shape": "box", "pos": [640, 514, -14], "size": [636, 30, 148], "bevel": 12, "mat": "biscuit", "color": "#f5e3c6", "shadow": true},
+      {"id": "big_basket", "shape": "group", "pos": [868, 442, 18], "shadow": true},
+      {"id": "big_bsk_handle", "shape": "torus", "parent": "big_basket", "pos": [0, -34, -4], "size": [54, 66], "rot": [0, 0, 0], "mat": "wood", "color": "#c9884c"},
+      {"id": "big_bsk_body", "shape": "cyl", "parent": "big_basket", "pos": [0, 8, 0], "size": [72, 56, 86], "mat": "wood", "color": "$ground"},
+      {"id": "big_bsk_weave1", "shape": "torus", "parent": "big_basket", "pos": [0, -10, 0], "size": [62, 71], "rot": [-76, 0, 0], "mat": "wood", "color": "#b8763e"},
+      {"id": "big_bsk_weave2", "shape": "torus", "parent": "big_basket", "pos": [0, 18, 0], "size": [54, 65], "rot": [-76, 0, 0], "mat": "wood", "color": "#b8763e"},
+      {"id": "big_bsk_rim", "shape": "torus", "parent": "big_basket", "pos": [0, -35, 0], "size": [61, 76], "rot": [-76, 0, 0], "mat": "wood", "color": "#f0c994"},
+      {"id": "big_bsk_inner", "shape": "cyl", "parent": "big_basket", "pos": [0, -35, 1], "size": [60, 50, 10], "rot": [14, 0, 0], "mat": "slot", "color": "#4a291e"},
+      {"id": "heart_tag", "shape": "heart", "parent": "big_basket", "pos": [0, 8, 68], "size": [16], "mat": "gummy", "color": "$primary"},
+      {"id": "small_basket", "shape": "group", "pos": [406, 466, 20], "shadow": true},
+      {"id": "sml_bsk_handle", "shape": "torus", "parent": "small_basket", "pos": [0, -22, -4], "size": [32, 40], "rot": [0, 0, 0], "mat": "wood", "color": "#e8c08a"},
+      {"id": "sml_bsk_body", "shape": "cyl", "parent": "small_basket", "pos": [0, 4, 0], "size": [44, 34, 54], "mat": "gummy", "color": "$sky"},
+      {"id": "sml_bsk_weave", "shape": "torus", "parent": "small_basket", "pos": [0, 4, 0], "size": [34, 43], "rot": [-76, 0, 0], "mat": "biscuit", "color": "#e8efff"},
+      {"id": "sml_bsk_rim", "shape": "torus", "parent": "small_basket", "pos": [0, -22, 0], "size": [36, 47], "rot": [-76, 0, 0], "mat": "biscuit", "color": "#fff3d8"},
+      {"id": "sml_bsk_inner", "shape": "cyl", "parent": "small_basket", "pos": [0, -22, 1], "size": [35, 29, 10], "rot": [14, 0, 0], "mat": "slot", "color": "#3c3252"},
+      {"id": "play_ball", "shape": "group", "pos": [590, 468, 56], "shadow": true},
+      {"id": "ball_sphere", "shape": "oval", "parent": "play_ball", "pos": [0, 0, 0], "size": [33, 33, 33], "mat": "gummy", "color": "$primary"},
+      {"id": "ball_stripe", "shape": "torus", "parent": "play_ball", "pos": [0, 0, 0], "size": [29, 35], "rot": [18, 45, 0], "mat": "biscuit", "color": "#fff4d9"},
+      {"id": "ball_stripe2", "shape": "torus", "parent": "play_ball", "pos": [0, 0, 0], "size": [29, 35], "rot": [18, -45, 0], "mat": "gold", "color": "$accent"},
+      {"id": "blocks_pile", "shape": "group", "pos": [406, 440, 38], "visible": false},
+      {"id": "mp_1", "shape": "box", "parent": "blocks_pile", "pos": [-98, 36, 0], "size": [44, 44, 44], "bevel": 8, "mat": "gummy", "color": "$secondary"},
+      {"id": "mp_2", "shape": "box", "parent": "blocks_pile", "pos": [-22, -18, -18], "size": [44, 44, 44], "bevel": 8, "mat": "gummy", "color": "#f0655b"},
+      {"id": "mp_3", "shape": "box", "parent": "blocks_pile", "pos": [22, -18, -16], "size": [44, 44, 44], "bevel": 8, "mat": "gummy", "color": "$accent"},
+      {"id": "mp_4", "shape": "cone", "parent": "blocks_pile", "pos": [92, -12, 0], "size": [24, 52], "mat": "gummy", "color": "#4898e0"},
+      {"id": "mp_5", "shape": "box", "parent": "blocks_pile", "pos": [92, 36, 0], "size": [44, 44, 44], "bevel": 8, "mat": "gummy", "color": "#9f72de"},
+      {"id": "mp_6", "shape": "cyl", "parent": "blocks_pile", "pos": [-98, -8, 0], "size": [20, 20, 44], "mat": "gummy", "color": "#f59256"},
+      {"id": "mp_7", "shape": "star", "parent": "blocks_pile", "pos": [0, -64, -14], "size": [26, 26, 16], "mat": "gummy", "color": "#ff5c8a"},
+      {"id": "scale_base", "shape": "box", "pos": [640, 488, -24], "size": [104, 22, 66], "bevel": 8, "mat": "wood", "color": "#b57642", "shadow": true},
+      {"id": "scale_post", "shape": "cyl", "pos": [640, 356, -24], "size": [14, 20, 248], "mat": "wood", "color": "#c98b55", "shadow": true},
+      {"id": "scale_beam", "shape": "group", "pos": [640, 224, 14]},
+      {"id": "beam_bar", "shape": "capsule", "parent": "scale_beam", "pos": [0, 0, 0], "size": [9, 256], "rot": [0, 0, 90], "mat": "wood", "color": "#e8ba84"},
+      {"id": "pan_l_rod", "shape": "capsule", "parent": "scale_beam", "pos": [-114, 13, 0], "size": [3.5, 24], "mat": "gold", "color": "#e8b85a"},
+      {"id": "pan_r_rod", "shape": "capsule", "parent": "scale_beam", "pos": [114, 13, 0], "size": [3.5, 24], "mat": "gold", "color": "#e8b85a"},
+      {"id": "pan_left", "shape": "box", "parent": "scale_beam", "pos": [-114, 26, 0], "size": [60, 14, 42], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "pan_right", "shape": "box", "parent": "scale_beam", "pos": [114, 26, 0], "size": [60, 14, 42], "bevel": 5, "mat": "gummy", "color": "$primary"},
+      {"id": "pan_l_cube", "shape": "box", "parent": "scale_beam", "pos": [-114, 8, 2], "size": [34, 24, 24], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "pan_r_dot", "shape": "oval", "parent": "scale_beam", "pos": [114, 12, 2], "size": [10, 10, 10], "mat": "gummy", "color": "#ff8b5e"},
+      {"id": "scale_dial", "shape": "group", "pos": [640, 224, 42], "rot": [0, 0, 0]},
+      {"id": "dial_wheel", "shape": "torus", "parent": "scale_dial", "pos": [0, 0, 0], "size": [22, 34], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_knob", "shape": "cyl", "parent": "scale_dial", "pos": [0, 0, 2], "size": [22, 22, 16], "rot": [90, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "dial_arrow", "shape": "cone", "parent": "scale_dial", "pos": [0, -28, 8], "size": [9, 28], "mat": "glow", "color": "#ff6e42"},
+      {"id": "story_pic", "shape": "card", "pos": [328, 204, 16], "size": [128, 96], "tex": "illus", "card": 135, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 132,
+      "char": "大",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把皮球装进大篮子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "play_ball", "to": "big_basket", "snap_r": 112, "drop_offset": [0, -40, 14]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "play_ball", "to": [868, 402, 32], "arc": 68, "dur": 0.42, "ease": "bounce"},
+        {"op": "rotate", "target": "play_ball", "to": [0, 0, 28], "dur": 0.42, "ease": "out"},
+        {"op": "scale", "target": "heart_tag", "to": [1.18, 1.18, 1.18], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "sml_bsk_rim", "color": "#ffcf4a", "glow": 0.65, "dur": 0.35},
+        {"op": "burst", "target": "big_basket", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 133,
+      "char": "小",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点点小篮子装积木",
+      "verb": "tap",
+      "goal": {
+        "targets": ["small_basket"],
+        "decoys": ["big_basket"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "scale", "target": "small_basket", "to": [1.05, 1.05, 1.05], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "blocks_pile", "pop": true, "dur": 0.45, "delay": 0.08},
+        {"op": "burst", "target": "small_basket", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 134,
+      "char": "多",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划亮好多积木",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mp_1", "mp_7", "mp_5"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "tint", "target": "mp_2", "color": "#f0655b", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "mp_3", "color": "#ffbe3b", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "mp_4", "color": "#4898e0", "glow": 0.55, "dur": 0.35},
+        {"op": "tint", "target": "mp_6", "color": "#f59256", "glow": 0.55, "dur": 0.35},
+        {"op": "scale", "target": "blocks_pile", "to": [1.06, 1.08, 1.06], "dur": 0.34, "ease": "bounce"},
+        {"op": "anim", "target": "mp_7", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "tint", "target": "dial_wheel", "color": "#ffbe3b", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "mp_7", "style": "star"}
+      ]
+    },
+    {
+      "card": 135,
+      "char": "少",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拨动天平比一比",
+      "verb": "dial",
+      "goal": {
+        "node": "scale_dial",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -48,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "scale_beam", "prop": "rotate", "to": [0, 0, -24]},
+          {"target": "play_ball", "prop": "move", "to": [868, 382, 32]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "scale_dial", "to": [0, 0, -48], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "scale_beam", "to": [0, 0, -24], "dur": 0.36, "ease": "bounce"},
+        {"op": "anim", "target": "play_ball", "loop": "bob", "amp": 5.5, "speed": 2.4},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.42},
+        {"op": "burst", "target": "play_ball", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "mp_7", "loop": "spin", "amp": 10.0, "speed": 2.0},
+      {"op": "anim", "target": "big_basket", "loop": "sway", "amp": 3.5, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

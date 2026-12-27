@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 147,
+  "title": "两支小笔",
+  "letters": "粗细寸半",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#ef5c52",
+    "secondary": "#42c4a8",
+    "accent": "#ffcb47",
+    "ground": "#cc8c54",
+    "sky": "#fffdf6"
+  },
+  "summary": "辨认粗细两支小笔画出宽窄线条，推动连体木架上的量尺量尺寸，再把彩纸对折成一半。",
+  "stage": {
+    "nodes": [
+      {"id": "stand_base", "shape": "box", "pos": [436, 498, -12], "size": [306, 42, 84], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_frame", "shape": "box", "pos": [436, 332, -46], "size": [288, 300, 22], "bevel": 9, "mat": "wood", "color": "#d99b62"},
+      {"id": "stand_cotton", "shape": "box", "pos": [436, 330, -32], "size": [256, 266, 10], "bevel": 3, "mat": "biscuit", "color": "$sky"},
+      {"id": "thick_rest", "shape": "cyl", "pos": [352, 468, 22], "size": [34, 38, 20], "mat": "wood", "color": "#b07240"},
+      {"id": "thin_rest", "shape": "cyl", "pos": [484, 468, 22], "size": [18, 22, 20], "mat": "wood", "color": "#b07240"},
+      {"id": "thick_pen", "shape": "group", "pos": [352, 344, 26], "shadow": true},
+      {"id": "thick_eraser", "shape": "cyl", "parent": "thick_pen", "pos": [0, 108, 0], "size": [28, 28, 20], "mat": "gummy", "color": "#ff9cb0"},
+      {"id": "thick_band", "shape": "cyl", "parent": "thick_pen", "pos": [0, 92, 0], "size": [30, 30, 16], "mat": "gold", "color": "$accent"},
+      {"id": "thick_body", "shape": "cyl", "parent": "thick_pen", "pos": [0, 6, 0], "size": [30, 30, 160], "mat": "gummy", "color": "$primary"},
+      {"id": "thick_cone", "shape": "cone", "parent": "thick_pen", "pos": [0, -96, 0], "size": [30, 48], "mat": "wood", "color": "#f5d3a3"},
+      {"id": "thick_tip", "shape": "cone", "parent": "thick_pen", "pos": [0, -114, 0], "size": [12, 22], "mat": "gummy", "color": "#d43d33"},
+      {"id": "thin_pen", "shape": "group", "pos": [484, 344, 26], "shadow": true},
+      {"id": "thin_band", "shape": "cyl", "parent": "thin_pen", "pos": [0, 108, 0], "size": [10, 10, 20], "mat": "gold", "color": "$accent"},
+      {"id": "thin_body", "shape": "cyl", "parent": "thin_pen", "pos": [0, 12, 0], "size": [9, 9, 178], "mat": "gummy", "color": "$secondary"},
+      {"id": "thin_cone", "shape": "cone", "parent": "thin_pen", "pos": [0, -92, 0], "size": [9, 34], "mat": "wood", "color": "#f5d3a3"},
+      {"id": "thin_tip", "shape": "cone", "parent": "thin_pen", "pos": [0, -106, 0], "size": [4.5, 14], "mat": "gummy", "color": "#229c82"},
+      {"id": "wide_ribbon", "shape": "box", "pos": [414, 336, -18], "size": [38, 224, 8], "bevel": 3, "mat": "gummy", "color": "#ff8c80", "visible": false},
+      {"id": "fine_bead_1", "shape": "oval", "pos": [532, 236, 44], "size": [14, 14, 12], "mat": "glow", "color": "#c2f2e8", "visible": false},
+      {"id": "fine_bead_2", "shape": "oval", "pos": [532, 336, 44], "size": [14, 14, 12], "mat": "glow", "color": "#c2f2e8", "visible": false},
+      {"id": "fine_bead_3", "shape": "oval", "pos": [532, 436, 44], "size": [14, 14, 12], "mat": "glow", "color": "#c2f2e8", "visible": false},
+      {"id": "fine_line", "shape": "capsule", "pos": [532, 336, -16], "size": [5, 220], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "card_deck", "shape": "box", "pos": [806, 498, -12], "size": [340, 42, 84], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "right_post_l", "shape": "cyl", "pos": [676, 354, -22], "size": [11, 12, 256], "mat": "wood", "color": "#b07240"},
+      {"id": "right_post_r", "shape": "cyl", "pos": [936, 354, -22], "size": [11, 12, 256], "mat": "wood", "color": "#b07240"},
+      {"id": "ruler_bar", "shape": "box", "pos": [806, 226, -12], "size": [324, 68, 24], "bevel": 8, "mat": "wood", "color": "#ebb872", "shadow": true},
+      {"id": "ruler_slot", "shape": "box", "pos": [806, 228, 2], "size": [262, 14, 8], "bevel": 3, "mat": "slot", "color": "#6b472b"},
+      {"id": "tick_1", "shape": "oval", "pos": [728, 204, 6], "size": [9, 9, 7], "mat": "biscuit", "color": "#fff8e4"},
+      {"id": "tick_2", "shape": "oval", "pos": [806, 204, 6], "size": [9, 9, 7], "mat": "biscuit", "color": "#fff8e4"},
+      {"id": "tick_3", "shape": "oval", "pos": [884, 204, 6], "size": [9, 9, 7], "mat": "biscuit", "color": "#fff8e4"},
+      {"id": "ruler_cursor", "shape": "group", "pos": [692, 226, 30]},
+      {"id": "cursor_knob", "shape": "box", "parent": "ruler_cursor", "pos": [0, -2, 0], "size": [42, 42, 22], "bevel": 9, "mat": "gummy", "color": "$primary"},
+      {"id": "cursor_star", "shape": "star", "parent": "ruler_cursor", "pos": [0, -32, 8], "size": [16, 16, 8], "mat": "gold", "color": "$accent"},
+      {"id": "paper_left", "shape": "box", "pos": [745, 406, 4], "size": [120, 144, 10], "bevel": 4, "mat": "gummy", "color": "#fff4d9"},
+      {"id": "crease_line", "shape": "capsule", "pos": [806, 406, 11], "size": [4, 140], "mat": "gold", "color": "#f2b84b"},
+      {"id": "paper_right_hinge", "shape": "group", "pos": [806, 406, 14], "rot": [0, 0, 0]},
+      {"id": "paper_right_leaf", "shape": "box", "parent": "paper_right_hinge", "pos": [61, 0, 0], "size": [120, 144, 10], "bevel": 4, "mat": "gummy", "color": "#ffd078"},
+      {"id": "paper_heart_tag", "shape": "heart", "parent": "paper_right_hinge", "pos": [94, 0, 9], "size": [15], "mat": "gummy", "color": "$primary"},
+      {"id": "half_heart", "shape": "heart", "pos": [745, 406, 48], "size": [28], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "size_card", "shape": "card", "pos": [906, 396, 30], "size": [132, 99], "tex": "illus", "card": 591, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 588,
+      "char": "粗",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点粗粗的红笔",
+      "verb": "tap",
+      "goal": {
+        "targets": ["thick_pen"],
+        "decoys": ["thin_pen"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "thick_pen", "to": [352, 342, 26], "arc": 44, "dur": 0.42, "ease": "bounce"},
+        {"op": "show", "target": "wide_ribbon", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "fine_bead_1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "fine_bead_2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "fine_bead_3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "thick_pen", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 589,
+      "char": "细",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出细细的金线",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["fine_bead_1", "fine_bead_2", "fine_bead_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffd65c"
+      },
+      "each_effects": [
+        {"op": "scale", "target": "thin_pen", "to": [1.08, 1.06, 1.08], "dur": 0.16, "ease": "bounce"}
+      ],
+      "effects": [
+        {"op": "show", "target": "fine_line", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "thin_pen", "loop": "sway", "amp": 4.5, "speed": 2.5},
+        {"op": "tint", "target": "cursor_star", "color": "#ffe16b", "glow": 0.9, "dur": 0.3},
+        {"op": "burst", "target": "fine_line", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 590,
+      "char": "寸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推推尺子量一量",
+      "verb": "slide",
+      "goal": {
+        "node": "ruler_cursor",
+        "axis": "right",
+        "dist": 228,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "tick_1", "prop": "glow", "to": 0.9},
+          {"target": "tick_2", "prop": "glow", "to": 1.0},
+          {"target": "tick_3", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "ruler_cursor", "to": [920, 226, 30], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "tick_1", "color": "#ffd95e", "glow": 0.85, "dur": 0.25},
+        {"op": "tint", "target": "tick_2", "color": "#ffd95e", "glow": 0.95, "dur": 0.25, "delay": 0.08},
+        {"op": "tint", "target": "tick_3", "color": "#ffd95e", "glow": 1.05, "dur": 0.25, "delay": 0.16},
+        {"op": "scale", "target": "paper_right_hinge", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "ruler_cursor", "style": "star"}
+      ]
+    },
+    {
+      "card": 591,
+      "char": "半",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把彩纸对折成一半",
+      "verb": "dial",
+      "goal": {
+        "node": "paper_right_hinge",
+        "axis": "y",
+        "from_deg": 0,
+        "to_deg": -165,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "crease_line", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "paper_right_hinge", "to": [0, -165, 0], "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "paper_right_hinge", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "show", "target": "half_heart", "pop": true, "dur": 0.35, "delay": 0.25},
+        {"op": "show", "target": "size_card", "pop": true, "dur": 0.4, "delay": 0.32},
+        {"op": "burst", "target": "half_heart", "style": "heart", "delay": 0.25},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "thick_pen", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "anim", "target": "half_heart", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "size_card", "style": "flower"}
+    ]
+  }
+}

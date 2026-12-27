@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 143,
+  "title": "小熊印花",
+  "letters": "圈描图案",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#d98448",
+    "secondary": "#f38da5",
+    "accent": "#ffd059",
+    "ground": "#b97c4d",
+    "sky": "#fffcf5"
+  },
+  "summary": "圆绣绷旋出大圆圈、沿耳描暖棕立体边、盖下木印章变出小熊脸并点亮花星图案。",
+  "stage": {
+    "nodes": [
+      {"id": "hoop_stand", "shape": "group", "pos": [540, 325, -22]},
+      {"id": "stand_base", "shape": "box", "parent": "hoop_stand", "pos": [0, 179, 0], "size": [264, 36, 68], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_prop_l", "shape": "box", "parent": "hoop_stand", "pos": [-72, 158, 6], "size": [24, 34, 32], "bevel": 5, "rot": [0, 0, -24], "mat": "wood", "color": "#a86b3d"},
+      {"id": "stand_prop_r", "shape": "box", "parent": "hoop_stand", "pos": [72, 158, 6], "size": [24, 34, 32], "bevel": 5, "rot": [0, 0, 24], "mat": "wood", "color": "#a86b3d"},
+      {"id": "hoop_outer", "shape": "torus", "parent": "hoop_stand", "pos": [0, 0, 0], "size": [148, 168], "rot": [0, 0, 0], "mat": "wood", "color": "#d4975c", "shadow": true},
+      {"id": "hoop_cloth", "shape": "oval", "parent": "hoop_stand", "pos": [0, 0, -4], "size": [152, 152, 8], "mat": "gummy", "color": "$sky"},
+      {"id": "hoop_clasp", "shape": "box", "parent": "hoop_stand", "pos": [0, -172, 4], "size": [38, 26, 22], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "circle_ring", "shape": "torus", "pos": [540, 325, 14], "size": [82, 92], "rot": [0, 0, 0], "scale": [0.15, 0.15, 0.15], "mat": "gummy", "color": "#e6a667"},
+      {"id": "compass_arm", "shape": "group", "pos": [540, 325, 40], "rot": [0, 0, -120]},
+      {"id": "compass_hub", "shape": "cyl", "parent": "compass_arm", "pos": [0, 0, 0], "size": [16, 16, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "compass_rod", "shape": "capsule", "parent": "compass_arm", "pos": [0, -45, 4], "size": [7, 88], "mat": "gummy", "color": "$secondary"},
+      {"id": "compass_tip", "shape": "oval", "parent": "compass_arm", "pos": [0, -88, 8], "size": [14, 14, 14], "mat": "glow", "color": "$accent"},
+      {"id": "trace_pt_1", "shape": "oval", "pos": [466, 248, 28], "size": [16, 16, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "trace_pt_2", "shape": "oval", "pos": [614, 248, 28], "size": [16, 16, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "trace_pt_3", "shape": "oval", "pos": [626, 368, 28], "size": [16, 16, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "trace_pt_4", "shape": "oval", "pos": [454, 368, 28], "size": [16, 16, 14], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "ear_ring_l", "shape": "torus", "pos": [468, 250, 14], "size": [24, 32], "rot": [0, 0, 0], "mat": "wood", "color": "#9e5c31", "visible": false},
+      {"id": "ear_ring_r", "shape": "torus", "pos": [612, 250, 14], "size": [24, 32], "rot": [0, 0, 0], "mat": "wood", "color": "#9e5c31", "visible": false},
+      {"id": "stamp_target", "shape": "torus", "pos": [540, 325, 16], "size": [26, 36], "rot": [0, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "inkpad_box", "shape": "box", "pos": [896, 500, 12], "size": [152, 44, 86], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "inkpad_foam", "shape": "box", "pos": [896, 474, 14], "size": [122, 14, 64], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "bear_stamp", "shape": "group", "pos": [896, 412, 24]},
+      {"id": "stamp_base", "shape": "cyl", "parent": "bear_stamp", "pos": [0, 44, 0], "size": [34, 40, 22], "mat": "wood", "color": "#c27d48"},
+      {"id": "stamp_neck", "shape": "cyl", "parent": "bear_stamp", "pos": [0, 24, 0], "size": [15, 22, 24], "mat": "gold", "color": "$accent"},
+      {"id": "stamp_knob", "shape": "oval", "parent": "bear_stamp", "pos": [0, -2, 0], "size": [26, 23, 24], "face": "muzzle", "mat": "gummy", "color": "$primary"},
+      {"id": "stamp_ear_l", "shape": "oval", "parent": "bear_stamp", "pos": [-18, -20, -2], "size": [10, 10, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "stamp_ear_r", "shape": "oval", "parent": "bear_stamp", "pos": [18, -20, -2], "size": [10, 10, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_face", "shape": "group", "pos": [540, 325, 10], "visible": false},
+      {"id": "bear_head", "shape": "oval", "parent": "bear_face", "pos": [0, 0, 0], "size": [84, 84, 18], "face": "muzzle", "mat": "gummy", "color": "$primary"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_face", "pos": [-72, -75, -2], "size": [27, 27, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_face", "pos": [72, -75, -2], "size": [27, 27, 12], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_inner_l", "shape": "oval", "parent": "bear_face", "pos": [-72, -75, 8], "size": [15, 15, 6], "mat": "gummy", "color": "#ffd6c8"},
+      {"id": "bear_inner_r", "shape": "oval", "parent": "bear_face", "pos": [72, -75, 8], "size": [15, 15, 6], "mat": "gummy", "color": "#ffd6c8"},
+      {"id": "pat_btn_1", "shape": "heart", "pos": [338, 255, 32], "size": [22], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "pat_btn_2", "shape": "star", "pos": [345, 415, 32], "size": [24, 24, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "pat_btn_3", "shape": "heart", "pos": [745, 255, 32], "size": [22], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "pat_deco_1", "shape": "star", "pos": [422, 198, 12], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "pat_deco_2", "shape": "star", "pos": [658, 198, 12], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "bear_card", "shape": "card", "pos": [896, 224, 22], "size": [128, 96], "tex": "illus", "card": 574, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 572,
+      "char": "圈",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "转出大圆圈",
+      "verb": "dial",
+      "goal": {
+        "node": "compass_arm",
+        "axis": "z",
+        "from_deg": -120,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 96,
+        "follow": [
+          {"target": "circle_ring", "prop": "scale", "to": [1.0, 1.0, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "compass_arm", "to": [0, 0, 60], "dur": 0.2},
+        {"op": "scale", "target": "circle_ring", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "hide", "target": "compass_arm", "pop": true, "delay": 0.1},
+        {"op": "show", "target": "trace_pt_1", "pop": true, "delay": 0.12},
+        {"op": "show", "target": "trace_pt_2", "pop": true, "delay": 0.18},
+        {"op": "show", "target": "trace_pt_3", "pop": true, "delay": 0.24},
+        {"op": "show", "target": "trace_pt_4", "pop": true, "delay": 0.3}
+      ]
+    },
+    {
+      "card": 573,
+      "char": "描",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "沿着边描一描",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["trace_pt_1", "trace_pt_2", "trace_pt_3", "trace_pt_4"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "tint", "target": "circle_ring", "color": "#9e5c31", "glow": 0.25, "dur": 0.35},
+        {"op": "show", "target": "ear_ring_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "ear_ring_r", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "stamp_target", "pop": true, "delay": 0.16},
+        {"op": "burst", "target": "circle_ring", "style": "star"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 574,
+      "char": "图",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "盖出小熊的画",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "bear_stamp", "to": "stamp_target", "snap_r": 108, "drop_offset": [0, 0, 26]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "stamp_target", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "bear_stamp", "to": [896, 412, 24], "arc": 65, "dur": 0.45, "delay": 0.15, "ease": "out"},
+        {"op": "show", "target": "bear_face", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "pat_btn_1", "pop": true, "delay": 0.15},
+        {"op": "show", "target": "pat_btn_2", "pop": true, "delay": 0.22},
+        {"op": "show", "target": "pat_btn_3", "pop": true, "delay": 0.29},
+        {"op": "burst", "target": "bear_face", "style": "heart"}
+      ]
+    },
+    {
+      "card": 575,
+      "char": "案",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮花和星星的图案",
+      "verb": "tap",
+      "goal": {
+        "targets": ["pat_btn_1", "pat_btn_2", "pat_btn_3"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bear_face", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "pat_btn_1", "to": [1.24, 1.24, 1.24], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "pat_btn_2", "to": [1.24, 1.24, 1.24], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "pat_btn_3", "to": [1.24, 1.24, 1.24], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "pat_deco_1", "pop": true, "delay": 0.08},
+        {"op": "show", "target": "pat_deco_2", "pop": true, "delay": 0.16},
+        {"op": "show", "target": "bear_card", "pop": true, "delay": 0.22},
+        {"op": "burst", "target": "bear_face", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bear_face", "loop": "bob", "amp": 5.0, "speed": 2.4},
+      {"op": "anim", "target": "pat_deco_1", "loop": "pulse", "amp": 0.15, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "bear_card", "style": "heart"}
+    ]
+  }
+}

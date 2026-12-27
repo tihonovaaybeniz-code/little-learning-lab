@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 244,
+  "title": "老街走走",
+  "letters": "巷户庭瓦",
+  "backdrop": "land25",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#d96b43",
+    "secondary": "#64b272",
+    "accent": "#ff96b2",
+    "ground": "#c6beb2",
+    "sky": "#f7eedb"
+  },
+  "summary": "古韵青石老街庭院：推开暖木格栅栏入巷、点三户家门开花、划满庭院绿花园、铺齐屋顶灰瓦。",
+  "stage": {
+    "nodes": [
+      {"id": "alley_road", "shape": "box", "pos": [640, 488, -24], "size": [636, 40, 110], "bevel": 10, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "house_wall", "shape": "box", "pos": [640, 368, -24], "size": [496, 200, 38], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "porch_l", "shape": "cyl", "pos": [396, 370, 2], "size": [12, 14, 196], "mat": "wood", "color": "#9e5c38"},
+      {"id": "porch_r", "shape": "cyl", "pos": [884, 370, 2], "size": [12, 14, 196], "mat": "wood", "color": "#9e5c38"},
+      {"id": "house_beam", "shape": "box", "pos": [640, 266, -2], "size": [534, 18, 56], "bevel": 6, "mat": "wood", "color": "#9e5c38"},
+      {"id": "roof_base", "shape": "box", "pos": [640, 232, -10], "size": [516, 52, 54], "bevel": 10, "mat": "biscuit", "color": "#8899ab", "shadow": true},
+      {"id": "roof_ridge", "shape": "capsule", "pos": [640, 202, -6], "size": [9, 512], "rot": [0, 0, 90], "mat": "wood", "color": "#6b7d91"},
+      {"id": "roof_gap_1", "shape": "box", "pos": [492, 232, 18], "size": [78, 36, 8], "bevel": 3, "mat": "slot", "color": "#5d6a78"},
+      {"id": "roof_gap_2", "shape": "box", "pos": [640, 232, 18], "size": [78, 36, 8], "bevel": 3, "mat": "slot", "color": "#5d6a78"},
+      {"id": "roof_gap_3", "shape": "box", "pos": [788, 232, 18], "size": [78, 36, 8], "bevel": 3, "mat": "slot", "color": "#5d6a78"},
+      {"id": "alley_gate", "shape": "group", "pos": [414, 416, 40]},
+      {"id": "gate_rail_top", "shape": "box", "parent": "alley_gate", "pos": [0, -28, 0], "size": [108, 12, 12], "bevel": 4, "mat": "wood", "color": "#b87442"},
+      {"id": "gate_rail_bot", "shape": "box", "parent": "alley_gate", "pos": [0, 26, 0], "size": [108, 12, 12], "bevel": 4, "mat": "wood", "color": "#b87442"},
+      {"id": "gate_picket_1", "shape": "capsule", "parent": "alley_gate", "pos": [-34, 0, 2], "size": [8, 98], "mat": "wood", "color": "#dfa56b"},
+      {"id": "gate_picket_2", "shape": "capsule", "parent": "alley_gate", "pos": [0, 0, 2], "size": [8, 102], "mat": "wood", "color": "#e6b078"},
+      {"id": "gate_picket_3", "shape": "capsule", "parent": "alley_gate", "pos": [34, 0, 2], "size": [8, 98], "mat": "wood", "color": "#dfa56b"},
+      {"id": "gate_lamp", "shape": "oval", "parent": "alley_gate", "pos": [-34, -56, 6], "size": [13, 15, 13], "mat": "glow", "color": "#ff9b4a"},
+      {"id": "door_1", "shape": "group", "pos": [492, 406, 14]},
+      {"id": "door_1_wood", "shape": "box", "parent": "door_1", "pos": [0, 0, 0], "size": [74, 122, 16], "bevel": 6, "mat": "wood", "color": "$primary"},
+      {"id": "door_1_ring", "shape": "torus", "parent": "door_1", "pos": [18, 4, 11], "size": [8, 14], "rot": [0, 0, 0], "mat": "gold", "color": "#ffd059"},
+      {"id": "door_1_pot", "shape": "cyl", "parent": "door_1", "pos": [-48, 48, 12], "size": [14, 11, 24], "mat": "gummy", "color": "#d17e52"},
+      {"id": "door_2", "shape": "group", "pos": [640, 406, 14]},
+      {"id": "door_2_wood", "shape": "box", "parent": "door_2", "pos": [0, 0, 0], "size": [74, 122, 16], "bevel": 6, "mat": "wood", "color": "#4d918b"},
+      {"id": "door_2_ring", "shape": "torus", "parent": "door_2", "pos": [18, 4, 11], "size": [8, 14], "rot": [0, 0, 0], "mat": "gold", "color": "#ffd059"},
+      {"id": "door_2_pot", "shape": "cyl", "parent": "door_2", "pos": [-48, 48, 12], "size": [14, 11, 24], "mat": "gummy", "color": "#d17e52"},
+      {"id": "door_3", "shape": "group", "pos": [788, 406, 14]},
+      {"id": "door_3_wood", "shape": "box", "parent": "door_3", "pos": [0, 0, 0], "size": [74, 122, 16], "bevel": 6, "mat": "wood", "color": "#d99d43"},
+      {"id": "door_3_ring", "shape": "torus", "parent": "door_3", "pos": [18, 4, 11], "size": [8, 14], "rot": [0, 0, 0], "mat": "gold", "color": "#ffd059"},
+      {"id": "door_3_pot", "shape": "cyl", "parent": "door_3", "pos": [-48, 48, 12], "size": [14, 11, 24], "mat": "gummy", "color": "#d17e52"},
+      {"id": "door_bloom_1", "shape": "oval", "pos": [444, 434, 34], "size": [20, 20, 18], "mat": "gummy", "color": "$accent", "visible": false},
+      {"id": "door_bloom_2", "shape": "oval", "pos": [592, 434, 34], "size": [20, 20, 18], "mat": "gummy", "color": "#ffbe59", "visible": false},
+      {"id": "door_bloom_3", "shape": "oval", "pos": [740, 434, 34], "size": [20, 20, 18], "mat": "gummy", "color": "#ff8c7a", "visible": false},
+      {"id": "yard_bud_1", "shape": "oval", "pos": [480, 468, 46], "size": [19, 17, 18], "mat": "leaf", "color": "#80cf7c", "visible": false},
+      {"id": "yard_bud_2", "shape": "oval", "pos": [640, 474, 46], "size": [19, 17, 18], "mat": "leaf", "color": "#80cf7c", "visible": false},
+      {"id": "yard_bud_3", "shape": "oval", "pos": [800, 468, 46], "size": [19, 17, 18], "mat": "leaf", "color": "#80cf7c", "visible": false},
+      {"id": "yard_garden", "shape": "oval", "pos": [640, 476, 30], "size": [195, 22, 18], "mat": "leaf", "color": "$secondary", "visible": false},
+      {"id": "tile_1", "shape": "cyl", "pos": [492, 464, 48], "size": [18, 18, 76], "rot": [0, 0, 90], "mat": "biscuit", "color": "#7f92a6", "visible": false},
+      {"id": "tile_2", "shape": "cyl", "pos": [640, 464, 48], "size": [18, 18, 76], "rot": [0, 0, 90], "mat": "biscuit", "color": "#76899e", "visible": false},
+      {"id": "tile_3", "shape": "cyl", "pos": [788, 464, 48], "size": [18, 18, 76], "rot": [0, 0, 90], "mat": "biscuit", "color": "#899cb0", "visible": false},
+      {"id": "alley_card", "shape": "card", "pos": [326, 204, 44], "size": [132, 99], "tex": "illus", "card": 979, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 976,
+      "char": "巷",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开巷口的小木栅栏",
+      "verb": "slide",
+      "goal": {
+        "node": "alley_gate",
+        "axis": "left",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "gate_lamp", "prop": "glow", "to": 1.35},
+          {"target": "house_wall", "prop": "glow", "to": 0.25}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "alley_gate", "to": [294, 416, 40], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "gate_lamp", "loop": "sway", "amp": 8.0, "speed": 2.4},
+        {"op": "tint", "target": "door_1_ring", "color": "#ffe57a", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "alley_gate", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 977,
+      "char": "户",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "轻点每户家门开出鲜花",
+      "verb": "tap",
+      "goal": {
+        "targets": ["door_1", "door_2", "door_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "show", "target": "door_bloom_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "door_bloom_2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "door_bloom_3", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "yard_bud_1", "pop": true, "dur": 0.25, "delay": 0.2},
+        {"op": "show", "target": "yard_bud_2", "pop": true, "dur": 0.25, "delay": 0.25},
+        {"op": "show", "target": "yard_bud_3", "pop": true, "dur": 0.25, "delay": 0.3},
+        {"op": "burst", "target": "door_2", "style": "flower"}
+      ]
+    },
+    {
+      "card": 978,
+      "char": "庭",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划过庭院开满鲜花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["yard_bud_1", "yard_bud_2", "yard_bud_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide",
+        "mark_color": "#ff9ec0"
+      },
+      "effects": [
+        {"op": "show", "target": "yard_garden", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "tile_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "tile_2", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "tile_3", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "burst", "target": "yard_garden", "style": "flower"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 979,
+      "char": "瓦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把灰瓦片铺到屋顶上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "tile_1", "to": "roof_gap_1", "snap_r": 105},
+          {"node": "tile_2", "to": "roof_gap_2", "snap_r": 105},
+          {"node": "tile_3", "to": "roof_gap_3", "snap_r": 105}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "hide", "target": "roof_gap_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "roof_gap_2", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "roof_gap_3", "pop": true, "dur": 0.2},
+        {"op": "tint", "target": "roof_ridge", "color": "#cfd9e6", "glow": 0.45, "dur": 0.35},
+        {"op": "show", "target": "alley_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "roof_base", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "door_bloom_1", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "anim", "target": "door_bloom_2", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "anim", "target": "door_bloom_3", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "alley_card", "style": "flower"}
+    ]
+  }
+}

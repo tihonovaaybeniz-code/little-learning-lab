@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 201,
+  "title": "读读写写",
+  "letters": "读写词句",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f07c5b",
+    "secondary": "#5ea8d6",
+    "accent": "#ffd056",
+    "ground": "#cf8d56",
+    "sky": "#fff7e2"
+  },
+  "summary": "点亮台灯陪读绘本，沿光点划出轨迹，放彩云词块并推合短句条。",
+  "stage": {
+    "nodes": [
+      {"id": "slope_desk", "shape": "box", "pos": [640, 480, -28], "size": [640, 52, 128], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "word_stand", "shape": "group", "pos": [718, 290, -18]},
+      {"id": "stand_post_l", "shape": "cyl", "parent": "word_stand", "pos": [-166, 62, -2], "size": [12, 14, 206], "mat": "wood", "color": "#b87440"},
+      {"id": "stand_post_r", "shape": "cyl", "parent": "word_stand", "pos": [166, 62, -2], "size": [12, 14, 206], "mat": "wood", "color": "#b87440"},
+      {"id": "board_frame", "shape": "box", "parent": "word_stand", "pos": [0, -76, -8], "size": [382, 124, 20], "bevel": 8, "mat": "wood", "color": "#d99658"},
+      {"id": "board_face", "shape": "box", "parent": "word_stand", "pos": [0, -76, 4], "size": [350, 92, 8], "bevel": 3, "mat": "glow", "color": "$sky"},
+      {"id": "board_rail", "shape": "capsule", "parent": "word_stand", "pos": [0, -68, 12], "size": [7, 326], "rot": [0, 0, 90], "mat": "wood", "color": "#c47d44"},
+      {"id": "lamp_rig", "shape": "group", "pos": [366, 412, 8], "shadow": true},
+      {"id": "lamp_base", "shape": "cyl", "parent": "lamp_rig", "pos": [0, 34, 0], "size": [28, 36, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "lamp_stem_l", "shape": "capsule", "parent": "lamp_rig", "pos": [-12, -16, -2], "size": [8, 94], "rot": [0, 0, -14], "mat": "gold", "color": "#e8b454"},
+      {"id": "lamp_joint", "shape": "oval", "parent": "lamp_rig", "pos": [-22, -62, -2], "size": [12, 12, 12], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_arm_u", "shape": "capsule", "parent": "lamp_rig", "pos": [0, -86, 0], "size": [7, 66], "rot": [0, 0, 46], "mat": "gold", "color": "#e8b454"},
+      {"id": "lamp_shade", "shape": "cyl", "parent": "lamp_rig", "pos": [30, -96, 4], "size": [16, 40, 36], "rot": [0, 0, -34], "mat": "gummy", "color": "$primary"},
+      {"id": "lamp_bulb", "shape": "oval", "parent": "lamp_rig", "pos": [40, -80, 6], "size": [14, 14, 14], "mat": "glow", "color": "#ffe48f"},
+      {"id": "lamp_beam", "shape": "cone", "pos": [452, 376, -4], "size": [86, 152], "rot": [0, 0, -34], "mat": "glow", "color": "#ffe999", "visible": false},
+      {"id": "read_book", "shape": "group", "pos": [468, 412, 24], "shadow": true},
+      {"id": "read_cover", "shape": "box", "parent": "read_book", "pos": [0, 0, 0], "size": [118, 86, 26], "bevel": 8, "mat": "gummy", "color": "#4d9ed6"},
+      {"id": "read_spine", "shape": "capsule", "parent": "read_book", "pos": [-54, 0, 2], "size": [11, 82], "mat": "gummy", "color": "$primary"},
+      {"id": "read_pages", "shape": "box", "parent": "read_book", "pos": [4, -1, 10], "size": [96, 70, 12], "bevel": 4, "mat": "gummy", "color": "#fff6e0"},
+      {"id": "read_heart", "shape": "heart", "parent": "read_book", "pos": [4, 0, 20], "size": [20], "mat": "gold", "color": "$accent"},
+      {"id": "pad_unit", "shape": "group", "pos": [740, 404, 2]},
+      {"id": "pad_frame", "shape": "box", "parent": "pad_unit", "pos": [0, 0, -6], "size": [336, 102, 18], "bevel": 7, "mat": "wood", "color": "#dea062"},
+      {"id": "paper_pad", "shape": "box", "parent": "pad_unit", "pos": [0, -2, 4], "size": [306, 78, 8], "bevel": 3, "mat": "glow", "color": "#fff8e6"},
+      {"id": "pen_tray", "shape": "box", "parent": "pad_unit", "pos": [0, 46, 16], "size": [316, 14, 26], "bevel": 5, "mat": "wood", "color": "#c47d44"},
+      {"id": "pencil", "shape": "group", "pos": [844, 441, 26], "rot": [0, 0, 88]},
+      {"id": "pen_body", "shape": "cyl", "parent": "pencil", "pos": [0, 0, 0], "size": [9, 9, 80], "mat": "gummy", "color": "$accent"},
+      {"id": "pen_tip", "shape": "cone", "parent": "pencil", "pos": [0, 50, 0], "size": [9, 22], "rot": [0, 0, 180], "mat": "wood", "color": "#f5d3a4"},
+      {"id": "pen_eraser", "shape": "cyl", "parent": "pencil", "pos": [0, -47, 0], "size": [9, 9, 16], "mat": "gummy", "color": "#ff8ea6"},
+      {"id": "dot_a", "shape": "star", "pos": [612, 416, 18], "size": [16, 16, 8], "mat": "glow", "color": "#7ec6f2", "visible": false},
+      {"id": "dot_b", "shape": "star", "pos": [696, 386, 18], "size": [16, 16, 8], "mat": "glow", "color": "#7ec6f2", "visible": false},
+      {"id": "dot_c", "shape": "star", "pos": [780, 416, 18], "size": [16, 16, 8], "mat": "glow", "color": "#7ec6f2", "visible": false},
+      {"id": "dot_d", "shape": "star", "pos": [864, 386, 18], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "word_slot", "shape": "torus", "pos": [820, 222, 8], "size": [14, 38], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "word_left", "shape": "group", "pos": [612, 222, 12], "visible": false},
+      {"id": "wl_cloud", "shape": "box", "parent": "word_left", "pos": [0, 0, 0], "size": [108, 50, 18], "bevel": 7, "mat": "gummy", "color": "#f5986e"},
+      {"id": "wl_dot", "shape": "oval", "parent": "word_left", "pos": [-28, -18, 4], "size": [16, 14, 12], "mat": "gummy", "color": "#f5986e"},
+      {"id": "word_cloud", "shape": "group", "pos": [658, 344, 34], "visible": false},
+      {"id": "wc_body", "shape": "box", "parent": "word_cloud", "pos": [0, 0, 0], "size": [108, 50, 18], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "wc_puff", "shape": "oval", "parent": "word_cloud", "pos": [24, -18, 4], "size": [16, 14, 12], "mat": "gummy", "color": "$secondary"},
+      {"id": "sentence_bar", "shape": "box", "pos": [768, 222, 2], "size": [244, 62, 10], "bevel": 4, "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [734, 348, 46], "size": [136, 102], "tex": "illus", "card": 807, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 804,
+      "char": "读",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点绘本点亮台灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["read_book"],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "show", "target": "lamp_beam", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "lamp_bulb", "color": "#fff08a", "glow": 1.4, "dur": 0.4},
+        {"op": "move", "target": "pencil", "to": [578, 408, 34], "arc": 46, "dur": 0.4, "ease": "out"},
+        {"op": "rotate", "target": "pencil", "to": [0, 0, 26], "dur": 0.35},
+        {"op": "show", "target": "dot_a", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "dot_b", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "dot_c", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "dot_d", "pop": true, "dur": 0.25, "delay": 0.24}
+      ]
+    },
+    {
+      "card": 805,
+      "char": "写",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "顺着光点慢慢描一描",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dot_a", "dot_b", "dot_c", "dot_d"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffbe3b"
+      },
+      "effects": [
+        {"op": "move", "target": "pencil", "to": [886, 378, 34], "arc": 36, "dur": 0.38, "ease": "out"},
+        {"op": "rotate", "target": "pencil", "to": [0, 0, -16], "dur": 0.3},
+        {"op": "show", "target": "word_slot", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "word_left", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "word_cloud", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "burst", "target": "dot_d", "style": "spark"}
+      ]
+    },
+    {
+      "card": 806,
+      "char": "词",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把云朵词块放进槽里",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "word_cloud", "to": "word_slot", "snap_r": 100}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "word_cloud", "to": [820, 222, 12], "arc": 30, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "word_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "word_cloud", "color": "#7ec6f2", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "word_cloud", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 807,
+      "char": "句",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把木轨推到一起连成短句",
+      "verb": "slide",
+      "goal": {
+        "node": "word_left",
+        "axis": "right",
+        "dist": 104,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "word_cloud", "prop": "glow", "to": 1.0}]
+      },
+      "effects": [
+        {"op": "move", "target": "word_left", "to": [716, 222, 12], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "sentence_bar", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "anim", "target": "story_card", "loop": "bob", "amp": 6.0, "speed": 2.0},
+        {"op": "burst", "target": "sentence_bar", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_bulb", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "star"}
+    ]
+  }
+}

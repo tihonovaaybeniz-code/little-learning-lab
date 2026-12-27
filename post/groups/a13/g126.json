@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 13,
+  "group": 126,
+  "title": "山坡远望",
+  "letters": "野坡河流",
+  "backdrop": "land13",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f28c45",
+    "secondary": "#5cb6d8",
+    "accent": "#ffd056",
+    "ground": "#c98b4c",
+    "sky": "#f7c886"
+  },
+  "summary": "点亮金色麦浪田野，爬上圆润绿山坡，转望远镜望见清澈小河，划动河水送小船前行。",
+  "stage": {
+    "nodes": [
+      {"id": "scene_base", "shape": "box", "pos": [640, 514, -10], "size": [640, 28, 108], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "field_meadow", "shape": "oval", "pos": [442, 488, -6], "size": [196, 26, 48], "mat": "leaf", "color": "#a2bf52"},
+      {"id": "hill_slope_l", "shape": "oval", "pos": [394, 444, -34], "size": [154, 68, 42], "mat": "leaf", "color": "#89bd54"},
+      {"id": "hill_main", "shape": "oval", "pos": [544, 416, -24], "size": [180, 92, 48], "mat": "leaf", "color": "#72b04c", "shadow": true},
+      {"id": "hill_deck", "shape": "box", "pos": [538, 326, 2], "size": [150, 20, 54], "bevel": 6, "mat": "wood", "color": "#d99654", "shadow": true},
+      {"id": "deck_post_l", "shape": "cyl", "parent": "hill_deck", "pos": [-56, 32, 6], "size": [10, 12, 64], "mat": "wood", "color": "#a8683a"},
+      {"id": "deck_post_r", "shape": "cyl", "parent": "hill_deck", "pos": [56, 32, 6], "size": [10, 12, 64], "mat": "wood", "color": "#a8683a"},
+      {"id": "step_1", "shape": "box", "parent": "hill_deck", "pos": [-114, 70, 10], "size": [58, 14, 28], "bevel": 5, "mat": "biscuit", "color": "#f2dbb0"},
+      {"id": "step_2", "shape": "box", "parent": "hill_deck", "pos": [-74, 34, 8], "size": [58, 14, 28], "bevel": 5, "mat": "biscuit", "color": "#f2dbb0"},
+      {"id": "river_bank", "shape": "oval", "pos": [812, 456, -34], "size": [160, 48, 38], "mat": "leaf", "color": "#7eb856"},
+      {"id": "river_water", "shape": "oval", "pos": [806, 482, 6], "size": [152, 20, 34], "mat": "frost", "color": "#58ccf2"},
+      {"id": "field_tuft_1", "shape": "group", "pos": [312, 456, 24], "shadow": true},
+      {"id": "tuft_1_base", "shape": "oval", "parent": "field_tuft_1", "pos": [0, 20, -2], "size": [34, 13, 18], "mat": "leaf", "color": "#62b348"},
+      {"id": "tuft_1_ear_c", "shape": "oval", "parent": "field_tuft_1", "pos": [0, -14, 6], "size": [11, 28, 10], "rot": [0, 0, 12], "mat": "gummy", "color": "#a8c250"},
+      {"id": "tuft_1_ear_l", "shape": "oval", "parent": "tuft_1_ear_c", "pos": [-18, 10, -2], "size": [10, 24, 9], "rot": [0, 0, -44], "mat": "gummy", "color": "#9cb848"},
+      {"id": "tuft_1_ear_r", "shape": "oval", "parent": "tuft_1_ear_c", "pos": [18, 12, -2], "size": [10, 24, 9], "rot": [0, 0, 26], "mat": "gummy", "color": "#b4ca58"},
+      {"id": "field_tuft_2", "shape": "group", "pos": [434, 460, 26], "shadow": true},
+      {"id": "tuft_2_base", "shape": "oval", "parent": "field_tuft_2", "pos": [0, 20, -2], "size": [34, 13, 18], "mat": "leaf", "color": "#62b348"},
+      {"id": "tuft_2_ear_c", "shape": "oval", "parent": "field_tuft_2", "pos": [0, -15, 6], "size": [11, 29, 10], "rot": [0, 0, -10], "mat": "gummy", "color": "#a8c250"},
+      {"id": "tuft_2_ear_l", "shape": "oval", "parent": "tuft_2_ear_c", "pos": [-18, 12, -2], "size": [10, 24, 9], "rot": [0, 0, -26], "mat": "gummy", "color": "#9cb848"},
+      {"id": "tuft_2_ear_r", "shape": "oval", "parent": "tuft_2_ear_c", "pos": [18, 10, -2], "size": [10, 24, 9], "rot": [0, 0, 44], "mat": "gummy", "color": "#b4ca58"},
+      {"id": "field_tuft_3", "shape": "group", "pos": [556, 456, 24], "shadow": true},
+      {"id": "tuft_3_base", "shape": "oval", "parent": "field_tuft_3", "pos": [0, 20, -2], "size": [34, 13, 18], "mat": "leaf", "color": "#62b348"},
+      {"id": "tuft_3_ear_c", "shape": "oval", "parent": "field_tuft_3", "pos": [0, -14, 6], "size": [11, 28, 10], "rot": [0, 0, 10], "mat": "gummy", "color": "#a8c250"},
+      {"id": "tuft_3_ear_l", "shape": "oval", "parent": "tuft_3_ear_c", "pos": [-18, 10, -2], "size": [10, 24, 9], "rot": [0, 0, -42], "mat": "gummy", "color": "#9cb848"},
+      {"id": "tuft_3_ear_r", "shape": "oval", "parent": "tuft_3_ear_c", "pos": [18, 12, -2], "size": [10, 24, 9], "rot": [0, 0, 28], "mat": "gummy", "color": "#b4ca58"},
+      {"id": "hill_slot", "shape": "torus", "pos": [506, 314, 22], "size": [26, 34], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "hill_walker", "shape": "group", "pos": [364, 412, 34], "visible": false, "shadow": true},
+      {"id": "walker_body", "shape": "cyl", "parent": "hill_walker", "pos": [0, 14, 0], "size": [14, 21, 34], "mat": "gummy", "color": "#4dbda8"},
+      {"id": "walker_head", "shape": "oval", "parent": "hill_walker", "pos": [0, -14, 2], "size": [19, 19, 19], "face": "smile", "mat": "biscuit", "color": "#ffe3c2"},
+      {"id": "walker_cap", "shape": "cone", "parent": "hill_walker", "pos": [0, -34, 2], "size": [20, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "viewer_stand", "shape": "cyl", "pos": [576, 294, 14], "size": [7, 11, 44], "mat": "wood", "color": "#b06e3c", "visible": false},
+      {"id": "river_viewer", "shape": "group", "pos": [576, 272, 24], "rot": [0, 0, -24], "visible": false},
+      {"id": "viewer_barrel", "shape": "cyl", "parent": "river_viewer", "pos": [12, 0, 0], "size": [15, 11, 76], "rot": [0, 0, 90], "mat": "gummy", "color": "#f27849"},
+      {"id": "viewer_lens", "shape": "oval", "parent": "river_viewer", "pos": [52, 0, 0], "size": [6, 14, 14], "mat": "frost", "color": "#a8ecff"},
+      {"id": "river_boat", "shape": "box", "pos": [702, 464, 24], "size": [66, 18, 24], "bevel": 7, "mat": "wood", "color": "#d48442", "visible": false, "shadow": true},
+      {"id": "boat_sail", "shape": "cone", "parent": "river_boat", "pos": [2, -26, 2], "size": [20, 38], "mat": "biscuit", "color": "#fff7e2"},
+      {"id": "wave_1", "shape": "oval", "pos": [712, 482, 36], "size": [22, 11, 6], "mat": "glow", "color": "#a8ecff", "visible": false},
+      {"id": "wave_2", "shape": "oval", "pos": [806, 482, 36], "size": [22, 11, 6], "mat": "glow", "color": "#a8ecff", "visible": false},
+      {"id": "wave_3", "shape": "oval", "pos": [900, 482, 36], "size": [22, 11, 6], "mat": "glow", "color": "#a8ecff", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [842, 232, 24], "size": [120, 90], "tex": "illus", "card": 506, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 504,
+      "char": "野",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮金色的田野",
+      "verb": "tap",
+      "goal": {
+        "targets": ["field_tuft_1", "field_tuft_2", "field_tuft_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 74
+      },
+      "effects": [
+        {"op": "scale", "target": "field_tuft_1", "to": [1.18, 1.24, 1.16], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "field_tuft_2", "to": [1.18, 1.24, 1.16], "dur": 0.3, "delay": 0.06, "ease": "bounce"},
+        {"op": "scale", "target": "field_tuft_3", "to": [1.18, 1.24, 1.16], "dur": 0.3, "delay": 0.12, "ease": "bounce"},
+        {"op": "tint", "target": "tuft_1_ear_c", "color": "#ffd238", "glow": 0.85, "dur": 0.3},
+        {"op": "tint", "target": "tuft_2_ear_c", "color": "#ffd238", "glow": 0.85, "dur": 0.3},
+        {"op": "tint", "target": "tuft_3_ear_c", "color": "#ffd238", "glow": 0.85, "dur": 0.3},
+        {"op": "tint", "target": "field_meadow", "color": "#eec442", "glow": 0.32, "dur": 0.35},
+        {"op": "show", "target": "hill_slot", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "show", "target": "hill_walker", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "field_tuft_2", "style": "star"}
+      ]
+    },
+    {
+      "card": 505,
+      "char": "坡",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "爬上小山坡",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "hill_walker", "to": "hill_slot", "snap_r": 108, "drop_offset": [0, -30, -4]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "hill_walker", "to": [506, 284, 18], "arc": 42, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "hill_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "viewer_stand", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "river_viewer", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "hill_walker", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "snap"}
+      ]
+    },
+    {
+      "card": 506,
+      "char": "河",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转一转看小河",
+      "verb": "dial",
+      "goal": {
+        "node": "river_viewer",
+        "axis": "z",
+        "from_deg": -24,
+        "to_deg": 28,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "river_water", "prop": "glow", "to": 0.78},
+          {"target": "viewer_lens", "prop": "glow", "to": 1.05}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "river_viewer", "to": [0, 0, 28], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "river_boat", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "wave_1", "pop": true, "dur": 0.3, "delay": 0.06},
+        {"op": "show", "target": "wave_2", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "wave_3", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "burst", "target": "river_boat", "style": "drop"},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 507,
+      "char": "流",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划动小河水",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["wave_1", "wave_2", "wave_3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#e6fbff"
+      },
+      "effects": [
+        {"op": "move", "target": "river_boat", "to": [896, 464, 26], "arc": 14, "dur": 0.7, "ease": "in_out"},
+        {"op": "anim", "target": "river_boat", "loop": "bob", "amp": 4.5, "speed": 2.4},
+        {"op": "anim", "target": "wave_2", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "river_boat", "style": "bubble"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "hill_walker", "loop": "bob", "amp": 4.5, "speed": 2.6},
+      {"op": "anim", "target": "field_tuft_2", "loop": "sway", "amp": 5.0, "speed": 2.0},
+      {"op": "burst", "target": "story_pic", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

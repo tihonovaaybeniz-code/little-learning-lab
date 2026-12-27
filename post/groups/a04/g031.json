@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 31,
+  "title": "数字藏哪",
+  "letters": "八九十零",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ff7a70",
+    "secondary": "#4c9ed4",
+    "accent": "#ffbe3b",
+    "ground": "#9e6b4a",
+    "sky": "#7ec2e0"
+  },
+  "summary": "暖木桌滑开扇贝见八腕章鱼，在桌立画架补齐九块拼图，拍响十指小手并拨钟迎零点晨光。",
+  "stage": {
+    "nodes": [
+      {"id": "shell_base", "shape": "oval", "pos": [326, 466, 8], "size": [64, 22, 42], "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "shell_lid", "shape": "group", "pos": [326, 434, 24]},
+      {"id": "shell_dome", "shape": "oval", "parent": "shell_lid", "pos": [0, 0, 0], "size": [60, 32, 34], "mat": "gummy", "color": "#74c8f2"},
+      {"id": "shell_rib_l", "shape": "capsule", "parent": "shell_lid", "pos": [-20, -2, 30], "size": [6.5, 42], "rot": [0, 0, -22], "mat": "biscuit", "color": "#dff6ff"},
+      {"id": "shell_rib_r", "shape": "capsule", "parent": "shell_lid", "pos": [20, -2, 30], "size": [6.5, 42], "rot": [0, 0, 22], "mat": "biscuit", "color": "#dff6ff"},
+      {"id": "octo_head", "shape": "oval", "face": "smile", "pos": [326, 442, 12], "size": [34, 30, 28], "scale": [0.74, 0.74, 0.74], "mat": "gummy", "color": "$primary"},
+      {"id": "octo_arms", "shape": "group", "pos": [326, 428, 36], "visible": false},
+      {"id": "arm_1", "shape": "capsule", "parent": "octo_arms", "pos": [-56, -12, 0], "size": [7, 46], "rot": [0, 0, 74], "mat": "gummy", "color": "$primary"},
+      {"id": "arm_2", "shape": "capsule", "parent": "octo_arms", "pos": [-46, 12, 2], "size": [7, 46], "rot": [0, 0, 50], "mat": "gummy", "color": "#ff968e"},
+      {"id": "arm_3", "shape": "capsule", "parent": "octo_arms", "pos": [-28, 26, 4], "size": [7, 44], "rot": [0, 0, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "arm_4", "shape": "capsule", "parent": "octo_arms", "pos": [-10, 32, 6], "size": [7, 42], "rot": [0, 0, 8], "mat": "gummy", "color": "#ff968e"},
+      {"id": "arm_5", "shape": "capsule", "parent": "octo_arms", "pos": [10, 32, 6], "size": [7, 42], "rot": [0, 0, -8], "mat": "gummy", "color": "$primary"},
+      {"id": "arm_6", "shape": "capsule", "parent": "octo_arms", "pos": [28, 26, 4], "size": [7, 44], "rot": [0, 0, -26], "mat": "gummy", "color": "#ff968e"},
+      {"id": "arm_7", "shape": "capsule", "parent": "octo_arms", "pos": [46, 12, 2], "size": [7, 46], "rot": [0, 0, -50], "mat": "gummy", "color": "$primary"},
+      {"id": "arm_8", "shape": "capsule", "parent": "octo_arms", "pos": [56, -12, 0], "size": [7, 46], "rot": [0, 0, -74], "mat": "gummy", "color": "#ff968e"},
+      {"id": "puz_easel", "shape": "group", "pos": [635, 294, 0], "shadow": true},
+      {"id": "easel_post", "shape": "cyl", "parent": "puz_easel", "pos": [0, 126, -8], "size": [14, 28, 132], "mat": "wood", "color": "#b87644"},
+      {"id": "puz_art", "shape": "card", "parent": "puz_easel", "pos": [0, 0, 8], "size": [204, 153], "tex": "illus", "card": 125},
+      {"id": "puz_slot", "shape": "box", "parent": "puz_easel", "pos": [66, 49, 17], "size": [60, 44, 6], "bevel": 2, "mat": "wood", "color": "#cf9e6c"},
+      {"id": "puz_piece9", "shape": "box", "pos": [524, 466, 48], "size": [60, 44, 12], "bevel": 5, "mat": "gummy", "color": "$accent", "visible": false, "shadow": true},
+      {"id": "hand_l", "shape": "group", "pos": [548, 466, 48], "visible": false, "shadow": true},
+      {"id": "hand_l_palm", "shape": "oval", "parent": "hand_l", "pos": [0, 6, 0], "size": [28, 22, 14], "mat": "gummy", "color": "#ff9675"},
+      {"id": "l_f1", "shape": "capsule", "parent": "hand_l", "pos": [-28, -10, 2], "size": [5.5, 28], "rot": [0, 0, -32], "mat": "gummy", "color": "#ff9675"},
+      {"id": "l_f2", "shape": "capsule", "parent": "hand_l", "pos": [-16, -22, 2], "size": [6, 34], "rot": [0, 0, -14], "mat": "gummy", "color": "#ff9675"},
+      {"id": "l_f3", "shape": "capsule", "parent": "hand_l", "pos": [-2, -26, 2], "size": [6, 38], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff9675"},
+      {"id": "l_f4", "shape": "capsule", "parent": "hand_l", "pos": [12, -22, 2], "size": [6, 34], "rot": [0, 0, 14], "mat": "gummy", "color": "#ff9675"},
+      {"id": "l_f5", "shape": "capsule", "parent": "hand_l", "pos": [29, 2, 2], "size": [6.5, 28], "rot": [0, 0, 52], "mat": "gummy", "color": "#ff9675"},
+      {"id": "hand_r", "shape": "group", "pos": [732, 466, 48], "visible": false, "shadow": true},
+      {"id": "hand_r_palm", "shape": "oval", "parent": "hand_r", "pos": [0, 6, 0], "size": [28, 22, 14], "mat": "gummy", "color": "#ff9675"},
+      {"id": "r_f1", "shape": "capsule", "parent": "hand_r", "pos": [-29, 2, 2], "size": [6.5, 28], "rot": [0, 0, -52], "mat": "gummy", "color": "#ff9675"},
+      {"id": "r_f2", "shape": "capsule", "parent": "hand_r", "pos": [-12, -22, 2], "size": [6, 34], "rot": [0, 0, -14], "mat": "gummy", "color": "#ff9675"},
+      {"id": "r_f3", "shape": "capsule", "parent": "hand_r", "pos": [2, -26, 2], "size": [6, 38], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff9675"},
+      {"id": "r_f4", "shape": "capsule", "parent": "hand_r", "pos": [16, -22, 2], "size": [6, 34], "rot": [0, 0, 14], "mat": "gummy", "color": "#ff9675"},
+      {"id": "r_f5", "shape": "capsule", "parent": "hand_r", "pos": [28, -10, 2], "size": [5.5, 28], "rot": [0, 0, 32], "mat": "gummy", "color": "#ff9675"},
+      {"id": "clock_base", "shape": "box", "pos": [915, 480, 8], "size": [96, 18, 42], "bevel": 7, "mat": "wood", "color": "#c47f47", "shadow": true},
+      {"id": "clock_body", "shape": "cyl", "parent": "clock_base", "pos": [0, -62, 4], "size": [64, 64, 30], "rot": [90, 0, 0], "mat": "gold", "color": "#ebb24d"},
+      {"id": "clock_face", "shape": "cyl", "parent": "clock_base", "pos": [0, -62, 22], "size": [52, 52, 8], "rot": [90, 0, 0], "mat": "biscuit", "color": "#fff8ea"},
+      {"id": "clock_zero", "shape": "torus", "parent": "clock_base", "pos": [0, -98, 31], "size": [5.5, 11.5], "rot": [0, 0, 0], "mat": "glow", "color": "#f26b44"},
+      {"id": "clock_hand", "shape": "group", "parent": "clock_base", "pos": [0, -62, 34], "rot": [0, 0, -120]},
+      {"id": "clock_hub", "shape": "oval", "parent": "clock_hand", "pos": [0, 0, 2], "size": [8.5, 8.5, 7], "mat": "gold", "color": "#f0b646"},
+      {"id": "hand_needle", "shape": "cone", "parent": "clock_hand", "pos": [0, -20, 0], "size": [7, 40], "mat": "gummy", "color": "$primary"},
+      {"id": "dawn_orb", "shape": "oval", "pos": [915, 240, -14], "size": [36, 36, 18], "mat": "glow", "color": "#ffae34", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 124,
+      "char": "八",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "滑开贝壳盖子",
+      "verb": "slide",
+      "goal": {
+        "node": "shell_lid",
+        "axis": "right",
+        "dist": 96,
+        "threshold": 0.52,
+        "hit_r": 86,
+        "follow": [
+          {"target": "shell_lid", "prop": "rotate", "to": [0, 0, 28]},
+          {"target": "octo_head", "prop": "move", "to": [326, 406, 26]},
+          {"target": "octo_head", "prop": "scale", "to": [1.06, 1.06, 1.06]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "shell_lid", "to": [414, 458, -6], "dur": 0.32, "ease": "out"},
+        {"op": "rotate", "target": "shell_lid", "to": [0, 0, 38], "dur": 0.32, "ease": "out"},
+        {"op": "scale", "target": "shell_lid", "to": [0.72, 0.72, 0.72], "dur": 0.32, "ease": "out"},
+        {"op": "move", "target": "octo_head", "to": [326, 406, 26], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "octo_head", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "octo_arms", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "octo_arms", "loop": "sway", "amp": 6.0, "speed": 2.4},
+        {"op": "show", "target": "puz_piece9", "pop": true, "dur": 0.38, "delay": 0.14},
+        {"op": "burst", "target": "octo_head", "style": "bubble"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 125,
+      "char": "九",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "补齐九块拼图",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "puz_piece9", "to": "puz_slot", "snap_r": 106, "drop_offset": [0, 0, 4]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "puz_piece9", "to": [701, 343, 21], "arc": 52, "dur": 0.36, "ease": "bounce"},
+        {"op": "hide", "target": "puz_slot", "pop": true, "dur": 0.22},
+        {"op": "tint", "target": "puz_art", "glow": 0.45, "dur": 0.35},
+        {"op": "show", "target": "hand_l", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "hand_r", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "puz_piece9", "style": "star"}
+      ]
+    },
+    {
+      "card": 126,
+      "char": "十",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "拍拍两只小手",
+      "verb": "tap",
+      "goal": {
+        "targets": ["hand_l", "hand_r"],
+        "order": "any",
+        "hit_r": 82
+      },
+      "effects": [
+        {"op": "move", "target": "hand_l", "to": [592, 464, 50], "arc": 22, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "hand_r", "to": [688, 464, 50], "arc": 22, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "hand_l", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "anim", "target": "hand_r", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "tint", "target": "clock_zero", "color": "#ff8f38", "glow": 1.0, "dur": 0.35},
+        {"op": "burst", "target": "hand_r", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 127,
+      "char": "零",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把指针拨到零点",
+      "verb": "dial",
+      "goal": {
+        "node": "clock_hand",
+        "axis": "z",
+        "from_deg": -120,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "clock_zero", "prop": "scale", "to": [1.3, 1.3, 1.3]},
+          {"target": "clock_face", "prop": "glow", "to": 0.55}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "clock_hand", "to": [0, 0, 0], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "dawn_orb", "pop": true, "dur": 0.42},
+        {"op": "move", "target": "dawn_orb", "to": [915, 200, -12], "dur": 0.55, "ease": "out"},
+        {"op": "tint", "target": "clock_face", "color": "#fff8db", "glow": 0.65, "dur": 0.45},
+        {"op": "burst", "target": "dawn_orb", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "dawn_orb", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "anim", "target": "clock_zero", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "puz_easel", "style": "flower"}
+    ]
+  }
+}

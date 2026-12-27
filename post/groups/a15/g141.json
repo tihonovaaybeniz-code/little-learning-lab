@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 141,
+  "title": "画一张弓",
+  "letters": "尺线弓形",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#5c8fd6",
+    "secondary": "#f29b4b",
+    "accent": "#ffd24c",
+    "ground": "#b87c4b",
+    "sky": "#fffcf5"
+  },
+  "summary": "画板放好木尺拉直线、转出童话软星玩具木弓并点亮三枚立体几何形状。",
+  "stage": {
+    "nodes": [
+      {"id": "easel_base_deck", "shape": "box", "pos": [640, 502, -20], "size": [620, 44, 96], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "easel_leg_l", "shape": "capsule", "pos": [458, 454, -34], "size": [11, 66], "rot": [0, 0, 10], "mat": "wood", "color": "#9a6035"},
+      {"id": "easel_leg_r", "shape": "capsule", "pos": [822, 454, -34], "size": [11, 66], "rot": [0, 0, -10], "mat": "wood", "color": "#9a6035"},
+      {"id": "easel_frame", "shape": "box", "pos": [640, 290, -40], "size": [484, 272, 22], "bevel": 8, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "easel_paper", "shape": "box", "pos": [640, 290, -24], "size": [440, 232, 8], "bevel": 3, "mat": "gummy", "color": "$sky"},
+      {"id": "easel_ledge", "shape": "box", "pos": [640, 428, -22], "size": [510, 22, 38], "bevel": 6, "mat": "wood", "color": "#d4945c"},
+      {"id": "ruler_tray", "shape": "box", "pos": [470, 474, 10], "size": [272, 16, 46], "bevel": 5, "mat": "wood", "color": "#d99b62"},
+      {"id": "ruler_slot", "shape": "box", "pos": [640, 356, -16], "size": [242, 32, 6], "bevel": 2, "mat": "gummy", "color": "#f7d57c"},
+      {"id": "wooden_ruler", "shape": "group", "pos": [470, 456, 22], "rot": [0, 0, 0]},
+      {"id": "ruler_bar", "shape": "box", "parent": "wooden_ruler", "pos": [0, 0, 0], "size": [236, 28, 12], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "ruler_tick_1", "shape": "box", "parent": "wooden_ruler", "pos": [-84, -8, 7], "size": [6, 10, 6], "bevel": 1, "mat": "wood", "color": "#6e3e1e"},
+      {"id": "ruler_tick_2", "shape": "box", "parent": "wooden_ruler", "pos": [-42, -7, 7], "size": [6, 13, 6], "bevel": 1, "mat": "wood", "color": "#6e3e1e"},
+      {"id": "ruler_tick_3", "shape": "box", "parent": "wooden_ruler", "pos": [0, -6, 7], "size": [6, 15, 6], "bevel": 1, "mat": "wood", "color": "#6e3e1e"},
+      {"id": "ruler_tick_4", "shape": "box", "parent": "wooden_ruler", "pos": [42, -7, 7], "size": [6, 13, 6], "bevel": 1, "mat": "wood", "color": "#6e3e1e"},
+      {"id": "ruler_tick_5", "shape": "box", "parent": "wooden_ruler", "pos": [84, -8, 7], "size": [6, 10, 6], "bevel": 1, "mat": "wood", "color": "#6e3e1e"},
+      {"id": "straight_line", "shape": "box", "pos": [526, 336, 4], "size": [232, 10, 8], "bevel": 3, "scale": [0.06, 1.0, 1.0], "mat": "glow", "color": "$primary", "visible": false},
+      {"id": "line_nib", "shape": "group", "pos": [526, 314, 26], "visible": false},
+      {"id": "nib_body", "shape": "capsule", "parent": "line_nib", "pos": [6, -24, 0], "size": [9, 54], "rot": [0, 0, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "nib_wood", "shape": "cone", "parent": "line_nib", "pos": [-8, 5, 0], "size": [9, 18], "rot": [0, 0, -156], "mat": "gummy", "color": "#f5d6a7"},
+      {"id": "nib_tip", "shape": "cone", "parent": "line_nib", "pos": [-12, 13, 0], "size": [4, 9], "rot": [0, 0, -156], "mat": "slot", "color": "#4b413d"},
+      {"id": "bow_arm", "shape": "group", "pos": [568, 256, 36], "rot": [0, 0, -70], "visible": false},
+      {"id": "arm_pivot", "shape": "cyl", "parent": "bow_arm", "pos": [0, 0, 0], "size": [15, 15, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "arm_stem", "shape": "capsule", "parent": "bow_arm", "pos": [0, -40, 4], "size": [7, 78], "mat": "gummy", "color": "#f26c63"},
+      {"id": "arm_knob", "shape": "oval", "parent": "bow_arm", "pos": [0, -78, 8], "size": [14, 14, 14], "mat": "glow", "color": "$accent"},
+      {"id": "toy_bow", "shape": "group", "pos": [568, 256, 18], "visible": false},
+      {"id": "bow_grip", "shape": "cyl", "parent": "toy_bow", "pos": [34, 0, 2], "size": [10, 10, 32], "mat": "gummy", "color": "#f26c63"},
+      {"id": "bow_limb_t", "shape": "capsule", "parent": "toy_bow", "pos": [14, -36, 0], "size": [8, 66], "rot": [0, 0, -34], "mat": "wood", "color": "$secondary"},
+      {"id": "bow_limb_b", "shape": "capsule", "parent": "toy_bow", "pos": [14, 36, 0], "size": [8, 66], "rot": [0, 0, 34], "mat": "wood", "color": "$secondary"},
+      {"id": "bow_tip_t", "shape": "oval", "parent": "toy_bow", "pos": [-6, -64, 0], "size": [10, 10, 10], "mat": "gold", "color": "$accent"},
+      {"id": "bow_tip_b", "shape": "oval", "parent": "toy_bow", "pos": [-6, 64, 0], "size": [10, 10, 10], "mat": "gold", "color": "$accent"},
+      {"id": "bow_string", "shape": "capsule", "parent": "toy_bow", "pos": [-6, 0, -2], "size": [3.5, 130], "mat": "gummy", "color": "#fff4d2"},
+      {"id": "arrow_shaft", "shape": "capsule", "parent": "toy_bow", "pos": [34, 0, 6], "size": [5, 114], "rot": [0, 0, 90], "mat": "wood", "color": "#e6b873"},
+      {"id": "arrow_star", "shape": "star", "parent": "toy_bow", "pos": [94, 0, 8], "size": [19, 19, 10], "mat": "glow", "color": "$accent"},
+      {"id": "arrow_feather", "shape": "heart", "parent": "toy_bow", "pos": [-24, 0, 8], "size": [13], "mat": "gummy", "color": "#ff88a8"},
+      {"id": "shape_tri", "shape": "cone", "pos": [670, 456, 20], "size": [26, 48], "mat": "gummy", "color": "#f46d5f", "visible": false},
+      {"id": "shape_round", "shape": "group", "pos": [782, 456, 20], "visible": false},
+      {"id": "round_disc", "shape": "oval", "parent": "shape_round", "pos": [0, 0, 0], "size": [24, 24, 12], "mat": "gummy", "color": "#4cc3b2"},
+      {"id": "round_core", "shape": "oval", "parent": "shape_round", "pos": [0, 0, 9], "size": [11, 11, 6], "mat": "gummy", "color": "#fff7e4"},
+      {"id": "shape_star", "shape": "star", "pos": [894, 456, 20], "size": [24, 24, 13], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "bow_story_card", "shape": "card", "pos": [330, 232, 24], "size": [128, 96], "tex": "illus", "card": 566, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 564,
+      "char": "尺",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "放好小木尺",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "wooden_ruler", "to": "ruler_slot", "snap_r": 104, "drop_offset": [0, 0, 24]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "wooden_ruler", "to": [640, 356, 8], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "wooden_ruler", "to": [0, 0, 0], "dur": 0.25, "ease": "out"},
+        {"op": "hide", "target": "ruler_slot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "straight_line", "pop": false, "dur": 0.2},
+        {"op": "show", "target": "line_nib", "pop": true, "delay": 0.1},
+        {"op": "burst", "target": "wooden_ruler", "style": "spark"}
+      ]
+    },
+    {
+      "card": 565,
+      "char": "线",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "沿着尺子画直线",
+      "verb": "slide",
+      "goal": {
+        "node": "line_nib",
+        "axis": "right",
+        "dist": 230,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "straight_line", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "straight_line", "prop": "move", "to": [640, 336, 4]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "straight_line", "to": [640, 336, 4], "dur": 0.2},
+        {"op": "scale", "target": "straight_line", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "hide", "target": "line_nib", "pop": true, "dur": 0.2},
+        {"op": "move", "target": "wooden_ruler", "to": [470, 456, 22], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "bow_arm", "pop": true, "delay": 0.15},
+        {"op": "burst", "target": "straight_line", "style": "star"}
+      ]
+    },
+    {
+      "card": 566,
+      "char": "弓",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转出玩具弓",
+      "verb": "dial",
+      "goal": {
+        "node": "bow_arm",
+        "axis": "z",
+        "from_deg": -70,
+        "to_deg": 70,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "straight_line", "prop": "glow", "to": 1.0},
+          {"target": "arm_knob", "prop": "scale", "to": [1.3, 1.3, 1.3]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "bow_arm", "to": [0, 0, 70], "dur": 0.2},
+        {"op": "hide", "target": "bow_arm", "pop": true, "delay": 0.12},
+        {"op": "show", "target": "toy_bow", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "show", "target": "shape_tri", "pop": true, "delay": 0.16},
+        {"op": "show", "target": "shape_round", "pop": true, "delay": 0.22},
+        {"op": "show", "target": "shape_star", "pop": true, "delay": 0.28},
+        {"op": "burst", "target": "toy_bow", "style": "star"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 567,
+      "char": "形",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮三个形状",
+      "verb": "tap",
+      "goal": {
+        "targets": ["shape_tri", "shape_round", "shape_star"],
+        "order": "any",
+        "hit_r": 72
+      },
+      "each_effects": [
+        {"op": "burst", "target": "toy_bow", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "shape_tri", "to": [736, 290, 20], "arc": 70, "dur": 0.45, "ease": "bounce"},
+        {"op": "move", "target": "shape_round", "to": [804, 224, 20], "arc": 80, "dur": 0.48, "delay": 0.08, "ease": "bounce"},
+        {"op": "move", "target": "shape_star", "to": [804, 296, 22], "arc": 75, "dur": 0.48, "delay": 0.16, "ease": "bounce"},
+        {"op": "show", "target": "bow_story_card", "pop": true, "delay": 0.25},
+        {"op": "burst", "target": "shape_star", "style": "flower"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "toy_bow", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "shape_star", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "bow_story_card", "style": "star"}
+    ]
+  }
+}

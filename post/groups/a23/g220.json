@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 220,
+  "title": "小小实验家",
+  "letters": "观试验造",
+  "backdrop": "land23",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f28452",
+    "secondary": "#45b8c6",
+    "accent": "#ffd15c",
+    "ground": "#d99658",
+    "sky": "#fff7e4"
+  },
+  "summary": "落地双柱木质实验架：推放大镜观察叶芽、点亮壁挂灵感灯、倾倒圆腹药瓶起泡再搭好彩虹桥。",
+  "stage": {
+    "nodes": [
+      {"id": "lab_table", "shape": "box", "pos": [640, 482, -16], "size": [632, 52, 124], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "rack_post_l", "shape": "cyl", "pos": [358, 310, -44], "size": [14, 16, 304], "mat": "wood", "color": "#c27b43"},
+      {"id": "rack_post_r", "shape": "cyl", "pos": [922, 310, -44], "size": [14, 16, 304], "mat": "wood", "color": "#c27b43"},
+      {"id": "rack_beam", "shape": "box", "pos": [640, 162, -44], "size": [596, 22, 46], "bevel": 7, "mat": "wood", "color": "#d48d52"},
+      {"id": "rack_rail", "shape": "box", "pos": [640, 360, -44], "size": [576, 20, 40], "bevel": 6, "mat": "wood", "color": "#cf884d"},
+      {"id": "lab_board", "shape": "box", "pos": [640, 266, -54], "size": [544, 192, 18], "bevel": 6, "mat": "gummy", "color": "$sky"},
+      {"id": "shelf_bar", "shape": "box", "pos": [828, 286, -24], "size": [184, 18, 66], "bevel": 6, "mat": "wood", "color": "#df9b5e"},
+      {"id": "spec_dish", "shape": "cyl", "pos": [506, 448, 12], "size": [52, 56, 16], "mat": "biscuit", "color": "#fff6e5", "shadow": true},
+      {"id": "spec_leaf", "shape": "group", "pos": [506, 434, 22], "scale": [0.78, 0.78, 0.78]},
+      {"id": "leaf_stem", "shape": "capsule", "parent": "spec_leaf", "pos": [0, -12, 0], "size": [6, 26], "mat": "leaf", "color": "#44b86a"},
+      {"id": "leaf_blade_l", "shape": "oval", "parent": "spec_leaf", "pos": [-14, -24, 2], "size": [16, 10, 9], "rot": [0, 0, -28], "mat": "leaf", "color": "#62d47c"},
+      {"id": "leaf_blade_r", "shape": "oval", "parent": "spec_leaf", "pos": [14, -24, 2], "size": [16, 10, 9], "rot": [0, 0, 28], "mat": "leaf", "color": "#7ee390"},
+      {"id": "magnifier", "shape": "group", "pos": [374, 396, 56], "shadow": true},
+      {"id": "mag_rim", "shape": "torus", "parent": "magnifier", "pos": [0, 0, 0], "size": [28, 37], "rot": [0, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "mag_lens", "shape": "oval", "parent": "magnifier", "pos": [0, 0, -2], "size": [28, 28, 7], "mat": "frost", "color": "#bfefff"},
+      {"id": "mag_handle", "shape": "capsule", "parent": "magnifier", "pos": [-34, 37, 0], "size": [7, 42], "rot": [0, 0, 42], "mat": "wood", "color": "#c2703c"},
+      {"id": "lamp_mount", "shape": "box", "pos": [420, 276, -38], "size": [58, 24, 24], "bevel": 7, "mat": "wood", "color": "#c87f47"},
+      {"id": "idea_lamp", "shape": "group", "pos": [420, 232, -22]},
+      {"id": "bulb_base", "shape": "cyl", "parent": "idea_lamp", "pos": [0, 32, -2], "size": [18, 22, 22], "mat": "gold", "color": "#e6a83e"},
+      {"id": "bulb_collar", "shape": "cyl", "parent": "idea_lamp", "pos": [0, 20, -1], "size": [20, 21, 7], "mat": "gummy", "color": "$primary"},
+      {"id": "bulb_glass", "shape": "oval", "parent": "idea_lamp", "pos": [0, -4, 2], "size": [30, 33, 26], "mat": "glow", "color": "#ffe694"},
+      {"id": "bulb_star", "shape": "star", "parent": "idea_lamp", "pos": [0, -6, 26], "size": [18, 18, 10], "mat": "gold", "color": "#fff070", "visible": false},
+      {"id": "beaker_base", "shape": "cyl", "pos": [694, 450, 16], "size": [34, 38, 12], "mat": "wood", "color": "#c98148", "shadow": true},
+      {"id": "beaker_body", "shape": "cyl", "pos": [694, 412, 16], "size": [28, 30, 68], "mat": "frost", "color": "#d4f5ff"},
+      {"id": "beaker_rim", "shape": "cyl", "pos": [694, 378, 16], "size": [31, 30, 7], "mat": "gummy", "color": "#52c9d4"},
+      {"id": "beaker_liquid", "shape": "group", "pos": [694, 444, 16], "scale": [1.0, 0.55, 1.0]},
+      {"id": "liquid_core", "shape": "cyl", "parent": "beaker_liquid", "pos": [0, -18, 0], "size": [23, 25, 36], "mat": "gummy", "color": "$secondary"},
+      {"id": "potion_bottle", "shape": "group", "pos": [612, 424, 20], "rot": [0, 0, 0], "shadow": true},
+      {"id": "bottle_body", "shape": "oval", "parent": "potion_bottle", "pos": [0, 10, 0], "size": [24, 23, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "bottle_neck", "shape": "cyl", "parent": "potion_bottle", "pos": [0, -16, 0], "size": [10, 12, 22], "mat": "gold", "color": "$accent"},
+      {"id": "bottle_lip", "shape": "cyl", "parent": "potion_bottle", "pos": [0, -27, 0], "size": [14, 12, 6], "mat": "gummy", "color": "#fff4d8"},
+      {"id": "exp_b1", "shape": "oval", "pos": [682, 344, 28], "size": [14, 14, 12], "mat": "gummy", "color": "#7ce8db", "visible": false},
+      {"id": "exp_b2", "shape": "oval", "pos": [712, 320, 32], "size": [18, 18, 14], "mat": "gummy", "color": "#ffd46b", "visible": false},
+      {"id": "water_channel", "shape": "box", "pos": [848, 452, 8], "size": [134, 16, 66], "bevel": 6, "mat": "frost", "color": "#74d8f8"},
+      {"id": "pier_l", "shape": "cyl", "pos": [778, 434, 14], "size": [18, 22, 46], "mat": "wood", "color": "#c87d44", "shadow": true},
+      {"id": "pier_r", "shape": "cyl", "pos": [918, 434, 14], "size": [18, 22, 46], "mat": "wood", "color": "#c87d44", "shadow": true},
+      {"id": "bridge_slot", "shape": "torus", "pos": [848, 404, 22], "size": [16, 40], "rot": [-72, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "toy_bridge", "shape": "group", "pos": [828, 258, -16], "shadow": true},
+      {"id": "bridge_deck", "shape": "box", "parent": "toy_bridge", "pos": [0, 11, 0], "size": [148, 16, 42], "bevel": 6, "mat": "wood", "color": "#eab06c"},
+      {"id": "bridge_arch", "shape": "box", "parent": "toy_bridge", "pos": [0, -4, 6], "size": [122, 14, 26], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "bridge_cap", "shape": "box", "parent": "toy_bridge", "pos": [0, -16, 8], "size": [84, 10, 20], "bevel": 4, "mat": "gummy", "color": "$accent"},
+      {"id": "story_pic", "shape": "card", "pos": [575, 256, -34], "size": [132, 99], "tex": "illus", "card": 883, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 880,
+      "char": "观",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推着放大镜看标本",
+      "verb": "slide",
+      "goal": {
+        "node": "magnifier",
+        "axis": "right",
+        "dist": 132,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "spec_leaf", "prop": "scale", "to": [1.34, 1.34, 1.34]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "magnifier", "to": [506, 396, 56], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "spec_leaf", "to": [1.34, 1.34, 1.34], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "bulb_glass", "color": "#ffed94", "glow": 0.65, "dur": 0.35},
+        {"op": "anim", "target": "idea_lamp", "loop": "pulse", "amp": 0.08, "speed": 2.6},
+        {"op": "burst", "target": "spec_leaf", "style": "spark"}
+      ]
+    },
+    {
+      "card": 881,
+      "char": "试",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮灵感灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["idea_lamp"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "anim", "target": "idea_lamp", "loop": "none"},
+        {"op": "tint", "target": "bulb_glass", "color": "#fff5ad", "glow": 1.25, "dur": 0.3},
+        {"op": "show", "target": "bulb_star", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "idea_lamp", "to": [1.12, 1.12, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "potion_bottle", "to": [634, 344, 24], "arc": 24, "dur": 0.4, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "idea_lamp", "style": "star"}
+      ]
+    },
+    {
+      "card": 882,
+      "char": "验",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转瓶子做实验",
+      "verb": "dial",
+      "goal": {
+        "node": "potion_bottle",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 72,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "beaker_liquid", "prop": "scale", "to": [1.0, 1.5, 1.0]},
+          {"target": "liquid_core", "prop": "glow", "to": 0.85}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "potion_bottle", "to": [0, 0, 72], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "beaker_liquid", "to": [1.0, 1.5, 1.0], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "liquid_core", "color": "#5ce3cc", "glow": 0.9, "dur": 0.35},
+        {"op": "show", "target": "exp_b1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "exp_b2", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "show", "target": "bridge_slot", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "burst", "target": "beaker_body", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 883,
+      "char": "造",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把彩虹桥搭好",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "toy_bridge", "to": "bridge_slot", "snap_r": 110}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "toy_bridge", "to": [848, 398, 14], "arc": 36, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "bridge_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "exp_b2", "loop": "bob", "amp": 7.0, "speed": 2.4},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "toy_bridge", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bulb_star", "loop": "spin", "amp": 12.0, "speed": 2.0},
+      {"op": "anim", "target": "exp_b1", "loop": "bob", "amp": 6.0, "speed": 2.2},
+      {"op": "burst", "target": "story_pic", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

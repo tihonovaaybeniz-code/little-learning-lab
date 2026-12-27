@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 8,
+  "group": 73,
+  "title": "果篮满啦",
+  "letters": "葡萄杏柚",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#8b56c9",
+    "secondary": "#ffaa3b",
+    "accent": "#f5d759",
+    "ground": "#9e6338",
+    "sky": "#9ad8f8"
+  },
+  "summary": "高木葡萄架下划挂满架紫葡萄、尝鲜葡萄、转阳熟杏入篮并抱大柚装满果篮。",
+  "stage": {
+    "nodes": [
+      {"id": "grass_pad", "shape": "box", "pos": [640, 530, -42], "size": [640, 50, 118], "bevel": 14, "mat": "leaf", "color": "#77c662", "shadow": true},
+      {"id": "pomelo_pad", "shape": "cyl", "pos": [895, 500, 24], "size": [58, 64, 14], "rot": [12, 0, 0], "mat": "wood", "color": "#c88a4c", "shadow": true},
+      {"id": "arbor_structure", "shape": "group", "pos": [610, 358, -22], "shadow": true},
+      {"id": "trellis_post_l", "shape": "cyl", "parent": "arbor_structure", "pos": [-290, 14, 0], "size": [15, 18, 336], "mat": "wood", "color": "$ground"},
+      {"id": "trellis_post_r", "shape": "cyl", "parent": "arbor_structure", "pos": [105, 14, 0], "size": [15, 18, 336], "mat": "wood", "color": "$ground"},
+      {"id": "trellis_beam", "shape": "box", "parent": "arbor_structure", "pos": [-90, -162, 4], "size": [460, 26, 40], "bevel": 8, "mat": "wood", "color": "#b47342"},
+      {"id": "brace_l", "shape": "capsule", "parent": "arbor_structure", "pos": [-256, -128, 2], "size": [8, 86], "rot": [0, 0, 45], "mat": "wood", "color": "#8f5830"},
+      {"id": "brace_r", "shape": "capsule", "parent": "arbor_structure", "pos": [71, -128, 2], "size": [8, 86], "rot": [0, 0, -45], "mat": "wood", "color": "#8f5830"},
+      {"id": "vine_l", "shape": "oval", "parent": "arbor_structure", "pos": [-190, -172, 18], "size": [96, 26, 24], "rot": [0, 0, -6], "mat": "leaf", "color": "#52b048"},
+      {"id": "vine_r", "shape": "oval", "parent": "arbor_structure", "pos": [12, -172, 18], "size": [96, 26, 24], "rot": [0, 0, 6], "mat": "leaf", "color": "#5cb84f"},
+      {"id": "apricot_branch", "shape": "capsule", "parent": "arbor_structure", "pos": [200, -70, 2], "size": [10, 200], "rot": [0, 0, 82], "mat": "wood", "color": "#965d34"},
+      {"id": "apricot_brace", "shape": "capsule", "parent": "arbor_structure", "pos": [142, -26, 0], "size": [8, 92], "rot": [0, 0, 42], "mat": "wood", "color": "#8a542f"},
+      {"id": "apricot_foliage", "shape": "oval", "parent": "arbor_structure", "pos": [244, -96, 14], "size": [58, 30, 24], "mat": "leaf", "color": "#5bb64e"},
+      {"id": "basket_group", "shape": "group", "pos": [525, 466, 18], "shadow": true},
+      {"id": "basket_body", "shape": "cyl", "parent": "basket_group", "pos": [0, 14, 0], "size": [84, 62, 76], "scale": [1.0, 1.0, 0.72], "mat": "wood", "color": "#d9944c"},
+      {"id": "basket_rim", "shape": "torus", "parent": "basket_group", "pos": [0, -24, 0], "size": [74, 88], "rot": [-76, 0, 0], "scale": [1.0, 1.0, 0.72], "mat": "wood", "color": "#b8712e"},
+      {"id": "basket_handle", "shape": "torus", "parent": "basket_group", "pos": [0, -26, -24], "size": [64, 74], "rot": [0, 0, 0], "mat": "wood", "color": "#c9823e"},
+      {"id": "basket_slot", "shape": "torus", "pos": [525, 434, 34], "size": [34, 44], "rot": [-74, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bud_1", "shape": "oval", "pos": [395, 224, 34], "size": [17, 17, 14], "mat": "glow", "color": "#b9eb75"},
+      {"id": "bud_2", "shape": "oval", "pos": [515, 214, 34], "size": [17, 17, 14], "mat": "glow", "color": "#b9eb75"},
+      {"id": "bud_3", "shape": "oval", "pos": [635, 224, 34], "size": [17, 17, 14], "mat": "glow", "color": "#b9eb75"},
+      {"id": "grape_bunch_l", "shape": "group", "pos": [418, 242, 26], "visible": false},
+      {"id": "gbl_1", "shape": "oval", "parent": "grape_bunch_l", "pos": [-19, -16, 0], "size": [19, 19, 17], "mat": "gummy", "color": "$primary"},
+      {"id": "gbl_2", "shape": "oval", "parent": "grape_bunch_l", "pos": [19, -16, 0], "size": [19, 19, 17], "mat": "gummy", "color": "#9c68d8"},
+      {"id": "gbl_3", "shape": "oval", "parent": "grape_bunch_l", "pos": [0, -14, 8], "size": [19, 19, 17], "mat": "gummy", "color": "#a874e6"},
+      {"id": "gbl_4", "shape": "oval", "parent": "grape_bunch_l", "pos": [0, 12, 4], "size": [20, 20, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "grape_bunch_r", "shape": "group", "pos": [612, 242, 24], "visible": false},
+      {"id": "gbr_1", "shape": "oval", "parent": "grape_bunch_r", "pos": [-18, -14, 0], "size": [20, 20, 18], "mat": "gummy", "color": "#9c68d8"},
+      {"id": "gbr_2", "shape": "oval", "parent": "grape_bunch_r", "pos": [18, -14, 0], "size": [20, 20, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "gbr_3", "shape": "oval", "parent": "grape_bunch_r", "pos": [0, 14, 5], "size": [21, 21, 18], "mat": "gummy", "color": "#7c48ba"},
+      {"id": "taste_grape", "shape": "oval", "pos": [418, 286, 42], "size": [22, 22, 20], "mat": "gummy", "color": "#b074f0", "visible": false},
+      {"id": "taste_heart", "shape": "heart", "pos": [418, 258, 54], "size": [22], "mat": "glow", "color": "#ff8aa8", "visible": false},
+      {"id": "sun_rays", "shape": "star", "pos": [852, 200, 32], "size": [38, 38, 12], "rot": [0, 0, -45], "mat": "glow", "color": "#ffe86b"},
+      {"id": "sun_core", "shape": "oval", "pos": [852, 200, 40], "size": [22, 22, 16], "mat": "gummy", "color": "#ffde4a", "face": "smile"},
+      {"id": "apricot_a", "shape": "oval", "pos": [808, 304, 24], "size": [21, 23, 21], "mat": "gummy", "color": "#98c962"},
+      {"id": "apricot_b", "shape": "oval", "pos": [884, 298, 24], "size": [21, 23, 21], "mat": "gummy", "color": "#a4cf6a"},
+      {"id": "pomelo_group", "shape": "group", "pos": [895, 456, 36], "shadow": true},
+      {"id": "pomelo_body", "shape": "oval", "parent": "pomelo_group", "pos": [0, 8, 0], "size": [48, 40, 44], "mat": "gummy", "color": "$accent"},
+      {"id": "pomelo_neck", "shape": "cone", "parent": "pomelo_group", "pos": [0, -30, 0], "size": [28, 32], "mat": "gummy", "color": "#f2d252"},
+      {"id": "pomelo_leaf", "shape": "oval", "parent": "pomelo_group", "pos": [22, -40, 6], "size": [20, 10, 6], "rot": [0, 0, -24], "mat": "leaf", "color": "#4fae44"},
+      {"id": "story_pic", "shape": "card", "pos": [355, 422, 44], "size": [120, 90], "tex": "illus", "card": 295, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 292,
+      "char": "葡",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出满架葡萄",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bud_1", "bud_2", "bud_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "grape_bunch_l", "pop": true, "dur": 0.34},
+        {"op": "show", "target": "grape_bunch_r", "pop": true, "dur": 0.34, "delay": 0.1},
+        {"op": "show", "target": "taste_grape", "pop": true, "dur": 0.34, "delay": 0.18},
+        {"op": "anim", "target": "grape_bunch_r", "loop": "sway", "amp": 4.0, "speed": 2.0},
+        {"op": "burst", "target": "grape_bunch_l", "style": "spark"}
+      ]
+    },
+    {
+      "card": 293,
+      "char": "萄",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点一颗葡萄尝一尝",
+      "verb": "tap",
+      "goal": {
+        "targets": ["taste_grape"],
+        "taps_each": 1,
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "taste_grape", "to": [268, 378, 56], "arc": 56, "dur": 0.34, "ease": "out"},
+        {"op": "scale", "target": "taste_grape", "to": [0.22, 0.22, 0.22], "dur": 0.32, "delay": 0.08},
+        {"op": "hide", "target": "taste_grape", "pop": true, "dur": 0.2, "delay": 0.34},
+        {"op": "show", "target": "taste_heart", "pop": true, "dur": 0.32, "delay": 0.12},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "taste_heart", "style": "heart"}
+      ]
+    },
+    {
+      "card": 294,
+      "char": "杏",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动太阳晒熟杏子",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_rays",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "apricot_a", "prop": "scale", "to": [1.18, 1.18, 1.18]},
+          {"target": "apricot_b", "prop": "scale", "to": [1.18, 1.18, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_rays", "to": [0, 0, 45], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "apricot_a", "color": "$secondary", "glow": 0.4, "dur": 0.3},
+        {"op": "tint", "target": "apricot_b", "color": "#ff9e36", "glow": 0.4, "dur": 0.3},
+        {"op": "move", "target": "apricot_a", "to": [490, 424, 30], "arc": 72, "dur": 0.45, "ease": "bounce", "delay": 0.12},
+        {"op": "move", "target": "apricot_b", "to": [562, 424, 30], "arc": 78, "dur": 0.45, "ease": "bounce", "delay": 0.22},
+        {"op": "burst", "target": "basket_group", "style": "star"}
+      ]
+    },
+    {
+      "card": 295,
+      "char": "柚",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把大柚子抱进篮子",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "pomelo_group", "to": "basket_slot", "snap_r": 115, "drop_offset": [0, -24, -4]}
+        ],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "hide", "target": "basket_slot", "pop": true, "dur": 0.2},
+        {"op": "scale", "target": "basket_group", "to": [1.08, 0.94, 1.04], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "basket_group", "loop": "sway", "amp": 3.5, "speed": 2.2},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.38, "delay": 0.14},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "pomelo_group", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_rays", "loop": "spin", "amp": 10.0, "speed": 1.4},
+      {"op": "anim", "target": "sun_core", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+      {"op": "anim", "target": "taste_heart", "loop": "bob", "amp": 6.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "basket_group", "style": "star"}
+    ]
+  }
+}

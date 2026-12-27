@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "area": 30,
+  "group": 297,
+  "title": "彼此加油",
+  "letters": "为努互勉",
+  "backdrop": "land28",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#eb6854",
+    "secondary": "#46b395",
+    "accent": "#f5be45",
+    "ground": "#c4844c",
+    "sky": "#fffbf0"
+  },
+  "summary": "阳光书院庭院：大画架一笔为你画绽亮粉小花、努力推升红旗亮金灯、互相搭齐台阶并点亮勉励星。",
+  "stage": {
+    "nodes": [
+      {"id": "easel_group", "shape": "group", "pos": [640, 340, 0], "shadow": true},
+      {"id": "easel_base", "shape": "box", "parent": "easel_group", "pos": [0, 148, 0], "size": [504, 24, 86], "bevel": 8, "mat": "wood", "color": "$ground"},
+      {"id": "easel_leg_l", "shape": "cyl", "parent": "easel_group", "pos": [-96, 122, -6], "size": [14, 17, 46], "rot": [0, 0, 14], "mat": "wood", "color": "#ad6d3c"},
+      {"id": "easel_leg_r", "shape": "cyl", "parent": "easel_group", "pos": [96, 122, -6], "size": [14, 17, 46], "rot": [0, 0, -14], "mat": "wood", "color": "#ad6d3c"},
+      {"id": "easel_frame", "shape": "box", "parent": "easel_group", "pos": [0, -32, -6], "size": [364, 286, 24], "bevel": 9, "mat": "wood", "color": "#c98448"},
+      {"id": "easel_ledge", "shape": "box", "parent": "easel_group", "pos": [0, 108, 12], "size": [348, 18, 38], "bevel": 6, "mat": "wood", "color": "#b5743e"},
+      {"id": "easel_canvas", "shape": "box", "parent": "easel_group", "pos": [0, -32, 6], "size": [330, 254, 10], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "pen_pot", "shape": "cyl", "parent": "easel_group", "pos": [-216, 114, 10], "size": [20, 17, 46], "mat": "gummy", "color": "$secondary"},
+      {"id": "pen_brush", "shape": "capsule", "parent": "easel_group", "pos": [-220, 80, 12], "size": [6, 54], "rot": [0, 0, -16], "mat": "gummy", "color": "$primary"},
+      {"id": "cheer_pedestal", "shape": "cyl", "parent": "easel_group", "pos": [216, 118, 10], "size": [22, 26, 38], "mat": "wood", "color": "#b5743e"},
+      {"id": "cheer_star", "shape": "star", "parent": "easel_group", "pos": [216, 84, 12], "size": [20, 20, 10], "mat": "gummy", "color": "#ffbe2e"},
+      {"id": "flower_stem", "shape": "capsule", "parent": "easel_group", "pos": [0, 32, 14], "size": [7, 114], "mat": "leaf", "color": "#3dc474"},
+      {"id": "flower_leaf_l", "shape": "oval", "parent": "easel_group", "pos": [-34, 62, 16], "size": [26, 14, 8], "rot": [0, 0, 24], "mat": "leaf", "color": "#45cf7d"},
+      {"id": "flower_leaf_r", "shape": "oval", "parent": "easel_group", "pos": [34, 56, 16], "size": [26, 14, 8], "rot": [0, 0, -24], "mat": "leaf", "color": "#45cf7d"},
+      {"id": "petal_1", "shape": "oval", "parent": "easel_group", "pos": [-64, -96, 17], "size": [36, 48, 13], "rot": [0, 0, -45], "scale": [0.92, 0.92, 0.92], "mat": "gummy", "color": "#f26a96"},
+      {"id": "petal_2", "shape": "oval", "parent": "easel_group", "pos": [64, -96, 17], "size": [36, 48, 13], "rot": [0, 0, 45], "scale": [0.92, 0.92, 0.92], "mat": "gummy", "color": "#f26a96"},
+      {"id": "petal_3", "shape": "oval", "parent": "easel_group", "pos": [64, 24, 17], "size": [36, 48, 13], "rot": [0, 0, -45], "scale": [0.92, 0.92, 0.92], "mat": "gummy", "color": "#f26a96"},
+      {"id": "petal_4", "shape": "oval", "parent": "easel_group", "pos": [-64, 24, 17], "size": [36, 48, 13], "rot": [0, 0, 45], "scale": [0.92, 0.92, 0.92], "mat": "gummy", "color": "#f26a96"},
+      {"id": "flower_core", "shape": "oval", "parent": "easel_group", "pos": [0, -36, 28], "size": [38, 38, 16], "mat": "gummy", "color": "#ffb627"},
+      {"id": "flag_rig", "shape": "group", "pos": [690, 350, 0], "visible": false, "shadow": true},
+      {"id": "flag_base", "shape": "cyl", "parent": "flag_rig", "pos": [0, 132, 0], "size": [22, 28, 28], "mat": "wood", "color": "#b86b3e"},
+      {"id": "flag_pole", "shape": "cyl", "parent": "flag_rig", "pos": [0, -2, 0], "size": [9, 11, 250], "mat": "wood", "color": "#cc8c54"},
+      {"id": "effort_orb", "shape": "oval", "parent": "flag_rig", "pos": [0, -142, 2], "size": [22, 22, 20], "mat": "gummy", "color": "#e8b658"},
+      {"id": "lamp_finial", "shape": "cone", "parent": "flag_rig", "pos": [0, -170, 2], "size": [18, 20], "mat": "gold", "color": "$accent"},
+      {"id": "flag_slider", "shape": "group", "parent": "flag_rig", "pos": [0, 78, 0]},
+      {"id": "flag_banner", "shape": "box", "parent": "flag_slider", "pos": [-28, 0, 4], "size": [56, 40, 14], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "flag_emblem", "shape": "heart", "parent": "flag_slider", "pos": [-28, 0, 14], "size": [14], "mat": "gold", "color": "$accent"},
+      {"id": "stairs_group", "shape": "group", "pos": [762, 464, 14], "visible": false, "shadow": true},
+      {"id": "step_base", "shape": "box", "parent": "stairs_group", "pos": [-28, 10, 0], "size": [112, 44, 58], "bevel": 9, "mat": "wood", "color": "#d69c60"},
+      {"id": "step_high", "shape": "box", "parent": "stairs_group", "pos": [56, -32, 0], "size": [56, 128, 58], "bevel": 9, "mat": "wood", "color": "#c28046"},
+      {"id": "help_slot", "shape": "torus", "pos": [762, 430, 30], "size": [16, 24], "rot": [0, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "help_block", "shape": "group", "pos": [634, 474, 48], "visible": false, "shadow": true},
+      {"id": "help_block_body", "shape": "box", "parent": "help_block", "pos": [0, 0, 0], "size": [56, 44, 52], "bevel": 9, "mat": "gummy", "color": "$secondary"},
+      {"id": "help_block_star", "shape": "star", "parent": "help_block", "pos": [0, 0, 29], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "mentor_arch", "shape": "group", "pos": [762, 358, -30], "visible": false, "shadow": false},
+      {"id": "arch_post_l", "shape": "cyl", "parent": "mentor_arch", "pos": [-98, 0, 0], "size": [11, 14, 276], "mat": "wood", "color": "#ba7946"},
+      {"id": "arch_post_r", "shape": "cyl", "parent": "mentor_arch", "pos": [98, 0, 0], "size": [11, 14, 276], "mat": "wood", "color": "#ba7946"},
+      {"id": "arch_beam", "shape": "box", "parent": "mentor_arch", "pos": [0, -138, 0], "size": [232, 24, 28], "bevel": 7, "mat": "gold", "color": "#e6af48"},
+      {"id": "mentor_s1", "shape": "star", "pos": [656, 214, -10], "size": [24, 24, 12], "mat": "biscuit", "color": "#5d71a3", "visible": false, "shadow": false},
+      {"id": "mentor_s2", "shape": "star", "pos": [762, 186, -10], "size": [28, 28, 13], "mat": "biscuit", "color": "#5d71a3", "visible": false, "shadow": false},
+      {"id": "mentor_s3", "shape": "star", "pos": [868, 214, -10], "size": [24, 24, 12], "mat": "biscuit", "color": "#5d71a3", "visible": false, "shadow": false},
+      {"id": "encourage_illus", "shape": "card", "pos": [446, 212, 24], "size": [112, 84], "tex": "illus", "card": 1191, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1188,
+      "char": "为",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "为你画出亮亮的小花",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["petal_1", "petal_2", "petal_3", "petal_4"],
+        "order": "seq",
+        "hit_r": 66,
+        "mark": "glow",
+        "mark_color": "#ff427c"
+      },
+      "effects": [
+        {"op": "scale", "target": "petal_1", "to": [1.14, 1.14, 1.14], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "petal_2", "to": [1.14, 1.14, 1.14], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "petal_3", "to": [1.14, 1.14, 1.14], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "petal_4", "to": [1.14, 1.14, 1.14], "dur": 0.32, "ease": "bounce"},
+        {"op": "tint", "target": "flower_core", "color": "#ffd236", "glow": 1.18, "dur": 0.3},
+        {"op": "scale", "target": "flower_core", "to": [1.14, 1.14, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "easel_group", "to": [432, 424, -14], "dur": 0.42, "delay": 0.42, "ease": "in_out"},
+        {"op": "scale", "target": "easel_group", "to": [0.42, 0.42, 0.42], "dur": 0.42, "delay": 0.42, "ease": "in_out"},
+        {"op": "show", "target": "flag_rig", "pop": true, "dur": 0.38, "delay": 0.56},
+        {"op": "burst", "target": "flower_core", "style": "flower"},
+        {"op": "actor", "target": "left", "pose": "wave"}
+      ]
+    },
+    {
+      "card": 1189,
+      "char": "努",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "努力顺着旗杆往上推",
+      "verb": "slide",
+      "goal": {
+        "node": "flag_slider",
+        "axis": "up",
+        "dist": 142,
+        "threshold": 0.55,
+        "hit_r": 82,
+        "follow": [
+          {"target": "effort_orb", "prop": "scale", "to": [1.22, 1.22, 1.22]},
+          {"target": "effort_orb", "prop": "glow", "to": 1.15}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "flag_slider", "to": [0, -64, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "effort_orb", "color": "#ffcf36", "glow": 1.3, "dur": 0.3},
+        {"op": "anim", "target": "effort_orb", "loop": "pulse", "amp": 0.1, "speed": 2.6},
+        {"op": "move", "target": "flag_rig", "to": [596, 350, -12], "dur": 0.42, "delay": 0.36, "ease": "in_out"},
+        {"op": "show", "target": "stairs_group", "pop": true, "dur": 0.35, "delay": 0.46},
+        {"op": "show", "target": "help_slot", "pop": true, "dur": 0.3, "delay": 0.56},
+        {"op": "show", "target": "help_block", "pop": true, "dur": 0.35, "delay": 0.62},
+        {"op": "burst", "target": "effort_orb", "style": "spark"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 1190,
+      "char": "互",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "互相帮忙搭台阶",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "help_block", "to": "help_slot", "snap_r": 100}],
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "move", "target": "help_block", "to": [762, 430, 14], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "help_slot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "mentor_arch", "pop": true, "dur": 0.36, "delay": 0.1},
+        {"op": "show", "target": "mentor_s1", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "mentor_s2", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "show", "target": "mentor_s3", "pop": true, "dur": 0.3, "delay": 0.36},
+        {"op": "burst", "target": "help_block", "style": "heart"},
+        {"op": "actor", "target": "right", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 1191,
+      "char": "勉",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮勉励的小星星",
+      "verb": "tap",
+      "goal": {
+        "targets": ["mentor_s1", "mentor_s2", "mentor_s3"],
+        "order": "any",
+        "hit_r": 68
+      },
+      "effects": [
+        {"op": "tint", "target": "mentor_s1", "color": "#ffe45e", "glow": 1.38, "dur": 0.32},
+        {"op": "tint", "target": "mentor_s2", "color": "#ffe45e", "glow": 1.45, "dur": 0.32},
+        {"op": "tint", "target": "mentor_s3", "color": "#ffe45e", "glow": 1.38, "dur": 0.32},
+        {"op": "scale", "target": "mentor_s1", "to": [1.14, 1.14, 1.14], "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "mentor_s2", "to": [1.22, 1.22, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "mentor_s3", "to": [1.14, 1.14, 1.14], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "mentor_s1", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+        {"op": "anim", "target": "mentor_s2", "loop": "pulse", "amp": 0.1, "speed": 2.6},
+        {"op": "anim", "target": "mentor_s3", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+        {"op": "show", "target": "encourage_illus", "pop": true, "dur": 0.4, "delay": 0.14},
+        {"op": "burst", "target": "mentor_s2", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "flower_core", "loop": "pulse", "amp": 0.08, "speed": 2.2},
+      {"op": "anim", "target": "cheer_star", "loop": "pulse", "amp": 0.1, "speed": 2.6},
+      {"op": "anim", "target": "flag_slider", "loop": "bob", "amp": 4.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "encourage_illus", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 5,
+  "group": 43,
+  "title": "动物画册",
+  "letters": "虎熊猴象",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ff9b26",
+    "secondary": "#72b8ec",
+    "accent": "#ffd147",
+    "ground": "#c75d46",
+    "sky": "#fff9eb"
+  },
+  "summary": "桌面立体动物绘本依次划亮老虎额纹、送蜂蜜给小熊、转树藤挂小猴并拉长象鼻喷水。",
+  "stage": {
+    "nodes": [
+      {"id": "book_cover", "shape": "box", "pos": [640, 344, -52], "size": [638, 396, 22], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "page_left", "shape": "box", "pos": [478, 342, -32], "size": [300, 368, 16], "bevel": 6, "rot": [0, 3, 0], "mat": "biscuit", "color": "$sky"},
+      {"id": "page_right", "shape": "box", "pos": [802, 342, -32], "size": [300, 368, 16], "bevel": 6, "rot": [0, -3, 0], "mat": "biscuit", "color": "$sky"},
+      {"id": "book_spine", "shape": "capsule", "pos": [640, 342, -18], "size": [10, 370], "mat": "gold", "color": "#e6b45c"},
+      {"id": "tiger", "shape": "group", "pos": [476, 246, 26], "shadow": true},
+      {"id": "tiger_ear_l", "shape": "oval", "parent": "tiger", "pos": [-54, -56, -4], "size": [19, 17, 11], "rot": [0, 0, -24], "mat": "wood", "color": "#6e3416"},
+      {"id": "tiger_ear_r", "shape": "oval", "parent": "tiger", "pos": [54, -56, -4], "size": [19, 17, 11], "rot": [0, 0, 24], "mat": "wood", "color": "#6e3416"},
+      {"id": "tiger_head", "shape": "oval", "face": "eyes", "parent": "tiger", "pos": [0, 0, 0], "size": [84, 68, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "tiger_muzzle", "shape": "oval", "parent": "tiger", "pos": [0, 22, 18], "size": [42, 24, 14], "mat": "biscuit", "color": "#fff6e5"},
+      {"id": "tiger_nose", "shape": "oval", "parent": "tiger", "pos": [0, 9, 30], "size": [14, 10, 9], "mat": "gummy", "color": "#d95b48"},
+      {"id": "tiger_brow", "shape": "capsule", "parent": "tiger", "pos": [0, -36, 24], "size": [6.5, 36], "rot": [0, 0, 90], "mat": "wood", "color": "#6e2e12"},
+      {"id": "stripe_l", "shape": "capsule", "parent": "tiger", "pos": [-65, -2, 22], "size": [7.5, 34], "rot": [0, 0, 74], "mat": "biscuit", "color": "#fff3cf"},
+      {"id": "stripe_m", "shape": "capsule", "parent": "tiger", "pos": [0, -54, 24], "size": [7.5, 46], "rot": [0, 0, 90], "mat": "biscuit", "color": "#fff3cf"},
+      {"id": "stripe_r", "shape": "capsule", "parent": "tiger", "pos": [65, -2, 22], "size": [7.5, 34], "rot": [0, 0, -74], "mat": "biscuit", "color": "#fff3cf"},
+      {"id": "bear", "shape": "group", "pos": [534, 434, 34], "shadow": true},
+      {"id": "bear_body", "shape": "oval", "parent": "bear", "pos": [0, 24, -2], "size": [42, 34, 24], "mat": "wood", "color": "#9e623d"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "bear", "pos": [0, -16, 8], "size": [34, 29, 23], "mat": "wood", "color": "#b4734a"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear", "pos": [-26, -39, 4], "size": [14, 14, 10], "mat": "wood", "color": "#8f5634"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear", "pos": [26, -39, 4], "size": [14, 14, 10], "mat": "wood", "color": "#8f5634"},
+      {"id": "bear_heart", "shape": "heart", "pos": [534, 356, 62], "size": [16], "mat": "gummy", "color": "#ff7895", "visible": false},
+      {"id": "honey_pot", "shape": "group", "pos": [376, 446, 72], "visible": false, "shadow": true},
+      {"id": "honey_jar", "shape": "cyl", "parent": "honey_pot", "pos": [0, 6, 0], "size": [22, 26, 36], "mat": "gold", "color": "$accent"},
+      {"id": "honey_drip", "shape": "oval", "parent": "honey_pot", "pos": [0, -11, 4], "size": [24, 11, 22], "mat": "gummy", "color": "#ffa938"},
+      {"id": "book_branch", "shape": "capsule", "pos": [805, 258, 18], "size": [10, 224], "rot": [0, 0, 90], "mat": "wood", "color": "#9e643a"},
+      {"id": "vine_leaf", "shape": "oval", "pos": [906, 240, 26], "size": [28, 17, 12], "rot": [0, 0, -18], "mat": "leaf", "color": "#5cb868"},
+      {"id": "monkey_rig", "shape": "group", "pos": [805, 258, 58], "rot": [0, 0, 0]},
+      {"id": "monkey_tail", "shape": "torus", "parent": "monkey_rig", "pos": [0, -2, -4], "size": [11, 17], "rot": [90, 0, 0], "mat": "wood", "color": "#a8643a"},
+      {"id": "monkey_body", "shape": "oval", "parent": "monkey_rig", "pos": [0, -32, 4], "size": [22, 24, 18], "mat": "gummy", "color": "#b87142"},
+      {"id": "monkey_head", "shape": "oval", "parent": "monkey_rig", "pos": [0, -64, 8], "size": [25, 22, 19], "mat": "gummy", "color": "#c9804e"},
+      {"id": "monkey_ear_l", "shape": "oval", "parent": "monkey_rig", "pos": [-25, -66, 6], "size": [11, 12, 7], "mat": "gummy", "color": "#e8b384"},
+      {"id": "monkey_ear_r", "shape": "oval", "parent": "monkey_rig", "pos": [25, -66, 6], "size": [11, 12, 7], "mat": "gummy", "color": "#e8b384"},
+      {"id": "monkey_face", "shape": "oval", "face": "smile", "parent": "monkey_rig", "pos": [0, -61, 22], "size": [18, 15, 9], "mat": "biscuit", "color": "#f9dfb9"},
+      {"id": "monkey_star", "shape": "star", "pos": [718, 214, 56], "size": [16, 16, 8], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "elephant", "shape": "group", "pos": [730, 444, 40], "shadow": true},
+      {"id": "elephant_torso", "shape": "oval", "parent": "elephant", "pos": [-26, 22, -8], "size": [38, 32, 26], "mat": "gummy", "color": "#62aae0"},
+      {"id": "elephant_ear", "shape": "oval", "parent": "elephant", "pos": [-24, -6, 2], "size": [26, 38, 12], "rot": [0, 0, -14], "mat": "gummy", "color": "#5299d4"},
+      {"id": "elephant_head", "shape": "oval", "face": "eyes", "parent": "elephant", "pos": [14, -10, 12], "size": [36, 33, 28], "rot": [0, 14, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "elephant_tusk", "shape": "cone", "parent": "elephant", "pos": [44, 14, 24], "size": [6, 20], "rot": [0, 0, 114], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "trunk_bridge", "shape": "capsule", "pos": [790, 450, 68], "size": [11, 64], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "trunk_tip", "shape": "oval", "pos": [818, 450, 74], "size": [14, 15, 14], "mat": "gummy", "color": "#8cc9f5", "shadow": true},
+      {"id": "water_spray", "shape": "cone", "pos": [946, 398, 76], "size": [26, 68], "rot": [0, 0, -158], "mat": "frost", "color": "#a8ecff", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 172,
+      "char": "虎",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮老虎头上的花纹",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["stripe_l", "stripe_m", "stripe_r"],
+        "order": "any",
+        "hit_r": 68,
+        "mark": "tint",
+        "mark_color": "#5c2610"
+      },
+      "each_effects": [
+        {"op": "burst", "target": "tiger", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "tiger", "to": [1.06, 1.06, 1.06], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "tiger", "loop": "bob", "amp": 4.0, "speed": 2.2},
+        {"op": "show", "target": "honey_pot", "pop": true, "dur": 0.38},
+        {"op": "burst", "target": "stripe_m", "style": "star"}
+      ]
+    },
+    {
+      "card": 173,
+      "char": "熊",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把蜂蜜送给小熊",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "honey_pot", "to": "bear", "snap_r": 100, "drop_offset": [-28, 18, 38]}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "honey_pot", "to": [506, 452, 72], "arc": 32, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "bear", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "bear_heart", "pop": true, "dur": 0.35},
+        {"op": "rotate", "target": "vine_leaf", "to": [0, 0, -6], "dur": 0.3},
+        {"op": "burst", "target": "bear", "style": "heart"}
+      ]
+    },
+    {
+      "card": 174,
+      "char": "猴",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转树藤让猴子倒挂",
+      "verb": "dial",
+      "goal": {
+        "node": "monkey_rig",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 175,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "vine_leaf", "prop": "rotate", "to": [0, 0, 18]},
+          {"target": "elephant", "prop": "scale", "to": [1.06, 1.06, 1.06]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "monkey_rig", "to": [0, 0, 175], "dur": 0.34, "ease": "bounce"},
+        {"op": "anim", "target": "monkey_rig", "loop": "sway", "amp": 10.0, "speed": 2.6},
+        {"op": "show", "target": "monkey_star", "pop": true, "dur": 0.32},
+        {"op": "scale", "target": "elephant", "to": [1.06, 1.06, 1.06], "dur": 0.25},
+        {"op": "burst", "target": "monkey_rig", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 175,
+      "char": "象",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉长大象的鼻子",
+      "verb": "slide",
+      "goal": {
+        "node": "trunk_tip",
+        "axis": "right",
+        "dist": 112,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "trunk_bridge", "prop": "move", "to": [846, 450, 68]},
+          {"target": "trunk_bridge", "prop": "scale", "to": [1.0, 2.75, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "trunk_tip", "to": [930, 450, 74], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "trunk_bridge", "to": [846, 450, 68], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "trunk_bridge", "to": [1.0, 2.75, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "water_spray", "pop": true, "dur": 0.36},
+        {"op": "anim", "target": "water_spray", "loop": "pulse", "amp": 0.14, "speed": 3.4},
+        {"op": "burst", "target": "trunk_tip", "style": "drop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bear_heart", "loop": "pulse", "amp": 0.15, "speed": 2.8},
+      {"op": "anim", "target": "monkey_star", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "book_spine", "style": "star"}
+    ]
+  }
+}

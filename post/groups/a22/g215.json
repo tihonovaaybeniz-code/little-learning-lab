@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 215,
+  "title": "小小画展",
+  "letters": "选填式样",
+  "backdrop": "land22",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26b82",
+    "secondary": "#4dc4b0",
+    "accent": "#ffc947",
+    "ground": "#d99b62",
+    "sky": "#fffcf5"
+  },
+  "summary": "校园画展选出花朵画框上墙，给花瓣填色、滑开彩纸花边并摆上三种花样。",
+  "stage": {
+    "nodes": [
+      {"id": "wall_frame", "shape": "box", "pos": [640, 276, -86], "size": [584, 268, 24], "bevel": 10, "mat": "wood", "color": "#cf8b52"},
+      {"id": "exhibit_wall", "shape": "box", "pos": [640, 276, -70], "size": [546, 234, 16], "bevel": 6, "mat": "biscuit", "color": "$sky"},
+      {"id": "wall_trim", "shape": "capsule", "pos": [640, 146, -62], "size": [8, 578], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "bunting_l", "shape": "star", "pos": [404, 174, -52], "size": [17, 17, 8], "mat": "gold", "color": "$accent"},
+      {"id": "bunting_r", "shape": "star", "pos": [876, 174, -52], "size": [17, 17, 8], "mat": "gold", "color": "$accent"},
+      {"id": "gallery_table", "shape": "box", "pos": [640, 514, -18], "size": [612, 48, 98], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "frame_cloud", "shape": "group", "pos": [418, 434, 34], "shadow": true},
+      {"id": "cloud_bg", "shape": "box", "parent": "frame_cloud", "pos": [0, 0, 0], "size": [136, 112, 18], "bevel": 7, "mat": "wood", "color": "#d89356"},
+      {"id": "cloud_canvas", "shape": "box", "parent": "frame_cloud", "pos": [0, 0, 7], "size": [112, 88, 8], "bevel": 3, "mat": "biscuit", "color": "#dff4ff"},
+      {"id": "cloud_puff", "shape": "oval", "parent": "frame_cloud", "pos": [-6, 10, 15], "size": [34, 21, 11], "mat": "biscuit", "color": "#fffdf8"},
+      {"id": "cloud_sun", "shape": "oval", "parent": "frame_cloud", "pos": [28, -20, 14], "size": [13, 13, 8], "mat": "glow", "color": "$accent"},
+      {"id": "frame_hill", "shape": "group", "pos": [862, 434, 34], "shadow": true},
+      {"id": "hill_bg", "shape": "box", "parent": "frame_hill", "pos": [0, 0, 0], "size": [136, 112, 18], "bevel": 7, "mat": "wood", "color": "#d89356"},
+      {"id": "hill_canvas", "shape": "box", "parent": "frame_hill", "pos": [0, 0, 7], "size": [112, 88, 8], "bevel": 3, "mat": "biscuit", "color": "#eefbe6"},
+      {"id": "hill_trunk", "shape": "cyl", "parent": "frame_hill", "pos": [0, 22, 14], "size": [6, 8, 22], "mat": "wood", "color": "#b97442"},
+      {"id": "hill_tree_b", "shape": "cone", "parent": "frame_hill", "pos": [0, 4, 15], "size": [24, 32], "mat": "leaf", "color": "#58ba7c"},
+      {"id": "hill_tree_t", "shape": "cone", "parent": "frame_hill", "pos": [0, -14, 16], "size": [18, 26], "mat": "leaf", "color": "#76d492"},
+      {"id": "frame_flower", "shape": "group", "pos": [640, 428, 38], "shadow": true},
+      {"id": "flower_bg", "shape": "box", "parent": "frame_flower", "pos": [0, 0, 0], "size": [152, 124, 18], "bevel": 7, "mat": "wood", "color": "#e8a85e"},
+      {"id": "flower_canvas", "shape": "box", "parent": "frame_flower", "pos": [0, 0, 7], "size": [128, 102, 8], "bevel": 3, "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "flower_mini", "shape": "group", "parent": "frame_flower", "pos": [0, 2, 13]},
+      {"id": "mini_stem", "shape": "capsule", "parent": "flower_mini", "pos": [0, 18, 0], "size": [4, 34], "mat": "leaf", "color": "#58ba7c"},
+      {"id": "mini_petal_l", "shape": "oval", "parent": "flower_mini", "pos": [-13, -8, 2], "size": [13, 21, 9], "rot": [0, 0, -24], "mat": "gummy", "color": "$primary"},
+      {"id": "mini_petal_r", "shape": "oval", "parent": "flower_mini", "pos": [13, -8, 2], "size": [13, 21, 9], "rot": [0, 0, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "mini_petal_c", "shape": "oval", "parent": "flower_mini", "pos": [0, -12, 4], "size": [14, 23, 10], "mat": "gummy", "color": "#ff9ab2"},
+      {"id": "bloom_flower", "shape": "group", "pos": [640, 282, 30], "visible": false},
+      {"id": "petal_top", "shape": "oval", "parent": "bloom_flower", "pos": [0, -58, 0], "size": [24, 32, 11], "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "petal_right", "shape": "oval", "parent": "bloom_flower", "pos": [58, 0, 0], "size": [32, 24, 11], "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "petal_bot", "shape": "oval", "parent": "bloom_flower", "pos": [0, 58, 0], "size": [24, 32, 11], "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "petal_left", "shape": "oval", "parent": "bloom_flower", "pos": [-58, 0, 0], "size": [32, 24, 11], "mat": "biscuit", "color": "#fffdf7"},
+      {"id": "flower_core", "shape": "oval", "parent": "bloom_flower", "pos": [0, 0, 9], "size": [30, 30, 13], "mat": "gold", "color": "$accent"},
+      {"id": "paint_brush", "shape": "group", "pos": [858, 444, 52], "visible": false},
+      {"id": "brush_handle", "shape": "capsule", "parent": "paint_brush", "pos": [0, 0, 0], "size": [8, 84], "rot": [0, 0, 32], "mat": "wood", "color": "#e39c59"},
+      {"id": "brush_tip", "shape": "cone", "parent": "paint_brush", "pos": [-26, 40, 2], "size": [11, 24], "rot": [0, 0, -148], "mat": "gummy", "color": "$primary"},
+      {"id": "style_track", "shape": "box", "pos": [640, 424, 32], "size": [320, 22, 14], "bevel": 6, "mat": "slot", "color": "#7b5239", "visible": false},
+      {"id": "style_slider", "shape": "star", "pos": [510, 424, 54], "size": [26, 26, 14], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "trim_left", "shape": "capsule", "pos": [482, 282, 24], "size": [13, 206], "rot": [0, 0, -4], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "trim_right", "shape": "capsule", "pos": [798, 282, 24], "size": [13, 206], "rot": [0, 0, 4], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "pat_heart", "shape": "heart", "pos": [490, 474, 66], "size": [22], "mat": "gummy", "color": "#ff8fa3", "visible": false},
+      {"id": "pat_star", "shape": "star", "pos": [640, 474, 66], "size": [22, 22, 12], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "pat_ring", "shape": "torus", "pos": [790, 474, 66], "size": [13, 22], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "ribbon_card", "shape": "card", "pos": [942, 252, 28], "size": [132, 99], "tex": "illus", "card": 863, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 860,
+      "char": "选",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点选喜欢的花朵画",
+      "verb": "tap",
+      "goal": {
+        "targets": ["frame_flower"],
+        "decoys": ["frame_cloud", "frame_hill"],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "frame_flower", "to": [640, 282, 6], "arc": 36, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "frame_flower", "to": [1.95, 2.02, 1.0], "dur": 0.4, "ease": "out"},
+        {"op": "hide", "target": "flower_mini", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "frame_cloud", "pop": true, "dur": 0.28},
+        {"op": "hide", "target": "frame_hill", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "bloom_flower", "pop": true, "dur": 0.34, "delay": 0.22},
+        {"op": "show", "target": "paint_brush", "pop": true, "dur": 0.3, "delay": 0.32},
+        {"op": "burst", "target": "frame_flower", "style": "spark"}
+      ]
+    },
+    {
+      "card": 861,
+      "char": "填",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "给白花瓣涂满颜色",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["petal_top", "petal_right", "petal_bot", "petal_left"],
+        "order": "any",
+        "hit_r": 66,
+        "mark": "tint",
+        "mark_color": "$primary"
+      },
+      "effects": [
+        {"op": "scale", "target": "flower_core", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "paint_brush", "to": [902, 444, 52], "arc": 24, "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "style_track", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "style_slider", "pop": true, "dur": 0.32, "delay": 0.18},
+        {"op": "burst", "target": "flower_core", "style": "flower"}
+      ]
+    },
+    {
+      "card": 862,
+      "char": "式",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "滑开彩纸装饰花边",
+      "verb": "slide",
+      "goal": {
+        "node": "style_slider",
+        "axis": "right",
+        "dist": 260,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "bunting_l", "prop": "scale", "to": [1.35, 1.35, 1.35]},
+          {"target": "bunting_r", "prop": "scale", "to": [1.35, 1.35, 1.35]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "style_slider", "to": [770, 424, 54], "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "trim_left", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "trim_right", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "pat_heart", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "pat_star", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "show", "target": "pat_ring", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "style_slider", "style": "spark"}
+      ]
+    },
+    {
+      "card": 863,
+      "char": "样",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把三种花样摆到花朵上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "pat_heart", "to": [552, 224, 52], "snap_r": 92},
+          {"node": "pat_star", "to": [640, 282, 58], "snap_r": 92},
+          {"node": "pat_ring", "to": [728, 224, 52], "snap_r": 92}
+        ],
+        "hit_r": 76
+      },
+      "effects": [
+        {"op": "hide", "target": "style_track", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "style_slider", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "pat_heart", "loop": "pulse", "amp": 0.12, "speed": 2.4},
+        {"op": "anim", "target": "pat_star", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "anim", "target": "pat_ring", "loop": "bob", "amp": 4.0, "speed": 2.0},
+        {"op": "show", "target": "ribbon_card", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "flower_core", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bunting_l", "loop": "pulse", "amp": 0.18, "speed": 2.6},
+      {"op": "anim", "target": "bunting_r", "loop": "pulse", "amp": 0.18, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "ribbon_card", "style": "star"}
+    ]
+  }
+}

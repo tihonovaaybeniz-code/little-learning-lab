@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 218,
+  "title": "小侦探",
+  "letters": "查改因错",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#4e89ae",
+    "secondary": "#f59242",
+    "accent": "#ffd056",
+    "ground": "#d99b62",
+    "sky": "#fffdf8"
+  },
+  "summary": "小侦探滑动放大镜查出画错的鱼尾巴，拨橡皮轮擦除、换上蓬松狐狸尾并点红星消错号。",
+  "stage": {
+    "nodes": [
+      {"id": "meadow_base", "shape": "box", "pos": [640, 502, -18], "size": [600, 34, 96], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "easel_leg_l", "shape": "capsule", "pos": [470, 468, -46], "size": [10, 74], "mat": "wood", "color": "#b87440"},
+      {"id": "easel_leg_r", "shape": "capsule", "pos": [750, 468, -46], "size": [10, 74], "mat": "wood", "color": "#b87440"},
+      {"id": "detective_board", "shape": "box", "pos": [610, 304, -56], "size": [446, 294, 22], "bevel": 9, "mat": "wood", "color": "#cc874e", "shadow": true},
+      {"id": "drawing_sheet", "shape": "box", "pos": [610, 304, -38], "size": [408, 256, 12], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "pet_body", "shape": "oval", "pos": [556, 346, -18], "size": [56, 40, 18], "mat": "gummy", "color": "$secondary"},
+      {"id": "pet_chest", "shape": "oval", "pos": [524, 348, -6], "size": [30, 26, 14], "mat": "biscuit", "color": "#fff8e8"},
+      {"id": "pet_head", "shape": "oval", "pos": [496, 292, -10], "size": [44, 40, 22], "mat": "gummy", "color": "#f79c4c", "face": "muzzle"},
+      {"id": "pet_ear_l", "shape": "cone", "pos": [468, 246, -14], "size": [15, 34], "rot": [0, 0, -22], "mat": "gummy", "color": "#ea7b2e"},
+      {"id": "pet_ear_r", "shape": "cone", "pos": [524, 246, -14], "size": [15, 34], "rot": [0, 0, 22], "mat": "gummy", "color": "#ea7b2e"},
+      {"id": "pet_paw_l", "shape": "oval", "pos": [524, 384, -10], "size": [15, 11, 12], "mat": "biscuit", "color": "#fff5df"},
+      {"id": "pet_paw_r", "shape": "oval", "pos": [588, 384, -10], "size": [15, 11, 12], "mat": "biscuit", "color": "#fff5df"},
+      {"id": "wrong_tail", "shape": "group", "pos": [636, 336, -8]},
+      {"id": "wrong_tail_stem", "shape": "cyl", "parent": "wrong_tail", "pos": [-12, 2, -2], "size": [9, 13, 30], "rot": [0, 0, 90], "mat": "gummy", "color": "#4e8fc4"},
+      {"id": "wrong_tail_fin_a", "shape": "cone", "parent": "wrong_tail", "pos": [20, -11, 0], "size": [18, 40], "rot": [0, 0, 58], "mat": "gummy", "color": "#5ba6d9"},
+      {"id": "wrong_tail_fin_b", "shape": "cone", "parent": "wrong_tail", "pos": [19, 14, 0], "size": [17, 38], "rot": [0, 0, 122], "mat": "gummy", "color": "#7bc4f2"},
+      {"id": "error_badge", "shape": "group", "pos": [664, 248, 24], "visible": false},
+      {"id": "err_bar_a", "shape": "capsule", "parent": "error_badge", "pos": [0, 0, 0], "size": [6, 46], "rot": [0, 0, 45], "mat": "gummy", "color": "#ef5b5b"},
+      {"id": "err_bar_b", "shape": "capsule", "parent": "error_badge", "pos": [0, 0, 2], "size": [6, 46], "rot": [0, 0, -45], "mat": "gummy", "color": "#ef5b5b"},
+      {"id": "mag_glass", "shape": "group", "pos": [452, 316, 56]},
+      {"id": "mag_rim", "shape": "torus", "parent": "mag_glass", "pos": [-10, -4, 0], "size": [34, 44], "mat": "gold", "color": "$accent"},
+      {"id": "mag_lens", "shape": "oval", "parent": "mag_glass", "pos": [-10, -4, -2], "size": [34, 34, 7], "mat": "frost", "color": "#cceeff"},
+      {"id": "mag_collar", "shape": "cyl", "parent": "mag_glass", "pos": [25, 26, -2], "size": [7, 8, 12], "rot": [0, 0, -50], "mat": "gold", "color": "#e5aa42"},
+      {"id": "mag_handle", "shape": "capsule", "parent": "mag_glass", "pos": [41, 38, -2], "size": [9, 44], "rot": [0, 0, -50], "mat": "gummy", "color": "$primary"},
+      {"id": "eraser_wheel", "shape": "group", "pos": [912, 326, 48], "rot": [0, 0, -60], "visible": false},
+      {"id": "wheel_ring", "shape": "torus", "parent": "eraser_wheel", "pos": [0, 0, 0], "size": [28, 42], "mat": "gummy", "color": "$primary"},
+      {"id": "wheel_arm", "shape": "box", "parent": "eraser_wheel", "pos": [0, -18, 10], "size": [22, 64, 18], "bevel": 7, "mat": "gummy", "color": "#ff96a8"},
+      {"id": "tail_slot", "shape": "torus", "pos": [636, 332, 18], "size": [24, 34], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "new_tail", "shape": "group", "pos": [878, 466, 56], "visible": false},
+      {"id": "tail_puff", "shape": "oval", "parent": "new_tail", "pos": [0, 0, 0], "size": [46, 26, 16], "rot": [0, 0, -24], "mat": "gummy", "color": "$secondary"},
+      {"id": "tail_tip", "shape": "oval", "parent": "new_tail", "pos": [36, -15, 6], "size": [22, 16, 15], "rot": [0, 0, -24], "mat": "biscuit", "color": "#fff9ea"},
+      {"id": "check_stamp", "shape": "star", "pos": [896, 214, 60], "size": [34, 34, 14], "mat": "gold", "color": "#ff6f61", "visible": false},
+      {"id": "detective_pic", "shape": "card", "pos": [926, 444, 30], "size": [128, 96], "tex": "illus", "card": 875, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 872,
+      "char": "查",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "滑动放大镜检查图画",
+      "verb": "slide",
+      "goal": {
+        "node": "mag_glass",
+        "axis": "right",
+        "dist": 204,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "wrong_tail", "prop": "scale", "to": [1.18, 1.18, 1.18]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "mag_glass", "to": [656, 316, 56], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "error_badge", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "eraser_wheel", "pop": true, "dur": 0.34, "delay": 0.16},
+        {"op": "burst", "target": "wrong_tail", "style": "spark"}
+      ]
+    },
+    {
+      "card": 873,
+      "char": "改",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "转动橡皮轮擦掉错的地方",
+      "verb": "dial",
+      "goal": {
+        "node": "eraser_wheel",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 90,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "wrong_tail", "prop": "scale", "to": [0.25, 0.25, 0.25]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "eraser_wheel", "to": [0, 0, 90], "dur": 0.28, "ease": "out"},
+        {"op": "hide", "target": "wrong_tail", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "mag_glass", "to": [334, 228, 46], "dur": 0.38, "ease": "out"},
+        {"op": "show", "target": "tail_slot", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "show", "target": "new_tail", "pop": true, "dur": 0.34, "delay": 0.18},
+        {"op": "burst", "target": "eraser_wheel", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 874,
+      "char": "因",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "给小动物换新尾巴",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "new_tail", "to": "tail_slot", "snap_r": 105}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "new_tail", "to": [632, 332, -6], "arc": 46, "dur": 0.38, "ease": "bounce"},
+        {"op": "hide", "target": "tail_slot", "pop": true, "dur": 0.22},
+        {"op": "anim", "target": "new_tail", "loop": "sway", "amp": 8.0, "speed": 2.8},
+        {"op": "show", "target": "check_stamp", "pop": true, "dur": 0.34, "delay": 0.16},
+        {"op": "burst", "target": "new_tail", "style": "heart"}
+      ]
+    },
+    {
+      "card": 875,
+      "char": "错",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点点红星章去掉错号",
+      "verb": "tap",
+      "goal": {
+        "targets": ["check_stamp"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "hide", "target": "error_badge", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "check_stamp", "to": [748, 232, 26], "arc": 38, "dur": 0.38, "ease": "bounce"},
+        {"op": "tint", "target": "detective_board", "color": "#ffd166", "glow": 0.45, "dur": 0.45},
+        {"op": "anim", "target": "check_stamp", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "show", "target": "detective_pic", "pop": true, "dur": 0.38, "delay": 0.16},
+        {"op": "burst", "target": "detective_board", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "pet_head", "loop": "bob", "amp": 4.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "detective_pic", "style": "flower"}
+    ]
+  }
+}

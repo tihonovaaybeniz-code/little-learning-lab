@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "area": 17,
+  "group": 162,
+  "title": "一起喝茶",
+  "letters": "很不啊吧",
+  "backdrop": "meadow",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f58296",
+    "secondary": "#67bfa0",
+    "accent": "#ffd15c",
+    "ground": "#cf9560",
+    "sky": "#fff6e5"
+  },
+  "summary": "阳光草地双腿茶桌点亮双层草莓蛋糕、推大甜点盘上点心架、拂过暖香云并分食小块蛋糕。",
+  "stage": {
+    "nodes": [
+      {"id": "round_table", "shape": "group", "pos": [558, 488, -28], "shadow": true},
+      {"id": "table_disc", "shape": "box", "parent": "round_table", "pos": [0, -24, 0], "size": [496, 26, 62], "bevel": 10, "mat": "wood", "color": "$ground"},
+      {"id": "table_cloth", "shape": "box", "parent": "round_table", "pos": [0, -39, 4], "size": [460, 8, 54], "bevel": 3, "mat": "biscuit", "color": "$sky"},
+      {"id": "table_leg_l", "shape": "capsule", "parent": "round_table", "pos": [-196, 12, 0], "size": [11, 60], "mat": "wood", "color": "#a86d42"},
+      {"id": "table_leg_r", "shape": "capsule", "parent": "round_table", "pos": [196, 12, 0], "size": [11, 60], "mat": "wood", "color": "#a86d42"},
+      {"id": "table_brace", "shape": "capsule", "parent": "round_table", "pos": [0, 26, -4], "size": [7, 392], "rot": [0, 0, 90], "mat": "wood", "color": "#b87c4e"},
+      {"id": "share_stand", "shape": "group", "pos": [922, 412, -10], "shadow": true},
+      {"id": "stand_foot", "shape": "cyl", "parent": "share_stand", "pos": [0, 108, 0], "size": [54, 68, 20], "mat": "wood", "color": "#a86d42"},
+      {"id": "stand_post", "shape": "cyl", "parent": "share_stand", "pos": [0, 12, 0], "size": [14, 20, 186], "mat": "gold", "color": "$accent"},
+      {"id": "stand_tier_bot", "shape": "cyl", "parent": "share_stand", "pos": [0, 44, 4], "size": [78, 70, 14], "mat": "wood", "color": "#d99d66"},
+      {"id": "stand_tier_top", "shape": "cyl", "parent": "share_stand", "pos": [0, -40, 4], "size": [58, 50, 12], "mat": "biscuit", "color": "$sky"},
+      {"id": "stand_macaron_l", "shape": "oval", "parent": "share_stand", "pos": [-22, -55, 12], "size": [14, 9, 12], "mat": "gummy", "color": "#ff9eb2"},
+      {"id": "stand_macaron_r", "shape": "oval", "parent": "share_stand", "pos": [22, -55, 12], "size": [14, 9, 12], "mat": "gummy", "color": "#84d4b4"},
+      {"id": "stand_finial", "shape": "star", "parent": "share_stand", "pos": [0, -90, 6], "size": [15, 15, 9], "mat": "gold", "color": "$accent"},
+      {"id": "meadow_pot", "shape": "group", "pos": [358, 418, 20], "shadow": false},
+      {"id": "pot_belly", "shape": "oval", "parent": "meadow_pot", "pos": [0, 6, 0], "size": [28, 22, 24], "mat": "gummy", "color": "$secondary"},
+      {"id": "pot_spout", "shape": "cone", "parent": "meadow_pot", "pos": [28, 2, 2], "size": [8, 26], "rot": [0, 0, 62], "mat": "gold", "color": "$accent"},
+      {"id": "pot_handle", "shape": "torus", "parent": "meadow_pot", "pos": [-26, 4, 0], "size": [11, 16], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "pot_lid", "shape": "cyl", "parent": "meadow_pot", "pos": [0, -18, 0], "size": [10, 16, 10], "mat": "gold", "color": "$accent"},
+      {"id": "cream_cake", "shape": "group", "pos": [506, 404, 30], "shadow": false},
+      {"id": "cake_plate", "shape": "cyl", "parent": "cream_cake", "pos": [0, 38, 0], "size": [66, 56, 8], "mat": "gold", "color": "$accent"},
+      {"id": "cake_tier_bot", "shape": "cyl", "parent": "cream_cake", "pos": [0, 18, 0], "size": [54, 56, 32], "mat": "biscuit", "color": "#ffedc8"},
+      {"id": "cake_cream_mid", "shape": "cyl", "parent": "cream_cake", "pos": [0, 0, 1], "size": [56, 56, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "cake_tier_top", "shape": "cyl", "parent": "cream_cake", "pos": [0, -16, 0], "size": [40, 42, 24], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "cake_icing", "shape": "cyl", "parent": "cream_cake", "pos": [0, -29, 1], "size": [42, 42, 8], "mat": "gummy", "color": "$primary"},
+      {"id": "cake_berry", "shape": "heart", "parent": "cream_cake", "pos": [0, -44, 6], "size": [15], "mat": "gummy", "color": "#f04c68"},
+      {"id": "cake_puff_l", "shape": "oval", "parent": "cream_cake", "pos": [-26, -30, 16], "size": [8, 7, 8], "mat": "biscuit", "color": "#fffcf5"},
+      {"id": "cake_puff_r", "shape": "oval", "parent": "cream_cake", "pos": [26, -30, 16], "size": [8, 7, 8], "mat": "biscuit", "color": "#fffcf5"},
+      {"id": "big_platter", "shape": "group", "pos": [678, 422, 34], "shadow": false},
+      {"id": "platter_dish", "shape": "cyl", "parent": "big_platter", "pos": [0, 20, 0], "size": [48, 38, 10], "mat": "biscuit", "color": "#fff9ec"},
+      {"id": "platter_mound", "shape": "oval", "parent": "big_platter", "pos": [0, 0, 2], "size": [32, 18, 22], "mat": "gummy", "color": "#f7b267"},
+      {"id": "platter_top", "shape": "oval", "parent": "big_platter", "pos": [0, -16, 6], "size": [16, 12, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "aroma_1", "shape": "oval", "pos": [375, 250, 56], "size": [24, 20, 18], "mat": "frost", "color": "#fff6e0", "visible": false, "shadow": false},
+      {"id": "aroma_2", "shape": "oval", "pos": [520, 214, 56], "size": [28, 22, 18], "mat": "frost", "color": "#fff6e0", "visible": false, "shadow": false},
+      {"id": "aroma_3", "shape": "oval", "pos": [665, 250, 56], "size": [24, 20, 18], "mat": "frost", "color": "#fff6e0", "visible": false, "shadow": false},
+      {"id": "slice_a", "shape": "box", "pos": [485, 316, 62], "size": [44, 34, 34], "bevel": 8, "mat": "gummy", "color": "#ff9fb2", "visible": false, "shadow": false},
+      {"id": "slice_b", "shape": "box", "pos": [675, 316, 62], "size": [44, 34, 34], "bevel": 8, "mat": "gummy", "color": "#ffd470", "visible": false, "shadow": false},
+      {"id": "plate_left", "shape": "torus", "pos": [406, 444, 42], "size": [24, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "plate_right", "shape": "torus", "pos": [706, 444, 42], "size": [24, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "tea_pic", "shape": "card", "pos": [775, 204, 24], "size": [120, 90], "tex": "illus", "card": 651, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 648,
+      "char": "很",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点奶油蛋糕",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cream_cake"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "scale", "target": "cream_cake", "to": [1.10, 1.10, 1.10], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "cake_berry", "color": "#ff6b8b", "glow": 0.9, "dur": 0.3},
+        {"op": "show", "target": "aroma_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "cream_cake", "style": "star"}
+      ]
+    },
+    {
+      "card": 649,
+      "char": "不",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把大盘子推到架子上",
+      "verb": "slide",
+      "goal": {
+        "node": "big_platter",
+        "axis": "right",
+        "dist": 244,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "stand_finial", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "big_platter", "to": [922, 426, 34], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "big_platter", "to": [0.82, 0.82, 0.82], "dur": 0.3},
+        {"op": "show", "target": "aroma_2", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "aroma_3", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "burst", "target": "share_stand", "style": "spark"}
+      ]
+    },
+    {
+      "card": 650,
+      "char": "啊",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过暖暖香香的云朵",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["aroma_1", "aroma_2", "aroma_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe88a"
+      },
+      "effects": [
+        {"op": "anim", "target": "aroma_2", "loop": "bob", "amp": 7.0, "speed": 2.0},
+        {"op": "show", "target": "slice_a", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "slice_b", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "plate_left", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "plate_right", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "aroma_2", "style": "steam"}
+      ]
+    },
+    {
+      "card": 651,
+      "char": "吧",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把蛋糕分到碟子里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "slice_a", "to": "plate_left", "snap_r": 106},
+          {"node": "slice_b", "to": "plate_right", "snap_r": 106}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "slice_a", "to": [406, 428, 52], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "slice_b", "to": [706, 428, 52], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "tea_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "cream_cake", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "stand_finial", "loop": "spin", "amp": 20.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tea_pic", "style": "flower"}
+    ]
+  }
+}

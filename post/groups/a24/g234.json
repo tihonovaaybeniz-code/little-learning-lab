@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 234,
+  "title": "小白牙",
+  "letters": "洁漱齿膏",
+  "backdrop": "desk",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#48d1b5",
+    "secondary": "#ff8295",
+    "accent": "#ffd654",
+    "ground": "#dfad78",
+    "sky": "#fffdf6"
+  },
+  "summary": "划净圆润小白牙上的牙渍、歪杯漱口冲泡沫、点亮三颗小白牙并挤出薄荷牙膏。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_board", "shape": "box", "pos": [640, 490, 6], "size": [636, 36, 134], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_leg_l", "shape": "cyl", "pos": [430, 412, 4], "size": [12, 14, 126], "mat": "wood", "color": "#c98850", "shadow": true},
+      {"id": "stand_leg_r", "shape": "cyl", "pos": [680, 412, 4], "size": [12, 14, 126], "mat": "wood", "color": "#c98850", "shadow": true},
+      {"id": "smile_cradle", "shape": "box", "pos": [555, 344, 10], "size": [346, 52, 68], "bevel": 22, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "tooth_l", "shape": "box", "pos": [445, 286, 18], "size": [78, 88, 44], "bevel": 19, "mat": "gummy", "color": "#fff7e6"},
+      {"id": "tooth_m", "shape": "box", "pos": [555, 278, 18], "size": [82, 94, 44], "bevel": 19, "mat": "gummy", "color": "#fff7e6"},
+      {"id": "tooth_r", "shape": "box", "pos": [665, 286, 18], "size": [78, 88, 44], "bevel": 19, "mat": "gummy", "color": "#fff7e6"},
+      {"id": "spot_1", "shape": "oval", "pos": [445, 282, 43], "size": [14, 10, 6], "rot": [0, 0, -18], "mat": "gummy", "color": "#e6b85c"},
+      {"id": "spot_2", "shape": "oval", "pos": [555, 274, 43], "size": [15, 11, 6], "rot": [0, 0, 14], "mat": "gummy", "color": "#e6b85c"},
+      {"id": "spot_3", "shape": "oval", "pos": [665, 282, 43], "size": [14, 10, 6], "rot": [0, 0, -12], "mat": "gummy", "color": "#e6b85c"},
+      {"id": "foam_puff", "shape": "group", "pos": [555, 284, 50], "visible": false},
+      {"id": "foam_a", "shape": "oval", "parent": "foam_puff", "pos": [-46, 6, 0], "size": [22, 18, 12], "mat": "frost", "color": "#e6fbff"},
+      {"id": "foam_b", "shape": "oval", "parent": "foam_puff", "pos": [0, -6, 2], "size": [26, 20, 14], "mat": "frost", "color": "#f0fdff"},
+      {"id": "foam_c", "shape": "oval", "parent": "foam_puff", "pos": [46, 6, 0], "size": [22, 18, 12], "mat": "frost", "color": "#e6fbff"},
+      {"id": "shine_stars", "shape": "group", "pos": [555, 206, 52], "visible": false},
+      {"id": "shine_l", "shape": "star", "parent": "shine_stars", "pos": [-110, 12, 0], "size": [18, 18, 10], "mat": "glow", "color": "$accent"},
+      {"id": "shine_m", "shape": "star", "parent": "shine_stars", "pos": [0, -6, 0], "size": [22, 22, 10], "mat": "glow", "color": "$accent"},
+      {"id": "shine_r", "shape": "star", "parent": "shine_stars", "pos": [110, 12, 0], "size": [18, 18, 10], "mat": "glow", "color": "$accent"},
+      {"id": "cup_stand_post", "shape": "cyl", "pos": [872, 404, 14], "size": [14, 22, 138], "mat": "wood", "color": "#c98850", "shadow": true},
+      {"id": "cup_shelf", "shape": "cyl", "pos": [872, 334, 14], "size": [48, 44, 14], "mat": "wood", "color": "#e2a86e"},
+      {"id": "rinse_cup", "shape": "group", "pos": [872, 290, 14], "rot": [0, 0, 0], "shadow": true},
+      {"id": "cup_body", "shape": "cyl", "parent": "rinse_cup", "pos": [0, 0, 0], "size": [34, 26, 74], "mat": "gummy", "color": "#5dc3f0"},
+      {"id": "cup_water", "shape": "oval", "parent": "rinse_cup", "pos": [0, -35, 0], "size": [28, 6, 28], "mat": "frost", "color": "#96f0ff"},
+      {"id": "rinse_stream", "shape": "capsule", "pos": [766, 286, 36], "size": [10, 118], "rot": [0, 0, 74], "mat": "frost", "color": "#8ceeff", "visible": false},
+      {"id": "paste_tube", "shape": "group", "pos": [492, 446, 34], "shadow": true},
+      {"id": "tube_tail", "shape": "box", "parent": "paste_tube", "pos": [-94, 0, 0], "size": [14, 52, 12], "bevel": 4, "mat": "gummy", "color": "#36b89e"},
+      {"id": "tube_body", "shape": "cyl", "parent": "paste_tube", "pos": [-10, 0, 0], "size": [22, 26, 158], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "tube_stripe", "shape": "cyl", "parent": "paste_tube", "pos": [-6, 0, 0], "size": [23.6, 25.8, 92], "rot": [0, 0, 90], "mat": "gummy", "color": "$sky"},
+      {"id": "tube_shoulder", "shape": "cyl", "parent": "paste_tube", "pos": [78, 0, 0], "size": [11, 21, 20], "rot": [0, 0, 90], "mat": "gummy", "color": "#fff8eb"},
+      {"id": "tube_nozzle", "shape": "cyl", "parent": "paste_tube", "pos": [94, 0, 0], "size": [8, 9, 14], "rot": [0, 0, 90], "mat": "gummy", "color": "#eafbf7"},
+      {"id": "paste_roller", "shape": "group", "pos": [416, 446, 34]},
+      {"id": "roller_bar", "shape": "box", "parent": "paste_roller", "pos": [0, 0, 0], "size": [16, 60, 56], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "roller_cap", "shape": "torus", "parent": "paste_roller", "pos": [0, -34, 0], "size": [7, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "brush_rig", "shape": "group", "pos": [764, 452, 38], "shadow": true},
+      {"id": "brush_handle", "shape": "capsule", "parent": "brush_rig", "pos": [8, 8, 0], "size": [12, 236], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "brush_grip", "shape": "cyl", "parent": "brush_rig", "pos": [54, 8, 0], "size": [13.2, 13.2, 46], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "brush_head_pad", "shape": "box", "parent": "brush_rig", "pos": [-74, -2, 0], "size": [64, 12, 26], "bevel": 5, "mat": "gummy", "color": "#ffeef2"},
+      {"id": "brush_bristles", "shape": "box", "parent": "brush_rig", "pos": [-74, -17, 0], "size": [56, 22, 24], "bevel": 6, "mat": "gummy", "color": "#fffef8"},
+      {"id": "paste_swirl", "shape": "oval", "parent": "brush_rig", "pos": [-74, -24, 2], "size": [30, 12, 14], "scale": [0.08, 0.08, 0.08], "mat": "gummy", "color": "$primary"},
+      {"id": "story_pic", "shape": "card", "pos": [316, 198, 30], "size": [120, 90], "tex": "illus", "card": 938, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 936,
+      "char": "洁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "横着划，把小牙齿刷干净",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["spot_1", "spot_2", "spot_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "show", "target": "foam_puff", "pop": true, "dur": 0.35},
+        {"op": "move", "target": "rinse_cup", "to": [872, 282, 14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "tooth_m", "color": "#fffdf6", "glow": 0.35, "dur": 0.3},
+        {"op": "burst", "target": "foam_puff", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 937,
+      "char": "漱",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "歪一歪水杯来漱口",
+      "verb": "dial",
+      "goal": {
+        "node": "rinse_cup",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -68,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "foam_puff", "prop": "scale", "to": [0.25, 0.25, 0.25]},
+          {"target": "cup_water", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "rinse_cup", "to": [0, 0, -68], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "rinse_stream", "pop": true, "dur": 0.32},
+        {"op": "hide", "target": "foam_puff", "pop": true, "dur": 0.28},
+        {"op": "tint", "target": "tooth_l", "color": "#fffefa", "glow": 0.4, "dur": 0.3},
+        {"op": "burst", "target": "tooth_m", "style": "drop"}
+      ]
+    },
+    {
+      "card": 938,
+      "char": "齿",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮三颗小白牙",
+      "verb": "tap",
+      "goal": {
+        "targets": ["tooth_l", "tooth_m", "tooth_r"],
+        "order": "any",
+        "hit_r": 58
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "show", "target": "shine_stars", "pop": true, "dur": 0.38},
+        {"op": "hide", "target": "rinse_stream", "dur": 0.25},
+        {"op": "rotate", "target": "rinse_cup", "to": [0, 0, 0], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "tooth_l", "color": "#ffffff", "glow": 0.72, "dur": 0.35},
+        {"op": "tint", "target": "tooth_m", "color": "#ffffff", "glow": 0.72, "dur": 0.35},
+        {"op": "tint", "target": "tooth_r", "color": "#ffffff", "glow": 0.72, "dur": 0.35}
+      ]
+    },
+    {
+      "card": 939,
+      "char": "膏",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向右挤出薄荷牙膏",
+      "verb": "slide",
+      "goal": {
+        "node": "paste_roller",
+        "axis": "right",
+        "dist": 140,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "paste_swirl", "prop": "scale", "to": [1.15, 1.15, 1.15]},
+          {"target": "tube_body", "prop": "scale", "to": [0.74, 1.0, 0.85]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "paste_roller", "to": [556, 446, 34], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "paste_swirl", "to": [1.15, 1.15, 1.15], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "brush_rig", "by": [0, -14, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "paste_swirl", "style": "spark"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "shine_stars", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "anim", "target": "brush_rig", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "tooth_m", "style": "star"}
+    ]
+  }
+}

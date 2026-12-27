@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 88,
+  "title": "花样运动",
+  "letters": "蹦爬钻滚",
+  "backdrop": "land09",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#3cc4b2",
+    "secondary": "#ff725e",
+    "accent": "#ffd042",
+    "ground": "#d99660",
+    "sky": "#5ab8f2"
+  },
+  "summary": "快乐操场体能乐园依次小兔蹦床、推哥哥爬阶梯跳箱、钻彩虹隧道与拨滑道滚球。",
+  "stage": {
+    "nodes": [
+      {"id": "gym_floor", "shape": "box", "pos": [640, 482, -16], "size": [640, 52, 144], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "trampoline", "shape": "group", "pos": [368, 434, 8], "shadow": true},
+      {"id": "tramp_leg_l", "shape": "cyl", "parent": "trampoline", "pos": [-36, 12, 0], "size": [7, 8, 24], "mat": "wood", "color": "#b87340"},
+      {"id": "tramp_leg_r", "shape": "cyl", "parent": "trampoline", "pos": [36, 12, 0], "size": [7, 8, 24], "mat": "wood", "color": "#b87340"},
+      {"id": "tramp_pad", "shape": "cyl", "parent": "trampoline", "pos": [0, -2, 0], "size": [56, 58, 15], "rot": [22, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "tramp_mat", "shape": "cyl", "parent": "trampoline", "pos": [0, -6, 3], "size": [42, 42, 12], "rot": [22, 0, 0], "mat": "gummy", "color": "$sky"},
+      {"id": "bunny_toy", "shape": "group", "pos": [368, 386, 22], "shadow": true},
+      {"id": "bunny_body", "shape": "oval", "parent": "bunny_toy", "pos": [0, 14, 0], "size": [22, 24, 21], "mat": "biscuit", "color": "#fff7ec"},
+      {"id": "bunny_head", "shape": "oval", "face": "muzzle", "parent": "bunny_toy", "pos": [0, -16, 2], "size": [20, 19, 19], "mat": "biscuit", "color": "#fffbf5"},
+      {"id": "bunny_ear_l", "shape": "capsule", "parent": "bunny_toy", "pos": [-9, -40, 2], "size": [6.5, 28], "rot": [0, 0, -12], "mat": "gummy", "color": "#ffa8be"},
+      {"id": "bunny_ear_r", "shape": "capsule", "parent": "bunny_toy", "pos": [9, -40, 2], "size": [6.5, 28], "rot": [0, 0, 12], "mat": "gummy", "color": "#ffa8be"},
+      {"id": "bunny_paws", "shape": "capsule", "parent": "bunny_toy", "pos": [0, 10, 12], "size": [5.5, 42], "rot": [0, 0, 90], "mat": "biscuit", "color": "#fff4e6"},
+      {"id": "bunny_feet", "shape": "oval", "parent": "bunny_toy", "pos": [0, 34, 6], "size": [19, 7, 15], "mat": "gummy", "color": "#ffd1de"},
+      {"id": "bunny_tail", "shape": "oval", "parent": "bunny_toy", "pos": [-20, 22, -6], "size": [9, 9, 9], "mat": "biscuit", "color": "#fffdf8"},
+      {"id": "climb_mat_low", "shape": "box", "pos": [514, 424, -4], "size": [122, 64, 70], "bevel": 14, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "climb_mat_top", "shape": "box", "pos": [514, 363, -6], "size": [92, 58, 62], "bevel": 14, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "mat_flag", "shape": "star", "pos": [514, 315, -2], "size": [19, 19, 10], "mat": "gold", "color": "#ffe166"},
+      {"id": "climber_toy", "shape": "group", "pos": [514, 422, 32], "visible": false, "shadow": true},
+      {"id": "climber_body", "shape": "cyl", "parent": "climber_toy", "pos": [0, 8, 0], "size": [16, 20, 40], "mat": "gummy", "color": "$sky"},
+      {"id": "climber_head", "shape": "oval", "face": "smile", "parent": "climber_toy", "pos": [0, -22, 2], "size": [19, 18, 18], "mat": "biscuit", "color": "#ffe4c2"},
+      {"id": "climber_arm_l", "shape": "capsule", "parent": "climber_toy", "pos": [-21, 0, 4], "size": [6, 26], "rot": [0, 0, -34], "mat": "gummy", "color": "#80ccf7"},
+      {"id": "climber_arm_r", "shape": "capsule", "parent": "climber_toy", "pos": [21, 0, 4], "size": [6, 26], "rot": [0, 0, 34], "mat": "gummy", "color": "#80ccf7"},
+      {"id": "climber_feet", "shape": "oval", "parent": "climber_toy", "pos": [0, 28, 4], "size": [18, 6, 14], "mat": "gummy", "color": "#386cb0"},
+      {"id": "tunnel_body", "shape": "cyl", "pos": [690, 416, 2], "size": [38, 38, 96], "rot": [0, 0, 90], "mat": "gummy", "color": "$accent", "shadow": true},
+      {"id": "tunnel_collar_l", "shape": "torus", "pos": [641, 416, 2], "size": [31, 41], "rot": [0, 78, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "tunnel_collar_r", "shape": "torus", "pos": [739, 416, 2], "size": [31, 41], "rot": [0, 78, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "tunnel_hole", "shape": "oval", "pos": [641, 416, 2], "size": [8, 29, 29], "rot": [0, 12, 0], "mat": "slot", "color": "#4a2824"},
+      {"id": "tunnel_goal", "shape": "star", "pos": [646, 416, 24], "size": [18, 18, 10], "mat": "glow", "color": "#ffe36e", "visible": false},
+      {"id": "crawler_toy", "shape": "group", "pos": [552, 434, 38], "visible": false, "shadow": true},
+      {"id": "crawler_body", "shape": "oval", "parent": "crawler_toy", "pos": [0, 8, 0], "size": [20, 15, 16], "mat": "gummy", "color": "#ff88a2"},
+      {"id": "crawler_head", "shape": "oval", "face": "smile", "parent": "crawler_toy", "pos": [16, -8, 2], "size": [16, 15, 15], "mat": "biscuit", "color": "#ffe5c4"},
+      {"id": "crawler_arm", "shape": "capsule", "parent": "crawler_toy", "pos": [14, 15, 10], "size": [5, 20], "rot": [0, 0, -28], "mat": "gummy", "color": "#ffa8bc"},
+      {"id": "crawler_leg", "shape": "capsule", "parent": "crawler_toy", "pos": [-15, 15, 10], "size": [5.5, 22], "rot": [0, 0, 42], "mat": "gummy", "color": "#4f8dd6"},
+      {"id": "ramp_leg_l", "shape": "capsule", "pos": [890, 378, -8], "size": [8, 162], "rot": [0, 0, 10], "mat": "wood", "color": "#c27d48", "shadow": true},
+      {"id": "ramp_leg_r", "shape": "capsule", "pos": [934, 378, -8], "size": [8, 162], "rot": [0, 0, -10], "mat": "wood", "color": "#c27d48", "shadow": true},
+      {"id": "ramp_pivot", "shape": "group", "pos": [912, 294, 8], "rot": [0, 0, 12]},
+      {"id": "ramp_board", "shape": "box", "parent": "ramp_pivot", "pos": [0, 0, 0], "size": [140, 15, 44], "bevel": 6, "mat": "wood", "color": "#ebb87e"},
+      {"id": "ramp_knob", "shape": "cyl", "parent": "ramp_pivot", "pos": [0, 2, 20], "size": [18, 18, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "sport_ball", "shape": "group", "pos": [940, 273, 14], "shadow": true},
+      {"id": "sball_base", "shape": "oval", "parent": "sport_ball", "pos": [0, 0, 0], "size": [21, 21, 21], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "sball_band", "shape": "cyl", "parent": "sport_ball", "pos": [0, 0, 0], "size": [21.0, 21.0, 4.5], "rot": [0, 0, 35], "mat": "gummy", "color": "$secondary"},
+      {"id": "park_heart", "shape": "heart", "pos": [690, 344, 24], "size": [24], "mat": "glow", "color": "#ff7a92", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 352,
+      "char": "蹦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点蹦床让小兔蹦跳",
+      "verb": "tap",
+      "goal": {
+        "targets": ["bunny_toy"],
+        "taps_each": 2,
+        "hit_r": 88
+      },
+      "each_effects": [
+        {"op": "burst", "target": "bunny_toy", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "pop"}
+      ],
+      "effects": [
+        {"op": "move", "target": "bunny_toy", "to": [428, 415, 28], "arc": 98, "dur": 0.52, "ease": "bounce"},
+        {"op": "scale", "target": "tramp_mat", "to": [1.14, 0.78, 1.14], "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "climber_toy", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "bunny_toy", "style": "star"}
+      ]
+    },
+    {
+      "card": 353,
+      "char": "爬",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推哥哥爬上软垫",
+      "verb": "slide",
+      "goal": {
+        "node": "climber_toy",
+        "axis": "up",
+        "dist": 122,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "mat_flag", "prop": "move", "to": [514, 246, 4]},
+          {"target": "mat_flag", "prop": "scale", "to": [1.3, 1.3, 1.3]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "climber_toy", "to": [514, 300, 32], "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "mat_flag", "to": [514, 246, 4], "dur": 0.25},
+        {"op": "show", "target": "crawler_toy", "pop": true, "dur": 0.32},
+        {"op": "show", "target": "tunnel_goal", "pop": true, "dur": 0.32},
+        {"op": "burst", "target": "climber_toy", "style": "star"}
+      ]
+    },
+    {
+      "card": 354,
+      "char": "钻",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "带弟弟钻过小洞",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "crawler_toy", "to": "tunnel_goal", "snap_r": 105, "drop_offset": [132, 18, 10]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "crawler_toy", "to": [778, 434, 34], "arc": 24, "dur": 0.45, "ease": "bounce"},
+        {"op": "hide", "target": "tunnel_goal", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "ramp_knob", "color": "#ffe26a", "glow": 0.95, "dur": 0.35},
+        {"op": "burst", "target": "crawler_toy", "style": "spark"}
+      ]
+    },
+    {
+      "card": 355,
+      "char": "滚",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转斜坡让皮球滚下来",
+      "verb": "dial",
+      "goal": {
+        "node": "ramp_pivot",
+        "axis": "z",
+        "from_deg": 12,
+        "to_deg": -34,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "sport_ball", "prop": "move", "to": [860, 304, 18]},
+          {"target": "sport_ball", "prop": "rotate", "to": [0, 0, -210]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "ramp_pivot", "to": [0, 0, -34], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "sport_ball", "to": [840, 435, 34], "arc": 20, "dur": 0.5, "ease": "bounce"},
+        {"op": "rotate", "target": "sport_ball", "by": [0, 0, -300], "dur": 0.5, "ease": "out"},
+        {"op": "show", "target": "park_heart", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "sport_ball", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "bunny_toy", "loop": "bob", "amp": 8.0, "speed": 3.4},
+      {"op": "anim", "target": "park_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "park_heart", "style": "star"}
+    ]
+  }
+}

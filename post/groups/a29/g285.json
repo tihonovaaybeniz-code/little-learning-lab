@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 29,
+  "group": 285,
+  "title": "掌声响起",
+  "letters": "众宾掌夸",
+  "backdrop": "land29",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#d9535f",
+    "secondary": "#4b6fa8",
+    "accent": "#ffc94d",
+    "ground": "#c9834e",
+    "sky": "#563b69"
+  },
+  "summary": "暖灯剧院阶梯看台点亮观众席、请爷爷坐红绒贵宾椅、划起掌声浪并拨亮夸赞灯。",
+  "stage": {
+    "nodes": [
+      {"id": "theater_back", "shape": "box", "pos": [640, 276, -74], "size": [620, 280, 24], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "arch_beam", "shape": "capsule", "parent": "theater_back", "pos": [0, -134, 20], "size": [13, 610], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "sconce_l", "shape": "oval", "parent": "theater_back", "pos": [-245, -72, 22], "size": [16, 24, 12], "mat": "glow", "color": "#ffe394"},
+      {"id": "sconce_r", "shape": "oval", "parent": "theater_back", "pos": [245, -72, 22], "size": [16, 24, 12], "mat": "glow", "color": "#ffe394"},
+      {"id": "tier_back", "shape": "box", "pos": [640, 412, -30], "size": [584, 116, 84], "bevel": 10, "mat": "wood", "color": "$ground"},
+      {"id": "tier_front", "shape": "box", "pos": [640, 496, 6], "size": [624, 60, 124], "bevel": 12, "mat": "wood", "color": "#b87140", "shadow": true},
+
+      {"id": "seat_l", "shape": "box", "pos": [435, 326, -14], "size": [86, 56, 22], "bevel": 9, "mat": "gummy", "color": "#cf4456", "shadow": true},
+      {"id": "seat_l_arms", "shape": "box", "parent": "seat_l", "pos": [0, 14, 12], "size": [112, 30, 38], "bevel": 8, "mat": "wood", "color": "#d99b5e"},
+      {"id": "seat_l_pad", "shape": "box", "parent": "seat_l", "pos": [0, 20, 18], "size": [86, 20, 36], "bevel": 7, "mat": "gummy", "color": "#f26b7a"},
+      {"id": "seat_m", "shape": "box", "pos": [640, 326, -14], "size": [86, 56, 22], "bevel": 9, "mat": "gummy", "color": "#cf4456", "shadow": true},
+      {"id": "seat_m_arms", "shape": "box", "parent": "seat_m", "pos": [0, 14, 12], "size": [112, 30, 38], "bevel": 8, "mat": "wood", "color": "#d99b5e"},
+      {"id": "seat_m_pad", "shape": "box", "parent": "seat_m", "pos": [0, 20, 18], "size": [86, 20, 36], "bevel": 7, "mat": "gummy", "color": "#f26b7a"},
+      {"id": "seat_r", "shape": "box", "pos": [845, 326, -14], "size": [86, 56, 22], "bevel": 9, "mat": "gummy", "color": "#cf4456", "shadow": true},
+      {"id": "seat_r_arms", "shape": "box", "parent": "seat_r", "pos": [0, 14, 12], "size": [112, 30, 38], "bevel": 8, "mat": "wood", "color": "#d99b5e"},
+      {"id": "seat_r_pad", "shape": "box", "parent": "seat_r", "pos": [0, 20, 18], "size": [86, 20, 36], "bevel": 7, "mat": "gummy", "color": "#f26b7a"},
+
+      {"id": "crowd_l", "shape": "cyl", "pos": [435, 316, 12], "size": [18, 25, 38], "mat": "gummy", "color": "#57b8e6", "visible": false},
+      {"id": "crowd_l_head", "shape": "oval", "face": "smile", "parent": "crowd_l", "pos": [0, -28, 3], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe3c4"},
+      {"id": "crowd_m", "shape": "cyl", "pos": [640, 316, 12], "size": [18, 25, 38], "mat": "gummy", "color": "#64c98a", "visible": false},
+      {"id": "crowd_m_head", "shape": "oval", "face": "smile", "parent": "crowd_m", "pos": [0, -28, 3], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe0be"},
+      {"id": "crowd_r", "shape": "cyl", "pos": [845, 316, 12], "size": [18, 25, 38], "mat": "gummy", "color": "#f79d5c", "visible": false},
+      {"id": "crowd_r_head", "shape": "oval", "face": "smile", "parent": "crowd_r", "pos": [0, -28, 3], "size": [21, 21, 19], "mat": "biscuit", "color": "#ffe3c4"},
+
+      {"id": "grandpa", "shape": "group", "pos": [414, 434, 38], "shadow": true},
+      {"id": "grandpa_coat", "shape": "cyl", "parent": "grandpa", "pos": [0, 14, 0], "size": [18, 24, 42], "mat": "gummy", "color": "$secondary"},
+      {"id": "grandpa_head", "shape": "oval", "face": "eyes", "parent": "grandpa", "pos": [0, -19, 2], "size": [22, 22, 20], "mat": "biscuit", "color": "#ffdfc2"},
+      {"id": "grandpa_beard", "shape": "oval", "parent": "grandpa", "pos": [0, -9, 17], "size": [14, 8, 8], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "grandpa_hat", "shape": "oval", "parent": "grandpa", "pos": [0, -39, 0], "size": [23, 10, 20], "mat": "gold", "color": "$accent"},
+
+      {"id": "vip_slot", "shape": "group", "pos": [640, 442, 32], "shadow": true},
+      {"id": "vip_back", "shape": "box", "parent": "vip_slot", "pos": [0, -18, -14], "size": [104, 68, 22], "bevel": 9, "mat": "gummy", "color": "#c43952"},
+      {"id": "vip_arms", "shape": "box", "parent": "vip_slot", "pos": [0, 8, 4], "size": [132, 36, 46], "bevel": 10, "mat": "gummy", "color": "#9e2b42"},
+      {"id": "vip_cushion", "shape": "box", "parent": "vip_slot", "pos": [0, 16, 10], "size": [96, 22, 44], "bevel": 9, "mat": "gummy", "color": "#eb5b70"},
+      {"id": "vip_plate", "shape": "box", "parent": "vip_slot", "pos": [0, 22, 33], "size": [72, 12, 8], "bevel": 3, "mat": "gold", "color": "$accent"},
+
+      {"id": "clap_1", "shape": "star", "pos": [435, 226, 48], "size": [24, 24, 12], "mat": "glow", "color": "#f7b963", "visible": false},
+      {"id": "clap_2", "shape": "heart", "pos": [640, 206, 48], "size": [22], "mat": "glow", "color": "#ff8ca1", "visible": false},
+      {"id": "clap_3", "shape": "star", "pos": [845, 226, 48], "size": [24, 24, 12], "mat": "glow", "color": "#f7b963", "visible": false},
+
+      {"id": "praise_wheel", "shape": "group", "pos": [640, 194, 54], "rot": [0, 0, -45], "visible": false},
+      {"id": "wheel_ring", "shape": "torus", "parent": "praise_wheel", "pos": [0, 0, 0], "size": [32, 42], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "wheel_gem", "shape": "heart", "parent": "praise_wheel", "pos": [0, 0, 8], "size": [21], "mat": "gummy", "color": "#ff667a"},
+
+      {"id": "spot_beam", "shape": "cone", "pos": [740, 316, -6], "size": [88, 220], "rot": [0, 0, -28], "scale": [1.0, 1.0, 0.14], "mat": "glow", "color": "#ffe78a", "visible": false},
+      {"id": "praise_card", "shape": "card", "pos": [882, 424, 38], "size": [128, 96], "tex": "illus", "card": 1143, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1140,
+      "char": "众",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮一排座位迎接观众",
+      "verb": "tap",
+      "goal": {
+        "targets": ["seat_l", "seat_m", "seat_r"],
+        "order": "any",
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "show", "target": "crowd_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "crowd_m", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "crowd_r", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "tint", "target": "arch_beam", "color": "#ffe178", "glow": 0.65, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "crowd_m", "style": "star"}
+      ]
+    },
+    {
+      "card": 1141,
+      "char": "宾",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "请爷爷坐贵宾席",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "grandpa", "to": "vip_slot", "snap_r": 105, "drop_offset": [0, -18, 18]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "grandpa", "to": [640, 424, 50], "arc": 48, "dur": 0.38, "ease": "bounce"},
+        {"op": "tint", "target": "vip_plate", "color": "#ffe57a", "glow": 0.85, "dur": 0.3},
+        {"op": "show", "target": "clap_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "clap_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "clap_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "vip_slot", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1142,
+      "char": "掌",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过观众，响起热烈掌声",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["clap_1", "clap_2", "clap_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "hide", "target": "clap_2", "pop": true, "dur": 0.22},
+        {"op": "anim", "target": "crowd_l", "loop": "bob", "amp": 6.0, "speed": 3.4},
+        {"op": "anim", "target": "crowd_m", "loop": "bob", "amp": 6.0, "speed": 3.6},
+        {"op": "anim", "target": "crowd_r", "loop": "bob", "amp": 6.0, "speed": 3.4},
+        {"op": "show", "target": "praise_wheel", "pop": true, "dur": 0.35},
+        {"op": "actor", "target": "right", "pose": "wave"},
+        {"op": "burst", "target": "praise_wheel", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1143,
+      "char": "夸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拨亮金色的夸奖灯",
+      "verb": "dial",
+      "goal": {
+        "node": "praise_wheel",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [{"target": "vip_plate", "prop": "glow", "to": 1.3}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "praise_wheel", "to": [0, 0, 45], "dur": 0.32, "ease": "out"},
+        {"op": "show", "target": "spot_beam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "praise_card", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "tint", "target": "theater_back", "color": "#735087", "glow": 0.25, "dur": 0.45},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "praise_card", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "grandpa", "loop": "bob", "amp": 5.0, "speed": 2.8},
+      {"op": "anim", "target": "wheel_gem", "loop": "pulse", "amp": 0.14, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "vip_slot", "style": "star"}
+    ]
+  }
+}

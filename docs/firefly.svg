@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x2=".45" y2="1"><stop stop-color="#17587b"/><stop offset="1" stop-color="#412c80"/></linearGradient>
+    <radialGradient id="body" cx=".35" cy=".32" r=".74"><stop stop-color="#fff88c"/><stop offset=".7" stop-color="#ffc13e"/><stop offset="1" stop-color="#ef7d35"/></radialGradient>
+    <radialGradient id="glow"><stop stop-color="#ffe063" stop-opacity=".95"/><stop offset="1" stop-color="#ffe066" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <circle cx="256" cy="317" r="196" fill="url(#glow)"/>
+  <g fill="#fff3bd" stroke="#ffd483" stroke-width="2">
+    <path d="M115 112Q116 147 148 150Q114 153 115 187Q110 151 78 150Q110 146 115 112"/>
+    <path d="M383 107Q381 130 407 132Q382 133 383 160Q381 133 360 132Q382 129 383 107"/>
+    <circle cx="356" cy="392" r="9"/><circle cx="147" cy="391" r="8"/>
+  </g>
+  <g stroke="#c4ffed" stroke-width="7" fill="#77d6cd">
+    <ellipse cx="155" cy="293" rx="36" ry="72" transform="rotate(-47 155 293)"/>
+    <ellipse cx="359" cy="293" rx="36" ry="72" transform="rotate(47 359 293)"/>
+  </g>
+  <ellipse cx="256" cy="303" rx="75" ry="88" fill="url(#body)" stroke="#fff3bc" stroke-width="9"/>
+  <path d="M235 180L201 119M274 184L302 119" stroke-width="13" stroke="#ffdc78"/>
+  <g fill="#fff88c"><circle cx="200" cy="115" r="17"/><circle cx="302" cy="115" r="17"/></g>
+  <ellipse cx="256" cy="223" rx="115" ry="91" fill="#219887"/>
+  <ellipse cx="256" cy="232" rx="98" ry="73" fill="#ffe7b7"/>
+  <g fill="#50243b"><ellipse cx="216" cy="227" rx="13" ry="19"/><ellipse cx="296" cy="227" rx="13" ry="19"/></g>
+  <g fill="white"><circle cx="212" cy="219" r="5"/><circle cx="292" cy="219" r="5"/></g>
+  <path d="M242 251Q256 275 270 251" stroke="#873f33" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M149 192Q252 177 356 191Q321 107 217 127Q169 136 149 192" fill="#73c454"/>
+  <circle cx="315" cy="162" r="24" fill="#ff8065"/><circle cx="315" cy="162" r="12" fill="#fff653"/>
+</svg>

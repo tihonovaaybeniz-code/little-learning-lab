@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "area": 7,
+  "group": 63,
+  "title": "山谷一天",
+  "letters": "晨午夕夜",
+  "backdrop": "land07",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ffdf54",
+    "secondary": "#ef6b56",
+    "accent": "#ffe878",
+    "ground": "#cf8c54",
+    "sky": "#92cff5"
+  },
+  "summary": "圆润山峦与带框日晷小镇舞台：沿东山推升朝阳、拨转正午缩日晷影、划出红霞夕阳、点亮小镇暖光夜窗。",
+  "stage": {
+    "nodes": [
+      {"id": "valley_deck", "shape": "box", "pos": [640, 496, -12], "size": [634, 42, 104], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "sky_frame", "shape": "box", "pos": [640, 260, -54], "size": [604, 240, 22], "bevel": 9, "mat": "wood", "color": "#b87442"},
+      {"id": "sky_post_l", "shape": "cyl", "pos": [354, 424, -50], "size": [11, 13, 108], "mat": "wood", "color": "#c9854c"},
+      {"id": "sky_post_r", "shape": "cyl", "pos": [926, 424, -50], "size": [11, 13, 108], "mat": "wood", "color": "#c9854c"},
+      {"id": "valley_sky", "shape": "box", "pos": [640, 260, -40], "size": [566, 204, 12], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "peak_east", "shape": "oval", "pos": [452, 412, -30], "size": [120, 92, 14], "mat": "leaf", "color": "#5db570"},
+      {"id": "peak_west", "shape": "oval", "pos": [828, 410, -30], "size": [122, 94, 14], "mat": "leaf", "color": "#52a668"},
+      {"id": "hill_mid", "shape": "oval", "pos": [640, 444, -24], "size": [158, 56, 14], "mat": "leaf", "color": "#70c478"},
+      {"id": "sun_groove", "shape": "capsule", "pos": [540, 326, -10], "size": [6, 126], "mat": "slot", "color": "#52445a"},
+      {"id": "sun_mover", "shape": "group", "pos": [540, 378, 24]},
+      {"id": "sun_rays", "shape": "star", "parent": "sun_mover", "pos": [0, 0, -2], "size": [46, 46, 10], "mat": "gold", "color": "#ffbf42"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_mover", "pos": [0, 0, 4], "size": [28, 28, 14], "mat": "glow", "color": "#ffea68"},
+      {"id": "noon_arm", "shape": "group", "pos": [640, 314, 18], "rot": [0, 0, -68], "visible": false},
+      {"id": "dial_hub", "shape": "torus", "parent": "noon_arm", "pos": [0, 0, 6], "size": [20, 30], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "arm_rod", "shape": "capsule", "parent": "noon_arm", "pos": [0, -54, 2], "size": [6, 96], "mat": "gold", "color": "#f2c05e"},
+      {"id": "arm_rays", "shape": "star", "parent": "noon_arm", "pos": [0, -108, 4], "size": [46, 46, 10], "mat": "gold", "color": "#ffbf42"},
+      {"id": "arm_sun", "shape": "oval", "parent": "noon_arm", "pos": [0, -108, 6], "size": [30, 30, 16], "mat": "glow", "color": "#ffea68"},
+      {"id": "sundial_base", "shape": "cyl", "pos": [612, 468, 16], "size": [32, 38, 16], "scale": [1.0, 1.0, 0.55], "mat": "wood", "color": "#d6955a", "shadow": true},
+      {"id": "sundial_post", "shape": "cyl", "pos": [612, 434, 16], "size": [7, 10, 56], "mat": "wood", "color": "#a86438"},
+      {"id": "post_shadow", "shape": "box", "pos": [652, 468, 22], "size": [80, 8, 14], "bevel": 3, "mat": "slot", "color": "#4d4256", "visible": false},
+      {"id": "sunset_clouds", "shape": "group", "pos": [640, 222, 34], "visible": false},
+      {"id": "cloud_s1", "shape": "oval", "parent": "sunset_clouds", "pos": [-196, 6, 0], "size": [54, 26, 18], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "cloud_s2", "shape": "oval", "parent": "sunset_clouds", "pos": [0, -8, 0], "size": [60, 28, 18], "mat": "biscuit", "color": "#fff7eb"},
+      {"id": "cloud_s3", "shape": "oval", "parent": "sunset_clouds", "pos": [196, 6, 0], "size": [54, 26, 18], "mat": "biscuit", "color": "#fff5e6"},
+      {"id": "house_l", "shape": "group", "pos": [378, 446, 12], "shadow": true},
+      {"id": "hl_wall", "shape": "box", "parent": "house_l", "pos": [0, 0, 0], "size": [84, 60, 52], "bevel": 7, "mat": "biscuit", "color": "#f8e7cc"},
+      {"id": "hl_roof", "shape": "cone", "parent": "house_l", "pos": [0, -48, 0], "size": [60, 44], "scale": [1.0, 1.0, 0.56], "mat": "gummy", "color": "#e36d54"},
+      {"id": "hl_chimney", "shape": "cyl", "parent": "house_l", "pos": [24, -54, -8], "size": [8, 9, 28], "mat": "wood", "color": "#b86c48"},
+      {"id": "hl_door", "shape": "box", "parent": "house_l", "pos": [-20, 14, 25], "size": [22, 32, 6], "bevel": 2, "mat": "wood", "color": "#c8824c"},
+      {"id": "win_l", "shape": "box", "pos": [396, 444, 40], "size": [24, 24, 6], "bevel": 2, "mat": "glow", "color": "#58678c"},
+      {"id": "house_m", "shape": "group", "pos": [726, 444, 12], "shadow": true},
+      {"id": "hm_wall", "shape": "box", "parent": "house_m", "pos": [0, 0, 0], "size": [90, 64, 52], "bevel": 7, "mat": "biscuit", "color": "#faecd5"},
+      {"id": "hm_roof", "shape": "cone", "parent": "house_m", "pos": [0, -50, 0], "size": [64, 46], "scale": [1.0, 1.0, 0.56], "mat": "gummy", "color": "#56a9cc"},
+      {"id": "hm_door", "shape": "box", "parent": "house_m", "pos": [-22, 16, 25], "size": [22, 32, 6], "bevel": 2, "mat": "wood", "color": "#c8824c"},
+      {"id": "win_m", "shape": "box", "pos": [744, 442, 40], "size": [26, 24, 6], "bevel": 2, "mat": "glow", "color": "#58678c"},
+      {"id": "hr_wall", "shape": "box", "pos": [894, 446, 12], "size": [84, 60, 52], "bevel": 7, "mat": "biscuit", "color": "#f8e7cc", "shadow": true},
+      {"id": "hr_roof", "shape": "cone", "pos": [894, 398, 12], "size": [60, 44], "scale": [1.0, 1.0, 0.56], "mat": "gummy", "color": "#f2a346"},
+      {"id": "win_r", "shape": "box", "pos": [894, 444, 40], "size": [28, 26, 6], "bevel": 2, "mat": "glow", "color": "#58678c"},
+      {"id": "night_stars", "shape": "group", "pos": [640, 204, 24], "visible": false},
+      {"id": "ns_moon", "shape": "oval", "parent": "night_stars", "pos": [-132, -6, 4], "size": [24, 24, 12], "mat": "glow", "color": "$accent"},
+      {"id": "ns_s1", "shape": "star", "parent": "night_stars", "pos": [-10, -22, 6], "size": [18, 18, 10], "mat": "glow", "color": "#fff099"},
+      {"id": "ns_s2", "shape": "star", "parent": "night_stars", "pos": [108, 6, 6], "size": [20, 20, 10], "mat": "glow", "color": "$accent"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 252,
+      "char": "晨",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "推太阳爬上东山",
+      "verb": "slide",
+      "goal": {
+        "node": "sun_mover",
+        "axis": "up",
+        "dist": 104,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "valley_sky", "prop": "glow", "to": 0.42},
+          {"target": "sun_rays", "prop": "rotate", "to": [0, 0, 36]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sun_mover", "to": [540, 274, 24], "dur": 0.25, "ease": "out"},
+        {"op": "hide", "target": "sun_mover", "dur": 0.15, "delay": 0.22},
+        {"op": "hide", "target": "sun_groove", "dur": 0.2, "delay": 0.2},
+        {"op": "show", "target": "noon_arm", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "show", "target": "post_shadow", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "tint", "target": "valley_sky", "color": "#a8dcfa", "glow": 0.35, "dur": 0.45},
+        {"op": "burst", "target": "peak_east", "style": "spark"},
+        {"op": "actor", "target": "left", "pose": "wave", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 253,
+      "char": "午",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "转太阳到头顶",
+      "verb": "dial",
+      "goal": {
+        "node": "noon_arm",
+        "axis": "z",
+        "from_deg": -68,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 126,
+        "follow": [
+          {"target": "post_shadow", "prop": "scale", "to": [0.24, 0.9, 1.0]},
+          {"target": "post_shadow", "prop": "move", "to": [622, 468, 22]},
+          {"target": "valley_sky", "prop": "glow", "to": 0.62}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "noon_arm", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "post_shadow", "to": [0.24, 0.9, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "move", "target": "post_shadow", "to": [622, 468, 22], "dur": 0.35},
+        {"op": "tint", "target": "valley_sky", "color": "#bde8ff", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "sunset_clouds", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "sundial_post", "style": "spark"}
+      ]
+    },
+    {
+      "card": 254,
+      "char": "夕",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "划出红红的夕阳",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["cloud_s1", "cloud_s2", "cloud_s3"],
+        "order": "any",
+        "hit_r": 82,
+        "mark": "tint",
+        "mark_color": "#ff7b54"
+      },
+      "effects": [
+        {"op": "rotate", "target": "noon_arm", "to": [0, 0, 68], "dur": 0.55, "ease": "in_out"},
+        {"op": "tint", "target": "arm_sun", "color": "$secondary", "glow": 0.95, "dur": 0.45},
+        {"op": "tint", "target": "valley_sky", "color": "#f28d6b", "glow": 0.25, "dur": 0.5},
+        {"op": "tint", "target": "peak_east", "color": "#c96e59", "glow": 0.12, "dur": 0.45},
+        {"op": "tint", "target": "peak_west", "color": "#c96e59", "glow": 0.12, "dur": 0.45},
+        {"op": "hide", "target": "post_shadow", "dur": 0.3},
+        {"op": "burst", "target": "cloud_s2", "style": "spark"},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 255,
+      "char": "夜",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮小镇夜灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["win_l", "win_m", "win_r"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "tint", "target": "win_l", "color": "$accent", "glow": 1.15, "dur": 0.35},
+        {"op": "tint", "target": "win_m", "color": "$accent", "glow": 1.15, "dur": 0.35, "delay": 0.08},
+        {"op": "tint", "target": "win_r", "color": "$accent", "glow": 1.15, "dur": 0.35, "delay": 0.16},
+        {"op": "scale", "target": "win_l", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "win_m", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "win_r", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "noon_arm", "dur": 0.35},
+        {"op": "hide", "target": "sunset_clouds", "dur": 0.35},
+        {"op": "tint", "target": "valley_sky", "color": "#324178", "glow": 0.12, "dur": 0.55},
+        {"op": "show", "target": "night_stars", "pop": true, "dur": 0.45},
+        {"op": "burst", "target": "win_m", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "night_stars", "loop": "pulse", "amp": 0.08, "speed": 2.2},
+      {"op": "burst", "target": "win_l", "style": "star"},
+      {"op": "burst", "target": "win_r", "style": "star"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

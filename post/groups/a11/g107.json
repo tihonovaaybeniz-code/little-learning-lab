@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 107,
+  "title": "插花比赛",
+  "letters": "芬芳盆瓶",
+  "backdrop": "land11",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#e87d5b",
+    "secondary": "#58a9d6",
+    "accent": "#ffd04d",
+    "ground": "#d99d68",
+    "sky": "#fff3de"
+  },
+  "summary": "划开柔彩花香云朵、转动木座花艺转盘唤出花盆花瓶、种下小苗并插花夺冠。",
+  "stage": {
+    "nodes": [
+      {"id": "work_table", "shape": "box", "pos": [640, 502, -10], "size": [604, 62, 120], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_runner", "shape": "box", "parent": "work_table", "pos": [0, -34, 8], "size": [490, 10, 88], "bevel": 4, "mat": "gummy", "color": "$sky"},
+      {"id": "scent_cloud_1", "shape": "oval", "parent": "work_table", "pos": [-210, -252, 72], "size": [44, 30, 20], "mat": "glow", "color": "#ff9ec4"},
+      {"id": "scent_cloud_2", "shape": "oval", "parent": "work_table", "pos": [-70, -288, 72], "size": [48, 32, 20], "mat": "glow", "color": "#ffe27a"},
+      {"id": "scent_cloud_3", "shape": "oval", "parent": "work_table", "pos": [70, -288, 72], "size": [48, 32, 20], "mat": "glow", "color": "#ffb98c"},
+      {"id": "scent_cloud_4", "shape": "oval", "parent": "work_table", "pos": [210, -252, 72], "size": [44, 30, 20], "mat": "glow", "color": "#ffc2e0"},
+      {"id": "contest_pic", "shape": "card", "pos": [440, 224, -10], "size": [120, 90], "tex": "illus", "card": 431, "visible": false},
+      {"id": "dial_stand", "shape": "cyl", "pos": [640, 444, 8], "size": [34, 48, 46], "mat": "wood", "color": "#b97340", "shadow": true},
+      {"id": "aroma_dial", "shape": "group", "pos": [640, 378, 24], "rot": [0, 0, -60]},
+      {"id": "dial_rim", "shape": "cyl", "parent": "aroma_dial", "pos": [0, 0, -10], "size": [60, 60, 10], "rot": [90, 0, 0], "mat": "wood", "color": "#c47d47"},
+      {"id": "dial_disc", "shape": "cyl", "parent": "aroma_dial", "pos": [0, 0, -4], "size": [54, 54, 12], "rot": [90, 0, 0], "mat": "wood", "color": "#e8b47c"},
+      {"id": "dial_petal_1", "shape": "oval", "parent": "aroma_dial", "pos": [0, -34, 6], "size": [15, 20, 9], "mat": "gummy", "color": "#ff7fa4"},
+      {"id": "dial_petal_2", "shape": "oval", "parent": "aroma_dial", "pos": [32, -10, 6], "size": [15, 20, 9], "rot": [0, 0, 72], "mat": "gummy", "color": "#ffaa63"},
+      {"id": "dial_petal_3", "shape": "oval", "parent": "aroma_dial", "pos": [20, 28, 6], "size": [15, 20, 9], "rot": [0, 0, 144], "mat": "gummy", "color": "#ffe066"},
+      {"id": "dial_petal_4", "shape": "oval", "parent": "aroma_dial", "pos": [-20, 28, 6], "size": [15, 20, 9], "rot": [0, 0, -144], "mat": "gummy", "color": "#7ad18a"},
+      {"id": "dial_petal_5", "shape": "oval", "parent": "aroma_dial", "pos": [-32, -10, 6], "size": [15, 20, 9], "rot": [0, 0, -72], "mat": "gummy", "color": "#c494f5"},
+      {"id": "dial_core", "shape": "star", "parent": "aroma_dial", "pos": [0, 0, 12], "size": [18, 18, 10], "mat": "glow", "color": "#ffe875"},
+      {"id": "clay_pot", "shape": "group", "pos": [440, 434, 32], "visible": false, "shadow": true},
+      {"id": "pot_body", "shape": "cyl", "parent": "clay_pot", "pos": [0, 6, 0], "size": [44, 32, 62], "mat": "gummy", "color": "$primary"},
+      {"id": "pot_soil", "shape": "oval", "parent": "clay_pot", "pos": [0, -24, 2], "size": [36, 10, 28], "mat": "wood", "color": "#7d4f32"},
+      {"id": "sprout_top", "shape": "group", "pos": [440, 284, 34], "visible": false},
+      {"id": "sprout_stem", "shape": "capsule", "parent": "sprout_top", "pos": [0, 16, 0], "size": [6, 48], "mat": "leaf", "color": "#52b365"},
+      {"id": "sprout_leaf_l", "shape": "oval", "parent": "sprout_top", "pos": [-22, -6, 4], "size": [22, 12, 10], "rot": [0, 0, -28], "mat": "leaf", "color": "#6ad178"},
+      {"id": "sprout_leaf_r", "shape": "oval", "parent": "sprout_top", "pos": [22, -6, 4], "size": [22, 12, 10], "rot": [0, 0, 28], "mat": "leaf", "color": "#7be088"},
+      {"id": "pot_bud", "shape": "heart", "parent": "sprout_top", "pos": [0, -22, 8], "size": [16], "mat": "gummy", "color": "#ff7fa6", "visible": false},
+      {"id": "vase_body", "shape": "group", "pos": [840, 422, 32], "visible": false, "shadow": true},
+      {"id": "vase_belly", "shape": "oval", "parent": "vase_body", "pos": [0, 14, 0], "size": [38, 38, 36], "mat": "gummy", "color": "$secondary"},
+      {"id": "vase_neck", "shape": "cyl", "parent": "vase_body", "pos": [0, -28, 0], "size": [20, 17, 40], "mat": "gummy", "color": "#78c0e8"},
+      {"id": "vase_rim", "shape": "cyl", "parent": "vase_body", "pos": [0, -48, 0], "size": [24, 20, 8], "mat": "gold", "color": "$accent"},
+      {"id": "vase_slot", "shape": "torus", "pos": [840, 338, 48], "size": [18, 28], "rot": [72, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "fresh_flower", "shape": "group", "pos": [640, 412, 66], "visible": false},
+      {"id": "ff_stem", "shape": "capsule", "parent": "fresh_flower", "pos": [0, 24, 0], "size": [5, 62], "mat": "leaf", "color": "#57b869"},
+      {"id": "ff_bloom_c", "shape": "oval", "parent": "fresh_flower", "pos": [0, -14, 8], "size": [22, 22, 16], "mat": "gummy", "color": "#ff6f91"},
+      {"id": "ff_bloom_l", "shape": "oval", "parent": "fresh_flower", "pos": [-18, -6, 6], "size": [16, 16, 12], "mat": "gummy", "color": "#ffa95e"},
+      {"id": "ff_bloom_r", "shape": "oval", "parent": "fresh_flower", "pos": [18, -6, 6], "size": [16, 16, 12], "mat": "gummy", "color": "#ffe066"},
+      {"id": "medal_ribbon", "shape": "cone", "pos": [640, 412, 54], "size": [26, 62], "mat": "gummy", "color": "#f2657a", "visible": false},
+      {"id": "medal_star", "shape": "star", "pos": [640, 356, 64], "size": [32, 32, 14], "mat": "gold", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 428,
+      "char": "芬",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划开芬芳的香气",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["scent_cloud_1", "scent_cloud_2", "scent_cloud_3", "scent_cloud_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "scale", "target": "aroma_dial", "to": [1.08, 1.08, 1.08], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "dial_core", "color": "#ffef8a", "glow": 1.1, "dur": 0.35},
+        {"op": "burst", "target": "aroma_dial", "style": "flower"}
+      ]
+    },
+    {
+      "card": 429,
+      "char": "芳",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出花盆和花瓶",
+      "verb": "dial",
+      "goal": {
+        "node": "aroma_dial",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 94,
+        "follow": [
+          {"target": "dial_core", "prop": "glow", "to": 1.35}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "aroma_dial", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "aroma_dial", "to": [640, 392, 12], "dur": 0.35, "ease": "in_out"},
+        {"op": "scale", "target": "aroma_dial", "to": [0.76, 0.76, 0.76], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "clay_pot", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "sprout_top", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "vase_body", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "clay_pot", "style": "spark"}
+      ]
+    },
+    {
+      "card": 430,
+      "char": "盆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把小苗种进花盆",
+      "verb": "slide",
+      "goal": {
+        "node": "sprout_top",
+        "axis": "down",
+        "dist": 112,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "sprout_leaf_l", "prop": "scale", "to": [1.26, 1.26, 1.26]},
+          {"target": "sprout_leaf_r", "prop": "scale", "to": [1.26, 1.26, 1.26]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sprout_top", "to": [440, 396, 34], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "pot_bud", "pop": true, "dur": 0.32, "delay": 0.06},
+        {"op": "show", "target": "fresh_flower", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "vase_slot", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "clay_pot", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 431,
+      "char": "瓶",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把鲜花插进花瓶",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "fresh_flower", "to": "vase_slot", "snap_r": 104}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "fresh_flower", "to": [840, 348, 35], "arc": 50, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "vase_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "medal_ribbon", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "medal_star", "pop": true, "dur": 0.38, "delay": 0.12},
+        {"op": "show", "target": "contest_pic", "pop": true, "dur": 0.4, "delay": 0.16},
+        {"op": "burst", "target": "vase_body", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "medal_star", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "anim", "target": "sprout_top", "loop": "sway", "amp": 6.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "medal_star", "style": "flower"}
+    ]
+  }
+}

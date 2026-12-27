@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 3,
+  "group": 23,
+  "title": "客人来了",
+  "letters": "汤茶水杯",
+  "backdrop": "land03",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#ee6e5b",
+    "secondary": "#5db3df",
+    "accent": "#ffcb48",
+    "ground": "#dfa162",
+    "sky": "#fff1d9"
+  },
+  "summary": "稳固招待木餐桌与双层茶架上盛热汤、转壶泡花茶、推杯接温水并摆上茶杯。",
+  "stage": {
+    "nodes": [
+      {"id": "dining_set", "shape": "group", "pos": [640, 488, -20], "shadow": true},
+      {"id": "table_slab", "shape": "box", "parent": "dining_set", "pos": [0, -34, 0], "size": [638, 24, 132], "bevel": 10, "mat": "wood", "color": "$ground"},
+      {"id": "table_cloth", "shape": "box", "parent": "dining_set", "pos": [0, -45, 4], "size": [360, 6, 108], "bevel": 2, "mat": "biscuit", "color": "#fff5e0"},
+      {"id": "table_leg_l", "shape": "cyl", "parent": "dining_set", "pos": [-242, 12, -8], "size": [15, 18, 76], "mat": "wood", "color": "#b9703c"},
+      {"id": "table_leg_r", "shape": "cyl", "parent": "dining_set", "pos": [242, 12, -8], "size": [15, 18, 76], "mat": "wood", "color": "#b9703c"},
+      {"id": "lower_shelf", "shape": "box", "parent": "dining_set", "pos": [0, 32, 8], "size": [530, 16, 92], "bevel": 6, "mat": "wood", "color": "#cf884d"},
+      {"id": "stand_pole", "shape": "capsule", "parent": "dining_set", "pos": [0, -130, -14], "size": [8, 176], "mat": "gold", "color": "$accent"},
+      {"id": "tier_top", "shape": "cyl", "parent": "dining_set", "pos": [0, -214, -10], "size": [82, 72, 12], "mat": "biscuit", "color": "#fff7e8"},
+      {"id": "tier_mid", "shape": "cyl", "parent": "dining_set", "pos": [0, -126, -8], "size": [112, 102, 12], "mat": "biscuit", "color": "#fcebd2"},
+      {"id": "soup_pot", "shape": "group", "pos": [370, 412, 22], "shadow": true},
+      {"id": "spot_pot", "shape": "cyl", "parent": "soup_pot", "pos": [0, 6, 0], "size": [46, 50, 48], "mat": "gummy", "color": "$primary"},
+      {"id": "pot_broth", "shape": "oval", "parent": "soup_pot", "pos": [0, -18, 4], "size": [41, 10, 34], "mat": "glow", "color": "#ffae3d"},
+      {"id": "pot_steam_1", "shape": "oval", "parent": "soup_pot", "pos": [-18, -46, 10], "size": [13, 10, 9], "mat": "biscuit", "color": "#fff8ee"},
+      {"id": "pot_steam_2", "shape": "oval", "parent": "soup_pot", "pos": [20, -56, 10], "size": [10, 8, 8], "mat": "biscuit", "color": "#fff9f0"},
+      {"id": "soup_ladle", "shape": "group", "pos": [372, 360, 42], "rot": [0, 0, 18]},
+      {"id": "ladle_handle", "shape": "capsule", "parent": "soup_ladle", "pos": [-8, -22, 0], "size": [5.5, 58], "rot": [0, 0, 10], "mat": "wood", "color": "#c87b40"},
+      {"id": "ladle_bowl", "shape": "cyl", "parent": "soup_ladle", "pos": [6, 12, 2], "size": [18, 11, 13], "mat": "gold", "color": "#f2be4c"},
+      {"id": "ladle_broth", "shape": "oval", "parent": "soup_ladle", "pos": [6, 6, 4], "size": [15, 5, 12], "mat": "glow", "color": "#ffb43b"},
+      {"id": "soup_bowl", "shape": "group", "pos": [484, 424, 26], "shadow": true},
+      {"id": "sbowl_shell", "shape": "cyl", "parent": "soup_bowl", "pos": [0, 3, 0], "size": [36, 24, 30], "mat": "biscuit", "color": "#fff7e8"},
+      {"id": "soup_fill", "shape": "oval", "parent": "soup_bowl", "pos": [0, -10, 4], "size": [31, 9, 24], "mat": "glow", "color": "#ffae42", "visible": false},
+      {"id": "soup_steam", "shape": "oval", "pos": [484, 378, 44], "size": [20, 15, 12], "mat": "biscuit", "color": "#fff9f0", "visible": false},
+      {"id": "tea_pot", "shape": "group", "pos": [640, 238, 28], "shadow": true},
+      {"id": "tpot_body", "shape": "oval", "parent": "tea_pot", "pos": [0, 2, 0], "size": [33, 28, 30], "mat": "gummy", "color": "#f58ea8"},
+      {"id": "tpot_lid", "shape": "oval", "parent": "tea_pot", "pos": [0, -26, 2], "size": [15, 8, 14], "mat": "gold", "color": "$accent"},
+      {"id": "tpot_spout", "shape": "cone", "parent": "tea_pot", "pos": [-33, -6, 2], "size": [10, 24], "rot": [0, 0, -66], "mat": "gummy", "color": "#f58ea8"},
+      {"id": "tpot_handle", "shape": "torus", "parent": "tea_pot", "pos": [33, 2, 0], "size": [7, 15], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "flower_glass", "shape": "cyl", "pos": [576, 334, 24], "size": [23, 19, 44], "mat": "frost", "color": "#d9f2ff", "shadow": true},
+      {"id": "tea_bloom", "shape": "heart", "pos": [576, 326, 36], "size": [13], "mat": "gummy", "color": "#ff7c9c", "visible": false},
+      {"id": "water_kettle", "shape": "group", "pos": [912, 406, 24], "shadow": true},
+      {"id": "kettle_body", "shape": "cyl", "parent": "water_kettle", "pos": [0, 5, 0], "size": [28, 34, 62], "mat": "gummy", "color": "$secondary"},
+      {"id": "kettle_spout", "shape": "cone", "parent": "water_kettle", "pos": [-30, -14, 2], "size": [10, 24], "rot": [0, 0, -76], "mat": "gold", "color": "$accent"},
+      {"id": "kettle_handle", "shape": "torus", "parent": "water_kettle", "pos": [31, 4, 0], "size": [7, 15], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "water_cup", "shape": "group", "pos": [744, 421, 34], "shadow": true},
+      {"id": "wglass_body", "shape": "cyl", "parent": "water_cup", "pos": [0, 0, 0], "size": [21, 18, 42], "mat": "frost", "color": "#cbeeff"},
+      {"id": "water_fill", "shape": "oval", "parent": "water_cup", "pos": [0, -4, 0], "size": [18, 14, 16], "mat": "frost", "color": "#7cd1fa", "visible": false},
+      {"id": "coaster_l", "shape": "torus", "pos": [576, 440, 20], "size": [22, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "coaster_r", "shape": "torus", "pos": [698, 440, 20], "size": [22, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "guest_cup_a", "shape": "cyl", "pos": [452, 492, 36], "size": [23, 18, 40], "mat": "gummy", "color": "#ff8fa8", "shadow": true},
+      {"id": "guest_cup_b", "shape": "cyl", "pos": [824, 492, 36], "size": [23, 18, 40], "mat": "gummy", "color": "#64cbb8", "shadow": true},
+      {"id": "story_pic", "shape": "card", "pos": [818, 228, -18], "size": [120, 90], "tex": "illus", "card": 95, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 92,
+      "char": "汤",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点汤勺盛满热汤",
+      "verb": "tap",
+      "goal": {
+        "targets": ["soup_ladle"],
+        "taps_each": 2,
+        "hit_r": 90
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "soup_ladle", "by": [0, 0, 20], "dur": 0.22, "ease": "out"},
+        {"op": "burst", "target": "soup_ladle", "style": "steam"}
+      ],
+      "effects": [
+        {"op": "move", "target": "soup_ladle", "to": [464, 366, 42], "arc": 44, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "soup_ladle", "to": [0, 0, 48], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "soup_fill", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "soup_steam", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "anim", "target": "tea_pot", "loop": "bob", "amp": 3.5, "speed": 2.6},
+        {"op": "burst", "target": "soup_bowl", "style": "steam"}
+      ]
+    },
+    {
+      "card": 93,
+      "char": "茶",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转茶壶泡花茶",
+      "verb": "dial",
+      "goal": {
+        "node": "tea_pot",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": -54,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "flower_glass", "prop": "glow", "to": 0.9}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "tea_pot", "loop": "none"},
+        {"op": "rotate", "target": "tea_pot", "to": [0, 0, -54], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "tea_bloom", "pop": true, "dur": 0.35},
+        {"op": "tint", "target": "flower_glass", "color": "#ffe1a6", "glow": 0.55, "dur": 0.4},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "flower_glass", "style": "flower"}
+      ]
+    },
+    {
+      "card": 94,
+      "char": "水",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推近水杯接温水",
+      "verb": "slide",
+      "goal": {
+        "node": "water_cup",
+        "axis": "right",
+        "dist": 108,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [{"target": "water_kettle", "prop": "rotate", "to": [0, 0, -22]}]
+      },
+      "effects": [
+        {"op": "move", "target": "water_cup", "to": [852, 421, 34], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "water_fill", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "coaster_l", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "coaster_r", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "burst", "target": "water_cup", "style": "drop"}
+      ]
+    },
+    {
+      "card": 95,
+      "char": "杯",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把茶杯放上杯垫",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "guest_cup_a", "to": "coaster_l", "snap_r": 106, "drop_offset": [0, -18, 16]},
+          {"node": "guest_cup_b", "to": "coaster_r", "snap_r": 106, "drop_offset": [0, -18, 16]}
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "guest_cup_a", "to": [576, 422, 36], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "guest_cup_b", "to": [698, 422, 36], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "table_cloth", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "soup_steam", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "anim", "target": "tea_bloom", "loop": "pulse", "amp": 0.12, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

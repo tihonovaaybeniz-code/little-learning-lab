@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "area": 14,
+  "group": 136,
+  "title": "暖炉旁边",
+  "letters": "炉火烧炭",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#c7604c",
+    "secondary": "#8d664f",
+    "accent": "#ffc654",
+    "ground": "#ebd3b5",
+    "sky": "#f7e8d2"
+  },
+  "summary": "客厅暖炉前装好安全护栏、推远圆凳、拨响烧水钟并翻开木炭故事书。",
+  "stage": {
+    "nodes": [
+      {"id": "hearth_floor", "shape": "box", "pos": [640, 520, -48], "size": [640, 56, 76], "bevel": 10, "mat": "wood", "color": "#c99563", "shadow": true},
+      {"id": "hearth_stone", "shape": "box", "pos": [404, 488, -16], "size": [244, 16, 68], "bevel": 6, "mat": "gummy", "color": "#a89d95"},
+      {"id": "warm_rug", "shape": "oval", "pos": [675, 492, -26], "size": [172, 14, 12], "mat": "gummy", "color": "#e8b48e"},
+      {"id": "stove_body", "shape": "box", "pos": [342, 406, -10], "size": [132, 122, 52], "bevel": 14, "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "stove_leg_l", "shape": "cyl", "parent": "stove_body", "pos": [-46, 70, 6], "size": [11, 13, 26], "mat": "wood", "color": "#523d38"},
+      {"id": "stove_leg_r", "shape": "cyl", "parent": "stove_body", "pos": [46, 70, 6], "size": [11, 13, 26], "mat": "wood", "color": "#523d38"},
+      {"id": "stove_top", "shape": "box", "parent": "stove_body", "pos": [0, -64, 2], "size": [152, 18, 60], "bevel": 6, "mat": "wood", "color": "#5a4540"},
+      {"id": "stove_arch_base", "shape": "box", "parent": "stove_body", "pos": [0, 20, 26], "size": [72, 50, 8], "bevel": 3, "mat": "slot", "color": "#3b2320"},
+      {"id": "stove_arch_top", "shape": "oval", "parent": "stove_body", "pos": [0, -4, 26], "size": [36, 22, 6], "mat": "slot", "color": "#3b2320"},
+      {"id": "stove_glow", "shape": "cone", "parent": "stove_body", "pos": [0, 18, 33], "size": [22, 42], "mat": "glow", "color": "#ff9d3b"},
+      {"id": "stove_pipe_v", "shape": "cyl", "parent": "stove_body", "pos": [-42, -142, -8], "size": [16, 18, 148], "mat": "wood", "color": "#5d4945"},
+      {"id": "stove_pipe_elbow", "shape": "cyl", "parent": "stove_body", "pos": [-22, -208, -8], "size": [16, 16, 56], "rot": [0, 0, 90], "mat": "wood", "color": "#5d4945"},
+      {"id": "kettle", "shape": "group", "pos": [368, 310, 12]},
+      {"id": "kettle_pot", "shape": "oval", "parent": "kettle", "pos": [0, 4, 0], "size": [30, 21, 22], "mat": "gummy", "color": "#59aec2"},
+      {"id": "kettle_lid", "shape": "oval", "parent": "kettle", "pos": [0, -17, 0], "size": [15, 7, 14], "mat": "gold", "color": "$accent"},
+      {"id": "kettle_handle", "shape": "torus", "parent": "kettle", "pos": [-24, 0, 0], "size": [9, 15], "mat": "gold", "color": "$accent"},
+      {"id": "kettle_spout", "shape": "capsule", "parent": "kettle", "pos": [30, -4, 0], "size": [5.5, 22], "rot": [0, 0, 52], "mat": "gummy", "color": "#59aec2"},
+      {"id": "steam_1", "shape": "oval", "pos": [416, 266, 26], "size": [16, 14, 12], "mat": "gummy", "color": "#f6f9fc", "visible": false},
+      {"id": "steam_2", "shape": "oval", "pos": [444, 226, 28], "size": [22, 18, 14], "mat": "gummy", "color": "#f6f9fc", "visible": false},
+      {"id": "guard_slot", "shape": "box", "pos": [472, 478, 22], "size": [84, 12, 22], "bevel": 4, "mat": "gold", "color": "#e6b85c"},
+      {"id": "safety_guard", "shape": "group", "pos": [725, 456, 40], "shadow": true},
+      {"id": "guard_rail_top", "shape": "capsule", "parent": "safety_guard", "pos": [0, -24, 0], "size": [7, 96], "rot": [0, 0, 90], "mat": "wood", "color": "#e3b074"},
+      {"id": "guard_rail_bot", "shape": "capsule", "parent": "safety_guard", "pos": [0, 16, 0], "size": [7, 96], "rot": [0, 0, 90], "mat": "wood", "color": "#d69b5c"},
+      {"id": "guard_post_l", "shape": "cyl", "parent": "safety_guard", "pos": [-36, 0, 0], "size": [7, 7, 68], "mat": "wood", "color": "$secondary"},
+      {"id": "guard_post_r", "shape": "cyl", "parent": "safety_guard", "pos": [36, 0, 0], "size": [7, 7, 68], "mat": "wood", "color": "$secondary"},
+      {"id": "guard_badge", "shape": "heart", "parent": "safety_guard", "pos": [0, -4, 10], "size": [14], "mat": "gold", "color": "$accent"},
+      {"id": "cushion_stool", "shape": "group", "pos": [580, 464, 52], "shadow": true},
+      {"id": "stool_cushion", "shape": "oval", "parent": "cushion_stool", "pos": [0, -18, 0], "size": [42, 16, 20], "mat": "gummy", "color": "#f08e7c"},
+      {"id": "stool_leg_l", "shape": "cyl", "parent": "cushion_stool", "pos": [-20, 12, 0], "size": [8, 7, 46], "mat": "wood", "color": "#c78852"},
+      {"id": "stool_leg_r", "shape": "cyl", "parent": "cushion_stool", "pos": [20, 12, 0], "size": [8, 7, 46], "mat": "wood", "color": "#c78852"},
+      {"id": "side_table", "shape": "box", "pos": [885, 446, 8], "size": [166, 98, 52], "bevel": 10, "mat": "wood", "color": "#d69e68", "shadow": true},
+      {"id": "timer_face", "shape": "oval", "pos": [845, 372, 20], "size": [28, 28, 8], "mat": "gummy", "color": "#fff8eb"},
+      {"id": "timer_ring", "shape": "torus", "pos": [845, 372, 27], "size": [26, 33], "mat": "gold", "color": "$accent"},
+      {"id": "timer_dial", "shape": "group", "pos": [845, 372, 34], "rot": [0, 0, -60]},
+      {"id": "timer_hand", "shape": "capsule", "parent": "timer_dial", "pos": [0, -8, 2], "size": [4.5, 26], "mat": "gummy", "color": "#e65e54"},
+      {"id": "story_book", "shape": "box", "pos": [926, 371, 42], "size": [78, 52, 10], "bevel": 4, "mat": "gummy", "color": "#fff8ea", "visible": false},
+      {"id": "book_hinge", "shape": "group", "parent": "story_book", "pos": [-40, 0, 4]},
+      {"id": "book_cover", "shape": "box", "parent": "book_hinge", "pos": [40, 0, 5], "size": [82, 56, 8], "bevel": 3, "mat": "gummy", "color": "#4f86a8"},
+      {"id": "charcoal_a", "shape": "cyl", "pos": [900, 332, 62], "size": [12, 13, 32], "rot": [15, 0, 58], "mat": "wood", "color": "#4b3d39", "visible": false},
+      {"id": "charcoal_b", "shape": "cyl", "pos": [944, 336, 64], "size": [11, 12, 30], "rot": [10, 0, -45], "mat": "wood", "color": "#5d4c47", "visible": false},
+      {"id": "charcoal_pic", "shape": "card", "pos": [650, 236, 52], "size": [136, 102], "tex": "illus", "card": 547, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 544,
+      "char": "炉",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "装好小护栏",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "safety_guard", "to": "guard_slot", "snap_r": 100}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "safety_guard", "to": [472, 456, 38], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "guard_slot", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "stove_glow", "color": "#ffb759", "glow": 0.92, "dur": 0.4},
+        {"op": "burst", "target": "safety_guard", "style": "star"}
+      ]
+    },
+    {
+      "card": 545,
+      "char": "火",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "推远小圆凳",
+      "verb": "slide",
+      "goal": {
+        "node": "cushion_stool",
+        "axis": "right",
+        "dist": 145,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "timer_ring", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "cushion_stool", "to": [725, 464, 52], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "timer_dial", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "cushion_stool", "style": "spark"}
+      ]
+    },
+    {
+      "card": 546,
+      "char": "烧",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "拨响暖水钟",
+      "verb": "dial",
+      "goal": {
+        "node": "timer_dial",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "kettle", "prop": "rotate", "to": [0, 0, 8]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "timer_dial", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "kettle_lid", "loop": "bob", "amp": 4.5, "speed": 4.2},
+        {"op": "show", "target": "steam_1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "steam_2", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "anim", "target": "steam_2", "loop": "bob", "amp": 5.0, "speed": 2.0},
+        {"op": "show", "target": "story_book", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "burst", "target": "kettle", "style": "steam"}
+      ]
+    },
+    {
+      "card": 547,
+      "char": "炭",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "翻开木炭故事书",
+      "verb": "tap",
+      "goal": {
+        "targets": ["story_book"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "rotate", "target": "book_hinge", "to": [0, -135, 0], "dur": 0.45, "ease": "out"},
+        {"op": "show", "target": "charcoal_a", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "charcoal_b", "pop": true, "dur": 0.35, "delay": 0.18},
+        {"op": "show", "target": "charcoal_pic", "pop": true, "dur": 0.4, "delay": 0.22},
+        {"op": "burst", "target": "story_book", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "stove_glow", "loop": "pulse", "amp": 0.12, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "charcoal_pic", "style": "heart"}
+    ]
+  }
+}

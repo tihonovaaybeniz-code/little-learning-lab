@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 16,
+  "group": 150,
+  "title": "清晨歌会",
+  "letters": "唱歌首音",
+  "backdrop": "land16",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f46273",
+    "secondary": "#67cfb5",
+    "accent": "#ffe184",
+    "ground": "#d68f54",
+    "sky": "#fff1d8"
+  },
+  "summary": "清晨露天花拱歌会，装话筒、点音符、摇留声机并推门迎进门外声音。",
+  "stage": {
+    "nodes": [
+      {"id": "stage_base", "shape": "box", "pos": [430, 506, -12], "size": [326, 36, 120], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "arch_pillar_l", "shape": "capsule", "pos": [290, 392, -26], "size": [12, 198], "mat": "wood", "color": "#e5b07c"},
+      {"id": "arch_pillar_r", "shape": "capsule", "pos": [570, 392, -26], "size": [12, 198], "mat": "wood", "color": "#e5b07c"},
+      {"id": "arch_top", "shape": "box", "pos": [430, 294, -22], "size": [314, 24, 30], "bevel": 9, "mat": "gummy", "color": "$primary"},
+      {"id": "song_board", "shape": "box", "pos": [430, 226, -24], "size": [296, 116, 22], "bevel": 9, "mat": "wood", "color": "#c47d48"},
+      {"id": "board_face", "shape": "box", "pos": [430, 226, -12], "size": [270, 92, 10], "bevel": 4, "mat": "biscuit", "color": "#3d6b66"},
+      {"id": "staff_bar_1", "shape": "box", "pos": [430, 212, -5], "size": [244, 6, 6], "bevel": 2, "mat": "gold", "color": "#e8ca7e"},
+      {"id": "staff_bar_2", "shape": "box", "pos": [430, 240, -5], "size": [244, 6, 6], "bevel": 2, "mat": "gold", "color": "#e8ca7e"},
+      {"id": "stand_foot", "shape": "cyl", "pos": [468, 482, 16], "size": [36, 42, 16], "mat": "wood", "color": "#a86234"},
+      {"id": "stand_pole", "shape": "cyl", "pos": [468, 434, 16], "size": [8, 10, 88], "mat": "gold", "color": "#e6b85c"},
+      {"id": "mic_slot", "shape": "torus", "pos": [468, 384, 20], "size": [18, 28], "rot": [78, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "mic_toy", "shape": "group", "pos": [346, 454, 32], "shadow": true},
+      {"id": "mic_handle", "shape": "cyl", "parent": "mic_toy", "pos": [0, 14, 0], "size": [12, 14, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "mic_collar", "shape": "cyl", "parent": "mic_toy", "pos": [0, -9, 0], "size": [15, 13, 8], "mat": "gold", "color": "$accent"},
+      {"id": "mic_head", "shape": "oval", "parent": "mic_toy", "pos": [0, -24, 0], "size": [20, 21, 20], "mat": "gold", "color": "#ffdf78"},
+      {"id": "note_a", "shape": "group", "pos": [322, 226, 12], "visible": false},
+      {"id": "note_a_head", "shape": "oval", "parent": "note_a", "pos": [-7, 10, 0], "size": [15, 12, 10], "mat": "glow", "color": "$accent"},
+      {"id": "note_a_stem", "shape": "capsule", "parent": "note_a", "pos": [7, -6, 0], "size": [4, 36], "mat": "glow", "color": "$accent"},
+      {"id": "note_b", "shape": "group", "pos": [430, 214, 12], "visible": false},
+      {"id": "note_b_head", "shape": "oval", "parent": "note_b", "pos": [-7, 10, 0], "size": [15, 12, 10], "mat": "glow", "color": "#ff9eb2"},
+      {"id": "note_b_stem", "shape": "capsule", "parent": "note_b", "pos": [7, -6, 0], "size": [4, 36], "mat": "glow", "color": "#ff9eb2"},
+      {"id": "note_c", "shape": "group", "pos": [538, 226, 12], "visible": false},
+      {"id": "note_c_head", "shape": "oval", "parent": "note_c", "pos": [-7, 10, 0], "size": [15, 12, 10], "mat": "glow", "color": "#90f0d8"},
+      {"id": "note_c_stem", "shape": "capsule", "parent": "note_c", "pos": [7, -6, 0], "size": [4, 36], "mat": "glow", "color": "#90f0d8"},
+      {"id": "gramo_table", "shape": "cyl", "pos": [698, 498, -6], "size": [66, 74, 52], "mat": "wood", "color": "#b87442", "shadow": true},
+      {"id": "gramo_box", "shape": "box", "pos": [698, 444, 6], "size": [112, 60, 74], "bevel": 10, "mat": "gummy", "color": "#f28569"},
+      {"id": "gramo_disc", "shape": "cyl", "pos": [698, 408, 8], "size": [42, 44, 12], "mat": "slot", "color": "#3d3336"},
+      {"id": "gramo_neck", "shape": "capsule", "pos": [718, 396, 10], "size": [8, 52], "rot": [0, 0, -24], "mat": "gold", "color": "#dba344"},
+      {"id": "gramo_horn", "shape": "cone", "pos": [676, 358, 12], "size": [48, 88], "rot": [0, 0, 124], "mat": "gold", "color": "$accent"},
+      {"id": "gramo_crank", "shape": "group", "pos": [758, 444, 22], "rot": [0, 0, 18]},
+      {"id": "crank_arm", "shape": "capsule", "parent": "gramo_crank", "pos": [0, -18, 4], "size": [5.5, 42], "mat": "gold", "color": "#ffd25a"},
+      {"id": "crank_knob", "shape": "oval", "parent": "gramo_crank", "pos": [0, -38, 8], "size": [13, 13, 13], "mat": "gummy", "color": "$primary"},
+      {"id": "melody_star", "shape": "star", "pos": [626, 310, 22], "size": [26, 26, 12], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "garden_step", "shape": "box", "pos": [902, 514, -14], "size": [174, 20, 70], "bevel": 7, "mat": "wood", "color": "#c98752", "shadow": true},
+      {"id": "garden_frame", "shape": "box", "pos": [902, 398, -34], "size": [152, 220, 32], "bevel": 10, "mat": "wood", "color": "#a6673a"},
+      {"id": "garden_roof", "shape": "box", "pos": [902, 278, -24], "size": [178, 28, 46], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "garden_inside", "shape": "card", "pos": [902, 376, -12], "size": [120, 90], "tex": "illus", "card": 603, "visible": false},
+      {"id": "garden_door", "shape": "group", "pos": [902, 398, 20]},
+      {"id": "door_leaf", "shape": "box", "parent": "garden_door", "pos": [0, 0, 0], "size": [118, 198, 18], "bevel": 7, "mat": "gummy", "color": "$secondary"},
+      {"id": "door_knob", "shape": "oval", "parent": "garden_door", "pos": [-36, 10, 13], "size": [13, 13, 12], "mat": "gold", "color": "$accent"},
+      {"id": "sound_wave", "shape": "torus", "pos": [890, 320, 24], "size": [20, 30], "rot": [0, 0, 0], "mat": "glow", "color": "$secondary", "visible": false},
+      {"id": "echo_heart", "shape": "heart", "pos": [902, 456, 12], "size": [22], "mat": "glow", "color": "$primary", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 600,
+      "char": "唱",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把话筒放到架子上",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "mic_toy", "to": "mic_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "mic_toy", "to": [468, 384, 20], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "mic_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "note_a", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "note_b", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "show", "target": "note_c", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "mic_toy", "style": "star"}
+      ]
+    },
+    {
+      "card": 601,
+      "char": "歌",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点亮黑板上的小音符",
+      "verb": "tap",
+      "goal": {
+        "targets": ["note_a", "note_b", "note_c"],
+        "order": "seq",
+        "taps_each": 1,
+        "hit_r": 66
+      },
+      "each_effects": [
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "tap"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "note_a", "loop": "bob", "amp": 6.0, "speed": 3.2},
+        {"op": "anim", "target": "note_b", "loop": "bob", "amp": 7.0, "speed": 3.6},
+        {"op": "anim", "target": "note_c", "loop": "bob", "amp": 6.0, "speed": 3.0},
+        {"op": "scale", "target": "gramo_box", "to": [1.06, 1.06, 1.06], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "gramo_horn", "color": "#ffea94", "glow": 0.55, "dur": 0.35},
+        {"op": "burst", "target": "song_board", "style": "spark"}
+      ]
+    },
+    {
+      "card": 602,
+      "char": "首",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转动金摇把再来一首",
+      "verb": "dial",
+      "goal": {
+        "node": "gramo_crank",
+        "axis": "z",
+        "from_deg": 18,
+        "to_deg": 158,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "gramo_horn", "prop": "scale", "to": [1.14, 1.14, 1.14]},
+          {"target": "door_knob", "prop": "glow", "to": 0.85}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "gramo_crank", "to": [0, 0, 158], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "melody_star", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "melody_star", "loop": "bob", "amp": 8.0, "speed": 2.6},
+        {"op": "anim", "target": "gramo_horn", "loop": "pulse", "amp": 0.08, "speed": 2.8},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "gramo_horn", "style": "star"}
+      ]
+    },
+    {
+      "card": 603,
+      "char": "音",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开花园木门听声音",
+      "verb": "slide",
+      "goal": {
+        "node": "garden_door",
+        "axis": "right",
+        "dist": 112,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "arch_top", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "garden_door", "to": [1014, 398, 20], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "garden_door", "to": [0.38, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "garden_inside", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "sound_wave", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "move", "target": "sound_wave", "to": [776, 276, 24], "arc": 36, "dur": 0.55, "ease": "out"},
+        {"op": "show", "target": "echo_heart", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "burst", "target": "garden_inside", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sound_wave", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "echo_heart", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "mic_toy", "loop": "sway", "amp": 6.0, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "arch_top", "style": "flower"}
+    ]
+  }
+}

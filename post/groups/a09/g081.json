@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 81,
+  "title": "一起热身",
+  "letters": "伸腰举转",
+  "backdrop": "land09",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#ff7e6b",
+    "secondary": "#4fc4be",
+    "accent": "#ffd04d",
+    "ground": "#80c97a",
+    "sky": "#fff5dd"
+  },
+  "summary": "操场热身小木偶舞台：拉高双臂伸展、弯弯小腰、举起右手再转圈热身。",
+  "stage": {
+    "nodes": [
+      {"id": "lawn_mat", "shape": "box", "pos": [624, 492, -14], "size": [588, 32, 96], "bevel": 14, "mat": "leaf", "color": "$ground", "shadow": true},
+      {"id": "bar_frame", "shape": "group", "pos": [616, 316, 16], "shadow": true},
+      {"id": "frame_post_l", "shape": "cyl", "parent": "bar_frame", "pos": [-148, 0, 0], "size": [13, 15, 324], "mat": "wood", "color": "#d48b50"},
+      {"id": "frame_post_r", "shape": "cyl", "parent": "bar_frame", "pos": [148, 0, 0], "size": [13, 15, 324], "mat": "wood", "color": "#d48b50"},
+      {"id": "frame_beam", "shape": "capsule", "parent": "bar_frame", "pos": [0, -162, 0], "size": [14, 326], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "bar_ring_l", "shape": "torus", "parent": "bar_frame", "pos": [-64, -150, 18], "size": [9, 15], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bar_ring_r", "shape": "torus", "parent": "bar_frame", "pos": [64, -150, 18], "size": [9, 15], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bar_straps", "shape": "group", "pos": [616, 166, 34], "shadow": false},
+      {"id": "strap_l", "shape": "capsule", "parent": "bar_straps", "pos": [-64, 127, 0], "size": [4, 254], "mat": "biscuit", "color": "$sky"},
+      {"id": "strap_r", "shape": "capsule", "parent": "bar_straps", "pos": [64, 127, 0], "size": [4, 254], "mat": "biscuit", "color": "$sky"},
+      {"id": "arch_star", "shape": "star", "pos": [616, 134, 24], "size": [20, 20, 10], "mat": "gold", "color": "$accent", "visible": false, "shadow": false},
+      {"id": "turntable", "shape": "group", "pos": [616, 466, 16], "shadow": true},
+      {"id": "disc_base", "shape": "cyl", "parent": "turntable", "pos": [0, 4, 0], "size": [86, 94, 20], "mat": "wood", "color": "#e6b076"},
+      {"id": "disc_ring", "shape": "torus", "parent": "turntable", "pos": [0, -6, 0], "size": [78, 88], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "disc_arrow", "shape": "cone", "parent": "turntable", "pos": [0, 2, 86], "size": [14, 24], "rot": [88, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "shoe_l", "shape": "oval", "parent": "turntable", "pos": [-20, -15, 8], "size": [17, 10, 21], "mat": "gummy", "color": "$primary"},
+      {"id": "shoe_r", "shape": "oval", "parent": "turntable", "pos": [20, -15, 8], "size": [17, 10, 21], "mat": "gummy", "color": "$primary"},
+      {"id": "leg_l", "shape": "capsule", "parent": "turntable", "pos": [-20, -36, 0], "size": [11, 48], "mat": "gummy", "color": "$secondary"},
+      {"id": "leg_r", "shape": "capsule", "parent": "turntable", "pos": [20, -36, 0], "size": [11, 48], "mat": "gummy", "color": "$secondary"},
+      {"id": "shorts_hip", "shape": "oval", "parent": "turntable", "pos": [0, -58, 0], "size": [32, 16, 22], "mat": "gummy", "color": "$secondary"},
+      {"id": "waist_pivot", "shape": "group", "parent": "turntable", "pos": [0, -66, 0]},
+      {"id": "waist_belt", "shape": "torus", "parent": "waist_pivot", "pos": [0, -2, 0], "size": [26, 34], "rot": [76, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "torso", "shape": "oval", "parent": "waist_pivot", "pos": [0, -28, 0], "size": [32, 32, 26], "mat": "gummy", "color": "$primary"},
+      {"id": "chest_heart", "shape": "heart", "parent": "waist_pivot", "pos": [0, -30, 24], "size": [12], "mat": "biscuit", "color": "$sky"},
+      {"id": "neck_collar", "shape": "cyl", "parent": "waist_pivot", "pos": [0, -60, 0], "size": [11, 14, 14], "mat": "biscuit", "color": "#ffe4c4"},
+      {"id": "head_ball", "shape": "oval", "face": "smile", "parent": "waist_pivot", "pos": [0, -82, 2], "size": [26, 25, 25], "mat": "biscuit", "color": "#ffe4c4"},
+      {"id": "hair_cap", "shape": "oval", "parent": "waist_pivot", "pos": [0, -94, -4], "size": [27, 14, 24], "mat": "wood", "color": "#8f5434"},
+      {"id": "headband", "shape": "torus", "parent": "waist_pivot", "pos": [0, -95, 2], "size": [23, 29], "rot": [74, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "arm_l", "shape": "capsule", "parent": "waist_pivot", "pos": [-47, -14, 16], "size": [10, 76], "rot": [0, 0, 27], "mat": "gummy", "color": "#ff9b8a"},
+      {"id": "arm_r", "shape": "capsule", "parent": "waist_pivot", "pos": [47, -14, 16], "size": [10, 76], "rot": [0, 0, -27], "mat": "gummy", "color": "#ff9b8a"},
+      {"id": "stretch_bar", "shape": "group", "pos": [616, 420, 38], "shadow": false},
+      {"id": "bar_rod", "shape": "capsule", "parent": "stretch_bar", "pos": [0, 0, 0], "size": [6, 152], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "grip_l", "shape": "oval", "parent": "stretch_bar", "pos": [-64, 0, 2], "size": [14, 14, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "grip_r", "shape": "oval", "parent": "stretch_bar", "pos": [64, 0, 2], "size": [14, 14, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "raise_pom", "shape": "oval", "pos": [832, 446, 22], "size": [30, 30, 26], "mat": "gummy", "color": "#ff6f91", "visible": false, "shadow": true},
+      {"id": "pom_star", "shape": "star", "parent": "raise_pom", "pos": [0, 0, 24], "size": [16, 16, 8], "mat": "gold", "color": "$accent"},
+      {"id": "sky_ring", "shape": "torus", "pos": [832, 240, 38], "size": [28, 38], "rot": [0, 0, 0], "mat": "glow", "color": "#ffe375", "visible": false, "shadow": false},
+      {"id": "turn_d1", "shape": "star", "pos": [468, 476, 82], "size": [22, 22, 12], "mat": "glow", "color": "#7dd8e8", "visible": false, "shadow": false},
+      {"id": "turn_d2", "shape": "star", "pos": [616, 510, 82], "size": [22, 22, 12], "mat": "glow", "color": "#7dd8e8", "visible": false, "shadow": false},
+      {"id": "turn_d3", "shape": "star", "pos": [764, 476, 82], "size": [22, 22, 12], "mat": "glow", "color": "#7dd8e8", "visible": false, "shadow": false},
+      {"id": "story_pic", "shape": "card", "pos": [352, 236, 22], "size": [128, 96], "tex": "illus", "card": 327, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 324,
+      "char": "伸",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "向上拉直双臂",
+      "verb": "slide",
+      "goal": {
+        "node": "stretch_bar",
+        "axis": "up",
+        "dist": 136,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "arm_l", "prop": "move", "to": [-47, -82, 16]},
+          {"target": "arm_r", "prop": "move", "to": [47, -82, 16]},
+          {"target": "bar_straps", "prop": "scale", "to": [1.0, 0.465, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "arm_l", "to": [-47, -82, 16], "dur": 0.28, "ease": "out"},
+        {"op": "rotate", "target": "arm_l", "to": [0, 0, -27], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "arm_r", "to": [47, -82, 16], "dur": 0.28, "ease": "out"},
+        {"op": "rotate", "target": "arm_r", "to": [0, 0, 27], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "bar_straps", "to": [1.0, 0.465, 1.0], "dur": 0.25, "ease": "out"},
+        {"op": "show", "target": "arch_star", "pop": true, "dur": 0.34, "delay": 0.14},
+        {"op": "burst", "target": "arch_star", "style": "star", "delay": 0.14}
+      ]
+    },
+    {
+      "card": 325,
+      "char": "腰",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "慢慢弯弯小腰",
+      "verb": "dial",
+      "goal": {
+        "node": "waist_pivot",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 42,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "waist_belt", "prop": "glow", "to": 1.0}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "waist_pivot", "to": [0, 0, 42], "dur": 0.34, "ease": "bounce"},
+        {"op": "show", "target": "raise_pom", "pop": true, "dur": 0.32, "delay": 0.18},
+        {"op": "show", "target": "sky_ring", "pop": true, "dur": 0.32, "delay": 0.26},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "waist_belt", "style": "spark"}
+      ]
+    },
+    {
+      "card": 326,
+      "char": "举",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "高高举起右手",
+      "verb": "tap",
+      "goal": {
+        "targets": ["raise_pom", "sky_ring"],
+        "order": "seq",
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "burst", "target": "raise_pom", "style": "star"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "waist_pivot", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "raise_pom", "to": [832, 240, 38], "arc": 40, "dur": 0.44, "ease": "bounce"},
+        {"op": "move", "target": "arm_r", "to": [47, -82, 16], "dur": 0.34, "ease": "bounce"},
+        {"op": "move", "target": "arm_l", "to": [-47, -14, 16], "dur": 0.3, "ease": "out"},
+        {"op": "rotate", "target": "arm_l", "to": [0, 0, 27], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "turn_d1", "pop": true, "dur": 0.26, "delay": 0.2},
+        {"op": "show", "target": "turn_d2", "pop": true, "dur": 0.26, "delay": 0.28},
+        {"op": "show", "target": "turn_d3", "pop": true, "dur": 0.26, "delay": 0.36},
+        {"op": "burst", "target": "sky_ring", "style": "flower", "delay": 0.18}
+      ]
+    },
+    {
+      "card": 327,
+      "char": "转",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "绕圈快乐转身",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["turn_d1", "turn_d2", "turn_d3"],
+        "order": "seq",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe066"
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "turntable", "by": [0, 90, 0], "dur": 0.22, "ease": "out"},
+        {"op": "burst", "target": "disc_arrow", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "rotate", "target": "turntable", "to": [0, 360, 0], "dur": 0.65, "ease": "in_out"},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.28},
+        {"op": "anim", "target": "arch_star", "loop": "spin", "speed": 2.6},
+        {"op": "anim", "target": "raise_pom", "loop": "bob", "amp": 7.0, "speed": 3.0},
+        {"op": "burst", "target": "turntable", "style": "star", "delay": 0.24}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "waist_pivot", "loop": "sway", "amp": 5.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "flower"}
+    ]
+  }
+}

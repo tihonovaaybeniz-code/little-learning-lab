@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "area": 28,
+  "group": 275,
+  "title": "好朋友",
+  "letters": "珍惜谦谊",
+  "backdrop": "land28",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#e65252",
+    "secondary": "#45b89a",
+    "accent": "#ffcb47",
+    "ground": "#9e5834",
+    "sky": "#5cb86b"
+  },
+  "summary": "中式小院友爱茶席拧开礼盒珍藏暖玉、推让蜜桃并连亮友谊珠子。",
+  "stage": {
+    "nodes": [
+      {"id": "table_top", "shape": "box", "pos": [640, 488, -10], "size": [620, 32, 126], "bevel": 12, "mat": "biscuit", "color": "#f5ead6", "shadow": true},
+      {"id": "table_apron", "shape": "box", "pos": [640, 506, -12], "size": [576, 20, 108], "bevel": 6, "mat": "wood", "color": "#b46840"},
+      {"id": "table_leg_l", "shape": "box", "pos": [410, 542, -12], "size": [48, 64, 84], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_leg_r", "shape": "box", "pos": [870, 542, -12], "size": [48, 64, 84], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_l", "shape": "cyl", "pos": [378, 366, -50], "size": [8, 12, 214], "mat": "wood", "color": "$ground"},
+      {"id": "arm_l", "shape": "capsule", "pos": [392, 262, -46], "size": [6, 48], "rot": [0, 0, 90], "mat": "wood", "color": "#b46840"},
+      {"id": "blossom_l", "shape": "oval", "pos": [378, 256, -42], "size": [14, 14, 10], "mat": "gummy", "color": "#ff9eb5"},
+      {"id": "stand_r", "shape": "cyl", "pos": [902, 366, -50], "size": [8, 12, 214], "mat": "wood", "color": "$ground"},
+      {"id": "arm_r", "shape": "capsule", "pos": [888, 262, -46], "size": [6, 48], "rot": [0, 0, 90], "mat": "wood", "color": "#b46840"},
+      {"id": "blossom_r", "shape": "oval", "pos": [902, 256, -42], "size": [14, 14, 10], "mat": "gummy", "color": "#ff9eb5"},
+      {"id": "my_plate", "shape": "cyl", "pos": [384, 466, 12], "size": [52, 38, 12], "mat": "gummy", "color": "#7ec8c2", "shadow": true},
+      {"id": "friend_plate", "shape": "cyl", "pos": [504, 466, 12], "size": [52, 38, 12], "mat": "gummy", "color": "#8cd4b8", "shadow": true},
+      {"id": "big_peach", "shape": "group", "pos": [384, 434, 22], "shadow": true},
+      {"id": "peach_body", "shape": "oval", "parent": "big_peach", "pos": [0, 2, 0], "size": [30, 28, 26], "mat": "gummy", "color": "#ff9b9e"},
+      {"id": "peach_tip", "shape": "cone", "parent": "big_peach", "pos": [0, -22, 2], "size": [15, 18], "mat": "gummy", "color": "#ff6e82"},
+      {"id": "peach_leaf_l", "shape": "oval", "parent": "big_peach", "pos": [-20, 18, 10], "size": [16, 8, 5], "rot": [0, 0, 26], "mat": "leaf", "color": "$sky"},
+      {"id": "peach_leaf_r", "shape": "oval", "parent": "big_peach", "pos": [20, 18, 10], "size": [16, 8, 5], "rot": [0, 0, -26], "mat": "leaf", "color": "#6ec776"},
+      {"id": "keepsake_box", "shape": "group", "pos": [854, 444, 6], "shadow": true},
+      {"id": "keepsake_base", "shape": "box", "parent": "keepsake_box", "pos": [0, 8, 0], "size": [128, 44, 66], "bevel": 10, "mat": "wood", "color": "#9d4a36"},
+      {"id": "keepsake_velvet", "shape": "box", "parent": "keepsake_box", "pos": [0, -13, 0], "size": [110, 12, 54], "bevel": 4, "mat": "biscuit", "color": "#fbe0e2"},
+      {"id": "keepsake_ear_l", "shape": "torus", "parent": "keepsake_box", "pos": [-68, 8, 6], "size": [6, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "keepsake_ear_r", "shape": "torus", "parent": "keepsake_box", "pos": [68, 8, 6], "size": [6, 12], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "keepsake_slot", "shape": "torus", "parent": "keepsake_box", "pos": [0, -20, 10], "size": [10, 26], "rot": [75, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "keepsake_lid", "shape": "box", "parent": "keepsake_box", "pos": [0, -40, -32], "size": [128, 14, 64], "bevel": 5, "rot": [-68, 0, 0], "mat": "wood", "color": "#bd6046"},
+      {"id": "gift_box", "shape": "group", "pos": [648, 434, 18], "shadow": true},
+      {"id": "gift_body", "shape": "box", "parent": "gift_box", "pos": [0, 12, 0], "size": [126, 56, 76], "bevel": 12, "mat": "gummy", "color": "$primary"},
+      {"id": "gift_ribbon_v", "shape": "box", "parent": "gift_box", "pos": [0, 12, 2], "size": [22, 58, 78], "bevel": 4, "mat": "gold", "color": "#ffd66b"},
+      {"id": "gift_lid", "shape": "box", "parent": "gift_box", "pos": [0, -24, 0], "size": [134, 20, 82], "bevel": 7, "mat": "gummy", "color": "#f46d6d"},
+      {"id": "gift_clasp", "shape": "group", "parent": "gift_box", "pos": [0, -10, 44], "rot": [0, 0, 0]},
+      {"id": "clasp_plate", "shape": "cyl", "parent": "gift_clasp", "pos": [0, 0, -2], "size": [16, 16, 6], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "clasp_knob", "shape": "capsule", "parent": "gift_clasp", "pos": [0, 0, 3], "size": [5, 30], "rot": [0, 0, 90], "mat": "gold", "color": "#fff0a8"},
+      {"id": "jade_gift", "shape": "group", "pos": [648, 342, 48], "visible": false},
+      {"id": "jade_orb", "shape": "oval", "parent": "jade_gift", "pos": [0, 0, 0], "size": [24, 28, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "jade_rim", "shape": "torus", "parent": "jade_gift", "pos": [0, 0, 6], "size": [20, 27], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "jade_gem", "shape": "star", "parent": "jade_gift", "pos": [0, 0, 14], "size": [14, 14, 8], "mat": "glow", "color": "#fff2a6"},
+      {"id": "heart_left", "shape": "heart", "pos": [400, 284, -42], "size": [26], "mat": "gummy", "color": "#ff6680"},
+      {"id": "heart_right", "shape": "heart", "pos": [880, 284, -42], "size": [26], "mat": "gummy", "color": "#ff944d"},
+      {"id": "knot_b1", "shape": "oval", "pos": [520, 260, 28], "size": [17, 17, 14], "mat": "glow", "color": "#ffd98e", "visible": false},
+      {"id": "knot_b2", "shape": "oval", "pos": [640, 238, 28], "size": [17, 17, 14], "mat": "glow", "color": "#ffd98e", "visible": false},
+      {"id": "knot_b3", "shape": "oval", "pos": [760, 260, 28], "size": [17, 17, 14], "mat": "glow", "color": "#ffd98e", "visible": false},
+      {"id": "friend_card", "shape": "card", "pos": [640, 326, 66], "size": [132, 99], "tex": "illus", "card": 1103, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1100,
+      "char": "珍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拧开礼盒上的扣子",
+      "verb": "dial",
+      "goal": {
+        "node": "gift_clasp",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 90,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [{"target": "gift_lid", "prop": "rotate", "to": [-34, 0, 0]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "gift_clasp", "to": [0, 0, 90], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "gift_lid", "by": [0, -34, -36], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "gift_lid", "to": [-52, 0, 0], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "jade_gift", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "show", "target": "keepsake_slot", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "anim", "target": "jade_gift", "loop": "bob", "amp": 5.0, "speed": 2.4},
+        {"op": "burst", "target": "jade_gift", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1101,
+      "char": "惜",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "收好暖玉礼物",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "jade_gift", "to": "keepsake_slot", "snap_r": 106}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "anim", "target": "jade_gift", "loop": "none"},
+        {"op": "move", "target": "jade_gift", "to": [854, 422, 26], "arc": 48, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "keepsake_slot", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "keepsake_lid", "by": [0, 8, 2], "dur": 0.4, "ease": "out"},
+        {"op": "rotate", "target": "keepsake_lid", "to": [-40, 0, 0], "dur": 0.4, "ease": "out"},
+        {"op": "scale", "target": "big_peach", "to": [1.14, 1.14, 1.14], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "keepsake_box", "style": "star"}
+      ]
+    },
+    {
+      "card": 1102,
+      "char": "谦",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "把桃让给伙伴",
+      "verb": "slide",
+      "goal": {
+        "node": "big_peach",
+        "axis": "right",
+        "dist": 120,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [{"target": "friend_plate", "prop": "glow", "to": 0.7}]
+      },
+      "effects": [
+        {"op": "move", "target": "big_peach", "to": [504, 434, 22], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "knot_b1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "knot_b2", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "knot_b3", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "friend_plate", "style": "heart"}
+      ]
+    },
+    {
+      "card": 1103,
+      "char": "谊",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "连着划亮友谊珠子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["knot_b1", "knot_b2", "knot_b3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffdf66"
+      },
+      "effects": [
+        {"op": "move", "target": "heart_left", "to": [596, 224, 56], "arc": 24, "dur": 0.45, "ease": "bounce"},
+        {"op": "move", "target": "heart_right", "to": [684, 224, 56], "arc": 24, "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "friend_card", "pop": true, "dur": 0.45, "delay": 0.15},
+        {"op": "anim", "target": "heart_left", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+        {"op": "anim", "target": "heart_right", "loop": "pulse", "amp": 0.12, "speed": 2.6},
+        {"op": "burst", "target": "friend_card", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "blossom_l", "loop": "pulse", "amp": 0.12, "speed": 2.2},
+      {"op": "anim", "target": "blossom_r", "loop": "pulse", "amp": 0.12, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "heart_left", "style": "heart"},
+      {"op": "burst", "target": "heart_right", "style": "star"}
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 213,
+  "title": "上课啦",
+  "letters": "语数课堂",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#f26c5c",
+    "secondary": "#4cc4b4",
+    "accent": "#ffcb45",
+    "ground": "#cf894c",
+    "sky": "#f7e7c8"
+  },
+  "summary": "温暖讲台推开精装故事书，装进彩珠玩算盘游戏，摇响拱架铜铃并点亮欢笑课堂灯。",
+  "stage": {
+    "nodes": [
+      {"id": "board_frame", "shape": "box", "pos": [640, 212, -46], "size": [476, 152, 22], "bevel": 8, "mat": "wood", "color": "#c98349"},
+      {"id": "chalk_board", "shape": "box", "pos": [640, 212, -34], "size": [446, 124, 10], "bevel": 4, "mat": "leaf", "color": "#3f8c6c"},
+      {"id": "board_trim", "shape": "box", "pos": [640, 290, -24], "size": [484, 18, 30], "bevel": 6, "mat": "wood", "color": "#de9758"},
+      {"id": "podium_desk", "shape": "box", "pos": [640, 474, -22], "size": [604, 100, 74], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "podium_top", "shape": "box", "pos": [640, 422, -16], "size": [628, 22, 86], "bevel": 9, "mat": "wood", "color": "#e6a468"},
+      {"id": "podium_inlay", "shape": "box", "pos": [640, 478, 16], "size": [536, 62, 8], "bevel": 3, "mat": "biscuit", "color": "#fff5df"},
+      {"id": "book_base", "shape": "box", "pos": [396, 354, 18], "size": [128, 118, 22], "bevel": 8, "mat": "wood", "color": "#d98c50"},
+      {"id": "book_page", "shape": "box", "pos": [398, 354, 30], "size": [112, 104, 10], "bevel": 3, "mat": "biscuit", "color": "#fff8e6"},
+      {"id": "book_cover", "shape": "group", "pos": [388, 354, 52]},
+      {"id": "cover_plate", "shape": "box", "parent": "book_cover", "pos": [0, 0, 0], "size": [108, 114, 14], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "cover_spine", "shape": "capsule", "parent": "book_cover", "pos": [-50, 0, 4], "size": [8, 112], "mat": "gold", "color": "$accent"},
+      {"id": "cover_icon", "shape": "card", "parent": "book_cover", "pos": [4, 0, 10], "size": [48, 48], "tex": "icon", "card": 852},
+      {"id": "popup_story", "shape": "group", "pos": [396, 342, 44], "visible": false},
+      {"id": "story_tower", "shape": "cyl", "parent": "popup_story", "pos": [0, 12, 0], "size": [20, 22, 46], "mat": "biscuit", "color": "#ffe7b8"},
+      {"id": "story_roof", "shape": "cone", "parent": "popup_story", "pos": [0, -22, 0], "size": [28, 36], "mat": "gummy", "color": "#ff8c69"},
+      {"id": "story_cloud", "shape": "oval", "parent": "popup_story", "pos": [22, -34, 8], "size": [19, 12, 12], "mat": "biscuit", "color": "#fffdf5"},
+      {"id": "abacus_frame", "shape": "box", "pos": [646, 354, 12], "size": [188, 118, 26], "bevel": 10, "mat": "wood", "color": "#d18247"},
+      {"id": "abacus_inner", "shape": "box", "pos": [646, 354, 22], "size": [162, 92, 10], "bevel": 4, "mat": "biscuit", "color": "#fff3d6"},
+      {"id": "rod_left", "shape": "capsule", "pos": [600, 354, 30], "size": [5, 90], "mat": "gold", "color": "$accent"},
+      {"id": "rod_right", "shape": "capsule", "pos": [692, 354, 30], "size": [5, 90], "mat": "gold", "color": "$accent"},
+      {"id": "bead_base_1", "shape": "oval", "pos": [600, 382, 36], "size": [22, 15, 16], "mat": "gummy", "color": "#ff9e44"},
+      {"id": "bead_base_2", "shape": "oval", "pos": [692, 382, 36], "size": [22, 15, 16], "mat": "gummy", "color": "#57c785"},
+      {"id": "abacus_slot_1", "shape": "torus", "pos": [600, 336, 36], "size": [18, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "abacus_slot_2", "shape": "torus", "pos": [692, 336, 36], "size": [18, 26], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "bead_1", "shape": "oval", "pos": [542, 480, 62], "size": [28, 22, 22], "mat": "gummy", "color": "$primary", "visible": false, "shadow": true},
+      {"id": "bead_2", "shape": "oval", "pos": [750, 480, 62], "size": [28, 22, 22], "mat": "gummy", "color": "$secondary", "visible": false, "shadow": true},
+      {"id": "bell_base", "shape": "box", "pos": [862, 402, 14], "size": [122, 20, 44], "bevel": 7, "mat": "wood", "color": "#b86b3a"},
+      {"id": "bell_post_l", "shape": "cyl", "pos": [816, 348, 14], "size": [8, 10, 92], "mat": "wood", "color": "#cc7d48"},
+      {"id": "bell_post_r", "shape": "cyl", "pos": [908, 348, 14], "size": [8, 10, 92], "mat": "wood", "color": "#cc7d48"},
+      {"id": "bell_arch", "shape": "capsule", "pos": [862, 302, 14], "size": [9, 114], "rot": [0, 0, 90], "mat": "wood", "color": "#b86b3a"},
+      {"id": "class_bell", "shape": "group", "pos": [862, 310, 16], "rot": [0, 0, -24]},
+      {"id": "bell_dome", "shape": "cone", "parent": "class_bell", "pos": [0, 24, 0], "size": [30, 52], "mat": "gold", "color": "$accent"},
+      {"id": "bell_rim", "shape": "torus", "parent": "class_bell", "pos": [0, 48, 0], "size": [24, 32], "rot": [78, 0, 0], "mat": "gold", "color": "#f0ab35"},
+      {"id": "bell_clapper", "shape": "oval", "parent": "class_bell", "pos": [0, 54, 4], "size": [10, 10, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "bell_wave", "shape": "torus", "pos": [862, 340, 28], "size": [52, 62], "rot": [90, 0, 0], "mat": "glow", "color": "#ffe47a", "visible": false},
+      {"id": "laugh_lamp_1", "shape": "oval", "pos": [452, 478, 60], "size": [26, 26, 20], "mat": "frost", "color": "#8cc6f2", "visible": false},
+      {"id": "laugh_lamp_2", "shape": "oval", "pos": [640, 478, 60], "size": [26, 26, 20], "mat": "frost", "color": "#8cc6f2", "visible": false},
+      {"id": "laugh_lamp_3", "shape": "oval", "pos": [828, 478, 60], "size": [26, 26, 20], "mat": "frost", "color": "#8cc6f2", "visible": false},
+      {"id": "class_pic", "shape": "card", "pos": [640, 210, 36], "size": [132, 99], "tex": "illus", "card": 855, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 852,
+      "char": "语",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "推开语文立体故事书",
+      "verb": "slide",
+      "goal": {
+        "node": "book_cover",
+        "axis": "right",
+        "dist": 108,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "book_page", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "book_cover", "to": [496, 354, 52], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "popup_story", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "bead_1", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "bead_2", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "popup_story", "style": "star"}
+      ]
+    },
+    {
+      "card": 853,
+      "char": "数",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "装进算珠玩数学游戏",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bead_1", "to": "abacus_slot_1", "snap_r": 88},
+          {"node": "bead_2", "to": "abacus_slot_2", "snap_r": 88}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bead_1", "to": [600, 336, 42], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "bead_2", "to": [692, 336, 42], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "abacus_slot_1", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "abacus_slot_2", "pop": true, "dur": 0.2},
+        {"op": "rotate", "target": "class_bell", "to": [0, 0, -32], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "bell_dome", "color": "#ffdf66", "glow": 0.75, "dur": 0.35},
+        {"op": "burst", "target": "abacus_frame", "style": "spark"}
+      ]
+    },
+    {
+      "card": 854,
+      "char": "课",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "摇响铜铃准备上课",
+      "verb": "dial",
+      "goal": {
+        "node": "class_bell",
+        "axis": "z",
+        "from_deg": -32,
+        "to_deg": 36,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "bell_clapper", "prop": "scale", "to": [1.25, 1.25, 1.25]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "class_bell", "to": [0, 0, 36], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "class_bell", "loop": "sway", "amp": 16.0, "speed": 3.4},
+        {"op": "show", "target": "bell_wave", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "laugh_lamp_1", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "laugh_lamp_2", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "laugh_lamp_3", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "actor", "target": "right", "pose": "wave", "fx": "pop"},
+        {"op": "burst", "target": "class_bell", "style": "star"}
+      ]
+    },
+    {
+      "card": 855,
+      "char": "堂",
+      "voice": {"intro": "word_line", "hint": "line", "done": "complete"},
+      "cue": "点亮课堂里的三盏灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["laugh_lamp_1", "laugh_lamp_2", "laugh_lamp_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "burst", "target": "podium_desk", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "laugh_lamp_1", "color": "#ffe169", "glow": 1.0, "dur": 0.3},
+        {"op": "tint", "target": "laugh_lamp_2", "color": "#ffe169", "glow": 1.0, "dur": 0.3},
+        {"op": "tint", "target": "laugh_lamp_3", "color": "#ffe169", "glow": 1.0, "dur": 0.3},
+        {"op": "anim", "target": "laugh_lamp_1", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "anim", "target": "laugh_lamp_2", "loop": "bob", "amp": 6.0, "speed": 3.0},
+        {"op": "anim", "target": "laugh_lamp_3", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "show", "target": "class_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "class_pic", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "popup_story", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "anim", "target": "bell_wave", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "chalk_board", "style": "star"}
+    ]
+  }
+}

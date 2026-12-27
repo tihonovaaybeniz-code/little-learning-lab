@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 21,
+  "group": 204,
+  "title": "耳边故事",
+  "letters": "悄讲述言",
+  "backdrop": "land21",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f08d6c",
+    "secondary": "#8b7ec8",
+    "accent": "#ffd25a",
+    "ground": "#e8c298",
+    "sky": "#fff1d9"
+  },
+  "summary": "轻推小花猫挨近靠垫，拨亮台灯听讲故事，点话筒并划亮彩光气泡。",
+  "stage": {
+    "nodes": [
+      {"id": "carpet_pad", "shape": "box", "pos": [620, 492, -16], "size": [640, 24, 130], "bevel": 9, "mat": "biscuit", "color": "#f0c89e", "shadow": true},
+      {"id": "rug_inlay", "shape": "box", "pos": [620, 486, -10], "size": [580, 14, 102], "bevel": 5, "mat": "gummy", "color": "#fae6c8"},
+      {"id": "cushion_set", "shape": "group", "pos": [590, 444, 4], "shadow": true},
+      {"id": "cushion_pad", "shape": "box", "parent": "cushion_set", "pos": [0, 26, 0], "size": [168, 26, 98], "bevel": 10, "mat": "biscuit", "color": "#a494d8"},
+      {"id": "cushion_back", "shape": "oval", "parent": "cushion_set", "pos": [16, -6, -12], "size": [58, 40, 32], "mat": "gummy", "color": "$secondary"},
+      {"id": "cushion_bolster", "shape": "capsule", "parent": "cushion_set", "pos": [62, 12, 10], "size": [18, 66], "rot": [0, 0, 22], "mat": "gummy", "color": "#c2b4ea"},
+      {"id": "cushion_mini", "shape": "heart", "pos": [564, 458, 28], "size": [22], "mat": "gummy", "color": "#ff96ad"},
+      {"id": "kitty", "shape": "group", "pos": [344, 444, 34], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "kitty", "pos": [-12, 14, 0], "size": [34, 24, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_paw_f", "shape": "oval", "parent": "kitty", "pos": [14, 34, 10], "size": [12, 8, 12], "mat": "gummy", "color": "#fff2dc"},
+      {"id": "cat_paw_b", "shape": "oval", "parent": "kitty", "pos": [-26, 34, 8], "size": [13, 8, 12], "mat": "gummy", "color": "#fff2dc"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "kitty", "pos": [20, -10, 8], "size": [26, 23, 23], "mat": "gummy", "color": "#f7b382"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "kitty", "pos": [6, -34, 6], "size": [10, 20], "rot": [0, 0, -18], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "kitty", "pos": [32, -34, 6], "size": [10, 20], "rot": [0, 0, 18], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_ear_in_l", "shape": "cone", "parent": "kitty", "pos": [7, -32, 10], "size": [6, 12], "rot": [0, 0, -18], "mat": "gummy", "color": "#ffc2cf"},
+      {"id": "cat_ear_in_r", "shape": "cone", "parent": "kitty", "pos": [31, -32, 10], "size": [6, 12], "rot": [0, 0, 18], "mat": "gummy", "color": "#ffc2cf"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "kitty", "pos": [-48, -4, -4], "size": [7, 42], "rot": [0, 0, -32], "mat": "gummy", "color": "$primary"},
+      {"id": "tea_table", "shape": "group", "pos": [834, 444, -8], "shadow": true},
+      {"id": "tea_top", "shape": "cyl", "parent": "tea_table", "pos": [0, -34, 0], "size": [110, 110, 16], "mat": "wood", "color": "#e8b278"},
+      {"id": "tea_base", "shape": "cyl", "parent": "tea_table", "pos": [0, 4, 0], "size": [22, 34, 64], "mat": "wood", "color": "#c47f45"},
+      {"id": "tea_foot", "shape": "cyl", "parent": "tea_table", "pos": [0, 36, 0], "size": [54, 62, 14], "mat": "wood", "color": "#b5723c"},
+      {"id": "desk_book", "shape": "group", "pos": [812, 392, 12]},
+      {"id": "db_cover", "shape": "box", "parent": "desk_book", "pos": [0, 0, 0], "size": [78, 20, 56], "bevel": 5, "mat": "gummy", "color": "#5fa8d8"},
+      {"id": "db_pages", "shape": "box", "parent": "desk_book", "pos": [6, 0, 7], "size": [70, 12, 48], "bevel": 2, "mat": "gummy", "color": "#fff7e2"},
+      {"id": "db_star", "shape": "star", "parent": "desk_book", "pos": [-2, -11, 2], "size": [14, 14, 6], "rot": [75, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "story_lamp", "shape": "group", "pos": [894, 366, 18], "rot": [0, -60, 0]},
+      {"id": "lamp_foot", "shape": "cyl", "parent": "story_lamp", "pos": [0, 29, 0], "size": [22, 28, 14], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_neck", "shape": "cyl", "parent": "story_lamp", "pos": [0, 12, 0], "size": [7, 9, 24], "mat": "wood", "color": "#cf864c"},
+      {"id": "lamp_shade", "shape": "cyl", "parent": "story_lamp", "pos": [0, -14, 0], "size": [20, 36, 34], "mat": "gummy", "color": "#ffdfa0"},
+      {"id": "lamp_globe", "shape": "oval", "parent": "story_lamp", "pos": [0, 2, 0], "size": [15, 14, 15], "mat": "glow", "color": "#ffe594"},
+      {"id": "lamp_knob", "shape": "oval", "parent": "story_lamp", "pos": [26, 26, 8], "size": [9, 9, 9], "mat": "gummy", "color": "$primary"},
+      {"id": "wood_mic", "shape": "group", "pos": [738, 368, 36], "visible": false},
+      {"id": "mic_stand", "shape": "cyl", "parent": "wood_mic", "pos": [0, 22, 0], "size": [14, 20, 26], "mat": "wood", "color": "#c78349"},
+      {"id": "mic_head", "shape": "oval", "parent": "wood_mic", "pos": [0, -4, 4], "size": [18, 22, 18], "mat": "gold", "color": "$accent"},
+      {"id": "mic_ring", "shape": "torus", "parent": "wood_mic", "pos": [0, -4, 8], "size": [17, 23], "rot": [0, 0, 0], "mat": "gummy", "color": "$primary"},
+      {"id": "bub_1", "shape": "oval", "pos": [432, 264, 44], "size": [24, 24, 20], "mat": "frost", "color": "#ffd1dc", "visible": false},
+      {"id": "bub_2", "shape": "oval", "pos": [546, 204, 44], "size": [26, 26, 20], "mat": "frost", "color": "#ffe49e", "visible": false},
+      {"id": "bub_3", "shape": "oval", "pos": [676, 204, 44], "size": [26, 26, 20], "mat": "frost", "color": "#b8e7ff", "visible": false},
+      {"id": "bub_4", "shape": "star", "pos": [790, 262, 44], "size": [24, 24, 10], "mat": "glow", "color": "#ffd66b", "visible": false},
+      {"id": "voice_ribbon", "shape": "card", "pos": [612, 268, 52], "size": [140, 105], "tex": "illus", "card": 819, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 816,
+      "char": "悄",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻推小猫挨近靠垫",
+      "verb": "slide",
+      "goal": {
+        "node": "kitty",
+        "axis": "right",
+        "dist": 146,
+        "threshold": 0.52,
+        "hit_r": 88,
+        "follow": [{"target": "cushion_mini", "prop": "scale", "to": [1.18, 1.18, 1.18]}]
+      },
+      "effects": [
+        {"op": "move", "target": "kitty", "to": [490, 444, 34], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "kitty", "loop": "bob", "amp": 4.0, "speed": 1.6},
+        {"op": "scale", "target": "cushion_mini", "to": [1.18, 1.18, 1.18], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "kitty", "style": "heart"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 817,
+      "char": "讲",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "调亮暖灯开始讲故事",
+      "verb": "dial",
+      "goal": {
+        "node": "story_lamp",
+        "axis": "y",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [{"target": "lamp_globe", "prop": "glow", "to": 1.35}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "story_lamp", "to": [0, 60, 0], "dur": 0.35, "ease": "out"},
+        {"op": "tint", "target": "lamp_globe", "color": "#ffeb85", "glow": 1.35, "dur": 0.4},
+        {"op": "scale", "target": "desk_book", "to": [1.22, 1.15, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "wood_mic", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "story_lamp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 818,
+      "char": "述",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点木头话筒开口讲述",
+      "verb": "tap",
+      "goal": {
+        "targets": ["wood_mic"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "scale", "target": "wood_mic", "to": [1.15, 1.15, 1.15], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "wood_mic", "loop": "pulse", "amp": 0.1, "speed": 3.0},
+        {"op": "show", "target": "bub_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "bub_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "bub_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "bub_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "wood_mic", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 819,
+      "char": "言",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮飘着的彩色气泡",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bub_1", "bub_2", "bub_3", "bub_4"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe47a"
+      },
+      "effects": [
+        {"op": "show", "target": "voice_ribbon", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "voice_ribbon", "loop": "bob", "amp": 6.0, "speed": 2.0},
+        {"op": "anim", "target": "bub_2", "loop": "bob", "amp": 8.0, "speed": 2.4},
+        {"op": "anim", "target": "bub_4", "loop": "spin", "amp": 18.0, "speed": 2.8},
+        {"op": "burst", "target": "voice_ribbon", "style": "flower"},
+        {"op": "actor", "target": "right", "pose": "cheer", "fx": "pop"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_globe", "loop": "pulse", "amp": 0.14, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "voice_ribbon", "style": "star"}
+    ]
+  }
+}

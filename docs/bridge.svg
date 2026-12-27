@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="心愿桥">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#63c9e7"/><stop offset=".6" stop-color="#b6eada"/><stop offset="1" stop-color="#49b2cd"/></linearGradient>
+    <linearGradient id="wood" x2="0" y2="1"><stop stop-color="#ffeeb9"/><stop offset="1" stop-color="#f6ab52"/></linearGradient>
+    <clipPath id="curve"><rect x="7" y="7" width="242" height="242" rx="65"/></clipPath>
+  </defs>
+  <g clip-path="url(#curve)">
+    <path fill="url(#sky)" d="M0 0h256v256H0z"/>
+    <circle fill="#fff5b0" cx="198" cy="51" r="26"/>
+    <path fill="#fffcf0" d="M-3 84a24 24 0 0 1 31-25 29 29 0 0 1 57 6 17 17 0 0 1 15 19z"/>
+    <path fill="#74c58f" d="M0 103q58-39 99 17l35 42 47-43q32-38 75-8v60H0z"/>
+    <path fill="#42b4c6" d="M0 165h256v91H0z"/>
+    <g stroke="#b46a39" stroke-width="8" fill="url(#wood)" stroke-linejoin="round">
+      <path d="M-6 158Q119 79 263 158v50Q126 135-6 208z"/>
+      <path d="M82 127l7 46m84-46-7 46"/>
+    </g>
+    <g transform="translate(76 43) rotate(-8 54 38)" stroke-linejoin="round" stroke-width="6">
+      <rect width="108" height="76" rx="14" fill="#fff7dc" stroke="#ed9756"/>
+      <path d="M3 9l52 37 49-37" fill="#ffeabe" stroke="#efac6f"/>
+      <path d="M54 59C17 35 47 20 54 35c10-15 39-1 0 24" fill="#fc625c"/>
+    </g>
+    <path fill="none" stroke-linecap="round" stroke-width="8" stroke="#acf5e8" d="M52 213h39m25 14h24m19-26h47"/>
+  </g>
+  <rect x="7" y="7" width="242" height="242" rx="65" stroke="#fff5cd" stroke-width="9" fill="none"/>
+</svg>

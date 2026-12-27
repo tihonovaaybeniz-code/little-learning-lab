@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 110,
+  "title": "海滩早安",
+  "letters": "阳晒泳滩",
+  "backdrop": "land12",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#ff745c",
+    "secondary": "#46c4b8",
+    "accent": "#ffdc52",
+    "ground": "#ebc98e",
+    "sky": "#ffe9c6"
+  },
+  "summary": "清晨海湾转亮立架暖阳、抹匀防晒霜、收好小泳衣进沙滩袋并撑开双色大彩伞。",
+  "stage": {
+    "nodes": [
+      {"id": "sand_base", "shape": "box", "pos": [640, 488, -34], "size": [636, 40, 114], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "wood_walk", "shape": "box", "pos": [442, 464, -14], "size": [266, 22, 86], "bevel": 8, "mat": "wood", "color": "#d9965a", "shadow": true},
+      {"id": "sun_post", "shape": "cyl", "pos": [356, 376, -8], "size": [9, 12, 188], "mat": "wood", "color": "#c9854a", "shadow": true},
+      {"id": "sun_cloud", "shape": "oval", "parent": "sun_post", "pos": [26, -72, 12], "size": [28, 17, 16], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "sun_pivot", "shape": "group", "pos": [356, 250, 20], "rot": [0, 0, -55]},
+      {"id": "sun_rays_a", "shape": "star", "parent": "sun_pivot", "pos": [0, 0, -6], "size": [48, 48, 12], "mat": "gummy", "color": "#ffbc38"},
+      {"id": "sun_rays_b", "shape": "star", "parent": "sun_pivot", "pos": [0, 0, -2], "size": [44, 44, 12], "rot": [0, 0, 36], "mat": "gummy", "color": "#ffe158"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_pivot", "pos": [0, 0, 6], "size": [27, 27, 18], "mat": "glow", "color": "#ffef96"},
+      {"id": "sun_beam_cone", "shape": "cone", "pos": [468, 306, -18], "size": [84, 168], "rot": [0, 0, -38], "mat": "glow", "color": "#ffe892", "visible": false},
+      {"id": "lotion_bottle", "shape": "group", "pos": [336, 422, 26], "shadow": true},
+      {"id": "bottle_body", "shape": "cyl", "parent": "lotion_bottle", "pos": [0, 4, 0], "size": [22, 26, 58], "mat": "gummy", "color": "#fff5d8"},
+      {"id": "bottle_cap", "shape": "cyl", "parent": "lotion_bottle", "pos": [0, -32, 0], "size": [14, 16, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "bottle_badge", "shape": "oval", "parent": "lotion_bottle", "pos": [0, 4, 24], "size": [11, 11, 5], "mat": "gummy", "color": "$accent"},
+      {"id": "sun_hat", "shape": "group", "pos": [488, 434, 26], "shadow": true},
+      {"id": "hat_brim", "shape": "cyl", "parent": "sun_hat", "pos": [0, 14, 0], "size": [68, 72, 12], "mat": "gummy", "color": "#f8da8c"},
+      {"id": "hat_crown", "shape": "oval", "parent": "sun_hat", "pos": [0, -6, 0], "size": [38, 28, 38], "mat": "gummy", "color": "#fbe4a4"},
+      {"id": "hat_ribbon", "shape": "cyl", "parent": "sun_hat", "pos": [0, 5, 0], "size": [39, 41, 10], "mat": "gummy", "color": "$primary"},
+      {"id": "hat_shield", "shape": "torus", "parent": "sun_hat", "pos": [0, 14, 4], "size": [70, 78], "rot": [80, 0, 0], "mat": "glow", "color": "#ffe47a", "visible": false},
+      {"id": "cream_dot1", "shape": "oval", "pos": [410, 380, 46], "size": [17, 15, 14], "mat": "gummy", "color": "#fffaf0", "visible": false},
+      {"id": "cream_dot2", "shape": "oval", "pos": [492, 356, 48], "size": [18, 16, 14], "mat": "gummy", "color": "#fffaf0", "visible": false},
+      {"id": "cream_dot3", "shape": "oval", "pos": [574, 382, 46], "size": [17, 15, 14], "mat": "gummy", "color": "#fffaf0", "visible": false},
+      {"id": "rack_base", "shape": "cyl", "pos": [660, 464, 4], "size": [28, 34, 16], "mat": "wood", "color": "#c9854a"},
+      {"id": "rack_post", "shape": "cyl", "pos": [660, 376, 4], "size": [8, 10, 184], "mat": "wood", "color": "#c88348"},
+      {"id": "rack_bar", "shape": "capsule", "pos": [660, 286, 6], "size": [6, 98], "rot": [0, 0, 90], "mat": "wood", "color": "#dfa164"},
+      {"id": "swim_suit", "shape": "group", "pos": [660, 330, 26], "shadow": true},
+      {"id": "suit_body", "shape": "box", "parent": "swim_suit", "pos": [0, -2, 0], "size": [48, 42, 16], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "suit_skirt", "shape": "cyl", "parent": "swim_suit", "pos": [0, 24, 0], "size": [25, 36, 20], "scale": [1.0, 1.0, 0.48], "mat": "gummy", "color": "#ff8d7a"},
+      {"id": "suit_strap_l", "shape": "capsule", "parent": "swim_suit", "pos": [-14, -30, 0], "size": [5, 24], "mat": "gummy", "color": "#ffa48e"},
+      {"id": "suit_strap_r", "shape": "capsule", "parent": "swim_suit", "pos": [14, -30, 0], "size": [5, 24], "mat": "gummy", "color": "#ffa48e"},
+      {"id": "suit_heart", "shape": "heart", "parent": "swim_suit", "pos": [0, -2, 11], "size": [13], "mat": "gold", "color": "$accent"},
+      {"id": "beach_bag", "shape": "group", "pos": [782, 438, 28], "shadow": true},
+      {"id": "bag_body", "shape": "box", "parent": "beach_bag", "pos": [0, 4, 0], "size": [88, 58, 44], "bevel": 12, "mat": "gummy", "color": "$secondary"},
+      {"id": "bag_handle", "shape": "torus", "parent": "beach_bag", "pos": [0, -28, 0], "size": [18, 26], "rot": [0, 0, 0], "mat": "wood", "color": "#d89250"},
+      {"id": "bag_slot", "shape": "torus", "pos": [782, 398, 34], "size": [28, 38], "rot": [80, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "umbrella_rig", "shape": "group", "pos": [914, 376, 22], "shadow": true},
+      {"id": "umb_base", "shape": "cyl", "parent": "umbrella_rig", "pos": [0, 88, 0], "size": [28, 34, 16], "mat": "wood", "color": "#d48f52"},
+      {"id": "umb_pole", "shape": "capsule", "parent": "umbrella_rig", "pos": [0, 22, 0], "size": [7, 136], "mat": "wood", "color": "#c68046"},
+      {"id": "umb_canopy", "shape": "group", "parent": "umbrella_rig", "pos": [0, -48, 0], "scale": [0.7, 1.0, 0.7]},
+      {"id": "umb_top", "shape": "cone", "parent": "umb_canopy", "pos": [0, -10, 0], "size": [76, 46], "mat": "gummy", "color": "#ff655c"},
+      {"id": "umb_skirt", "shape": "cyl", "parent": "umb_canopy", "pos": [0, 14, 0], "size": [76, 80, 12], "mat": "gummy", "color": "#fff5dc"},
+      {"id": "beach_mat", "shape": "box", "pos": [906, 462, 32], "size": [138, 12, 68], "bevel": 5, "mat": "gummy", "color": "#64d6c4", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [592, 214, -18], "size": [120, 90], "tex": "illus", "card": 443, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 440,
+      "char": "阳",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转出清晨的小太阳",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_pivot",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 65,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "sun_core", "prop": "glow", "to": 1.25},
+          {"target": "sun_rays_b", "prop": "scale", "to": [1.14, 1.14, 1.14]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_pivot", "to": [0, 0, 65], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "sun_pivot", "to": [1.14, 1.14, 1.14], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "sun_beam_cone", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "cream_dot1", "pop": true, "dur": 0.25, "delay": 0.1},
+        {"op": "show", "target": "cream_dot2", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "show", "target": "cream_dot3", "pop": true, "dur": 0.25, "delay": 0.26},
+        {"op": "burst", "target": "sun_pivot", "style": "star"}
+      ]
+    },
+    {
+      "card": 441,
+      "char": "晒",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "轻轻抹匀防晒霜",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["cream_dot1", "cream_dot2", "cream_dot3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "scale", "target": "sun_hat", "to": [1.1, 1.1, 1.1], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "hat_shield", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "bag_slot", "pop": true, "dur": 0.3, "delay": 0.12},
+        {"op": "rotate", "target": "lotion_bottle", "to": [0, 0, 14], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "hat_ribbon", "color": "#ff9048", "glow": 0.5, "dur": 0.35},
+        {"op": "burst", "target": "sun_hat", "style": "spark"}
+      ]
+    },
+    {
+      "card": 442,
+      "char": "泳",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "收好泳衣带去玩水",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "swim_suit", "to": "bag_slot", "snap_r": 105}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "swim_suit", "to": [782, 412, 32], "arc": 38, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "swim_suit", "to": [0.72, 0.72, 0.72], "dur": 0.3},
+        {"op": "hide", "target": "bag_slot", "pop": true, "dur": 0.25},
+        {"op": "scale", "target": "beach_bag", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "umbrella_rig", "to": [1.05, 1.05, 1.05], "dur": 0.3, "ease": "out"},
+        {"op": "burst", "target": "beach_bag", "style": "heart"}
+      ]
+    },
+    {
+      "card": 443,
+      "char": "滩",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "撑开沙滩上的彩伞",
+      "verb": "tap",
+      "goal": {
+        "targets": ["umbrella_rig"],
+        "hit_r": 94
+      },
+      "effects": [
+        {"op": "scale", "target": "umb_canopy", "to": [1.14, 0.92, 1.14], "dur": 0.4, "ease": "bounce"},
+        {"op": "show", "target": "beach_mat", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "anim", "target": "sun_pivot", "loop": "spin", "amp": 8.0, "speed": 1.2},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+        {"op": "burst", "target": "umbrella_rig", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "umbrella_rig", "loop": "sway", "amp": 4.5, "speed": 1.8},
+      {"op": "anim", "target": "beach_bag", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "burst", "target": "story_card", "style": "star"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

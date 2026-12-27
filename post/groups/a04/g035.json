@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 35,
+  "title": "积木变房",
+  "letters": "方圆尖平",
+  "backdrop": "land04",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#f59649",
+    "secondary": "#ea5960",
+    "accent": "#ffd24c",
+    "ground": "#cc8c54",
+    "sky": "#6ec8ed"
+  },
+  "summary": "玩具工坊大实木台选厚实方形积木建房、嵌圆窗、转正尖屋顶并铺平木地板。",
+  "stage": {
+    "nodes": [
+      {"id": "bench_top", "shape": "box", "pos": [640, 486, 16], "size": [632, 42, 180], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "bench_trim", "shape": "box", "pos": [640, 470, 100], "size": [628, 12, 16], "bevel": 4, "mat": "wood", "color": "#e8b682"},
+      {"id": "bench_leg_l", "shape": "cyl", "pos": [368, 526, 12], "size": [19, 22, 44], "mat": "wood", "color": "#a66536", "shadow": true},
+      {"id": "bench_leg_r", "shape": "cyl", "pos": [912, 526, 12], "size": [19, 22, 44], "mat": "wood", "color": "#a66536", "shadow": true},
+      {"id": "house_plinth", "shape": "box", "pos": [640, 450, -18], "size": [258, 30, 100], "bevel": 9, "mat": "wood", "color": "#b06d3c", "shadow": true},
+      {"id": "pine_left", "shape": "group", "pos": [492, 376, -32], "shadow": true},
+      {"id": "pine_trunk", "shape": "cyl", "parent": "pine_left", "pos": [0, 66, 0], "size": [12, 15, 46], "mat": "wood", "color": "#9c5e33"},
+      {"id": "pine_bot", "shape": "cone", "parent": "pine_left", "pos": [0, 18, 0], "size": [44, 72], "mat": "leaf", "color": "#4eb862"},
+      {"id": "pine_top", "shape": "cone", "parent": "pine_left", "pos": [0, -24, 0], "size": [32, 60], "mat": "leaf", "color": "#6cd176"},
+      {"id": "tree_right", "shape": "group", "pos": [788, 388, -32], "shadow": true},
+      {"id": "tree_trunk", "shape": "cyl", "parent": "tree_right", "pos": [0, 56, 0], "size": [11, 14, 44], "mat": "wood", "color": "#9c5e33"},
+      {"id": "tree_crown_b", "shape": "oval", "parent": "tree_right", "pos": [0, 14, 0], "size": [36, 32, 32], "mat": "leaf", "color": "#58bf69"},
+      {"id": "tree_crown_t", "shape": "oval", "parent": "tree_right", "pos": [0, -18, 4], "size": [26, 24, 24], "mat": "leaf", "color": "#78d87e"},
+      {"id": "block_square", "shape": "group", "pos": [376, 392, 44], "shadow": true},
+      {"id": "sq_body", "shape": "box", "parent": "block_square", "pos": [0, 0, 0], "size": [144, 140, 80], "bevel": 10, "mat": "gummy", "color": "$primary"},
+      {"id": "sq_cornice", "shape": "box", "parent": "block_square", "pos": [0, -70, 0], "size": [152, 14, 86], "bevel": 4, "mat": "wood", "color": "#ffe19e"},
+      {"id": "sq_door_frame", "shape": "box", "parent": "block_square", "pos": [0, 41, 38], "size": [48, 56, 10], "bevel": 4, "mat": "wood", "color": "#f5d3a4"},
+      {"id": "sq_door", "shape": "box", "parent": "block_square", "pos": [0, 43, 42], "size": [38, 48, 8], "bevel": 3, "mat": "wood", "color": "#a65b2e"},
+      {"id": "sq_knob", "shape": "oval", "parent": "block_square", "pos": [12, 45, 48], "size": [5, 5, 4], "mat": "gold", "color": "#ffe680"},
+      {"id": "block_round", "shape": "group", "pos": [640, 416, 60], "shadow": true},
+      {"id": "rnd_rim", "shape": "cyl", "parent": "block_round", "pos": [0, 0, 0], "size": [44, 44, 26], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "rnd_bezel", "shape": "torus", "parent": "block_round", "pos": [0, 0, 12], "size": [31, 39], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "rnd_glass", "shape": "cyl", "parent": "block_round", "pos": [0, 0, 4], "size": [31, 31, 22], "rot": [90, 0, 0], "mat": "frost", "color": "$sky"},
+      {"id": "rnd_bar_h", "shape": "capsule", "parent": "block_round", "pos": [0, 0, 16], "size": [4, 58], "rot": [0, 0, 90], "mat": "wood", "color": "#fff3d4"},
+      {"id": "rnd_bar_v", "shape": "capsule", "parent": "block_round", "pos": [0, 0, 16], "size": [4, 58], "mat": "wood", "color": "#fff3d4"},
+      {"id": "decoy_point", "shape": "group", "pos": [898, 400, 44], "shadow": true},
+      {"id": "decoy_cone", "shape": "cone", "parent": "decoy_point", "pos": [0, -6, 0], "size": [50, 108], "mat": "gummy", "color": "#43bfa2"},
+      {"id": "decoy_base", "shape": "cyl", "parent": "decoy_point", "pos": [0, 55, 0], "size": [52, 54, 18], "mat": "wood", "color": "#d89b62"},
+      {"id": "decoy_finial", "shape": "oval", "parent": "decoy_point", "pos": [0, -62, 0], "size": [10, 10, 10], "mat": "gold", "color": "$accent"},
+      {"id": "round_slot", "shape": "torus", "pos": [640, 311, 36], "size": [35, 46], "rot": [0, 0, 0], "mat": "gold", "color": "#ffca3a", "visible": false},
+      {"id": "roof_rig", "shape": "group", "pos": [640, 206, -14], "rot": [0, 0, 52], "visible": false},
+      {"id": "roof_cone", "shape": "cone", "parent": "roof_rig", "pos": [0, -4, 0], "size": [132, 114], "mat": "gummy", "color": "$secondary"},
+      {"id": "roof_eave", "shape": "cyl", "parent": "roof_rig", "pos": [0, 52, 0], "size": [136, 140, 16], "mat": "wood", "color": "#ffe29e"},
+      {"id": "roof_chimney", "shape": "box", "parent": "roof_rig", "pos": [54, -12, -8], "size": [28, 54, 28], "bevel": 5, "mat": "biscuit", "color": "#f7e4c8"},
+      {"id": "roof_star", "shape": "star", "parent": "roof_rig", "pos": [0, -66, 10], "size": [19, 19, 11], "mat": "gold", "color": "#ffd64f"},
+      {"id": "chimney_puff", "shape": "oval", "pos": [694, 160, -14], "size": [24, 18, 18], "mat": "gummy", "color": "#ffffff", "visible": false},
+      {"id": "tile_1", "shape": "box", "pos": [446, 456, 68], "size": [182, 24, 52], "bevel": 6, "rot": [0, 0, -14], "mat": "wood", "color": "#d99252", "visible": false, "shadow": true},
+      {"id": "tile_2", "shape": "box", "pos": [640, 444, 68], "size": [182, 24, 52], "bevel": 6, "rot": [0, 0, 12], "mat": "wood", "color": "#e8a866", "visible": false, "shadow": true},
+      {"id": "tile_3", "shape": "box", "pos": [834, 456, 68], "size": [182, 24, 52], "bevel": 6, "rot": [0, 0, -13], "mat": "wood", "color": "#d99252", "visible": false, "shadow": true},
+      {"id": "heart_badge", "shape": "heart", "pos": [640, 402, 44], "size": [14], "mat": "gummy", "color": "#ff5c7c", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [372, 220, 18], "size": [136, 102], "tex": "illus", "card": 142, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 140,
+      "char": "方",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "轻点方形积木",
+      "verb": "tap",
+      "goal": {
+        "targets": ["block_square"],
+        "decoys": ["block_round", "decoy_point"],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "block_square", "to": [640, 351, -14], "arc": 66, "dur": 0.4, "ease": "bounce"},
+        {"op": "scale", "target": "block_square", "to": [1.26, 1.2, 1.15], "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "decoy_point", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "block_round", "to": [384, 416, 64], "arc": 36, "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "round_slot", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "burst", "target": "block_square", "style": "star"}
+      ]
+    },
+    {
+      "card": 141,
+      "char": "圆",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "装上圆形窗户积木",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "block_round", "to": "round_slot", "snap_r": 106, "drop_offset": [0, 0, 4]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "block_round", "to": [640, 311, 38], "arc": 42, "dur": 0.32, "ease": "bounce"},
+        {"op": "scale", "target": "block_round", "to": [0.92, 0.92, 0.92], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "round_slot", "color": "#ffe470", "glow": 0.9, "dur": 0.35},
+        {"op": "show", "target": "roof_rig", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "round_slot", "style": "spark"}
+      ]
+    },
+    {
+      "card": 142,
+      "char": "尖",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转正尖尖的房顶",
+      "verb": "dial",
+      "goal": {
+        "node": "roof_rig",
+        "axis": "z",
+        "from_deg": 52,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "round_slot", "prop": "glow", "to": 1.3},
+          {"target": "roof_star", "prop": "scale", "to": [1.28, 1.28, 1.28]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "roof_rig", "to": [0, 0, 0], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "roof_rig", "to": [640, 214, -14], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "roof_star", "to": [1.28, 1.28, 1.28], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "chimney_puff", "pop": true, "dur": 0.3, "delay": 0.16},
+        {"op": "show", "target": "tile_1", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "tile_2", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "tile_3", "pop": true, "dur": 0.28, "delay": 0.28},
+        {"op": "burst", "target": "roof_rig", "style": "star"}
+      ]
+    },
+    {
+      "card": 143,
+      "char": "平",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划，铺平门前的地板",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["tile_1", "tile_2", "tile_3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "rotate", "target": "tile_1", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "tile_1", "to": [1.0, 1.0, 1.0], "dur": 0.28},
+        {"op": "rotate", "target": "tile_2", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "move", "target": "tile_2", "to": [640, 456, 68], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "tile_2", "to": [1.0, 1.0, 1.0], "dur": 0.28},
+        {"op": "rotate", "target": "tile_3", "to": [0, 0, 0], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "tile_3", "to": [1.0, 1.0, 1.0], "dur": 0.28},
+        {"op": "show", "target": "heart_badge", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "tile_2", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "chimney_puff", "loop": "bob", "amp": 6.0, "speed": 2.0},
+      {"op": "anim", "target": "roof_star", "loop": "spin", "amp": 10.0, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

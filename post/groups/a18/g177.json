@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 18,
+  "group": 177,
+  "title": "棋盘游戏",
+  "letters": "棋猜赢戏",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26b5b",
+    "secondary": "#4ab8a8",
+    "accent": "#ffc63e",
+    "ground": "#c98146",
+    "sky": "#faf0d7"
+  },
+  "summary": "暖木立体跳棋桌：把小熊棋子放起位、猜选连接棋格、冲线升奖杯并转趣味轮盘。",
+  "stage": {
+    "nodes": [
+      {"id": "board_base", "shape": "box", "pos": [625, 366, -26], "size": [472, 282, 34], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "board_inner", "shape": "box", "pos": [625, 366, -6], "size": [436, 246, 12], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "path_seg_1", "shape": "box", "pos": [532, 434, 2], "size": [112, 18, 6], "bevel": 2, "mat": "wood", "color": "#e2b06e"},
+      {"id": "path_seg_2", "shape": "box", "pos": [685, 434, 2], "size": [132, 18, 6], "bevel": 2, "mat": "wood", "color": "#e2b06e"},
+      {"id": "path_branch", "shape": "box", "pos": [602, 369, 2], "size": [18, 100, 6], "bevel": 2, "mat": "wood", "color": "#e2b06e"},
+      {"id": "path_deco", "shape": "box", "pos": [532, 304, 2], "size": [112, 18, 6], "bevel": 2, "mat": "wood", "color": "#e2b06e"},
+      {"id": "cell_start", "shape": "cyl", "pos": [462, 434, 6], "size": [32, 34, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#4cc2ae"},
+      {"id": "cell_guess", "shape": "cyl", "pos": [602, 434, 6], "size": [34, 36, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#ff9652"},
+      {"id": "cell_side", "shape": "cyl", "pos": [602, 304, 6], "size": [32, 34, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#6fa8e8"},
+      {"id": "cell_deco", "shape": "cyl", "pos": [462, 304, 6], "size": [28, 30, 14], "rot": [90, 0, 0], "mat": "gummy", "color": "#b496ea"},
+      {"id": "cell_win", "shape": "cyl", "pos": [768, 434, 6], "size": [36, 38, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "win_badge", "shape": "star", "pos": [768, 434, 18], "size": [16, 16, 8], "mat": "glow", "color": "#fff199"},
+      {"id": "piece_tray", "shape": "cyl", "pos": [302, 496, 22], "size": [42, 46, 22], "mat": "wood", "color": "#c98448", "shadow": true},
+      {"id": "dice_tray", "shape": "box", "pos": [940, 494, 16], "size": [92, 26, 84], "bevel": 8, "mat": "wood", "color": "#c98448", "shadow": true},
+      {"id": "bear_piece", "shape": "group", "pos": [302, 446, 44], "shadow": true},
+      {"id": "bear_base", "shape": "cyl", "parent": "bear_piece", "pos": [0, 32, 0], "size": [25, 31, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "bear_body", "shape": "oval", "parent": "bear_piece", "pos": [0, 8, 0], "size": [21, 20, 19], "mat": "gummy", "color": "#c47a46"},
+      {"id": "bear_head", "shape": "oval", "face": "muzzle", "parent": "bear_piece", "pos": [0, -20, 2], "size": [24, 22, 22], "mat": "gummy", "color": "#cf8852"},
+      {"id": "bear_ear_l", "shape": "oval", "parent": "bear_piece", "pos": [-18, -38, 0], "size": [9, 9, 8], "mat": "gummy", "color": "#b56b38"},
+      {"id": "bear_ear_r", "shape": "oval", "parent": "bear_piece", "pos": [18, -38, 0], "size": [9, 9, 8], "mat": "gummy", "color": "#b56b38"},
+      {"id": "fun_dice", "shape": "group", "pos": [940, 454, 30], "rot": [0, 18, 0], "shadow": true},
+      {"id": "dice_cube", "shape": "box", "parent": "fun_dice", "pos": [0, 0, 0], "size": [54, 54, 54], "bevel": 10, "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "dice_dot_1", "shape": "oval", "parent": "fun_dice", "pos": [-13, -13, 27], "size": [6, 6, 3], "mat": "gummy", "color": "$primary"},
+      {"id": "dice_dot_2", "shape": "oval", "parent": "fun_dice", "pos": [0, 0, 27], "size": [6, 6, 3], "mat": "gummy", "color": "$primary"},
+      {"id": "dice_dot_3", "shape": "oval", "parent": "fun_dice", "pos": [13, 13, 27], "size": [6, 6, 3], "mat": "gummy", "color": "$primary"},
+      {"id": "guess_star", "shape": "star", "pos": [602, 384, 30], "size": [18, 18, 10], "mat": "glow", "color": "#ffe36b", "visible": false},
+      {"id": "win_flag", "shape": "cone", "pos": [768, 366, 26], "size": [18, 50], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "trophy_rig", "shape": "group", "pos": [768, 302, 30], "visible": false, "shadow": true},
+      {"id": "trophy_cup", "shape": "cyl", "parent": "trophy_rig", "pos": [0, -10, 0], "size": [28, 16, 44], "mat": "gold", "color": "$accent"},
+      {"id": "trophy_base", "shape": "box", "parent": "trophy_rig", "pos": [0, 24, 0], "size": [48, 22, 30], "bevel": 6, "mat": "wood", "color": "#9e5a34"},
+      {"id": "trophy_star", "shape": "star", "parent": "trophy_rig", "pos": [0, -44, 6], "size": [18, 18, 10], "mat": "glow", "color": "#fff08a"},
+      {"id": "spinner_rig", "shape": "group", "pos": [940, 274, 14], "visible": false, "shadow": true},
+      {"id": "spinner_stem", "shape": "cyl", "parent": "spinner_rig", "pos": [0, 108, -22], "size": [10, 14, 200], "mat": "wood", "color": "#b06a3c"},
+      {"id": "spinner_back", "shape": "cyl", "parent": "spinner_rig", "pos": [0, 0, -10], "size": [54, 54, 12], "rot": [90, 0, 0], "mat": "gummy", "color": "$secondary"},
+      {"id": "spinner_ring", "shape": "torus", "parent": "spinner_rig", "pos": [0, 0, -2], "size": [43, 54], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "spinner_ptr", "shape": "group", "parent": "spinner_rig", "pos": [0, 0, 10], "rot": [0, 0, -45]},
+      {"id": "ptr_arrow", "shape": "cone", "parent": "spinner_ptr", "pos": [0, -24, 0], "size": [14, 46], "mat": "gummy", "color": "$primary"},
+      {"id": "ptr_hub", "shape": "oval", "parent": "spinner_ptr", "pos": [0, 0, 6], "size": [14, 14, 12], "mat": "gold", "color": "$accent"},
+      {"id": "story_card", "shape": "card", "pos": [484, 302, 28], "size": [128, 96], "tex": "illus", "card": 711, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 708,
+      "char": "棋",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把小熊棋子放到起点",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bear_piece", "to": "cell_start", "snap_r": 105, "drop_offset": [0, -26, 38]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bear_piece", "to": [462, 408, 44], "arc": 40, "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "cell_start", "color": "#ffe178", "glow": 0.9, "dur": 0.3},
+        {"op": "show", "target": "guess_star", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "bear_piece", "style": "star"}
+      ]
+    },
+    {
+      "card": 709,
+      "char": "猜",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "猜猜下一步，点点棋格",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cell_guess"],
+        "decoys": ["cell_side"],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "bear_piece", "to": [602, 408, 44], "arc": 56, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "guess_star", "pop": true, "dur": 0.25},
+        {"op": "tint", "target": "cell_guess", "color": "#ffdc6b", "glow": 1.0, "dur": 0.3},
+        {"op": "show", "target": "win_flag", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "cell_guess", "style": "spark"}
+      ]
+    },
+    {
+      "card": 710,
+      "char": "赢",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "推小熊冲向终点",
+      "verb": "slide",
+      "goal": {
+        "node": "bear_piece",
+        "axis": "right",
+        "dist": 166,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "win_flag", "prop": "scale", "to": [1.2, 1.2, 1.2]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bear_piece", "to": [768, 408, 44], "dur": 0.3, "ease": "bounce"},
+        {"op": "hide", "target": "win_flag", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "trophy_rig", "pop": true, "dur": 0.4},
+        {"op": "show", "target": "spinner_rig", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "trophy_rig", "style": "star"}
+      ]
+    },
+    {
+      "card": 711,
+      "char": "戏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "转动游戏轮盘",
+      "verb": "dial",
+      "goal": {
+        "node": "spinner_ptr",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 115,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "fun_dice", "prop": "rotate", "to": [0, 198, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "spinner_ptr", "to": [0, 0, 115], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "fun_dice", "to": [0, 18, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4, "delay": 0.1},
+        {"op": "burst", "target": "spinner_rig", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "trophy_rig", "loop": "bob", "amp": 7.0, "speed": 2.4},
+      {"op": "anim", "target": "fun_dice", "loop": "bob", "amp": 5.0, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer", "fx": "pop"},
+      {"op": "burst", "target": "trophy_rig", "style": "star"}
+    ]
+  }
+}

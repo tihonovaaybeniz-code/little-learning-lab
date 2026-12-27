@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 148,
+  "title": "镜子里",
+  "letters": "正反对比",
+  "backdrop": "land15",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#4ea8f0",
+    "secondary": "#ffd154",
+    "accent": "#ff7e98",
+    "ground": "#cf8f56",
+    "sky": "#bfeaff"
+  },
+  "summary": "轻点卡片正面萌萌小鱼再翻转唤出反面小鸟，放进镜前木卡座照出对称鸟影并比一比。",
+  "stage": {
+    "nodes": [
+      {"id": "left_pedestal", "shape": "box", "pos": [382, 494, -12], "size": [194, 40, 80], "bevel": 11, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "left_pillar", "shape": "cyl", "pos": [382, 464, 16], "size": [16, 20, 32], "mat": "gold", "color": "#efc05a"},
+      {"id": "card_rig", "shape": "group", "pos": [382, 354, 24], "shadow": true},
+      {"id": "card_board", "shape": "box", "parent": "card_rig", "pos": [0, 0, 0], "size": [168, 194, 18], "bevel": 7, "mat": "wood", "color": "#eab678"},
+      {"id": "card_cotton_f", "shape": "box", "parent": "card_rig", "pos": [0, 0, 8], "size": [144, 170, 6], "bevel": 2, "mat": "biscuit", "color": "#f2fbff"},
+      {"id": "card_cotton_b", "shape": "box", "parent": "card_rig", "pos": [0, 0, -8], "size": [144, 170, 6], "bevel": 2, "mat": "biscuit", "color": "#fffcf0"},
+      {"id": "fish_body", "shape": "oval", "parent": "card_rig", "pos": [-8, 2, 20], "size": [36, 28, 16], "face": "eyes", "mat": "gummy", "color": "$primary"},
+      {"id": "fish_dorsal", "shape": "oval", "parent": "card_rig", "pos": [-6, -26, 17], "size": [18, 12, 7], "rot": [0, 0, -16], "mat": "gummy", "color": "$secondary"},
+      {"id": "fish_fin", "shape": "oval", "parent": "card_rig", "pos": [4, 24, 18], "size": [14, 9, 6], "rot": [0, 0, 22], "mat": "gummy", "color": "#7ad0ff"},
+      {"id": "fish_tail", "shape": "cone", "parent": "card_rig", "pos": [34, 2, 16], "size": [22, 30], "rot": [0, 0, -90], "mat": "gummy", "color": "#3389d6"},
+      {"id": "fish_bubble", "shape": "oval", "parent": "card_rig", "pos": [-46, -34, 24], "size": [10, 10, 10], "mat": "frost", "color": "#bfefff", "visible": false},
+      {"id": "bird_body", "shape": "oval", "parent": "card_rig", "pos": [0, 4, -22], "size": [32, 30, 18], "rot": [0, 180, 0], "face": "beak", "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "bird_crest", "shape": "oval", "parent": "card_rig", "pos": [0, -28, -20], "size": [10, 13, 8], "rot": [0, 0, -14], "mat": "gummy", "color": "#ff9b54", "visible": false},
+      {"id": "bird_wing_l", "shape": "oval", "parent": "card_rig", "pos": [30, 6, -24], "size": [16, 12, 7], "rot": [0, 0, -24], "mat": "gummy", "color": "#f5b433", "visible": false},
+      {"id": "bird_wing_r", "shape": "oval", "parent": "card_rig", "pos": [-30, 6, -24], "size": [16, 12, 7], "rot": [0, 0, 24], "mat": "gummy", "color": "#f5b433", "visible": false},
+      {"id": "mirror_slot", "shape": "group", "pos": [638, 494, 14], "shadow": true},
+      {"id": "slot_base", "shape": "box", "parent": "mirror_slot", "pos": [0, 0, 0], "size": [212, 40, 82], "bevel": 11, "mat": "wood", "color": "#dba46b"},
+      {"id": "slot_groove", "shape": "box", "parent": "mirror_slot", "pos": [0, -18, 10], "size": [176, 12, 24], "bevel": 4, "mat": "slot", "color": "#7a4f2c"},
+      {"id": "slot_guide_l", "shape": "box", "parent": "mirror_slot", "pos": [-94, -26, 10], "size": [16, 22, 30], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "slot_guide_r", "shape": "box", "parent": "mirror_slot", "pos": [94, -26, 10], "size": [16, 22, 30], "bevel": 5, "mat": "gold", "color": "$accent"},
+      {"id": "slot_ring", "shape": "torus", "pos": [638, 377, 16], "size": [22, 34], "rot": [0, 0, 0], "mat": "glow", "color": "#ffcf5c", "visible": false},
+      {"id": "mirror_stand", "shape": "box", "pos": [884, 494, -10], "size": [216, 40, 88], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "mirror_frame", "shape": "box", "pos": [884, 356, -20], "size": [192, 244, 24], "bevel": 10, "mat": "wood", "color": "#dda066"},
+      {"id": "mirror_arch", "shape": "oval", "pos": [884, 236, -20], "size": [96, 52, 12], "mat": "wood", "color": "#dda066"},
+      {"id": "mirror_crown", "shape": "heart", "pos": [884, 184, -2], "size": [18], "mat": "gummy", "color": "$accent"},
+      {"id": "mirror_back", "shape": "box", "pos": [884, 356, -4], "size": [160, 214, 8], "bevel": 3, "mat": "gummy", "color": "#d4f2ff"},
+      {"id": "mirror_arch_back", "shape": "oval", "pos": [884, 246, -4], "size": [79, 41, 4], "mat": "gummy", "color": "#d4f2ff"},
+      {"id": "mirror_glass", "shape": "box", "pos": [884, 356, 6], "size": [158, 212, 18], "bevel": 5, "mat": "frost", "color": "#c8efff"},
+      {"id": "mirror_arch_glass", "shape": "oval", "pos": [884, 246, 6], "size": [78, 40, 9], "mat": "frost", "color": "#c8efff"},
+      {"id": "mirror_bird", "shape": "group", "pos": [884, 377, 26], "visible": false},
+      {"id": "mbird_body", "shape": "oval", "parent": "mirror_bird", "pos": [0, 4, 0], "size": [32, 30, 12], "face": "beak", "mat": "gummy", "color": "#ffe175"},
+      {"id": "mbird_crest", "shape": "oval", "parent": "mirror_bird", "pos": [0, -28, 2], "size": [10, 13, 6], "rot": [0, 0, -14], "mat": "gummy", "color": "#ffa766"},
+      {"id": "mbird_wing_l", "shape": "oval", "parent": "mirror_bird", "pos": [-30, 6, 4], "size": [16, 12, 6], "rot": [0, 0, 24], "mat": "gummy", "color": "#f7c252"},
+      {"id": "mbird_wing_r", "shape": "oval", "parent": "mirror_bird", "pos": [30, 6, 4], "size": [16, 12, 6], "rot": [0, 0, -24], "mat": "gummy", "color": "#f7c252"},
+      {"id": "cmp_real", "shape": "star", "pos": [638, 248, 56], "size": [20, 20, 10], "mat": "glow", "color": "#8ad2ff", "visible": false},
+      {"id": "cmp_bridge", "shape": "heart", "pos": [761, 248, 58], "size": [20], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "cmp_mirror", "shape": "star", "pos": [884, 248, 56], "size": [20, 20, 10], "mat": "glow", "color": "#ffe285", "visible": false},
+      {"id": "mirror_link", "shape": "capsule", "pos": [761, 248, 46], "size": [6, 224], "rot": [0, 0, 90], "mat": "glow", "color": "#ffdf7a", "visible": false},
+      {"id": "mirror_card", "shape": "card", "pos": [382, 344, 24], "size": [148, 111], "tex": "illus", "card": 595, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 592,
+      "char": "正",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点正面的小鱼",
+      "verb": "tap",
+      "goal": {
+        "targets": ["card_rig"],
+        "taps_each": 1,
+        "hit_r": 96
+      },
+      "effects": [
+        {"op": "scale", "target": "fish_body", "to": [1.14, 1.14, 1.12], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "fish_bubble", "pop": true, "dur": 0.3},
+        {"op": "move", "target": "fish_bubble", "by": [0, -28, 0], "dur": 0.45, "ease": "out"},
+        {"op": "anim", "target": "fish_tail", "loop": "sway", "amp": 12.0, "speed": 4.5},
+        {"op": "burst", "target": "card_rig", "style": "bubble"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"}
+      ]
+    },
+    {
+      "card": 593,
+      "char": "反",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把卡片翻到反面",
+      "verb": "dial",
+      "goal": {
+        "node": "card_rig",
+        "axis": "y",
+        "from_deg": 0,
+        "to_deg": 180,
+        "steps": 2,
+        "hit_r": 98
+      },
+      "effects": [
+        {"op": "rotate", "target": "card_rig", "to": [0, 180, 0], "dur": 0.45, "ease": "bounce"},
+        {"op": "hide", "target": "fish_body", "pop": false, "dur": 0.15},
+        {"op": "hide", "target": "fish_dorsal", "pop": false, "dur": 0.15},
+        {"op": "hide", "target": "fish_fin", "pop": false, "dur": 0.15},
+        {"op": "hide", "target": "fish_tail", "pop": false, "dur": 0.15},
+        {"op": "hide", "target": "fish_bubble", "pop": false, "dur": 0.15},
+        {"op": "show", "target": "bird_body", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "show", "target": "bird_crest", "pop": true, "dur": 0.35, "delay": 0.17},
+        {"op": "show", "target": "bird_wing_l", "pop": true, "dur": 0.35, "delay": 0.19},
+        {"op": "show", "target": "bird_wing_r", "pop": true, "dur": 0.35, "delay": 0.21},
+        {"op": "show", "target": "slot_ring", "pop": true, "dur": 0.3, "delay": 0.26},
+        {"op": "burst", "target": "card_rig", "style": "spark", "delay": 0.2}
+      ]
+    },
+    {
+      "card": 594,
+      "char": "对",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把画对着大镜子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "card_rig", "to": "slot_ring", "snap_r": 115, "drop_offset": [0, 0, 8]}],
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "move", "target": "card_rig", "to": [638, 377, 24], "arc": 46, "dur": 0.4, "ease": "bounce"},
+        {"op": "hide", "target": "slot_ring", "pop": true, "dur": 0.2},
+        {"op": "tint", "target": "mirror_glass", "color": "#dcf6ff", "glow": 0.48, "dur": 0.35},
+        {"op": "show", "target": "mirror_bird", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "show", "target": "cmp_real", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "cmp_bridge", "pop": true, "dur": 0.3, "delay": 0.28},
+        {"op": "show", "target": "cmp_mirror", "pop": true, "dur": 0.3, "delay": 0.34},
+        {"op": "burst", "target": "mirror_bird", "style": "star", "delay": 0.18}
+      ]
+    },
+    {
+      "card": 595,
+      "char": "比",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过两只小鸟比比",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["cmp_real", "cmp_bridge", "cmp_mirror"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe16b"
+      },
+      "each_effects": [
+        {"op": "scale", "target": "mirror_bird", "to": [1.1, 1.1, 1.1], "dur": 0.16, "ease": "bounce"}
+      ],
+      "effects": [
+        {"op": "show", "target": "mirror_link", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "bird_wing_l", "loop": "flutter", "amp": 14.0, "speed": 5.0},
+        {"op": "anim", "target": "bird_wing_r", "loop": "flutter", "amp": 14.0, "speed": 5.0},
+        {"op": "anim", "target": "mbird_wing_l", "loop": "flutter", "amp": 14.0, "speed": 5.0},
+        {"op": "anim", "target": "mbird_wing_r", "loop": "flutter", "amp": 14.0, "speed": 5.0},
+        {"op": "show", "target": "mirror_card", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "burst", "target": "cmp_bridge", "style": "heart"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "mirror_bird", "loop": "bob", "amp": 5.5, "speed": 2.2},
+      {"op": "anim", "target": "cmp_bridge", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "mirror_card", "style": "flower"}
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 226,
+  "title": "看星星",
+  "letters": "太宇宙探",
+  "backdrop": "land23",
+  "mood": "night",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f26b5e",
+    "secondary": "#4da6e8",
+    "accent": "#ffd452",
+    "ground": "#8c688e",
+    "sky": "#243269"
+  },
+  "summary": "落地拱顶天文台推滑轨天窗露太空、转三脚架望远镜找群星、划亮地球与宇宙并送火箭探索。",
+  "stage": {
+    "nodes": [
+      {"id": "obs_floor", "shape": "box", "pos": [640, 522, -10], "size": [636, 52, 126], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "space_wall", "shape": "oval", "pos": [640, 290, -68], "size": [134, 134, 16], "mat": "biscuit", "color": "$sky"},
+      {"id": "dome_pillar_l", "shape": "cyl", "pos": [486, 324, -34], "size": [15, 20, 348], "mat": "wood", "color": "#876991"},
+      {"id": "dome_pillar_r", "shape": "cyl", "pos": [794, 324, -34], "size": [15, 20, 348], "mat": "wood", "color": "#876991"},
+      {"id": "dome_sill", "shape": "box", "pos": [640, 434, -26], "size": [336, 26, 44], "bevel": 8, "mat": "wood", "color": "#9b7ca4"},
+      {"id": "dome_arch", "shape": "torus", "pos": [640, 290, -34], "size": [130, 144], "rot": [90, 0, 0], "mat": "wood", "color": "#c9965c"},
+      {"id": "dome_crown", "shape": "oval", "pos": [640, 134, -28], "size": [28, 12, 18], "mat": "gold", "color": "#e0b356"},
+      {"id": "dome_rail", "shape": "capsule", "pos": [640, 148, -22], "size": [10, 336], "rot": [0, 0, 90], "mat": "gold", "color": "#d6a85c"},
+      {"id": "dome_shutter", "shape": "group", "pos": [640, 290, 10]},
+      {"id": "shutter_door", "shape": "oval", "parent": "dome_shutter", "pos": [0, 0, 0], "size": [130, 130, 16], "mat": "gummy", "color": "#4e62ab"},
+      {"id": "shutter_band", "shape": "box", "parent": "dome_shutter", "pos": [0, 0, 14], "size": [224, 12, 8], "bevel": 3, "mat": "gold", "color": "#dfb158"},
+      {"id": "shutter_handle", "shape": "capsule", "parent": "dome_shutter", "pos": [48, 0, 22], "size": [10, 56], "mat": "gold", "color": "$accent"},
+      {"id": "turret_base", "shape": "cyl", "pos": [640, 488, 16], "size": [56, 62, 18], "mat": "wood", "color": "#b086a8", "shadow": true},
+      {"id": "tripod_l", "shape": "capsule", "pos": [616, 456, 20], "size": [7, 68], "rot": [0, 0, 22], "mat": "wood", "color": "#d6a674"},
+      {"id": "tripod_r", "shape": "capsule", "pos": [664, 456, 20], "size": [7, 68], "rot": [0, 0, -22], "mat": "wood", "color": "#d6a674"},
+      {"id": "tripod_head", "shape": "cyl", "pos": [640, 424, 24], "size": [18, 22, 22], "mat": "gold", "color": "#dfa854"},
+      {"id": "dome_scope", "shape": "group", "pos": [640, 412, 34], "rot": [0, 0, -8]},
+      {"id": "scope_barrel", "shape": "cyl", "parent": "dome_scope", "pos": [8, 0, 0], "size": [24, 15, 114], "rot": [0, 0, 90], "mat": "gummy", "color": "$secondary"},
+      {"id": "scope_hood", "shape": "cyl", "parent": "dome_scope", "pos": [64, 0, 0], "size": [27, 25, 16], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "scope_glass", "shape": "oval", "parent": "dome_scope", "pos": [72, 0, 0], "size": [7, 21, 21], "mat": "frost", "color": "#a8ecff"},
+      {"id": "star_a", "shape": "star", "pos": [562, 248, -6], "size": [22, 22, 12], "mat": "glow", "color": "#8b9de0", "visible": false},
+      {"id": "star_b", "shape": "star", "pos": [624, 194, -6], "size": [24, 24, 12], "mat": "glow", "color": "#8b9de0", "visible": false},
+      {"id": "star_c", "shape": "star", "pos": [710, 214, -6], "size": [22, 22, 12], "mat": "glow", "color": "#8b9de0", "visible": false},
+      {"id": "star_d", "shape": "star", "pos": [734, 296, -6], "size": [20, 20, 12], "mat": "glow", "color": "#8b9de0", "visible": false},
+      {"id": "earth_home", "shape": "group", "pos": [640, 290, 4], "visible": false},
+      {"id": "earth_ocean", "shape": "oval", "parent": "earth_home", "pos": [0, 0, 0], "size": [42, 42, 38], "mat": "gummy", "color": "#46a8f5"},
+      {"id": "earth_land1", "shape": "oval", "parent": "earth_home", "pos": [-14, -8, 30], "size": [16, 12, 10], "mat": "leaf", "color": "#6fd47c"},
+      {"id": "earth_land2", "shape": "oval", "parent": "earth_home", "pos": [15, 11, 30], "size": [14, 11, 10], "mat": "leaf", "color": "#6fd47c"},
+      {"id": "earth_heart", "shape": "heart", "parent": "earth_home", "pos": [0, -46, 22], "size": [15], "mat": "gummy", "color": "#ff7a90"},
+      {"id": "orbit_ring", "shape": "torus", "pos": [872, 218, 12], "size": [26, 36], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "pad_base", "shape": "cyl", "pos": [392, 486, 16], "size": [44, 52, 24], "mat": "wood", "color": "#d99259", "shadow": true},
+      {"id": "rocket_ship", "shape": "group", "pos": [392, 442, 34], "shadow": true},
+      {"id": "rocket_body", "shape": "cyl", "parent": "rocket_ship", "pos": [0, 0, 0], "size": [22, 26, 66], "mat": "gummy", "color": "#fff4e6"},
+      {"id": "rocket_nose", "shape": "cone", "parent": "rocket_ship", "pos": [0, -52, 0], "size": [22, 38], "mat": "gummy", "color": "$primary"},
+      {"id": "rocket_win", "shape": "oval", "parent": "rocket_ship", "pos": [0, -6, 22], "size": [12, 12, 8], "mat": "frost", "color": "#9be6ff"},
+      {"id": "rocket_fin_l", "shape": "cone", "parent": "rocket_ship", "pos": [-24, 20, 0], "size": [13, 28], "rot": [0, 0, 25], "mat": "gummy", "color": "$primary"},
+      {"id": "rocket_fin_r", "shape": "cone", "parent": "rocket_ship", "pos": [24, 20, 0], "size": [13, 28], "rot": [0, 0, -25], "mat": "gummy", "color": "$primary"},
+      {"id": "rocket_flame", "shape": "cone", "parent": "rocket_ship", "pos": [0, 46, 0], "size": [15, 30], "rot": [0, 0, 180], "mat": "glow", "color": "$accent", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 904,
+      "char": "太",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推开天窗看太空",
+      "verb": "slide",
+      "goal": {
+        "node": "dome_shutter",
+        "axis": "left",
+        "dist": 132,
+        "threshold": 0.52,
+        "hit_r": 92,
+        "follow": [
+          {"target": "dome_scope", "prop": "rotate", "to": [0, 0, -20]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "dome_shutter", "to": [508, 290, -14], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "dome_shutter", "to": [0.22, 0.96, 0.85], "dur": 0.35, "ease": "out"},
+        {"op": "rotate", "target": "dome_scope", "to": [0, 0, -20], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "space_wall", "color": "#344894", "glow": 0.24, "dur": 0.4},
+        {"op": "burst", "target": "dome_scope", "style": "spark"}
+      ]
+    },
+    {
+      "card": 905,
+      "char": "宇",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动望远镜看宇宙",
+      "verb": "dial",
+      "goal": {
+        "node": "dome_scope",
+        "axis": "z",
+        "from_deg": -20,
+        "to_deg": -62,
+        "steps": 2,
+        "hit_r": 90,
+        "follow": [
+          {"target": "space_wall", "prop": "glow", "to": 0.44}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "dome_scope", "to": [0, 0, -62], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "star_a", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "star_b", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "star_c", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "show", "target": "star_d", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "burst", "target": "star_b", "style": "star"}
+      ]
+    },
+    {
+      "card": 906,
+      "char": "宙",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划亮宇宙里的星星",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["star_a", "star_b", "star_c", "star_d"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffe46b"
+      },
+      "each_effects": [
+        {"op": "burst", "at": [640, 290, 8], "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "earth_home", "pop": true, "dur": 0.45},
+        {"op": "anim", "target": "earth_home", "loop": "bob", "amp": 5, "speed": 2.0},
+        {"op": "show", "target": "orbit_ring", "pop": true, "dur": 0.35, "delay": 0.15},
+        {"op": "show", "target": "rocket_flame", "pop": true, "dur": 0.25, "delay": 0.15},
+        {"op": "burst", "target": "earth_home", "style": "heart"}
+      ]
+    },
+    {
+      "card": 907,
+      "char": "探",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拖着飞船探索星空",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "rocket_ship", "to": "orbit_ring", "snap_r": 110}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "hide", "target": "orbit_ring", "pop": true, "dur": 0.25},
+        {"op": "move", "target": "rocket_ship", "to": [872, 218, 24], "arc": 85, "dur": 0.55, "ease": "out"},
+        {"op": "rotate", "target": "rocket_ship", "to": [0, 0, 32], "dur": 0.4, "ease": "out"},
+        {"op": "anim", "target": "rocket_ship", "loop": "bob", "amp": 8, "speed": 2.4},
+        {"op": "burst", "target": "rocket_ship", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "star_b", "loop": "pulse", "amp": 0.18, "speed": 3.2},
+      {"op": "anim", "target": "earth_heart", "loop": "pulse", "amp": 0.16, "speed": 2.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "earth_home", "style": "star"}
+    ]
+  }
+}

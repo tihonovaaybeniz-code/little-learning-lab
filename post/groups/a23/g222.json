@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 222,
+  "title": "影子剧场",
+  "letters": "状态异常",
+  "backdrop": "land23",
+  "mood": "night",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f7a448",
+    "secondary": "#586cb8",
+    "accent": "#ffe066",
+    "ground": "#c9834e",
+    "sky": "#344278"
+  },
+  "summary": "星夜落地木质皮影小剧场：点亮脚灯形光、换小猫姿态、推近放大影再开暖台灯恢复正常。",
+  "stage": {
+    "nodes": [
+      {"id": "stage_deck", "shape": "box", "pos": [640, 482, -18], "size": [636, 52, 122], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stage_post_l", "shape": "cyl", "pos": [436, 314, -46], "size": [16, 20, 294], "mat": "wood", "color": "#b86f3e"},
+      {"id": "stage_post_r", "shape": "cyl", "pos": [854, 314, -46], "size": [16, 20, 294], "mat": "wood", "color": "#b86f3e"},
+      {"id": "theater_header", "shape": "box", "pos": [645, 162, -44], "size": [466, 26, 44], "bevel": 8, "mat": "gummy", "color": "#d95b58"},
+      {"id": "theater_sill", "shape": "box", "pos": [645, 366, -44], "size": [446, 20, 38], "bevel": 6, "mat": "wood", "color": "#c67b46"},
+      {"id": "screen_frame", "shape": "box", "pos": [645, 264, -56], "size": [426, 196, 20], "bevel": 7, "mat": "wood", "color": "#b56c3b"},
+      {"id": "screen_cloth", "shape": "box", "pos": [645, 264, -44], "size": [392, 168, 10], "bevel": 4, "mat": "gummy", "color": "#f6ead0"},
+      {"id": "spot_circle", "shape": "oval", "pos": [528, 212, -34], "size": [24, 24, 6], "mat": "glow", "color": "#ffe466", "visible": false},
+      {"id": "spot_star", "shape": "star", "pos": [645, 204, -34], "size": [25, 25, 6], "mat": "glow", "color": "#ff9e66", "visible": false},
+      {"id": "spot_heart", "shape": "heart", "pos": [762, 212, -34], "size": [24], "mat": "glow", "color": "#ff7ea6", "visible": false},
+      {"id": "cat_shadow", "shape": "group", "pos": [645, 338, -36], "scale": [0.76, 0.76, 1.0]},
+      {"id": "sh_body", "shape": "oval", "parent": "cat_shadow", "pos": [8, -26, 0], "size": [34, 24, 6], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "sh_paw_l", "shape": "oval", "parent": "cat_shadow", "pos": [-12, -8, 0], "size": [11, 8, 5], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "sh_paw_r", "shape": "oval", "parent": "cat_shadow", "pos": [22, -8, 0], "size": [11, 8, 5], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "sh_head", "shape": "oval", "parent": "cat_shadow", "pos": [-20, -52, 1], "size": [24, 21, 6], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "sh_ear_l", "shape": "cone", "parent": "cat_shadow", "pos": [-34, -72, 1], "size": [10, 20], "rot": [0, 0, -18], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "sh_ear_r", "shape": "cone", "parent": "cat_shadow", "pos": [-6, -72, 1], "size": [10, 20], "rot": [0, 0, 18], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "sh_tail", "shape": "capsule", "parent": "cat_shadow", "pos": [38, -42, 0], "size": [8, 40], "rot": [0, 0, 28], "mat": "biscuit", "color": "#444e7d"},
+      {"id": "spotlight", "shape": "group", "pos": [356, 404, 16], "shadow": true},
+      {"id": "spot_stand", "shape": "cyl", "parent": "spotlight", "pos": [0, 34, -4], "size": [14, 24, 46], "mat": "wood", "color": "#b0683c"},
+      {"id": "spot_barrel", "shape": "cyl", "parent": "spotlight", "pos": [8, -4, 0], "size": [22, 18, 66], "rot": [0, 0, 70], "mat": "gummy", "color": "$secondary"},
+      {"id": "spot_bulb", "shape": "oval", "parent": "spotlight", "pos": [38, -14, 2], "size": [15, 20, 18], "mat": "glow", "color": "#ffe688"},
+      {"id": "btn_circle", "shape": "oval", "pos": [454, 478, 52], "size": [24, 24, 16], "mat": "glow", "color": "#ffe466"},
+      {"id": "btn_star", "shape": "star", "pos": [574, 478, 52], "size": [25, 25, 14], "mat": "glow", "color": "#ff9f66"},
+      {"id": "btn_heart", "shape": "heart", "pos": [694, 478, 52], "size": [24], "mat": "glow", "color": "#ff7fa6"},
+      {"id": "toy_cat", "shape": "group", "pos": [766, 422, 18], "rot": [0, 0, 16], "shadow": true},
+      {"id": "cat_body", "shape": "oval", "parent": "toy_cat", "pos": [8, 10, 0], "size": [32, 23, 24], "mat": "gummy", "color": "$primary"},
+      {"id": "cat_paw_l", "shape": "oval", "parent": "toy_cat", "pos": [-12, 27, 10], "size": [11, 8, 11], "mat": "gummy", "color": "#ffe3b3"},
+      {"id": "cat_paw_r", "shape": "oval", "parent": "toy_cat", "pos": [22, 27, 10], "size": [11, 8, 11], "mat": "gummy", "color": "#ffe3b3"},
+      {"id": "cat_head", "shape": "oval", "face": "muzzle", "parent": "toy_cat", "pos": [-20, -14, 4], "size": [25, 22, 23], "mat": "gummy", "color": "#ffc066"},
+      {"id": "cat_ear_l", "shape": "cone", "parent": "toy_cat", "pos": [-34, -34, 4], "size": [10, 19], "rot": [0, 0, -18], "mat": "gummy", "color": "#ea8542"},
+      {"id": "cat_ear_r", "shape": "cone", "parent": "toy_cat", "pos": [-6, -34, 4], "size": [10, 19], "rot": [0, 0, 18], "mat": "gummy", "color": "#ea8542"},
+      {"id": "cat_tail", "shape": "capsule", "parent": "toy_cat", "pos": [38, -2, -2], "size": [8, 38], "rot": [0, 0, 28], "mat": "gummy", "color": "#f2943e"},
+      {"id": "room_lamp", "shape": "group", "pos": [914, 396, 12], "shadow": true},
+      {"id": "lamp_foot", "shape": "cyl", "parent": "room_lamp", "pos": [0, 34, 0], "size": [18, 30, 56], "mat": "wood", "color": "#cf834b"},
+      {"id": "lamp_collar", "shape": "cyl", "parent": "room_lamp", "pos": [0, 2, 0], "size": [14, 18, 12], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_shade", "shape": "cyl", "parent": "room_lamp", "pos": [0, -28, 2], "size": [24, 44, 50], "mat": "gummy", "color": "#f7dba4"},
+      {"id": "lamp_core", "shape": "oval", "parent": "room_lamp", "pos": [0, -2, 8], "size": [16, 12, 14], "mat": "glow", "color": "#ffe085"},
+      {"id": "theater_pic", "shape": "card", "pos": [342, 248, -18], "size": [124, 93], "tex": "illus", "card": 891, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 888,
+      "char": "状",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点亮不同形状的光",
+      "verb": "tap",
+      "goal": {
+        "targets": ["btn_circle", "btn_star", "btn_heart"],
+        "order": "any",
+        "hit_r": 62
+      },
+      "each_effects": [
+        {"op": "burst", "target": "spot_bulb", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "show", "target": "spot_circle", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "spot_star", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "show", "target": "spot_heart", "pop": true, "dur": 0.3, "delay": 0.2},
+        {"op": "tint", "target": "spot_bulb", "color": "#fff29e", "glow": 1.15, "dur": 0.35},
+        {"op": "scale", "target": "toy_cat", "to": [1.08, 1.08, 1.08], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "spot_star", "style": "star"}
+      ]
+    },
+    {
+      "card": 889,
+      "char": "态",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转转小猫咪",
+      "verb": "dial",
+      "goal": {
+        "node": "toy_cat",
+        "axis": "z",
+        "from_deg": 16,
+        "to_deg": -32,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "cat_shadow", "prop": "rotate", "to": [0, 0, -22]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "toy_cat", "to": [0, 0, -32], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "cat_shadow", "to": [0, 0, -22], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "cat_shadow", "to": [0.94, 0.94, 1.0], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "toy_cat", "style": "spark"}
+      ]
+    },
+    {
+      "card": 890,
+      "char": "异",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推推小猫变出大影子",
+      "verb": "slide",
+      "goal": {
+        "node": "toy_cat",
+        "axis": "left",
+        "dist": 196,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "cat_shadow", "prop": "scale", "to": [1.48, 1.48, 1.0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "toy_cat", "to": [570, 422, 18], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "cat_shadow", "to": [1.48, 1.48, 1.0], "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "cat_shadow", "to": [0, 0, -10], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "room_lamp", "loop": "pulse", "amp": 0.08, "speed": 2.8},
+        {"op": "actor", "target": "left", "pose": "look", "fx": "pop"},
+        {"op": "burst", "target": "cat_shadow", "style": "spark"}
+      ]
+    },
+    {
+      "card": 891,
+      "char": "常",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点开房间灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["room_lamp"],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "anim", "target": "room_lamp", "loop": "none"},
+        {"op": "tint", "target": "lamp_shade", "color": "#ffec9e", "glow": 1.05, "dur": 0.35},
+        {"op": "tint", "target": "lamp_core", "color": "#fff8b8", "glow": 1.35, "dur": 0.35},
+        {"op": "tint", "target": "screen_cloth", "color": "#fff8e8", "glow": 0.55, "dur": 0.4},
+        {"op": "scale", "target": "cat_shadow", "to": [0.76, 0.76, 1.0], "dur": 0.45, "ease": "out"},
+        {"op": "rotate", "target": "cat_shadow", "to": [0, 0, 0], "dur": 0.4},
+        {"op": "move", "target": "toy_cat", "to": [645, 422, 18], "arc": 28, "dur": 0.4, "ease": "bounce"},
+        {"op": "rotate", "target": "toy_cat", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "theater_pic", "pop": true, "dur": 0.4},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "toy_cat", "loop": "bob", "amp": 6.0, "speed": 2.4},
+      {"op": "anim", "target": "spot_star", "loop": "pulse", "amp": 0.14, "speed": 2.6},
+      {"op": "burst", "target": "room_lamp", "style": "star"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

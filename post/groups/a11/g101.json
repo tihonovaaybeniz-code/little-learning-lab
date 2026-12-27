@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "area": 11,
+  "group": 101,
+  "title": "花市清晨",
+  "letters": "醒露朝霞",
+  "backdrop": "land11",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ff8b6e",
+    "secondary": "#f7b267",
+    "accent": "#ffd966",
+    "ground": "#c27f4b",
+    "sky": "#fff0dc"
+  },
+  "summary": "拉开花棚垂穗暖帘唤醒晨花、轻点花瓣露珠、转起朝阳并划亮彩霞。",
+  "stage": {
+    "nodes": [
+      {"id": "stall_deck", "shape": "box", "pos": [640, 526, -18], "size": [560, 46, 92], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stall_counter", "shape": "box", "pos": [640, 476, -10], "size": [442, 56, 68], "bevel": 12, "mat": "wood", "color": "#e5ab70", "shadow": true},
+      {"id": "post_l", "shape": "cyl", "pos": [436, 392, -18], "size": [12, 18, 244], "mat": "wood", "color": "#b26f3e"},
+      {"id": "post_r", "shape": "cyl", "pos": [844, 392, -18], "size": [12, 18, 244], "mat": "wood", "color": "#b26f3e"},
+      {"id": "awning_group", "shape": "group", "pos": [640, 268, -14]},
+      {"id": "awning_roof", "shape": "box", "parent": "awning_group", "pos": [0, -14, -6], "size": [476, 34, 76], "bevel": 14, "mat": "gummy", "color": "$primary"},
+      {"id": "awning_beam", "shape": "capsule", "parent": "awning_group", "pos": [0, 8, 12], "size": [10, 464], "rot": [0, 0, 90], "mat": "wood", "color": "#d48d52"},
+      {"id": "scallop_l", "shape": "oval", "parent": "awning_group", "pos": [-132, 2, 24], "size": [68, 16, 12], "mat": "gummy", "color": "$sky"},
+      {"id": "scallop_m", "shape": "oval", "parent": "awning_group", "pos": [0, 2, 24], "size": [68, 16, 12], "mat": "gummy", "color": "#ff9e82"},
+      {"id": "scallop_r", "shape": "oval", "parent": "awning_group", "pos": [132, 2, 24], "size": [68, 16, 12], "mat": "gummy", "color": "$sky"},
+      {"id": "stall_lantern", "shape": "oval", "parent": "awning_group", "pos": [-216, 26, 16], "size": [16, 20, 16], "mat": "glow", "color": "#ffe388"},
+      {"id": "pot_base", "shape": "cyl", "pos": [640, 426, -6], "size": [46, 34, 44], "mat": "gummy", "color": "#e67c63", "shadow": true},
+      {"id": "morning_bloom", "shape": "group", "pos": [640, 362, 10], "scale": [0.86, 0.86, 0.86]},
+      {"id": "petal_tl", "shape": "oval", "parent": "morning_bloom", "pos": [-34, -26, 0], "size": [34, 42, 14], "rot": [0, 0, -40], "mat": "gummy", "color": "#ff98b6"},
+      {"id": "petal_tr", "shape": "oval", "parent": "morning_bloom", "pos": [34, -26, 0], "size": [34, 42, 14], "rot": [0, 0, 40], "mat": "gummy", "color": "#ff98b6"},
+      {"id": "petal_bl", "shape": "oval", "parent": "morning_bloom", "pos": [-36, 24, -2], "size": [34, 38, 13], "rot": [0, 0, 42], "mat": "gummy", "color": "#ffb5cb"},
+      {"id": "petal_br", "shape": "oval", "parent": "morning_bloom", "pos": [36, 24, -2], "size": [34, 38, 13], "rot": [0, 0, -42], "mat": "gummy", "color": "#ffb5cb"},
+      {"id": "bloom_core", "shape": "oval", "parent": "morning_bloom", "pos": [0, 0, 14], "size": [25, 25, 14], "mat": "gold", "color": "$accent"},
+      {"id": "bloom_leaf_l", "shape": "oval", "parent": "morning_bloom", "pos": [-76, 40, -6], "size": [34, 15, 10], "rot": [0, 0, 22], "mat": "leaf", "color": "#58bf72"},
+      {"id": "bloom_leaf_r", "shape": "oval", "parent": "morning_bloom", "pos": [76, 40, -6], "size": [34, 15, 10], "rot": [0, 0, -22], "mat": "leaf", "color": "#58bf72"},
+      {"id": "curtain_panel", "shape": "group", "pos": [640, 360, 54]},
+      {"id": "curtain_drape", "shape": "group", "parent": "curtain_panel", "pos": [0, 0, 0]},
+      {"id": "curtain_l", "shape": "box", "parent": "curtain_drape", "pos": [-90, 0, 0], "size": [186, 162, 14], "bevel": 6, "mat": "gummy", "color": "#fff3dc"},
+      {"id": "curtain_r", "shape": "box", "parent": "curtain_drape", "pos": [90, 0, 0], "size": [186, 162, 14], "bevel": 6, "mat": "gummy", "color": "#ffe9cc"},
+      {"id": "curtain_hem", "shape": "box", "parent": "curtain_drape", "pos": [0, 72, 6], "size": [368, 20, 12], "bevel": 5, "mat": "gummy", "color": "$primary"},
+      {"id": "curtain_ring_l", "shape": "torus", "parent": "curtain_drape", "pos": [-128, -82, 2], "size": [8, 16], "rot": [0, 55, 0], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_ring_r", "shape": "torus", "parent": "curtain_drape", "pos": [128, -82, 2], "size": [8, 16], "rot": [0, 55, 0], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_handle", "shape": "oval", "parent": "curtain_panel", "pos": [0, 0, 16], "size": [22, 16, 14], "mat": "wood", "color": "#c97a42"},
+      {"id": "curtain_tassel", "shape": "cone", "parent": "curtain_panel", "pos": [0, 24, 16], "size": [12, 26], "mat": "gold", "color": "$accent"},
+      {"id": "dew_1", "shape": "oval", "pos": [530, 376, 72], "size": [17, 22, 14], "mat": "frost", "color": "#9ce6ff", "visible": false},
+      {"id": "dew_2", "shape": "oval", "pos": [640, 312, 72], "size": [18, 23, 14], "mat": "frost", "color": "#a8ecff", "visible": false},
+      {"id": "dew_3", "shape": "oval", "pos": [750, 376, 72], "size": [17, 22, 14], "mat": "frost", "color": "#9ce6ff", "visible": false},
+      {"id": "sun_dial", "shape": "group", "pos": [920, 198, 48], "rot": [0, 0, -75], "visible": false},
+      {"id": "sun_rays", "shape": "star", "parent": "sun_dial", "pos": [0, 0, -4], "size": [54, 54, 12], "mat": "gold", "color": "#ffad42"},
+      {"id": "sun_core", "shape": "oval", "parent": "sun_dial", "pos": [0, 0, 4], "size": [32, 32, 16], "mat": "glow", "color": "$accent"},
+      {"id": "sun_pointer", "shape": "cone", "parent": "sun_dial", "pos": [0, -44, 8], "size": [11, 24], "mat": "gummy", "color": "#ff6d57"},
+      {"id": "cloud_1", "shape": "oval", "pos": [350, 190, 54], "size": [64, 27, 16], "mat": "gummy", "color": "#fff0e8", "visible": false},
+      {"id": "cloud_2", "shape": "oval", "pos": [550, 174, 54], "size": [68, 28, 16], "mat": "gummy", "color": "#fff3e4", "visible": false},
+      {"id": "cloud_3", "shape": "oval", "pos": [750, 190, 54], "size": [64, 27, 16], "mat": "gummy", "color": "#ffedf2", "visible": false},
+      {"id": "dawn_card", "shape": "card", "pos": [338, 356, 48], "size": [120, 90], "tex": "illus", "card": 407, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 404,
+      "char": "醒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开帘子叫醒花市",
+      "verb": "slide",
+      "goal": {
+        "node": "curtain_panel",
+        "axis": "right",
+        "dist": 215,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "curtain_drape", "prop": "scale", "to": [0.24, 1.0, 1.0]},
+          {"target": "stall_lantern", "prop": "glow", "to": 1.1}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "curtain_panel", "to": [855, 360, 54], "dur": 0.34, "ease": "out"},
+        {"op": "scale", "target": "curtain_drape", "to": [0.24, 1.0, 1.0], "dur": 0.32},
+        {"op": "scale", "target": "morning_bloom", "to": [1.08, 1.08, 1.08], "dur": 0.36, "ease": "bounce"},
+        {"op": "show", "target": "dew_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "dew_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "dew_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "morning_bloom", "style": "spark"}
+      ]
+    },
+    {
+      "card": 405,
+      "char": "露",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点亮晶晶的露珠",
+      "verb": "tap",
+      "goal": {
+        "targets": ["dew_1", "dew_2", "dew_3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 74
+      },
+      "each_effects": [
+        {"op": "burst", "target": "morning_bloom", "style": "drop"}
+      ],
+      "effects": [
+        {"op": "scale", "target": "dew_1", "to": [1.26, 1.26, 1.26], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "dew_2", "to": [1.26, 1.26, 1.26], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "dew_3", "to": [1.26, 1.26, 1.26], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "morning_bloom", "to": [1.2, 1.2, 1.2], "dur": 0.35, "ease": "out"},
+        {"op": "show", "target": "sun_dial", "pop": true, "dur": 0.38},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 406,
+      "char": "朝",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出清晨的太阳",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_dial",
+        "axis": "z",
+        "from_deg": -75,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "sun_core", "prop": "glow", "to": 1.35},
+          {"target": "sun_dial", "prop": "scale", "to": [1.2, 1.2, 1.2]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_dial", "to": [0, 0, 45], "dur": 0.32, "ease": "out"},
+        {"op": "tint", "target": "bloom_core", "color": "#ffe875", "glow": 0.7, "dur": 0.4},
+        {"op": "show", "target": "cloud_1", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "cloud_2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "cloud_3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "burst", "target": "sun_dial", "style": "spark"}
+      ]
+    },
+    {
+      "card": 407,
+      "char": "霞",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划出天边的彩霞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["cloud_1", "cloud_2", "cloud_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "tint",
+        "mark_color": "#ff99b8"
+      },
+      "effects": [
+        {"op": "tint", "target": "cloud_2", "color": "#ffc478", "glow": 0.72, "dur": 0.4},
+        {"op": "tint", "target": "cloud_3", "color": "#ff8db3", "glow": 0.72, "dur": 0.4},
+        {"op": "anim", "target": "cloud_1", "loop": "bob", "amp": 5.0, "speed": 1.6},
+        {"op": "anim", "target": "cloud_2", "loop": "bob", "amp": 6.0, "speed": 1.9},
+        {"op": "show", "target": "dawn_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "cloud_2", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "sun_dial", "loop": "spin", "amp": 12.0, "speed": 1.5},
+      {"op": "anim", "target": "morning_bloom", "loop": "pulse", "amp": 0.1, "speed": 2.4},
+      {"op": "burst", "target": "morning_bloom", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

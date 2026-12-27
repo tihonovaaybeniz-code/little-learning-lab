@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 235,
+  "title": "挂历翻页",
+  "letters": "期份挂历",
+  "backdrop": "room",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26f54",
+    "secondary": "#58b89a",
+    "accent": "#ffd14d",
+    "ground": "#cf8750",
+    "sky": "#f2ddc0"
+  },
+  "summary": "暖杏木框书房滑向星期天、划数挂历日期、挂稳绘本画框并翻开清新台历。",
+  "stage": {
+    "nodes": [
+      {"id": "wall_frame", "shape": "box", "pos": [640, 326, -78], "size": [636, 368, 22], "bevel": 9, "mat": "wood", "color": "#d4925c"},
+      {"id": "wall_panel", "shape": "box", "pos": [640, 326, -64], "size": [596, 328, 12], "bevel": 5, "mat": "gummy", "color": "$sky"},
+      {"id": "shelf_top", "shape": "box", "pos": [640, 514, -18], "size": [640, 44, 118], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "plant_pot", "shape": "cyl", "pos": [338, 468, 12], "size": [22, 17, 48], "mat": "gummy", "color": "#f2845c", "shadow": true},
+      {"id": "plant_leaf_l", "shape": "oval", "pos": [326, 434, 14], "size": [15, 21, 13], "rot": [0, 0, -24], "mat": "leaf", "color": "#67c792"},
+      {"id": "plant_leaf_r", "shape": "oval", "pos": [350, 432, 16], "size": [16, 23, 13], "rot": [0, 0, 22], "mat": "leaf", "color": "#4eb078"},
+
+      {"id": "week_track_frame", "shape": "box", "pos": [566, 194, -22], "size": [376, 42, 18], "bevel": 7, "mat": "wood", "color": "#e2a46c"},
+      {"id": "week_track_slot", "shape": "capsule", "pos": [554, 194, -10], "size": [10, 300], "rot": [0, 0, 90], "mat": "slot", "color": "#7d4c32"},
+      {"id": "sunday_badge", "shape": "star", "pos": [712, 194, 32], "size": [28, 28, 14], "mat": "glow", "color": "#ffd54f"},
+      {"id": "week_slider", "shape": "group", "pos": [414, 194, 24]},
+      {"id": "slider_body", "shape": "box", "parent": "week_slider", "pos": [0, 0, 0], "size": [68, 48, 26], "bevel": 11, "mat": "gummy", "color": "$primary"},
+      {"id": "slider_ring", "shape": "torus", "parent": "week_slider", "pos": [0, 0, 14], "size": [8, 17], "rot": [90, 0, 0], "mat": "gold", "color": "#ffe066"},
+
+      {"id": "cal_pages_stack", "shape": "box", "pos": [494, 382, -24], "size": [248, 212, 22], "bevel": 8, "mat": "gummy", "color": "#f2dfbe", "shadow": true},
+      {"id": "cal_back", "shape": "box", "pos": [492, 376, -8], "size": [240, 202, 12], "bevel": 5, "mat": "gummy", "color": "#fffcf4"},
+      {"id": "month_bar", "shape": "box", "pos": [492, 294, 6], "size": [242, 42, 18], "bevel": 7, "mat": "gummy", "color": "$primary"},
+      {"id": "binder_l", "shape": "cyl", "pos": [420, 274, 15], "size": [7, 7, 24], "mat": "gold", "color": "$accent"},
+      {"id": "binder_m", "shape": "cyl", "pos": [492, 274, 15], "size": [7, 7, 24], "mat": "gold", "color": "$accent"},
+      {"id": "binder_r", "shape": "cyl", "pos": [564, 274, 15], "size": [7, 7, 24], "mat": "gold", "color": "$accent"},
+      {"id": "cal_grid_h", "shape": "box", "pos": [492, 392, 1], "size": [204, 6, 6], "bevel": 2, "mat": "wood", "color": "#ebd2ae"},
+      {"id": "cal_grid_v", "shape": "box", "pos": [492, 392, 1], "size": [6, 134, 6], "bevel": 2, "mat": "wood", "color": "#ebd2ae"},
+      {"id": "day_pip_1", "shape": "oval", "pos": [438, 348, 26], "size": [24, 24, 14], "mat": "gummy", "color": "#6fd1b4", "visible": false},
+      {"id": "day_pip_2", "shape": "oval", "pos": [546, 348, 26], "size": [24, 24, 14], "mat": "gummy", "color": "#6fd1b4", "visible": false},
+      {"id": "day_pip_3", "shape": "oval", "pos": [438, 436, 26], "size": [24, 24, 14], "mat": "gummy", "color": "#6fd1b4", "visible": false},
+      {"id": "day_pip_4", "shape": "oval", "pos": [546, 436, 26], "size": [24, 24, 14], "mat": "gummy", "color": "#6fd1b4", "visible": false},
+
+      {"id": "wall_hook", "shape": "group", "pos": [844, 214, -2]},
+      {"id": "hook_plate", "shape": "cyl", "parent": "wall_hook", "pos": [0, 0, -4], "size": [22, 22, 10], "rot": [90, 0, 0], "mat": "wood", "color": "#b97343"},
+      {"id": "hook_peg", "shape": "cyl", "parent": "wall_hook", "pos": [0, 0, 10], "size": [11, 11, 20], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "hook_halo", "shape": "torus", "pos": [844, 286, 12], "size": [10, 48], "rot": [90, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+
+      {"id": "art_frame", "shape": "group", "pos": [698, 428, 46], "rot": [0, 0, -4], "shadow": true},
+      {"id": "frame_pic", "shape": "card", "parent": "art_frame", "pos": [0, 0, 0], "size": [120, 90], "tex": "illus", "card": 942},
+      {"id": "frame_hanger", "shape": "torus", "parent": "art_frame", "pos": [0, -60, 0], "size": [5, 11], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+
+      {"id": "desk_cal_base", "shape": "box", "pos": [868, 478, 12], "size": [152, 28, 56], "bevel": 9, "mat": "wood", "color": "#b46c3d", "shadow": true},
+      {"id": "desk_cal_old", "shape": "group", "pos": [868, 422, 22]},
+      {"id": "desk_page_bg", "shape": "box", "parent": "desk_cal_old", "pos": [0, 0, 0], "size": [134, 92, 20], "bevel": 6, "mat": "gummy", "color": "#fffcf4"},
+      {"id": "desk_page_top", "shape": "box", "parent": "desk_cal_old", "pos": [0, -34, 6], "size": [136, 24, 14], "bevel": 5, "mat": "gummy", "color": "$secondary"},
+      {"id": "desk_page_dot", "shape": "oval", "parent": "desk_cal_old", "pos": [0, 10, 12], "size": [22, 18, 6], "mat": "gummy", "color": "$accent"},
+      {"id": "cal_turner", "shape": "group", "pos": [868, 422, 52], "rot": [0, 0, -45], "visible": false},
+      {"id": "turner_ring", "shape": "torus", "parent": "cal_turner", "pos": [0, 0, 0], "size": [9, 32], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "turner_arm", "shape": "capsule", "parent": "cal_turner", "pos": [0, -26, 8], "size": [7, 44], "mat": "gummy", "color": "$primary"},
+      {"id": "new_cal_card", "shape": "card", "pos": [868, 422, 34], "size": [120, 90], "tex": "illus", "card": 943, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 940,
+      "char": "期",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "滑到星期天",
+      "verb": "slide",
+      "goal": {
+        "node": "week_slider",
+        "axis": "right",
+        "dist": 268,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "sunday_badge", "prop": "glow", "to": 1.25},
+          {"target": "sunday_badge", "prop": "scale", "to": [1.28, 1.28, 1.28]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "week_slider", "to": [682, 194, 24], "dur": 0.28, "ease": "bounce"},
+        {"op": "anim", "target": "sunday_badge", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "show", "target": "day_pip_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "day_pip_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "day_pip_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "show", "target": "day_pip_4", "pop": true, "dur": 0.25, "delay": 0.24},
+        {"op": "burst", "target": "sunday_badge", "style": "star"}
+      ]
+    },
+    {
+      "card": 941,
+      "char": "份",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划一划，数数有几天",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["day_pip_1", "day_pip_2", "day_pip_3", "day_pip_4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffcb47"
+      },
+      "effects": [
+        {"op": "scale", "target": "month_bar", "to": [1.05, 1.12, 1.05], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "month_bar", "color": "#ff8b5c", "glow": 0.65, "dur": 0.35},
+        {"op": "show", "target": "hook_halo", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "hook_halo", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+        {"op": "burst", "target": "cal_back", "style": "spark"}
+      ]
+    },
+    {
+      "card": 942,
+      "char": "挂",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "把画挂墙上",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {
+            "node": "art_frame",
+            "to": "wall_hook",
+            "snap_r": 115,
+            "drop_offset": [0, 70, 32]
+          }
+        ],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "art_frame", "to": [844, 284, 30], "arc": 48, "dur": 0.35, "ease": "bounce"},
+        {"op": "rotate", "target": "art_frame", "to": [0, 0, 0], "dur": 0.3, "ease": "out"},
+        {"op": "hide", "target": "hook_halo", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "cal_turner", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "burst", "target": "art_frame", "style": "flower"}
+      ]
+    },
+    {
+      "card": 943,
+      "char": "历",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转一转翻开新日历",
+      "verb": "dial",
+      "goal": {
+        "node": "cal_turner",
+        "axis": "z",
+        "from_deg": -45,
+        "to_deg": 45,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "desk_cal_old", "prop": "rotate", "to": [-70, 0, 0]},
+          {"target": "desk_cal_old", "prop": "move", "to": [868, 396, 16]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "cal_turner", "to": [0, 0, 45], "dur": 0.28, "ease": "out"},
+        {"op": "hide", "target": "cal_turner", "pop": true, "dur": 0.22, "delay": 0.14},
+        {"op": "hide", "target": "desk_cal_old", "dur": 0.22, "delay": 0.12},
+        {"op": "show", "target": "new_cal_card", "pop": true, "dur": 0.38, "delay": 0.16},
+        {"op": "actor", "target": "right", "pose": "cheer"},
+        {"op": "burst", "target": "new_cal_card", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "art_frame", "loop": "sway", "amp": 3.0, "speed": 1.8},
+      {"op": "anim", "target": "new_cal_card", "loop": "pulse", "amp": 0.08, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "cal_back", "style": "flower"}
+    ]
+  }
+}

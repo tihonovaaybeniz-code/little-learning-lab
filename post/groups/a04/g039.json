@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "area": 4,
+  "group": 39,
+  "title": "收好玩具",
+  "letters": "玩具盒装",
+  "backdrop": "land04",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f25f5c",
+    "secondary": "#47b5cc",
+    "accent": "#ffd24c",
+    "ground": "#d69c65",
+    "sky": "#ff96b2"
+  },
+  "summary": "工坊游戏角拧动实插发条转陀螺、拂齐玩具上木柜、拉出带提手玩具箱并装好小车。",
+  "stage": {
+    "nodes": [
+      {"id": "room_rug", "shape": "cyl", "pos": [432, 514, 52], "size": [156, 160, 10], "mat": "biscuit", "color": "#ffe1e6", "shadow": true},
+      {"id": "play_bench", "shape": "box", "pos": [452, 412, 16], "size": [336, 24, 96], "bevel": 8, "mat": "wood", "color": "#e2a96f"},
+      {"id": "bench_leg_l", "shape": "cyl", "pos": [316, 468, 16], "size": [14, 16, 94], "mat": "wood", "color": "#be824c", "shadow": true},
+      {"id": "bench_leg_r", "shape": "cyl", "pos": [588, 468, 16], "size": [14, 16, 94], "mat": "wood", "color": "#be824c", "shadow": true},
+      {"id": "shelf_top", "shape": "box", "pos": [846, 286, -30], "size": [272, 22, 72], "bevel": 7, "mat": "wood", "color": "#e0a368"},
+      {"id": "shelf_mid", "shape": "box", "pos": [846, 366, -30], "size": [264, 18, 68], "bevel": 6, "mat": "wood", "color": "#d6955a"},
+      {"id": "shelf_back", "shape": "box", "pos": [846, 326, -60], "size": [256, 76, 12], "bevel": 4, "mat": "biscuit", "color": "#f8e5c8"},
+      {"id": "shelf_side_l", "shape": "box", "pos": [722, 404, -30], "size": [22, 226, 72], "bevel": 6, "mat": "wood", "color": "#bd7c45", "shadow": true},
+      {"id": "shelf_side_r", "shape": "box", "pos": [970, 404, -30], "size": [22, 226, 72], "bevel": 6, "mat": "wood", "color": "#bd7c45", "shadow": true},
+      {"id": "wind_base", "shape": "box", "pos": [374, 372, 24], "size": [92, 56, 68], "bevel": 10, "mat": "gummy", "color": "#ff7c70", "shadow": true},
+      {"id": "wind_socket", "shape": "cyl", "pos": [374, 372, 60], "size": [13, 13, 8], "rot": [90, 0, 0], "mat": "slot", "color": "#4a2c24"},
+      {"id": "wind_key", "shape": "group", "pos": [374, 372, 66], "rot": [0, 0, -55]},
+      {"id": "key_loop_l", "shape": "torus", "parent": "wind_key", "pos": [-18, 0, 5], "size": [11, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "key_loop_r", "shape": "torus", "parent": "wind_key", "pos": [18, 0, 5], "size": [11, 18], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "key_shaft", "shape": "cyl", "parent": "wind_key", "pos": [0, 0, -4], "size": [9, 9, 16], "rot": [90, 0, 0], "mat": "gold", "color": "#f0b338"},
+      {"id": "spin_top", "shape": "group", "pos": [374, 310, 24], "shadow": true},
+      {"id": "top_cone", "shape": "cone", "parent": "spin_top", "pos": [0, 14, 0], "size": [30, 38], "rot": [0, 0, 180], "mat": "gummy", "color": "$sky"},
+      {"id": "top_cap", "shape": "cyl", "parent": "spin_top", "pos": [0, -10, 0], "size": [28, 30, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "top_peg", "shape": "capsule", "parent": "spin_top", "pos": [0, -24, 0], "size": [6, 18], "mat": "wood", "color": "#e5a15e"},
+      {"id": "toy_ring", "shape": "group", "pos": [506, 482, 72], "shadow": true},
+      {"id": "ring_base", "shape": "cyl", "parent": "toy_ring", "pos": [0, 20, 0], "size": [28, 32, 14], "mat": "wood", "color": "#d99252"},
+      {"id": "ring_bot", "shape": "torus", "parent": "toy_ring", "pos": [0, 6, 0], "size": [14, 26], "rot": [78, 0, 0], "mat": "gummy", "color": "#5fd18a"},
+      {"id": "ring_mid", "shape": "torus", "parent": "toy_ring", "pos": [0, -6, 0], "size": [11, 20], "rot": [78, 0, 0], "mat": "gummy", "color": "#ff9852"},
+      {"id": "ring_top", "shape": "oval", "parent": "toy_ring", "pos": [0, -18, 0], "size": [12, 12, 12], "mat": "gummy", "color": "$accent"},
+      {"id": "toy_star", "shape": "star", "pos": [536, 368, 24], "size": [28, 28, 14], "mat": "glow", "color": "$accent", "shadow": true},
+      {"id": "toy_box", "shape": "group", "pos": [846, 466, 54], "shadow": true},
+      {"id": "box_body", "shape": "box", "parent": "toy_box", "pos": [0, 4, 0], "size": [152, 84, 80], "bevel": 12, "mat": "gummy", "color": "$secondary"},
+      {"id": "box_cavity", "shape": "box", "parent": "toy_box", "pos": [0, -34, 0], "size": [132, 12, 64], "bevel": 4, "mat": "slot", "color": "#3e2328"},
+      {"id": "box_badge", "shape": "heart", "parent": "toy_box", "pos": [0, 10, 42], "size": [17], "mat": "gold", "color": "$accent"},
+      {"id": "box_lid", "shape": "group", "parent": "toy_box", "pos": [76, -38, 2], "rot": [0, 0, 0]},
+      {"id": "lid_plate", "shape": "box", "parent": "box_lid", "pos": [-76, 0, 0], "size": [160, 18, 84], "bevel": 6, "mat": "gummy", "color": "#369bb3"},
+      {"id": "lid_handle", "shape": "torus", "parent": "box_lid", "pos": [-76, -12, 0], "size": [12, 19], "rot": [0, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "box_slot", "shape": "torus", "pos": [676, 412, 74], "size": [32, 46], "rot": [75, 0, 0], "mat": "gold", "color": "#ffe066", "visible": false},
+      {"id": "red_car", "shape": "group", "pos": [352, 476, 78], "shadow": true},
+      {"id": "rcar_body", "shape": "box", "parent": "red_car", "pos": [0, 6, 0], "size": [98, 28, 48], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "rcar_roof", "shape": "box", "parent": "red_car", "pos": [-4, -15, 0], "size": [52, 26, 44], "bevel": 8, "mat": "gummy", "color": "#ff8278"},
+      {"id": "rcar_win", "shape": "box", "parent": "red_car", "pos": [8, -15, 22], "size": [26, 16, 8], "bevel": 3, "mat": "frost", "color": "#c4f0ff"},
+      {"id": "rcar_lamp", "shape": "oval", "parent": "red_car", "pos": [48, 4, 14], "size": [6, 7, 7], "mat": "glow", "color": "#ffe566"},
+      {"id": "rcar_wl", "shape": "cyl", "parent": "red_car", "pos": [-28, 20, 22], "size": [14, 14, 12], "rot": [90, 0, 0], "mat": "wood", "color": "#543c32"},
+      {"id": "rcar_wr", "shape": "cyl", "parent": "red_car", "pos": [28, 20, 22], "size": [14, 14, 12], "rot": [90, 0, 0], "mat": "wood", "color": "#543c32"},
+      {"id": "celebrate_heart", "shape": "heart", "pos": [676, 356, 78], "size": [24], "mat": "glow", "color": "#ff7096", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [472, 232, 18], "size": [136, 102], "tex": "illus", "card": 159, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 156,
+      "char": "玩",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拧动发条一起玩",
+      "verb": "dial",
+      "goal": {
+        "node": "wind_key",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 65,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "spin_top", "prop": "rotate", "to": [0, 180, 0]},
+          {"target": "toy_star", "prop": "scale", "to": [1.15, 1.15, 1.15]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wind_key", "to": [0, 0, 65], "dur": 0.25, "ease": "out"},
+        {"op": "anim", "target": "spin_top", "loop": "spin", "amp": 12.0, "speed": 5.5},
+        {"op": "anim", "target": "toy_star", "loop": "bob", "amp": 8.0, "speed": 3.6},
+        {"op": "anim", "target": "toy_ring", "loop": "sway", "amp": 10.0, "speed": 3.2},
+        {"op": "actor", "target": "both", "pose": "cheer"},
+        {"op": "burst", "target": "spin_top", "style": "star"}
+      ]
+    },
+    {
+      "card": 157,
+      "char": "具",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划一划让玩具排好队",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["toy_ring", "spin_top", "toy_star"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "pop"
+      },
+      "effects": [
+        {"op": "move", "target": "toy_ring", "to": [766, 248, -26], "arc": 68, "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "spin_top", "to": [846, 242, -26], "arc": 68, "dur": 0.4, "delay": 0.08, "ease": "bounce"},
+        {"op": "move", "target": "toy_star", "to": [926, 248, -26], "arc": 68, "dur": 0.4, "delay": 0.16, "ease": "bounce"},
+        {"op": "anim", "target": "spin_top", "loop": "none"},
+        {"op": "anim", "target": "toy_ring", "loop": "none"},
+        {"op": "anim", "target": "toy_star", "loop": "none"},
+        {"op": "burst", "target": "spin_top", "style": "spark"}
+      ]
+    },
+    {
+      "card": 158,
+      "char": "盒",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉出大玩具盒子",
+      "verb": "slide",
+      "goal": {
+        "node": "toy_box",
+        "axis": "left",
+        "dist": 170,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [{"target": "box_lid", "prop": "rotate", "to": [0, 0, 74]}]
+      },
+      "effects": [
+        {"op": "move", "target": "toy_box", "to": [676, 466, 54], "dur": 0.3, "ease": "bounce"},
+        {"op": "rotate", "target": "box_lid", "to": [0, 0, 74], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "box_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "actor", "target": "right", "pose": "nod"},
+        {"op": "burst", "target": "toy_box", "style": "spark"}
+      ]
+    },
+    {
+      "card": 159,
+      "char": "装",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把小车装进盒子",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "red_car", "to": "box_slot", "snap_r": 112}],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "red_car", "to": [676, 436, 54], "arc": 64, "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "red_car", "to": [0.55, 0.55, 0.55], "dur": 0.28},
+        {"op": "hide", "target": "red_car", "pop": true, "dur": 0.16, "delay": 0.28},
+        {"op": "hide", "target": "box_slot", "pop": true, "dur": 0.22},
+        {"op": "rotate", "target": "box_lid", "to": [0, 0, 0], "dur": 0.34, "delay": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "toy_box", "to": [1.06, 1.06, 1.06], "dur": 0.3, "delay": 0.62, "ease": "bounce"},
+        {"op": "show", "target": "celebrate_heart", "pop": true, "dur": 0.34, "delay": 0.66},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4, "delay": 0.52},
+        {"op": "burst", "target": "toy_box", "style": "heart", "delay": 0.66}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "celebrate_heart", "loop": "bob", "amp": 7.0, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_pic", "style": "star"}
+    ]
+  }
+}

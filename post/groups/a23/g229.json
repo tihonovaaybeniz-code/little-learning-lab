@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 229,
+  "title": "机器人",
+  "letters": "实成功厂",
+  "backdrop": "land23",
+  "mood": "festival",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f26b5b",
+    "secondary": "#4ac2f0",
+    "accent": "#ffd452",
+    "ground": "#d69258",
+    "sky": "#fff4e2"
+  },
+  "summary": "发明工坊摇杆唤出微笑小机器人、龙门架拼装小车、敲金杯庆成功并开进立体玩具工厂。",
+  "stage": {
+    "nodes": [
+      {"id": "work_floor", "shape": "box", "pos": [640, 524, -14], "size": [636, 50, 134], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "track_rail", "shape": "box", "pos": [692, 488, 12], "size": [428, 22, 62], "bevel": 6, "mat": "slot", "color": "#5c463d"},
+      {"id": "factory_arch", "shape": "group", "pos": [884, 412, -12], "shadow": true},
+      {"id": "fac_body", "shape": "box", "parent": "factory_arch", "pos": [0, 14, 0], "size": [152, 150, 88], "bevel": 14, "mat": "gummy", "color": "#f5a14e"},
+      {"id": "fac_eave", "shape": "box", "parent": "factory_arch", "pos": [0, -64, 4], "size": [172, 16, 98], "bevel": 6, "mat": "biscuit", "color": "#fff2da"},
+      {"id": "fac_roof", "shape": "cone", "parent": "factory_arch", "pos": [0, -102, 0], "size": [88, 62], "mat": "gummy", "color": "$primary"},
+      {"id": "fac_chimney", "shape": "cyl", "parent": "factory_arch", "pos": [46, -104, -14], "size": [15, 19, 60], "mat": "biscuit", "color": "#fff3dc"},
+      {"id": "fac_chim_cap", "shape": "cyl", "parent": "factory_arch", "pos": [46, -135, -14], "size": [22, 18, 10], "mat": "gold", "color": "$accent"},
+      {"id": "fac_win", "shape": "oval", "parent": "factory_arch", "pos": [0, -34, 44], "size": [18, 18, 8], "mat": "glow", "color": "#ffe68a"},
+      {"id": "fac_gear", "shape": "torus", "parent": "factory_arch", "pos": [-48, -32, 46], "size": [10, 19], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "fac_frame", "shape": "box", "parent": "factory_arch", "pos": [0, 42, 40], "size": [104, 96, 16], "bevel": 6, "mat": "wood", "color": "#b56b3a"},
+      {"id": "fac_doorway", "shape": "box", "parent": "factory_arch", "pos": [0, 44, 46], "size": [86, 86, 10], "bevel": 4, "mat": "slot", "color": "#473640"},
+      {"id": "fac_gate", "shape": "box", "parent": "factory_arch", "pos": [0, 44, 52], "size": [86, 84, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "robo_pad", "shape": "cyl", "pos": [436, 487, 12], "size": [50, 56, 24], "mat": "wood", "color": "#c8844c", "shadow": true},
+      {"id": "blueprint_card", "shape": "card", "pos": [416, 252, -24], "size": [124, 92], "tex": "illus", "card": 916},
+      {"id": "crank_stand", "shape": "box", "pos": [350, 464, 18], "size": [64, 70, 46], "bevel": 10, "mat": "wood", "color": "#b9733c", "shadow": true},
+      {"id": "crank_handle", "shape": "group", "pos": [350, 456, 44], "rot": [0, 0, -55]},
+      {"id": "crank_hub", "shape": "cyl", "parent": "crank_handle", "pos": [0, 0, 0], "size": [22, 24, 18], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "crank_arm", "shape": "capsule", "parent": "crank_handle", "pos": [0, -24, 10], "size": [6, 46], "mat": "gold", "color": "#d6e0ec"},
+      {"id": "crank_ball", "shape": "oval", "parent": "crank_handle", "pos": [0, -48, 12], "size": [15, 15, 15], "mat": "gummy", "color": "$primary"},
+      {"id": "toy_robot", "shape": "group", "pos": [436, 434, 30], "scale": [0.15, 0.15, 0.15], "visible": false, "shadow": true},
+      {"id": "robo_body", "shape": "box", "parent": "toy_robot", "pos": [0, 12, 0], "size": [60, 62, 46], "bevel": 14, "mat": "gummy", "color": "$secondary"},
+      {"id": "robo_head", "shape": "oval", "face": "smile", "parent": "toy_robot", "pos": [0, -42, 4], "size": [30, 26, 26], "mat": "biscuit", "color": "#fff6e8"},
+      {"id": "robo_ant", "shape": "star", "parent": "toy_robot", "pos": [0, -78, 4], "size": [14, 14, 8], "mat": "gold", "color": "$accent"},
+      {"id": "gantry_post_l", "shape": "cyl", "pos": [524, 392, -14], "size": [12, 16, 214], "mat": "wood", "color": "#b9733c"},
+      {"id": "gantry_post_r", "shape": "cyl", "pos": [728, 392, -14], "size": [12, 16, 214], "mat": "wood", "color": "#b9733c"},
+      {"id": "parts_shelf", "shape": "box", "pos": [626, 286, 6], "size": [250, 20, 62], "bevel": 8, "mat": "wood", "color": "$ground"},
+      {"id": "car_assembly", "shape": "group", "pos": [606, 461, 38], "shadow": true},
+      {"id": "car_chassis", "shape": "box", "parent": "car_assembly", "pos": [0, 4, 0], "size": [124, 24, 52], "bevel": 8, "mat": "gummy", "color": "#ff8268"},
+      {"id": "car_cabin_built", "shape": "box", "parent": "car_assembly", "pos": [-6, -22, 0], "size": [70, 36, 46], "bevel": 12, "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "car_wheel_l", "shape": "cyl", "parent": "car_assembly", "pos": [-38, 16, 26], "size": [16, 16, 14], "rot": [90, 0, 0], "mat": "slot", "color": "#4b3e47", "visible": false},
+      {"id": "car_wheel_r", "shape": "cyl", "parent": "car_assembly", "pos": [38, 16, 26], "size": [16, 16, 14], "rot": [90, 0, 0], "mat": "slot", "color": "#4b3e47", "visible": false},
+      {"id": "part_cabin", "shape": "box", "pos": [560, 258, 28], "size": [72, 38, 44], "bevel": 12, "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "part_wheels", "shape": "torus", "pos": [696, 252, 28], "size": [16, 28], "rot": [90, 0, 0], "mat": "gold", "color": "#f2b84b", "visible": false},
+      {"id": "slot_cabin", "shape": "torus", "pos": [598, 420, 28], "size": [20, 30], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "slot_wheels", "shape": "torus", "pos": [642, 474, 28], "size": [18, 28], "rot": [90, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "win_trophy", "shape": "group", "pos": [626, 242, 28], "visible": false},
+      {"id": "trophy_cup", "shape": "cyl", "parent": "win_trophy", "pos": [0, -14, 0], "size": [34, 20, 46], "mat": "gold", "color": "$accent"},
+      {"id": "trophy_base", "shape": "box", "parent": "win_trophy", "pos": [0, 24, 0], "size": [48, 20, 36], "bevel": 6, "mat": "wood", "color": "#c87c42"},
+      {"id": "trophy_star", "shape": "star", "parent": "win_trophy", "pos": [0, -48, 12], "size": [22, 22, 10], "mat": "glow", "color": "#ffe97d"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 916,
+      "char": "实",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转动摇杆叫出机器人",
+      "verb": "dial",
+      "goal": {
+        "node": "crank_handle",
+        "axis": "z",
+        "from_deg": -55,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "robo_pad", "prop": "glow", "to": 0.5}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "crank_handle", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "toy_robot", "pop": true, "dur": 0.3},
+        {"op": "scale", "target": "toy_robot", "to": [1, 1, 1], "dur": 0.45, "ease": "bounce"},
+        {"op": "show", "target": "part_cabin", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "show", "target": "part_wheels", "pop": true, "dur": 0.3, "delay": 0.22},
+        {"op": "show", "target": "slot_cabin", "pop": true, "dur": 0.25, "delay": 0.15},
+        {"op": "show", "target": "slot_wheels", "pop": true, "dur": 0.25, "delay": 0.22},
+        {"op": "burst", "target": "toy_robot", "style": "star"}
+      ]
+    },
+    {
+      "card": 917,
+      "char": "成",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拼好玩具小车",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "part_cabin", "to": "slot_cabin", "snap_r": 105, "hide_on_drop": true},
+          {"node": "part_wheels", "to": "slot_wheels", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 84
+      },
+      "each_effects": [
+        {"op": "burst", "target": "car_assembly", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "hide", "target": "slot_cabin", "dur": 0.2},
+        {"op": "hide", "target": "slot_wheels", "dur": 0.2},
+        {"op": "move", "target": "car_assembly", "to": [606, 449, 38], "dur": 0.28, "ease": "bounce"},
+        {"op": "show", "target": "car_cabin_built", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "car_wheel_l", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "car_wheel_r", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "win_trophy", "pop": true, "dur": 0.4, "delay": 0.15},
+        {"op": "burst", "target": "car_assembly", "style": "star"}
+      ]
+    },
+    {
+      "card": 918,
+      "char": "功",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点奖杯庆祝成功",
+      "verb": "tap",
+      "goal": {
+        "targets": ["win_trophy"],
+        "taps_each": 1,
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "scale", "target": "win_trophy", "to": [1.16, 1.16, 1.16], "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "fac_gate", "to": [0, 8, 52], "dur": 0.45, "ease": "out"},
+        {"op": "scale", "target": "fac_gate", "to": [1, 0.18, 1], "dur": 0.45, "ease": "out"},
+        {"op": "anim", "target": "toy_robot", "loop": "sway", "amp": 6, "speed": 3.0},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "win_trophy", "style": "flower"}
+      ]
+    },
+    {
+      "card": 919,
+      "char": "厂",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推小车进工厂",
+      "verb": "slide",
+      "goal": {
+        "node": "car_assembly",
+        "axis": "right",
+        "dist": 274,
+        "threshold": 0.52,
+        "hit_r": 88,
+        "follow": [
+          {"target": "trophy_star", "prop": "glow", "to": 1.3},
+          {"target": "fac_roof", "prop": "glow", "to": 0.6}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "car_assembly", "to": [880, 449, 38], "dur": 0.4, "ease": "out"},
+        {"op": "scale", "target": "car_assembly", "to": [0.78, 0.78, 0.78], "dur": 0.4, "ease": "out"},
+        {"op": "burst", "target": "fac_chimney", "style": "star"},
+        {"op": "burst", "target": "factory_arch", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "trophy_star", "loop": "spin", "amp": 14, "speed": 2.4},
+      {"op": "anim", "target": "robo_ant", "loop": "pulse", "amp": 0.2, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "fac_chimney", "style": "heart"}
+    ]
+  }
+}

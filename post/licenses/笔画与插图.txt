@@ -1,0 +1,6 @@
+2026-12-19 从 Hanzi Writer Data 2.0.1 选取 1200 字，保留笔序，将中心线翻转纵轴并等比居中取整。来源 Make Me A Hanzi，原字体 Copyright (C) 1999 Arphic Technology Co., Ltd. 本数据按 Arphic Public License 自由提供且无保证，见 licenses/ARPHICPL.txt。
+https://github.com/chanind/hanzi-writer-data
+https://github.com/skishore/makemeahanzi
+中心线数据完整副本在 src/medians.json 。
+插图来自 Microsoft Fluent UI Emoji 的 3D 图形。文件名对应原图 Unicode 序列，另见 Fluent-Emoji.txt 。
+https://github.com/microsoft/fluentui-emoji/tree/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets

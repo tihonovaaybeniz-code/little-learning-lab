@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "area": 24,
+  "group": 239,
+  "title": "钟楼晚安",
+  "letters": "傍盏休息",
+  "backdrop": "land24",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f28e5c",
+    "secondary": "#666ea8",
+    "accent": "#ffd666",
+    "ground": "#bd7752",
+    "sky": "#ffb878"
+  },
+  "summary": "通透晚霞钟楼广场送落日归山、点亮复古路灯与小屋暖窗、停稳钟摆并熄灯升月道晚安。",
+  "stage": {
+    "nodes": [
+      {"id": "hill_l", "shape": "oval", "pos": [558, 452, -34], "size": [154, 56, 14], "mat": "gummy", "color": "#8e73b0"},
+      {"id": "hill_r", "shape": "oval", "pos": [710, 460, -30], "size": [144, 48, 14], "mat": "gummy", "color": "#7b68a3"},
+      {"id": "street_base", "shape": "box", "pos": [640, 524, -18], "size": [640, 52, 124], "bevel": 15, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "mid_post", "shape": "cyl", "pos": [564, 479, 4], "size": [14, 16, 42], "mat": "wood", "color": "#8e5c44", "shadow": true},
+
+      {"id": "tower_body", "shape": "box", "pos": [392, 360, -14], "size": [146, 276, 74], "bevel": 12, "mat": "wood", "color": "#d49266", "shadow": true},
+      {"id": "tower_eave", "shape": "box", "pos": [392, 220, -14], "size": [164, 16, 86], "bevel": 5, "mat": "wood", "color": "#9f5d3d"},
+      {"id": "tower_roof", "shape": "cone", "pos": [392, 174, -14], "size": [88, 80], "mat": "gummy", "color": "#c95f52"},
+      {"id": "tower_door", "shape": "box", "pos": [392, 466, 22], "size": [46, 64, 14], "bevel": 6, "mat": "wood", "color": "#8f4e34"},
+      {"id": "tower_face", "shape": "cyl", "pos": [392, 276, 24], "size": [36, 36, 8], "rot": [90, 0, 0], "mat": "gummy", "color": "#fff8e6"},
+      {"id": "tower_rim", "shape": "torus", "pos": [392, 276, 28], "size": [34, 43], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "tower_hand", "shape": "capsule", "pos": [398, 268, 32], "size": [4, 24], "rot": [0, 0, 35], "mat": "wood", "color": "#6d3b28"},
+
+      {"id": "pendulum", "shape": "group", "pos": [392, 326, 48], "rot": [0, 0, -48]},
+      {"id": "pend_rod", "shape": "capsule", "parent": "pendulum", "pos": [0, 38, 0], "size": [5, 76], "mat": "gold", "color": "#ebb858"},
+      {"id": "pend_bob", "shape": "oval", "parent": "pendulum", "pos": [0, 78, 4], "size": [20, 20, 12], "mat": "gold", "color": "$accent"},
+      {"id": "pend_pin", "shape": "oval", "parent": "pendulum", "pos": [0, 0, 6], "size": [9, 9, 7], "mat": "gummy", "color": "$primary"},
+
+      {"id": "sunset_sun", "shape": "group", "pos": [614, 198, -66]},
+      {"id": "sun_core", "shape": "oval", "parent": "sunset_sun", "pos": [0, 0, 0], "size": [44, 44, 16], "mat": "glow", "color": "#ffdc6b"},
+      {"id": "sun_glow_halo", "shape": "oval", "parent": "sunset_sun", "pos": [0, 0, -4], "size": [70, 70, 10], "mat": "glow", "color": "#ffbe6b"},
+
+      {"id": "street_lamp", "shape": "group", "pos": [746, 342, 34], "shadow": true},
+      {"id": "lamp_base", "shape": "cyl", "parent": "street_lamp", "pos": [0, 146, -4], "size": [14, 22, 22], "mat": "wood", "color": "#6b483d"},
+      {"id": "lamp_post", "shape": "cyl", "parent": "street_lamp", "pos": [0, 68, -4], "size": [7, 10, 144], "mat": "wood", "color": "#7a5244"},
+      {"id": "lamp_cap", "shape": "cone", "parent": "street_lamp", "pos": [0, -34, 0], "size": [28, 24], "mat": "gold", "color": "#dfb052"},
+      {"id": "lamp_globe", "shape": "oval", "parent": "street_lamp", "pos": [0, -6, 0], "size": [24, 26, 24], "mat": "frost", "color": "#bcc7e6"},
+      {"id": "lamp_core", "shape": "oval", "parent": "street_lamp", "pos": [0, -6, 4], "size": [12, 14, 12], "mat": "gummy", "color": "#8f9cc4"},
+      {"id": "lamp_beam", "shape": "cone", "pos": [746, 424, 12], "size": [58, 148], "mat": "frost", "color": "#ffe596", "visible": false},
+
+      {"id": "corner_house", "shape": "group", "pos": [888, 420, -12], "shadow": true},
+      {"id": "house_wall", "shape": "box", "parent": "corner_house", "pos": [0, 0, 0], "size": [146, 156, 68], "bevel": 10, "mat": "gummy", "color": "#fff1d6"},
+      {"id": "house_roof", "shape": "cone", "parent": "corner_house", "pos": [0, -110, 0], "size": [92, 68], "mat": "gummy", "color": "#cf655a"},
+      {"id": "house_chimney", "shape": "cyl", "parent": "corner_house", "pos": [38, -116, -8], "size": [11, 12, 34], "mat": "wood", "color": "#b06544"},
+      {"id": "house_door", "shape": "box", "parent": "corner_house", "pos": [-32, 46, 32], "size": [36, 64, 14], "bevel": 5, "mat": "wood", "color": "#b0683e"},
+      {"id": "house_win", "shape": "box", "parent": "corner_house", "pos": [28, -8, 34], "size": [50, 50, 8], "bevel": 3, "mat": "frost", "color": "#92a0c8"},
+
+      {"id": "light_tower", "shape": "oval", "pos": [392, 224, 34], "size": [18, 18, 14], "mat": "glow", "color": "#ffdf78", "visible": false},
+      {"id": "light_mid", "shape": "oval", "pos": [564, 448, 16], "size": [18, 18, 14], "mat": "glow", "color": "#ffdf78", "visible": false},
+      {"id": "light_corner", "shape": "oval", "pos": [746, 336, 46], "size": [20, 20, 14], "mat": "glow", "color": "#ffe485", "visible": false},
+      {"id": "light_house", "shape": "oval", "pos": [916, 412, 36], "size": [18, 18, 14], "mat": "glow", "color": "#ffdf78", "visible": false},
+
+      {"id": "night_moon", "shape": "group", "pos": [568, 242, 26], "visible": false},
+      {"id": "moon_disk", "shape": "oval", "parent": "night_moon", "pos": [0, 0, 0], "size": [34, 34, 14], "mat": "glow", "color": "#ffea8a"},
+      {"id": "moon_halo", "shape": "oval", "parent": "night_moon", "pos": [0, 0, -4], "size": [54, 54, 10], "mat": "glow", "color": "#ffd97d"},
+
+      {"id": "sleep_star_1", "shape": "star", "pos": [478, 174, 28], "size": [16, 16, 8], "mat": "glow", "color": "#fff0a8", "visible": false},
+      {"id": "sleep_star_2", "shape": "star", "pos": [652, 168, 28], "size": [18, 18, 8], "mat": "glow", "color": "#fff0a8", "visible": false},
+      {"id": "goodnight_pic", "shape": "card", "pos": [726, 210, 24], "size": [120, 90], "tex": "illus", "card": 959, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 956,
+      "char": "傍",
+      "voice": {"intro": "word_line", "hint": "line", "done": "soft"},
+      "cue": "送太阳下山啦",
+      "verb": "slide",
+      "goal": {
+        "node": "sunset_sun",
+        "axis": "down",
+        "dist": 200,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "sunset_sun", "prop": "scale", "to": [0.72, 0.72, 0.72]},
+          {"target": "lamp_core", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "sunset_sun", "to": [614, 398, -66], "dur": 0.35, "ease": "in_out"},
+        {"op": "hide", "target": "sunset_sun", "dur": 0.3, "delay": 0.12},
+        {"op": "tint", "target": "hill_l", "color": "#5c5894", "glow": 0.08, "dur": 0.5},
+        {"op": "tint", "target": "hill_r", "color": "#524f88", "glow": 0.08, "dur": 0.5},
+        {"op": "anim", "target": "pendulum", "loop": "sway", "amp": 8.0, "speed": 2.4},
+        {"op": "burst", "target": "street_lamp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 957,
+      "char": "盏",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点亮街角的暖灯",
+      "verb": "tap",
+      "goal": {
+        "targets": ["street_lamp"],
+        "order": "any",
+        "hit_r": 92
+      },
+      "effects": [
+        {"op": "tint", "target": "lamp_core", "color": "#ffe278", "glow": 1.4, "dur": 0.35},
+        {"op": "tint", "target": "lamp_globe", "color": "#ffdf99", "glow": 0.75, "dur": 0.35},
+        {"op": "tint", "target": "house_win", "color": "#ffe488", "glow": 0.85, "dur": 0.35},
+        {"op": "show", "target": "lamp_beam", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "light_corner", "pop": true, "dur": 0.28},
+        {"op": "show", "target": "light_mid", "pop": true, "dur": 0.28, "delay": 0.1},
+        {"op": "show", "target": "light_house", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "burst", "target": "street_lamp", "style": "star"}
+      ]
+    },
+    {
+      "card": 958,
+      "char": "休",
+      "voice": {"intro": "word_line", "hint": "line", "done": "soft"},
+      "cue": "让钟摆停下来",
+      "verb": "dial",
+      "goal": {
+        "node": "pendulum",
+        "axis": "z",
+        "from_deg": -48,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 92,
+        "follow": [
+          {"target": "tower_face", "prop": "glow", "to": 0.45}
+        ]
+      },
+      "effects": [
+        {"op": "anim", "target": "pendulum", "loop": "none"},
+        {"op": "rotate", "target": "pendulum", "to": [0, 0, 0], "dur": 0.35, "ease": "in_out"},
+        {"op": "show", "target": "light_tower", "pop": true, "dur": 0.32},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "pendulum", "style": "spark"}
+      ]
+    },
+    {
+      "card": 959,
+      "char": "息",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "轻划关掉灯光",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["light_tower", "light_mid", "light_corner", "light_house"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "lamp_beam", "dur": 0.3},
+        {"op": "tint", "target": "lamp_core", "color": "#7b84b0", "glow": 0.1, "dur": 0.35},
+        {"op": "tint", "target": "lamp_globe", "color": "#9ca6cf", "glow": 0.08, "dur": 0.35},
+        {"op": "tint", "target": "house_win", "color": "#7d88ba", "glow": 0.1, "dur": 0.35},
+        {"op": "show", "target": "night_moon", "pop": true, "dur": 0.4},
+        {"op": "move", "target": "night_moon", "to": [568, 190, 26], "dur": 0.6, "ease": "in_out"},
+        {"op": "show", "target": "sleep_star_1", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "show", "target": "sleep_star_2", "pop": true, "dur": 0.3, "delay": 0.25},
+        {"op": "show", "target": "goodnight_pic", "pop": true, "dur": 0.45, "delay": 0.25},
+        {"op": "burst", "target": "night_moon", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "night_moon", "loop": "bob", "amp": 5.0, "speed": 1.6},
+      {"op": "anim", "target": "sleep_star_1", "loop": "pulse", "amp": 0.16, "speed": 2.2},
+      {"op": "anim", "target": "sleep_star_2", "loop": "pulse", "amp": 0.16, "speed": 2.5},
+      {"op": "actor", "target": "both", "pose": "wave"},
+      {"op": "burst", "target": "goodnight_pic", "style": "star"}
+    ]
+  }
+}

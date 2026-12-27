@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 52,
+  "title": "种子醒来",
+  "letters": "花果芽根",
+  "backdrop": "land06",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f28599",
+    "secondary": "#6bc46d",
+    "accent": "#ffcb47",
+    "ground": "#c98b52",
+    "sky": "#ffe8bf"
+  },
+  "summary": "花盆小花枝与暖木透明育苗盒：拂落立体花瓣结甜果，落种入土发嫩芽并下拉看树根。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_deck", "shape": "box", "pos": [640, 502, -24], "size": [620, 36, 92], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "flower_bush", "shape": "group", "pos": [405, 484, 18], "shadow": true},
+      {"id": "bush_pot", "shape": "cyl", "parent": "flower_bush", "pos": [0, -8, 0], "size": [46, 36, 38], "mat": "biscuit", "color": "#de9564"},
+      {"id": "bush_soil", "shape": "oval", "parent": "flower_bush", "pos": [0, -26, 2], "size": [42, 11, 28], "mat": "leaf", "color": "#64bf6d"},
+      {"id": "flower_stem", "shape": "capsule", "parent": "flower_bush", "pos": [4, -120, 2], "size": [10, 188], "rot": [0, 0, 4], "mat": "leaf", "color": "#55b361"},
+      {"id": "stem_leaf_l", "shape": "oval", "parent": "flower_bush", "pos": [-38, -100, 8], "size": [34, 15, 10], "rot": [0, 0, -28], "mat": "leaf", "color": "#6fd176"},
+      {"id": "stem_leaf_r", "shape": "oval", "parent": "flower_bush", "pos": [44, -118, 8], "size": [34, 15, 10], "rot": [0, 0, 26], "mat": "leaf", "color": "#5cc468"},
+      {"id": "flower_calyx", "shape": "cyl", "parent": "flower_bush", "pos": [10, -210, 6], "size": [42, 24, 20], "rot": [90, 0, 0], "mat": "leaf", "color": "#50b363"},
+      {"id": "flower_core", "shape": "oval", "parent": "flower_bush", "pos": [10, -210, 26], "size": [26, 26, 20], "mat": "gold", "color": "$accent"},
+      {"id": "petal_1", "shape": "oval", "parent": "flower_bush", "pos": [10, -270, 22], "size": [32, 36, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "petal_2", "shape": "oval", "parent": "flower_bush", "pos": [70, -210, 22], "size": [36, 32, 14], "mat": "gummy", "color": "#f99eb0"},
+      {"id": "petal_3", "shape": "oval", "parent": "flower_bush", "pos": [10, -150, 22], "size": [32, 36, 14], "mat": "gummy", "color": "$primary"},
+      {"id": "petal_4", "shape": "oval", "parent": "flower_bush", "pos": [-50, -210, 22], "size": [36, 32, 14], "mat": "gummy", "color": "#f99eb0"},
+      {"id": "fruit_bud", "shape": "group", "pos": [415, 274, 44], "scale": [0.86, 0.86, 0.86], "visible": false},
+      {"id": "fruit_body", "shape": "oval", "parent": "fruit_bud", "pos": [0, 6, 0], "size": [32, 30, 28], "mat": "gummy", "color": "#80c960"},
+      {"id": "fruit_stem", "shape": "capsule", "parent": "fruit_bud", "pos": [0, -24, 0], "size": [4, 18], "mat": "wood", "color": "#8c5330"},
+      {"id": "fruit_leaf", "shape": "oval", "parent": "fruit_bud", "pos": [16, -24, 4], "size": [16, 9, 6], "rot": [0, 0, -24], "mat": "leaf", "color": "$secondary"},
+      {"id": "little_seed", "shape": "group", "pos": [415, 312, 54], "visible": false, "shadow": true},
+      {"id": "seed_body", "shape": "oval", "parent": "little_seed", "pos": [0, 4, 0], "size": [18, 22, 16], "mat": "gummy", "color": "#d4914a"},
+      {"id": "seed_tip", "shape": "cone", "parent": "little_seed", "pos": [0, -18, 0], "size": [11, 18], "mat": "gold", "color": "#f0b95b"},
+      {"id": "soil_frame", "shape": "box", "pos": [765, 386, -14], "size": [308, 214, 62], "bevel": 14, "mat": "wood", "color": "#d99d62", "shadow": true},
+      {"id": "soil_top", "shape": "box", "pos": [765, 282, 10], "size": [286, 24, 48], "bevel": 8, "mat": "wood", "color": "#9e663f"},
+      {"id": "soil_cavity", "shape": "box", "pos": [765, 388, 12], "size": [272, 174, 24], "bevel": 8, "mat": "wood", "color": "#6e472d"},
+      {"id": "soil_slot", "shape": "torus", "pos": [765, 266, 40], "size": [30, 42], "rot": [76, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "sprout_group", "shape": "group", "pos": [765, 234, 42], "visible": false},
+      {"id": "sprout_stem", "shape": "capsule", "parent": "sprout_group", "pos": [0, 16, 0], "size": [6, 48], "mat": "leaf", "color": "#60c46c"},
+      {"id": "sprout_leaf_l", "shape": "oval", "parent": "sprout_group", "pos": [-22, -10, 4], "size": [24, 13, 8], "rot": [0, 0, -28], "mat": "leaf", "color": "#7be078"},
+      {"id": "sprout_leaf_r", "shape": "oval", "parent": "sprout_group", "pos": [22, -10, 4], "size": [24, 13, 8], "rot": [0, 0, 28], "mat": "leaf", "color": "#62cc68"},
+      {"id": "root_group", "shape": "group", "pos": [765, 324, 28], "scale": [0.65, 0.25, 0.65], "visible": false},
+      {"id": "root_main", "shape": "capsule", "parent": "root_group", "pos": [0, 0, 0], "size": [7, 88], "mat": "biscuit", "color": "#f0d7ae"},
+      {"id": "root_l", "shape": "capsule", "parent": "root_group", "pos": [-34, 12, 2], "size": [5, 64], "rot": [0, 0, 34], "mat": "biscuit", "color": "#e6ca9d"},
+      {"id": "root_r", "shape": "capsule", "parent": "root_group", "pos": [34, 16, 2], "size": [5, 68], "rot": [0, 0, -32], "mat": "biscuit", "color": "#e6ca9d"},
+      {"id": "root_sub_l", "shape": "capsule", "parent": "root_group", "pos": [-60, 32, 2], "size": [4, 40], "rot": [0, 0, 56], "mat": "biscuit", "color": "#dbb98c"},
+      {"id": "root_sub_r", "shape": "capsule", "parent": "root_group", "pos": [60, 34, 2], "size": [4, 40], "rot": [0, 0, -54], "mat": "biscuit", "color": "#dbb98c"},
+      {"id": "earth_door", "shape": "group", "pos": [765, 356, 48]},
+      {"id": "door_glass", "shape": "box", "parent": "earth_door", "pos": [0, 0, 0], "size": [262, 102, 18], "bevel": 6, "mat": "frost", "color": "#e6f5ff"},
+      {"id": "door_handle", "shape": "capsule", "parent": "earth_door", "pos": [0, 38, 14], "size": [9, 76], "rot": [0, 0, 90], "mat": "gold", "color": "$accent"},
+      {"id": "seed_card", "shape": "card", "pos": [356, 422, 56], "size": [120, 90], "tex": "illus", "card": 210, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 208,
+      "char": "花",
+      "voice": {"intro": "word_line", "hint": "line", "done": "soft"},
+      "cue": "轻轻扫走落下的花瓣",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["petal_1", "petal_2", "petal_3", "petal_4"],
+        "order": "any",
+        "hit_r": 66,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "hide", "target": "flower_core", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "fruit_bud", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "fruit_bud", "to": [1.0, 1.0, 1.0], "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "flower_core", "style": "flower"}
+      ]
+    },
+    {
+      "card": 209,
+      "char": "果",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "点出红红的甜果子",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fruit_bud"],
+        "taps_each": 2,
+        "hit_r": 86
+      },
+      "each_effects": [
+        {"op": "tint", "target": "fruit_body", "color": "#f27957", "glow": 0.2, "dur": 0.25},
+        {"op": "burst", "target": "fruit_bud", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "tint", "target": "fruit_body", "color": "#eb5348", "glow": 0.3, "dur": 0.35},
+        {"op": "scale", "target": "fruit_bud", "to": [1.22, 1.22, 1.22], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "little_seed", "pop": true, "dur": 0.26},
+        {"op": "move", "target": "little_seed", "to": [504, 464, 54], "arc": 42, "dur": 0.48, "ease": "bounce"},
+        {"op": "show", "target": "soil_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "burst", "target": "little_seed", "style": "star"}
+      ]
+    },
+    {
+      "card": 210,
+      "char": "芽",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "种下种子冒嫩芽",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "little_seed", "to": "soil_slot", "snap_r": 105, "hide_on_drop": true}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "hide", "target": "soil_slot", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "sprout_group", "pop": true, "dur": 0.38},
+        {"op": "anim", "target": "sprout_group", "loop": "sway", "amp": 8.0, "speed": 2.6},
+        {"op": "show", "target": "root_group", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "tint", "target": "door_handle", "color": "#ffe169", "glow": 0.85, "dur": 0.3},
+        {"op": "burst", "target": "sprout_group", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 211,
+      "char": "根",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "下拉看树根往下长",
+      "verb": "slide",
+      "goal": {
+        "node": "earth_door",
+        "axis": "down",
+        "dist": 94,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "root_group", "prop": "scale", "to": [1.05, 1.15, 1.05]},
+          {"target": "root_group", "prop": "move", "to": [765, 388, 28]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "earth_door", "to": [765, 472, 48], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "earth_door", "to": [1.0, 0.24, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "root_group", "to": [765, 388, 28], "dur": 0.35, "ease": "out"},
+        {"op": "scale", "target": "root_group", "to": [1.05, 1.18, 1.05], "dur": 0.38, "ease": "bounce"},
+        {"op": "scale", "target": "sprout_group", "to": [1.22, 1.26, 1.22], "dur": 0.38, "ease": "bounce"},
+        {"op": "show", "target": "seed_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "root_group", "style": "spark"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "fruit_bud", "loop": "bob", "amp": 5.0, "speed": 2.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "sprout_group", "style": "flower"}
+    ]
+  }
+}

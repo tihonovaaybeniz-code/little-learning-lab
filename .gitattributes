@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.ogg binary
+*.bin binary
+*.ttf binary
+*.woff2 binary
+*.mp3 binary
+*.otf binary
+*.glb binary
+# 文鼎许可原件保留上游格式。
+post/licenses/ARPHICPL.txt -text whitespace=-blank-at-eol,-blank-at-eof

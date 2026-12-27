@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "area": 15,
+  "group": 142,
+  "title": "笔画跳舞",
+  "letters": "点横竖撇",
+  "backdrop": "land15",
+  "mood": "warm",
+  "cast": {
+    "left": "puff",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f35d6a",
+    "secondary": "#4ab8c4",
+    "accent": "#ffc947",
+    "ground": "#c8844c",
+    "sky": "#fffcf5"
+  },
+  "summary": "暖木画桌铺着田字画纸，旁置红墨碟与大画笔，点出红圆点、拉开横笔、竖笔升金柱并斜划星珠起舞。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_base", "shape": "box", "pos": [634, 496, -24], "size": [628, 38, 96], "bevel": 10, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "desk_leg_l", "shape": "capsule", "pos": [370, 548, -24], "size": [14, 72], "mat": "wood", "color": "#a46436", "shadow": true},
+      {"id": "desk_leg_r", "shape": "capsule", "pos": [898, 548, -24], "size": [14, 72], "mat": "wood", "color": "#a46436", "shadow": true},
+      {"id": "board_frame", "shape": "box", "pos": [528, 326, -34], "size": [406, 300, 26], "bevel": 10, "mat": "wood", "color": "#d9985e", "shadow": true},
+      {"id": "board_top_bar", "shape": "box", "pos": [528, 174, -26], "size": [426, 22, 32], "bevel": 8, "mat": "gummy", "color": "$primary"},
+      {"id": "board_crown", "shape": "heart", "pos": [528, 158, -6], "size": [18], "mat": "gold", "color": "$accent"},
+      {"id": "lamp_l", "shape": "oval", "pos": [324, 174, -8], "size": [14, 14, 14], "mat": "glow", "color": "$accent"},
+      {"id": "lamp_r", "shape": "oval", "pos": [732, 174, -8], "size": [14, 14, 14], "mat": "glow", "color": "$accent"},
+      {"id": "paper_sheet", "shape": "box", "pos": [528, 328, -16], "size": [358, 258, 10], "bevel": 3, "mat": "gummy", "color": "$sky"},
+      {"id": "paper_clip_l", "shape": "box", "pos": [414, 198, -2], "size": [30, 32, 12], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "paper_clip_r", "shape": "box", "pos": [642, 198, -2], "size": [30, 32, 12], "bevel": 4, "mat": "gummy", "color": "$secondary"},
+      {"id": "grid_line_h", "shape": "box", "pos": [528, 328, -11], "size": [326, 6, 6], "scale": [1.0, 0.35, 0.4], "bevel": 1, "mat": "gummy", "color": "#efe2ca"},
+      {"id": "grid_line_v", "shape": "box", "pos": [528, 328, -11], "size": [6, 232, 6], "scale": [0.35, 1.0, 0.4], "bevel": 1, "mat": "gummy", "color": "#efe2ca"},
+      {"id": "ink_tray", "shape": "box", "pos": [842, 470, 10], "size": [188, 14, 68], "bevel": 5, "mat": "wood", "color": "#e5ac72"},
+      {"id": "ink_dish", "shape": "cyl", "pos": [790, 455, 14], "size": [38, 30, 16], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "ink_pool", "shape": "cyl", "pos": [790, 447, 14], "size": [27, 27, 5], "mat": "gummy", "color": "$primary"},
+      {"id": "brush_rest", "shape": "box", "pos": [915, 455, 18], "size": [34, 16, 22], "bevel": 6, "mat": "wood", "color": "#be7742"},
+      {"id": "dip_brush", "shape": "group", "pos": [884, 431, 24], "rot": [0, 0, -72]},
+      {"id": "dip_handle", "shape": "capsule", "parent": "dip_brush", "pos": [0, -14, 0], "size": [7.5, 92], "mat": "gummy", "color": "#e88a4f"},
+      {"id": "dip_collar", "shape": "cyl", "parent": "dip_brush", "pos": [0, -62, 0], "size": [9, 8.5, 14], "mat": "gold", "color": "$accent"},
+      {"id": "dip_belly", "shape": "oval", "parent": "dip_brush", "pos": [0, -76, 0], "size": [11, 14, 11], "mat": "gummy", "color": "#fff5e4"},
+      {"id": "dip_tip", "shape": "cone", "parent": "dip_brush", "pos": [0, -90, 0], "size": [8.5, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "dot_spot", "shape": "group", "pos": [528, 244, 12]},
+      {"id": "dot_ring", "shape": "torus", "parent": "dot_spot", "pos": [0, 0, -2], "size": [22, 30], "rot": [0, 0, 0], "mat": "gummy", "color": "#ff99a5"},
+      {"id": "dot_seed", "shape": "oval", "parent": "dot_spot", "pos": [2, 3, 2], "size": [15, 16, 10], "rot": [0, 0, -24], "mat": "glow", "color": "$primary"},
+      {"id": "dot_tip", "shape": "cone", "parent": "dot_spot", "pos": [-7, -9, 3], "size": [8, 16], "rot": [0, 0, -34], "mat": "glow", "color": "$primary"},
+      {"id": "red_dot", "shape": "group", "pos": [528, 244, 14], "visible": false},
+      {"id": "red_dot_body", "shape": "oval", "parent": "red_dot", "pos": [2, 3, 0], "size": [24, 26, 16], "rot": [0, 0, -20], "mat": "gummy", "color": "$primary"},
+      {"id": "red_dot_tip", "shape": "cone", "parent": "red_dot", "pos": [-11, -13, 1], "size": [12, 22], "rot": [0, 0, -35], "mat": "gummy", "color": "$primary"},
+      {"id": "horiz_rail", "shape": "box", "pos": [528, 300, -4], "size": [244, 14, 8], "bevel": 3, "mat": "slot", "color": "#967255", "visible": false},
+      {"id": "horiz_bar", "shape": "box", "pos": [426, 300, 4], "size": [228, 22, 16], "bevel": 6, "scale": [0.12, 1.0, 1.0], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "horiz_bead", "shape": "oval", "pos": [414, 300, 24], "size": [20, 20, 18], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "vert_pillar", "shape": "box", "pos": [528, 428, 6], "size": [22, 126, 16], "bevel": 6, "scale": [1.0, 0.12, 1.0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "pie_star_1", "shape": "star", "pos": [510, 320, 26], "size": [20, 20, 12], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "pie_star_2", "shape": "star", "pos": [448, 376, 26], "size": [20, 20, 12], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "pie_star_3", "shape": "star", "pos": [386, 432, 26], "size": [22, 22, 12], "mat": "glow", "color": "#ffd966", "visible": false},
+      {"id": "pie_stroke", "shape": "capsule", "pos": [448, 376, 12], "size": [10.5, 166], "rot": [0, 0, 48], "mat": "gummy", "color": "#ff8c66", "visible": false},
+      {"id": "dance_card", "shape": "card", "pos": [875, 214, 20], "size": [128, 96], "tex": "illus", "card": 571, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 568,
+      "char": "点",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "点出小红点",
+      "verb": "tap",
+      "goal": {
+        "targets": ["dot_spot"],
+        "hit_r": 78
+      },
+      "effects": [
+        {"op": "hide", "target": "dot_spot", "pop": true, "dur": 0.2},
+        {"op": "show", "target": "red_dot", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "red_dot", "loop": "bob", "amp": 6.0, "speed": 3.2},
+        {"op": "show", "target": "horiz_rail", "pop": false, "dur": 0.2, "delay": 0.1},
+        {"op": "show", "target": "horiz_bar", "pop": true, "dur": 0.2, "delay": 0.12},
+        {"op": "show", "target": "horiz_bead", "pop": true, "delay": 0.16},
+        {"op": "burst", "target": "red_dot", "style": "star"},
+        {"op": "burst", "target": "ink_pool", "style": "drop"},
+        {"op": "actor", "target": "left", "pose": "nod"}
+      ]
+    },
+    {
+      "card": 569,
+      "char": "横",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:snap"},
+      "cue": "拉开小横条",
+      "verb": "slide",
+      "goal": {
+        "node": "horiz_bead",
+        "axis": "right",
+        "dist": 228,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [
+          {"target": "horiz_bar", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "horiz_bar", "prop": "move", "to": [528, 300, 4]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "horiz_bar", "to": [528, 300, 4], "dur": 0.2},
+        {"op": "scale", "target": "horiz_bar", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "hide", "target": "horiz_bead", "pop": true, "dur": 0.2},
+        {"op": "hide", "target": "horiz_rail", "pop": false, "dur": 0.2},
+        {"op": "show", "target": "vert_pillar", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "tint", "target": "horiz_bar", "color": "#43c7d4", "glow": 0.35, "dur": 0.3},
+        {"op": "burst", "target": "horiz_bar", "style": "spark"}
+      ]
+    },
+    {
+      "card": 570,
+      "char": "竖",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "把画笔竖起",
+      "verb": "dial",
+      "goal": {
+        "node": "dip_brush",
+        "axis": "z",
+        "from_deg": -72,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 120,
+        "follow": [
+          {"target": "vert_pillar", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "vert_pillar", "prop": "move", "to": [528, 374, 6]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "dip_brush", "to": [0, 0, 0], "dur": 0.25, "ease": "bounce"},
+        {"op": "move", "target": "vert_pillar", "to": [528, 374, 6], "dur": 0.2},
+        {"op": "scale", "target": "vert_pillar", "to": [1.0, 1.0, 1.0], "dur": 0.2},
+        {"op": "show", "target": "pie_star_1", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "pie_star_2", "pop": true, "dur": 0.25, "delay": 0.08},
+        {"op": "show", "target": "pie_star_3", "pop": true, "dur": 0.25, "delay": 0.16},
+        {"op": "burst", "target": "vert_pillar", "style": "star"}
+      ]
+    },
+    {
+      "card": 571,
+      "char": "撇",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "斜着划过星星珠子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["pie_star_1", "pie_star_2", "pie_star_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "show", "target": "pie_stroke", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "red_dot", "loop": "bob", "amp": 9.0, "speed": 4.2},
+        {"op": "anim", "target": "horiz_bar", "loop": "sway", "amp": 6.5, "speed": 3.6},
+        {"op": "anim", "target": "vert_pillar", "loop": "pulse", "amp": 0.12, "speed": 3.6},
+        {"op": "anim", "target": "pie_stroke", "loop": "sway", "amp": 6.5, "speed": 3.8},
+        {"op": "show", "target": "dance_card", "pop": true, "delay": 0.2},
+        {"op": "burst", "target": "pie_stroke", "style": "flower"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "lamp_l", "loop": "pulse", "amp": 0.18, "speed": 3.2},
+      {"op": "anim", "target": "lamp_r", "loop": "pulse", "amp": 0.18, "speed": 3.2},
+      {"op": "anim", "target": "dip_brush", "loop": "sway", "amp": 5.0, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "dance_card", "style": "star"}
+    ]
+  }
+}

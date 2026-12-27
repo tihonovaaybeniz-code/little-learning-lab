@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "area": 29,
+  "group": 284,
+  "title": "排练时间",
+  "letters": "勤奋使劲",
+  "backdrop": "land29",
+  "mood": "festival",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#ffae33",
+    "secondary": "#e85a50",
+    "accent": "#4bc49d",
+    "ground": "#d89c62",
+    "sky": "#464b84"
+  },
+  "summary": "星光排练台划引勤快小蜜蜂采花，奋力推木头花车、摆好双脚舞鞋并敲响小熊大鼓。",
+  "stage": {
+    "nodes": [
+      {"id": "rehearsal_stage", "shape": "group", "pos": [640, 340, 0]},
+      {"id": "plaza_floor", "shape": "box", "parent": "rehearsal_stage", "pos": [0, 180, -24], "size": [636, 54, 128], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stage_backdrop", "shape": "box", "parent": "rehearsal_stage", "pos": [0, -24, -68], "size": [572, 356, 22], "bevel": 9, "mat": "biscuit", "color": "$sky"},
+      {"id": "arch_top", "shape": "box", "parent": "rehearsal_stage", "pos": [0, -192, -26], "size": [604, 24, 34], "bevel": 8, "mat": "wood", "color": "#c77f46"},
+      {"id": "post_l", "shape": "cyl", "parent": "rehearsal_stage", "pos": [-284, -14, -18], "size": [16, 20, 340], "mat": "wood", "color": "#d69258"},
+      {"id": "post_r", "shape": "cyl", "parent": "rehearsal_stage", "pos": [284, -14, -18], "size": [16, 20, 340], "mat": "wood", "color": "#d69258"},
+      {"id": "track_rail", "shape": "box", "parent": "rehearsal_stage", "pos": [0, 18, 8], "size": [560, 22, 56], "bevel": 7, "mat": "wood", "color": "#b6723e", "shadow": true},
+
+      {"id": "flower_1", "shape": "star", "parent": "rehearsal_stage", "pos": [-118, -108, 34], "size": [26, 26, 10], "mat": "gummy", "color": "#ff8da8"},
+      {"id": "fl1_core", "shape": "oval", "parent": "flower_1", "pos": [0, 0, 8], "size": [10, 10, 8], "mat": "gold", "color": "#ffe169"},
+      {"id": "flower_2", "shape": "star", "parent": "rehearsal_stage", "pos": [24, -144, 34], "size": [26, 26, 10], "mat": "gummy", "color": "$accent"},
+      {"id": "fl2_core", "shape": "oval", "parent": "flower_2", "pos": [0, 0, 8], "size": [10, 10, 8], "mat": "gold", "color": "#ffe169"},
+      {"id": "flower_3", "shape": "star", "parent": "rehearsal_stage", "pos": [166, -108, 34], "size": [26, 26, 10], "mat": "gummy", "color": "#ffa552"},
+      {"id": "fl3_core", "shape": "oval", "parent": "flower_3", "pos": [0, 0, 8], "size": [10, 10, 8], "mat": "gold", "color": "#ffe169"},
+
+      {"id": "bee_toy", "shape": "group", "pos": [408, 224, 42]},
+      {"id": "bee_body", "shape": "oval", "parent": "bee_toy", "pos": [-10, 4, 0], "size": [22, 16, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "bee_stripe_1", "shape": "cyl", "parent": "bee_toy", "pos": [-10, 4, 0], "size": [17, 17, 11], "rot": [0, 0, 90], "mat": "wood", "color": "#4a2e1e"},
+      {"id": "bee_head", "shape": "oval", "face": "smile", "parent": "bee_toy", "pos": [16, 0, 4], "size": [16, 15, 16], "mat": "gummy", "color": "#ffd14f"},
+      {"id": "bee_wing_l", "shape": "oval", "parent": "bee_toy", "pos": [-12, -16, -2], "size": [11, 16, 4], "rot": [0, 0, -24], "mat": "frost", "color": "#e4f8ff"},
+      {"id": "bee_wing_r", "shape": "oval", "parent": "bee_toy", "pos": [0, -16, 2], "size": [11, 16, 4], "rot": [0, 0, 20], "mat": "frost", "color": "#e4f8ff"},
+
+      {"id": "flag_banner", "shape": "cone", "pos": [898, 320, -8], "size": [24, 58], "rot": [0, 0, -24], "mat": "gummy", "color": "$secondary", "visible": false},
+
+      {"id": "push_cart", "shape": "group", "pos": [486, 308, 14], "shadow": true},
+      {"id": "push_cart_body", "shape": "box", "parent": "push_cart", "pos": [0, -4, 0], "size": [116, 48, 52], "bevel": 14, "mat": "gummy", "color": "#ff9b36"},
+      {"id": "cart_handle", "shape": "capsule", "parent": "push_cart", "pos": [-60, -18, 0], "size": [5, 38], "rot": [0, 0, -30], "mat": "wood", "color": "#b56e3a"},
+      {"id": "cart_wheel_l", "shape": "cyl", "parent": "push_cart", "pos": [-36, 24, 16], "size": [16, 16, 14], "rot": [90, 0, 0], "mat": "wood", "color": "#6e4126"},
+      {"id": "cart_wheel_r", "shape": "cyl", "parent": "push_cart", "pos": [36, 24, 16], "size": [16, 16, 14], "rot": [90, 0, 0], "mat": "wood", "color": "#6e4126"},
+      {"id": "cart_star", "shape": "star", "parent": "push_cart", "pos": [6, -42, 6], "size": [20, 20, 10], "mat": "gold", "color": "#ffdf63"},
+
+      {"id": "step_pad_l", "shape": "torus", "pos": [560, 484, 24], "size": [26, 38], "rot": [76, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "step_pad_r", "shape": "torus", "pos": [674, 484, 24], "size": [26, 38], "rot": [76, 0, 0], "mat": "glow", "color": "$accent", "visible": false},
+
+      {"id": "shoe_l", "shape": "oval", "pos": [770, 478, 48], "size": [26, 16, 18], "mat": "gummy", "color": "$secondary", "visible": false, "shadow": true},
+      {"id": "shoe_l_cuff", "shape": "cyl", "parent": "shoe_l", "pos": [-6, -16, -2], "size": [16, 18, 22], "mat": "biscuit", "color": "#fff2cf"},
+
+      {"id": "shoe_r", "shape": "oval", "pos": [884, 478, 48], "size": [26, 16, 18], "mat": "gummy", "color": "$accent", "visible": false, "shadow": true},
+      {"id": "shoe_r_cuff", "shape": "cyl", "parent": "shoe_r", "pos": [6, -16, -2], "size": [16, 18, 22], "mat": "biscuit", "color": "#fff2cf"},
+
+      {"id": "drummer_bear", "shape": "group", "pos": [420, 422, 36], "visible": false, "shadow": true},
+      {"id": "dbear_head", "shape": "oval", "face": "muzzle", "parent": "drummer_bear", "pos": [0, -44, 0], "size": [28, 26, 24], "mat": "gummy", "color": "#c9814c"},
+      {"id": "dbear_ear_l", "shape": "oval", "parent": "drummer_bear", "pos": [-22, -64, -2], "size": [10, 10, 8], "mat": "wood", "color": "#9e5d32"},
+      {"id": "dbear_ear_r", "shape": "oval", "parent": "drummer_bear", "pos": [22, -64, -2], "size": [10, 10, 8], "mat": "wood", "color": "#9e5d32"},
+      {"id": "dbear_body", "shape": "oval", "parent": "drummer_bear", "pos": [0, 0, -6], "size": [34, 34, 24], "mat": "gummy", "color": "#b8703d"},
+      {"id": "drum_body", "shape": "cyl", "parent": "drummer_bear", "pos": [0, 46, 12], "size": [44, 44, 52], "mat": "gummy", "color": "$secondary"},
+      {"id": "drum_head", "shape": "cyl", "parent": "drummer_bear", "pos": [0, 18, 12], "size": [46, 46, 10], "mat": "biscuit", "color": "#fff5dc"},
+      {"id": "drum_stick", "shape": "capsule", "parent": "drummer_bear", "pos": [36, 4, 28], "size": [6, 56], "rot": [0, 0, -52], "mat": "wood", "color": "#f0c482"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1136,
+      "char": "勤",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pop"},
+      "cue": "划一划，带勤快小蜜蜂飞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["flower_1", "flower_2", "flower_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe46b"
+      },
+      "effects": [
+        {"op": "move", "target": "bee_toy", "to": [864, 204, 42], "arc": 42, "dur": 0.55, "ease": "out"},
+        {"op": "anim", "target": "bee_toy", "loop": "flutter", "amp": 7.0, "speed": 4.5},
+        {"op": "show", "target": "flag_banner", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "tint", "target": "push_cart_body", "color": "#ffa84a", "glow": 0.45, "dur": 0.35},
+        {"op": "burst", "target": "flower_3", "style": "flower"},
+        {"op": "actor", "target": "left", "pose": "cheer"}
+      ]
+    },
+    {
+      "card": 1137,
+      "char": "奋",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "奋力推车冲向前",
+      "verb": "slide",
+      "goal": {
+        "node": "push_cart",
+        "axis": "right",
+        "dist": 310,
+        "threshold": 0.55,
+        "hit_r": 90,
+        "follow": [
+          {"target": "cart_star", "prop": "rotate", "to": [0, 0, 180]},
+          {"target": "flag_banner", "prop": "rotate", "to": [0, 0, 0]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "push_cart", "to": [796, 308, 14], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "flag_banner", "to": [1.22, 1.22, 1.22], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "step_pad_l", "pop": true, "dur": 0.35, "delay": 0.08},
+        {"op": "show", "target": "step_pad_r", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "show", "target": "shoe_l", "pop": true, "dur": 0.35, "delay": 0.14},
+        {"op": "show", "target": "shoe_r", "pop": true, "dur": 0.35, "delay": 0.2},
+        {"op": "burst", "target": "push_cart", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1138,
+      "char": "使",
+      "voice": {"intro": "word_line", "hint": "line", "done": "snap"},
+      "cue": "摆好一双小舞鞋",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "shoe_l", "to": "step_pad_l", "snap_r": 96},
+          {"node": "shoe_r", "to": "step_pad_r", "snap_r": 96}
+        ],
+        "hit_r": 80
+      },
+      "effects": [
+        {"op": "move", "target": "shoe_l", "to": [560, 476, 34], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "shoe_r", "to": [674, 476, 34], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "step_pad_l", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "step_pad_r", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "shoe_l", "loop": "bob", "amp": 7.0, "speed": 4.0},
+        {"op": "anim", "target": "shoe_r", "loop": "bob", "amp": 7.0, "speed": 4.0, "delay": 0.15},
+        {"op": "show", "target": "drummer_bear", "pop": true, "dur": 0.4, "delay": 0.12},
+        {"op": "burst", "target": "step_pad_r", "style": "star"}
+      ]
+    },
+    {
+      "card": 1139,
+      "char": "劲",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "劲头十足敲大鼓",
+      "verb": "tap",
+      "goal": {
+        "targets": ["drum_head"],
+        "taps_each": 3,
+        "hit_r": 92
+      },
+      "each_effects": [
+        {"op": "rotate", "target": "drum_stick", "by": [0, 0, 18], "dur": 0.14, "ease": "bounce"},
+        {"op": "burst", "target": "drum_head", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "anim", "target": "drum_stick", "loop": "sway", "amp": 16.0, "speed": 5.5},
+        {"op": "anim", "target": "drummer_bear", "loop": "bob", "amp": 9.0, "speed": 4.5},
+        {"op": "scale", "target": "drum_body", "to": [1.14, 1.08, 1.14], "dur": 0.3, "ease": "bounce"},
+        {"op": "tint", "target": "drum_head", "color": "#ffe994", "glow": 0.9, "dur": 0.35},
+        {"op": "burst", "target": "drum_head", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "cart_star", "loop": "spin", "amp": 18.0, "speed": 2.4},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "flag_banner", "style": "flower"}
+    ]
+  }
+}

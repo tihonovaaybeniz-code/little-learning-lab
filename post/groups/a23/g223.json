@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "area": 23,
+  "group": 223,
+  "title": "数豆豆",
+  "letters": "加减计算",
+  "backdrop": "desk",
+  "mood": "warm",
+  "cast": {
+    "left": "heart",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#e86352",
+    "secondary": "#4ec285",
+    "accent": "#f6b332",
+    "ground": "#cf8b50",
+    "sky": "#fff7e5"
+  },
+  "summary": "落地木质算珠数豆台：从高架豆桶加黄豆入瓷盘左槽、推右豆入蓝碗、划数余豆与算珠再拍响小铃。",
+  "stage": {
+    "nodes": [
+      {"id": "desk_mat", "shape": "box", "pos": [640, 484, -16], "size": [636, 48, 128], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "ab_post_l", "shape": "cyl", "pos": [496, 381, -44], "size": [14, 16, 172], "mat": "wood", "color": "#c47e45"},
+      {"id": "ab_post_r", "shape": "cyl", "pos": [916, 381, -44], "size": [14, 16, 172], "mat": "wood", "color": "#c47e45"},
+      {"id": "bell_shelf", "shape": "box", "pos": [706, 292, -28], "size": [456, 20, 64], "bevel": 6, "mat": "wood", "color": "#d48d52"},
+      {"id": "ab_frame", "shape": "box", "pos": [640, 224, -38], "size": [324, 124, 28], "bevel": 10, "mat": "wood", "color": "#d99457"},
+      {"id": "ab_board", "shape": "box", "pos": [640, 224, -24], "size": [282, 92, 8], "bevel": 3, "mat": "gummy", "color": "$sky"},
+      {"id": "abacus_rod", "shape": "capsule", "pos": [640, 228, -6], "size": [7, 292], "rot": [0, 0, 90], "mat": "gold", "color": "#f2c15a"},
+      {"id": "bead_1", "shape": "oval", "pos": [552, 228, -6], "size": [24, 32, 16], "mat": "gummy", "color": "$primary"},
+      {"id": "bead_2", "shape": "oval", "pos": [728, 228, -6], "size": [24, 32, 16], "mat": "gummy", "color": "$secondary"},
+      {"id": "jar_stand", "shape": "box", "pos": [396, 434, 6], "size": [110, 56, 78], "bevel": 10, "mat": "wood", "color": "#c98349", "shadow": true},
+      {"id": "bean_jar", "shape": "group", "pos": [396, 374, 12], "shadow": true},
+      {"id": "jar_body", "shape": "cyl", "parent": "bean_jar", "pos": [0, 0, 0], "size": [48, 38, 66], "rot": [16, 0, 0], "scale": [1.0, 1.0, 0.62], "mat": "wood", "color": "#c87c42"},
+      {"id": "jar_hoop", "shape": "cyl", "parent": "bean_jar", "pos": [0, 6, 0], "size": [45, 43, 10], "rot": [16, 0, 0], "scale": [1.0, 1.0, 0.64], "mat": "gold", "color": "#f0be58"},
+      {"id": "jar_inside", "shape": "cyl", "parent": "bean_jar", "pos": [0, -28, 8], "size": [42, 42, 5], "rot": [16, 0, 0], "scale": [1.0, 1.0, 0.58], "mat": "slot", "color": "#573725"},
+      {"id": "jar_mound_l", "shape": "oval", "parent": "bean_jar", "pos": [-19, -28, 8], "size": [14, 11, 12], "mat": "gummy", "color": "#f07c5e"},
+      {"id": "jar_mound_r", "shape": "oval", "parent": "bean_jar", "pos": [19, -27, 8], "size": [14, 11, 12], "mat": "gummy", "color": "#60c98e"},
+      {"id": "main_plate", "shape": "group", "pos": [640, 444, 10], "rot": [20, 0, 0], "shadow": true},
+      {"id": "plate_body", "shape": "cyl", "parent": "main_plate", "pos": [0, 0, 0], "size": [160, 132, 32], "scale": [1.0, 1.0, 0.54], "mat": "biscuit", "color": "#fff6e5"},
+      {"id": "plate_well", "shape": "cyl", "parent": "main_plate", "pos": [0, -15, 0], "size": [148, 146, 5], "scale": [1.0, 1.0, 0.52], "mat": "biscuit", "color": "#f0d4a8"},
+      {"id": "plate_rim", "shape": "torus", "parent": "main_plate", "pos": [0, -18, 0], "size": [148, 165], "rot": [-90, 0, 0], "scale": [1.0, 0.54, 1.0], "mat": "biscuit", "color": "#fffbf2"},
+      {"id": "plate_pit_1", "shape": "cyl", "parent": "main_plate", "pos": [-92, -17, 4], "size": [34, 34, 4], "scale": [1.0, 1.0, 0.6], "mat": "biscuit", "color": "#dfb884"},
+      {"id": "plate_pit_2", "shape": "cyl", "parent": "main_plate", "pos": [0, -17, 4], "size": [34, 34, 4], "scale": [1.0, 1.0, 0.6], "mat": "biscuit", "color": "#dfb884"},
+      {"id": "plate_pit_3", "shape": "cyl", "parent": "main_plate", "pos": [92, -17, 4], "size": [34, 34, 4], "scale": [1.0, 1.0, 0.6], "mat": "biscuit", "color": "#dfb884"},
+      {"id": "plate_heart", "shape": "heart", "parent": "main_plate", "pos": [0, 2, 80], "size": [11], "mat": "gummy", "color": "$primary"},
+      {"id": "bean_1", "shape": "group", "pos": [640, 422, 30], "rot": [0, 0, -4], "shadow": true},
+      {"id": "b1_body", "shape": "oval", "parent": "bean_1", "pos": [0, 0, 0], "size": [27, 21, 20], "mat": "gummy", "color": "$primary"},
+      {"id": "b1_shine", "shape": "oval", "parent": "bean_1", "pos": [-7, -7, 16], "size": [8, 5, 5], "rot": [0, 0, -24], "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "bean_2", "shape": "group", "pos": [732, 422, 30], "rot": [0, 0, 5], "shadow": true},
+      {"id": "b2_body", "shape": "oval", "parent": "bean_2", "pos": [0, 0, 0], "size": [27, 21, 20], "mat": "gummy", "color": "$secondary"},
+      {"id": "b2_shine", "shape": "oval", "parent": "bean_2", "pos": [-7, -7, 16], "size": [8, 5, 5], "rot": [0, 0, -24], "mat": "biscuit", "color": "#fff8ec"},
+      {"id": "bean_3", "shape": "group", "pos": [396, 334, 28], "rot": [0, 0, -8], "shadow": true},
+      {"id": "b3_body", "shape": "oval", "parent": "bean_3", "pos": [0, 0, 0], "size": [27, 21, 20], "mat": "gummy", "color": "$accent"},
+      {"id": "b3_shine", "shape": "oval", "parent": "bean_3", "pos": [-7, -7, 16], "size": [8, 5, 5], "rot": [0, 0, -24], "mat": "biscuit", "color": "#fffaf0"},
+      {"id": "add_slot", "shape": "oval", "pos": [548, 422, 30], "size": [27, 21, 16], "mat": "frost", "color": "#ffe48a"},
+      {"id": "take_bowl", "shape": "group", "pos": [890, 438, 12], "visible": false, "shadow": true},
+      {"id": "bowl_body", "shape": "cyl", "parent": "take_bowl", "pos": [0, 0, 0], "size": [48, 34, 52], "rot": [20, 0, 0], "scale": [1.0, 1.0, 0.56], "mat": "gummy", "color": "#69b7df"},
+      {"id": "bowl_rim", "shape": "torus", "parent": "take_bowl", "pos": [0, -24, 10], "size": [42, 50], "rot": [-70, 0, 0], "scale": [1.0, 0.56, 1.0], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "done_bell", "shape": "group", "pos": [868, 254, -24], "visible": false, "shadow": true},
+      {"id": "bell_base", "shape": "cyl", "parent": "done_bell", "pos": [0, 20, 0], "size": [40, 44, 16], "scale": [1.0, 1.0, 0.58], "mat": "wood", "color": "#cc8346"},
+      {"id": "bell_dome", "shape": "oval", "parent": "done_bell", "pos": [0, -2, 2], "size": [36, 26, 24], "mat": "gummy", "color": "#ffd048"},
+      {"id": "bell_top", "shape": "star", "parent": "done_bell", "pos": [0, -34, 4], "size": [15, 15, 10], "mat": "glow", "color": "#fff085"},
+      {"id": "count_pic", "shape": "card", "pos": [396, 226, -8], "size": [120, 90], "tex": "illus", "card": 895, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 892,
+      "char": "加",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拖豆子加进盘子里",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bean_3", "to": "add_slot", "snap_r": 110}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "bean_3", "to": [548, 422, 30], "arc": 44, "dur": 0.38, "ease": "bounce"},
+        {"op": "rotate", "target": "bean_3", "to": [0, 0, -4], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "add_slot", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "take_bowl", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "scale", "target": "plate_heart", "to": [1.28, 1.28, 1.28], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "left", "pose": "nod", "fx": "pop"},
+        {"op": "burst", "target": "bean_3", "style": "star"}
+      ]
+    },
+    {
+      "card": 893,
+      "char": "减",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "推走豆子减一颗",
+      "verb": "slide",
+      "goal": {
+        "node": "bean_2",
+        "axis": "right",
+        "dist": 158,
+        "threshold": 0.55,
+        "hit_r": 86,
+        "follow": [
+          {"target": "take_bowl", "prop": "scale", "to": [1.08, 1.08, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "bean_2", "to": [890, 414, 24], "arc": 22, "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "take_bowl", "to": [1.0, 1.0, 1.0], "dur": 0.28, "ease": "bounce"},
+        {"op": "scale", "target": "bead_1", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "scale", "target": "bead_2", "to": [1.1, 1.1, 1.1], "dur": 0.3, "ease": "bounce"},
+        {"op": "actor", "target": "right", "pose": "nod", "fx": "snap"},
+        {"op": "burst", "target": "take_bowl", "style": "spark"}
+      ]
+    },
+    {
+      "card": 894,
+      "char": "计",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过豆豆数一数",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bean_3", "bean_1", "bead_1", "bead_2"],
+        "order": "any",
+        "hit_r": 72,
+        "mark": "glow",
+        "mark_color": "#ffe470"
+      },
+      "effects": [
+        {"op": "move", "target": "bead_1", "by": [44, 0, 0], "dur": 0.32, "ease": "bounce"},
+        {"op": "move", "target": "bead_2", "by": [-44, 0, 0], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "done_bell", "pop": true, "dur": 0.38, "delay": 0.1},
+        {"op": "anim", "target": "done_bell", "loop": "pulse", "amp": 0.09, "speed": 2.8, "delay": 0.45},
+        {"op": "burst", "target": "abacus_rod", "style": "star"}
+      ]
+    },
+    {
+      "card": 895,
+      "char": "算",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拍一下小铃算出来",
+      "verb": "tap",
+      "goal": {
+        "targets": ["done_bell"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "anim", "target": "done_bell", "loop": "none"},
+        {"op": "rotate", "target": "done_bell", "by": [0, 0, 12], "dur": 0.25, "ease": "bounce"},
+        {"op": "scale", "target": "done_bell", "to": [1.16, 1.16, 1.16], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "count_pic", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "bean_3", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "anim", "target": "bean_1", "loop": "bob", "amp": 6.0, "speed": 3.1},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "done_bell", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "done_bell", "loop": "sway", "amp": 8.0, "speed": 2.6},
+      {"op": "burst", "target": "count_pic", "style": "flower"},
+      {"op": "actor", "target": "both", "pose": "cheer"}
+    ]
+  }
+}

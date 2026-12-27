@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "area": 9,
+  "group": 85,
+  "title": "排好队",
+  "letters": "带队排轮",
+  "backdrop": "land09",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f25c54",
+    "secondary": "#4aa6df",
+    "accent": "#ffc83d",
+    "ground": "#e8925d",
+    "sky": "#62c57e"
+  },
+  "summary": "操场跑道推举旗队长带队出发、点亮起跑站牌星旗、伙伴排好队并转轮流盘。",
+  "stage": {
+    "nodes": [
+      {"id": "track_deck", "shape": "box", "pos": [640, 478, -22], "size": [640, 60, 128], "bevel": 14, "mat": "gummy", "color": "$ground", "shadow": true},
+      {"id": "start_pad", "shape": "box", "pos": [746, 446, 26], "size": [92, 6, 56], "bevel": 2.5, "mat": "gold", "color": "$accent"},
+      {"id": "gate_pylon", "shape": "box", "pos": [898, 338, 0], "size": [36, 224, 30], "bevel": 12, "mat": "gummy", "color": "$secondary", "shadow": true},
+      {"id": "leader_toy", "shape": "group", "pos": [578, 387, 36], "shadow": true},
+      {"id": "leader_body", "shape": "cyl", "parent": "leader_toy", "pos": [0, 22, 0], "size": [20, 26, 52], "mat": "gummy", "color": "$primary"},
+      {"id": "leader_head", "shape": "oval", "face": "smile", "parent": "leader_toy", "pos": [0, -28, 2], "size": [28, 26, 26], "mat": "biscuit", "color": "#ffe4c4"},
+      {"id": "leader_cap", "shape": "oval", "parent": "leader_toy", "pos": [0, -52, 4], "size": [30, 14, 28], "mat": "gummy", "color": "#3358a6"},
+      {"id": "leader_star", "shape": "star", "parent": "leader_toy", "pos": [0, -54, 28], "size": [11, 11, 6], "mat": "gold", "color": "$accent"},
+      {"id": "leader_arm_l", "shape": "capsule", "parent": "leader_toy", "pos": [-26, 16, 4], "size": [7.5, 30], "rot": [0, 0, 26], "mat": "gummy", "color": "#ff8577"},
+      {"id": "leader_arm_r", "shape": "capsule", "parent": "leader_toy", "pos": [27, 4, 8], "size": [7.5, 32], "rot": [0, 0, 48], "mat": "gummy", "color": "#ff8577"},
+      {"id": "leader_shoe_l", "shape": "oval", "parent": "leader_toy", "pos": [-13, 52, 6], "size": [12, 9, 15], "mat": "gummy", "color": "#3358a6"},
+      {"id": "leader_shoe_r", "shape": "oval", "parent": "leader_toy", "pos": [13, 52, 6], "size": [12, 9, 15], "mat": "gummy", "color": "#3358a6"},
+      {"id": "leader_pole", "shape": "capsule", "parent": "leader_toy", "pos": [38, -32, 10], "size": [4.5, 118], "mat": "wood", "color": "#e6b072"},
+      {"id": "leader_flag", "shape": "box", "parent": "leader_toy", "pos": [66, -74, 12], "size": [54, 34, 8], "bevel": 3.2, "mat": "gummy", "color": "$accent"},
+      {"id": "buddy_a", "shape": "group", "pos": [404, 396, 24], "shadow": true},
+      {"id": "buddy_a_body", "shape": "cyl", "parent": "buddy_a", "pos": [0, 18, 0], "size": [17, 24, 44], "mat": "gummy", "color": "#ff7fa3"},
+      {"id": "buddy_a_head", "shape": "oval", "face": "smile", "parent": "buddy_a", "pos": [0, -24, 2], "size": [24, 23, 23], "mat": "biscuit", "color": "#ffe6c8"},
+      {"id": "buddy_a_hat", "shape": "oval", "parent": "buddy_a", "pos": [-2, -46, 2], "size": [24, 11, 22], "rot": [0, 0, -12], "mat": "gummy", "color": "#ffd452"},
+      {"id": "buddy_a_arm_l", "shape": "capsule", "parent": "buddy_a", "pos": [-23, 15, 3], "size": [6.5, 26], "rot": [0, 0, 26], "mat": "gummy", "color": "#ffa3bd"},
+      {"id": "buddy_a_arm_r", "shape": "capsule", "parent": "buddy_a", "pos": [23, 15, 3], "size": [6.5, 26], "rot": [0, 0, -26], "mat": "gummy", "color": "#ffa3bd"},
+      {"id": "buddy_a_shoe_l", "shape": "oval", "parent": "buddy_a", "pos": [-11, 44, 6], "size": [10, 8, 13], "mat": "gummy", "color": "#e85d86"},
+      {"id": "buddy_a_shoe_r", "shape": "oval", "parent": "buddy_a", "pos": [11, 44, 6], "size": [10, 8, 13], "mat": "gummy", "color": "#e85d86"},
+      {"id": "buddy_b", "shape": "group", "pos": [490, 396, 24], "shadow": true},
+      {"id": "buddy_b_body", "shape": "cyl", "parent": "buddy_b", "pos": [0, 18, 0], "size": [17, 24, 44], "mat": "gummy", "color": "#45c7a8"},
+      {"id": "buddy_b_head", "shape": "oval", "face": "smile", "parent": "buddy_b", "pos": [0, -24, 2], "size": [24, 23, 23], "mat": "biscuit", "color": "#ffe6c8"},
+      {"id": "buddy_b_hat", "shape": "oval", "parent": "buddy_b", "pos": [2, -46, 2], "size": [24, 11, 22], "rot": [0, 0, 12], "mat": "gummy", "color": "#78cf63"},
+      {"id": "buddy_b_arm_l", "shape": "capsule", "parent": "buddy_b", "pos": [-23, 15, 3], "size": [6.5, 26], "rot": [0, 0, 26], "mat": "gummy", "color": "#72dec3"},
+      {"id": "buddy_b_arm_r", "shape": "capsule", "parent": "buddy_b", "pos": [23, 15, 3], "size": [6.5, 26], "rot": [0, 0, -26], "mat": "gummy", "color": "#72dec3"},
+      {"id": "buddy_b_shoe_l", "shape": "oval", "parent": "buddy_b", "pos": [-11, 44, 6], "size": [10, 8, 13], "mat": "gummy", "color": "#2f9c82"},
+      {"id": "buddy_b_shoe_r", "shape": "oval", "parent": "buddy_b", "pos": [11, 44, 6], "size": [10, 8, 13], "mat": "gummy", "color": "#2f9c82"},
+      {"id": "head_flagpost", "shape": "group", "pos": [898, 224, 0], "visible": false, "shadow": true},
+      {"id": "head_crown", "shape": "star", "parent": "head_flagpost", "pos": [0, -12, 2], "size": [26, 26, 14], "mat": "glow", "color": "#ffe26a"},
+      {"id": "head_pennant", "shape": "box", "parent": "head_flagpost", "pos": [34, 16, 0], "size": [44, 24, 8], "bevel": 3, "mat": "gummy", "color": "$primary"},
+      {"id": "tail_cone", "shape": "cone", "pos": [344, 428, 26], "size": [16, 40], "mat": "gummy", "color": "#ff9e64", "visible": false, "shadow": true},
+      {"id": "slot_p1", "shape": "cyl", "pos": [645, 446, 24], "size": [28, 30, 6], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "slot_p2", "shape": "cyl", "pos": [540, 446, 24], "size": [28, 30, 6], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "wheel_disc", "shape": "cyl", "pos": [390, 388, 16], "size": [60, 60, 18], "rot": [90, 0, 0], "mat": "gummy", "color": "#7ad1ee", "visible": false, "shadow": true},
+      {"id": "wheel_arrow", "shape": "group", "pos": [390, 388, 32], "rot": [0, 0, -90], "visible": false},
+      {"id": "arrow_tip", "shape": "cone", "parent": "wheel_arrow", "pos": [0, -24, 0], "size": [14, 48], "mat": "gummy", "color": "$primary"},
+      {"id": "arrow_hub", "shape": "oval", "parent": "wheel_arrow", "pos": [0, 0, 6], "size": [14, 14, 10], "mat": "gold", "color": "$accent"},
+      {"id": "turn_badge", "shape": "heart", "pos": [390, 294, 34], "size": [26], "mat": "glow", "color": "#ff738a", "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 340,
+      "char": "带",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "推队长带队出发",
+      "verb": "slide",
+      "goal": {
+        "node": "leader_toy",
+        "axis": "right",
+        "dist": 168,
+        "threshold": 0.55,
+        "hit_r": 80,
+        "follow": [
+          {"target": "start_pad", "prop": "scale", "to": [1.14, 1.0, 1.14]},
+          {"target": "start_pad", "prop": "glow", "to": 0.95}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "leader_toy", "to": [746, 382, 36], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "head_flagpost", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "tail_cone", "pop": true, "dur": 0.3, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "cheer", "fx": "snap"},
+        {"op": "burst", "target": "leader_toy", "style": "star"}
+      ]
+    },
+    {
+      "card": 341,
+      "char": "队",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点亮队伍最前面",
+      "verb": "tap",
+      "goal": {
+        "targets": ["head_flagpost"],
+        "decoys": ["tail_cone"],
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "scale", "target": "head_crown", "to": [1.28, 1.28, 1.28], "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "head_crown", "loop": "pulse", "amp": 0.14, "speed": 3.2},
+        {"op": "anim", "target": "head_pennant", "loop": "sway", "amp": 8.0, "speed": 3.6},
+        {"op": "show", "target": "slot_p1", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "slot_p2", "pop": true, "dur": 0.3, "delay": 0.08},
+        {"op": "burst", "target": "head_flagpost", "style": "spark"}
+      ]
+    },
+    {
+      "card": 342,
+      "char": "排",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "帮伙伴排好队伍",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "buddy_a", "to": "slot_p2", "snap_r": 108, "drop_offset": [0, -55, 8]},
+          {"node": "buddy_b", "to": "slot_p1", "snap_r": 108, "drop_offset": [0, -55, 8]}
+        ],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "buddy_a", "to": [540, 396, 32], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "move", "target": "buddy_b", "to": [645, 396, 32], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "slot_p1", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "slot_p2", "pop": true, "dur": 0.25},
+        {"op": "hide", "target": "tail_cone", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "wheel_disc", "pop": true, "dur": 0.35, "delay": 0.12},
+        {"op": "show", "target": "wheel_arrow", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "burst", "target": "buddy_b", "style": "flower"}
+      ]
+    },
+    {
+      "card": 343,
+      "char": "轮",
+      "voice": {"intro": "word_line", "hint": "line", "done": "fx:pop"},
+      "cue": "转动转盘，轮到我啦",
+      "verb": "dial",
+      "goal": {
+        "node": "wheel_arrow",
+        "axis": "z",
+        "from_deg": -90,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 88,
+        "follow": [
+          {"target": "wheel_disc", "prop": "glow", "to": 0.75}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "wheel_arrow", "to": [0, 0, 0], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "turn_badge", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "turn_badge", "loop": "bob", "amp": 7.0, "speed": 2.8},
+        {"op": "anim", "target": "leader_toy", "loop": "bob", "amp": 5.0, "speed": 3.4},
+        {"op": "burst", "target": "turn_badge", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "buddy_a", "loop": "bob", "amp": 5.5, "speed": 3.2},
+      {"op": "anim", "target": "buddy_b", "loop": "bob", "amp": 5.5, "speed": 3.5},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "leader_toy", "style": "star"}
+    ]
+  }
+}

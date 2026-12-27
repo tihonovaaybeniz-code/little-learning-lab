@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 117,
+  "title": "渔港见闻",
+  "letters": "渔网潜捕",
+  "backdrop": "land12",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f27449",
+    "secondary": "#3aa8d8",
+    "accent": "#f6c14a",
+    "ground": "#bf7c48",
+    "sky": "#76dcf8"
+  },
+  "summary": "渔港码头推渔船系泊、划展船头金色渔网、轻点小鱼潜入蓝海并送贝饵给小螃蟹捕食。",
+  "stage": {
+    "nodes": [
+      {"id": "seabed_base", "shape": "box", "pos": [640, 492, -16], "size": [628, 34, 114], "bevel": 12, "mat": "wood", "color": "#e5b978", "shadow": true},
+      {"id": "sea_mid", "shape": "box", "pos": [686, 424, -44], "size": [536, 112, 24], "bevel": 10, "mat": "frost", "color": "$secondary"},
+      {"id": "sea_top", "shape": "box", "pos": [688, 366, -18], "size": [532, 22, 46], "bevel": 8, "mat": "frost", "color": "$sky"},
+      {"id": "pier_deck", "shape": "box", "pos": [370, 354, -4], "size": [214, 24, 88], "bevel": 9, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "pier_post_l", "shape": "cyl", "pos": [302, 434, -6], "size": [16, 18, 138], "mat": "wood", "color": "#8f5732"},
+      {"id": "pier_post_r", "shape": "cyl", "pos": [436, 434, -6], "size": [16, 18, 138], "mat": "wood", "color": "#8f5732"},
+      {"id": "bollard", "shape": "cyl", "pos": [452, 328, 16], "size": [14, 17, 28], "mat": "gold", "color": "$accent"},
+      {"id": "moor_ring", "shape": "torus", "pos": [478, 336, 32], "size": [15, 22], "rot": [82, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "boat_grp", "shape": "group", "pos": [776, 322, 24]},
+      {"id": "boat_hull", "shape": "box", "parent": "boat_grp", "pos": [0, 18, 0], "size": [176, 42, 54], "bevel": 15, "mat": "gummy", "color": "$primary"},
+      {"id": "boat_stripe", "shape": "box", "parent": "boat_grp", "pos": [0, 4, 10], "size": [166, 12, 44], "bevel": 4, "mat": "gummy", "color": "#fff6e0"},
+      {"id": "boat_cabin", "shape": "box", "parent": "boat_grp", "pos": [22, -22, 0], "size": [68, 44, 44], "bevel": 9, "mat": "gummy", "color": "#3e96cc"},
+      {"id": "boat_win", "shape": "oval", "parent": "boat_grp", "pos": [22, -22, 23], "size": [18, 14, 5], "mat": "frost", "color": "#c6f4ff"},
+      {"id": "boat_ring", "shape": "torus", "parent": "boat_grp", "pos": [-20, 18, 28], "size": [8, 15], "rot": [0, 0, 0], "mat": "gummy", "color": "#fff3da"},
+      {"id": "boat_mast", "shape": "capsule", "parent": "boat_grp", "pos": [-46, -30, 0], "size": [6.5, 92], "mat": "wood", "color": "#c9884c"},
+      {"id": "boat_flag", "shape": "cone", "parent": "boat_grp", "pos": [-32, -64, 4], "size": [13, 28], "rot": [0, 0, 90], "mat": "gummy", "color": "$accent"},
+      {"id": "net_p1", "shape": "oval", "pos": [402, 290, 44], "size": [18, 18, 14], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "net_p2", "shape": "oval", "pos": [502, 246, 44], "size": [18, 18, 14], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "net_p3", "shape": "oval", "pos": [602, 274, 44], "size": [18, 18, 14], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "dry_net", "shape": "box", "pos": [502, 276, 34], "size": [204, 44, 10], "bevel": 4, "mat": "frost", "color": "#ffd25a", "visible": false},
+      {"id": "fish_grp", "shape": "group", "pos": [896, 356, 44]},
+      {"id": "fish_body", "shape": "oval", "parent": "fish_grp", "pos": [0, 0, 0], "size": [36, 25, 22], "face": "smile", "mat": "gummy", "color": "#ff9338"},
+      {"id": "fish_tail", "shape": "cone", "parent": "fish_grp", "pos": [36, 0, -2], "size": [18, 28], "rot": [0, 0, -90], "mat": "gummy", "color": "#ffbd3d"},
+      {"id": "fish_fin", "shape": "oval", "parent": "fish_grp", "pos": [4, -22, -2], "size": [15, 10, 8], "rot": [0, 0, -18], "mat": "gummy", "color": "#ffbd3d"},
+      {"id": "reef_rock", "shape": "oval", "pos": [776, 464, -2], "size": [62, 34, 32], "mat": "wood", "color": "#9c8070"},
+      {"id": "kelp_1", "shape": "oval", "pos": [792, 434, 6], "size": [12, 34, 8], "rot": [0, 0, -14], "mat": "leaf", "color": "#48b878"},
+      {"id": "kelp_2", "shape": "oval", "pos": [812, 442, 10], "size": [11, 28, 8], "rot": [0, 0, 18], "mat": "leaf", "color": "#62cc88"},
+      {"id": "crab_grp", "shape": "group", "pos": [672, 456, 36]},
+      {"id": "crab_shell", "shape": "oval", "parent": "crab_grp", "pos": [0, 2, 0], "size": [38, 26, 24], "face": "smile", "mat": "gummy", "color": "#f25c4c"},
+      {"id": "claw_l", "shape": "oval", "parent": "crab_grp", "pos": [-40, -14, 8], "size": [19, 13, 13], "rot": [0, 0, 38], "mat": "gummy", "color": "#f57252"},
+      {"id": "claw_r", "shape": "oval", "parent": "crab_grp", "pos": [40, -14, 8], "size": [19, 13, 13], "rot": [0, 0, -38], "mat": "gummy", "color": "#f57252"},
+      {"id": "crab_leg_l1", "shape": "capsule", "parent": "crab_grp", "pos": [-36, 14, -2], "size": [5.5, 26], "rot": [0, 0, 58], "mat": "gummy", "color": "#df4c3c"},
+      {"id": "crab_leg_l2", "shape": "capsule", "parent": "crab_grp", "pos": [-26, 22, -2], "size": [5.5, 24], "rot": [0, 0, 34], "mat": "gummy", "color": "#df4c3c"},
+      {"id": "crab_leg_r1", "shape": "capsule", "parent": "crab_grp", "pos": [36, 14, -2], "size": [5.5, 26], "rot": [0, 0, -58], "mat": "gummy", "color": "#df4c3c"},
+      {"id": "crab_leg_r2", "shape": "capsule", "parent": "crab_grp", "pos": [26, 22, -2], "size": [5.5, 24], "rot": [0, 0, -34], "mat": "gummy", "color": "#df4c3c"},
+      {"id": "bait_slot", "shape": "torus", "pos": [578, 464, 38], "size": [21, 30], "rot": [82, 0, 0], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "bait_grp", "shape": "group", "pos": [386, 464, 44]},
+      {"id": "bait_shell", "shape": "oval", "parent": "bait_grp", "pos": [0, 8, 0], "size": [28, 12, 20], "mat": "gummy", "color": "#ffd980"},
+      {"id": "bait_meat", "shape": "oval", "parent": "bait_grp", "pos": [0, -4, 4], "size": [16, 14, 14], "mat": "gummy", "color": "#ff9eae"},
+      {"id": "story_card", "shape": "card", "pos": [825, 218, 16], "size": [120, 90], "tex": "illus", "card": 471, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 468,
+      "char": "渔",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "把渔船稳稳靠在码头",
+      "verb": "slide",
+      "goal": {
+        "node": "boat_grp",
+        "axis": "left",
+        "dist": 204,
+        "threshold": 0.55,
+        "hit_r": 96,
+        "follow": [
+          {"target": "bollard", "prop": "glow", "to": 0.8}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "boat_grp", "to": [572, 322, 24], "dur": 0.35, "ease": "bounce"},
+        {"op": "show", "target": "moor_ring", "pop": true, "dur": 0.25},
+        {"op": "show", "target": "net_p1", "pop": true, "dur": 0.26, "delay": 0.08},
+        {"op": "show", "target": "net_p2", "pop": true, "dur": 0.26, "delay": 0.14},
+        {"op": "show", "target": "net_p3", "pop": true, "dur": 0.26, "delay": 0.2},
+        {"op": "burst", "target": "bollard", "style": "spark"}
+      ]
+    },
+    {
+      "card": 469,
+      "char": "网",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "在船头划开渔网晾晒",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["net_p1", "net_p2", "net_p3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "glow",
+        "mark_color": "#ffe169"
+      },
+      "effects": [
+        {"op": "show", "target": "dry_net", "pop": true, "dur": 0.35},
+        {"op": "anim", "target": "dry_net", "loop": "sway", "amp": 5.0, "speed": 2.0},
+        {"op": "tint", "target": "boat_flag", "color": "#ffe066", "glow": 0.65, "dur": 0.3},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "target": "dry_net", "style": "star"}
+      ]
+    },
+    {
+      "card": 470,
+      "char": "潜",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点点小鱼，让它潜入海里",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fish_grp"],
+        "taps_each": 1,
+        "hit_r": 88
+      },
+      "effects": [
+        {"op": "move", "target": "fish_grp", "to": [892, 456, 36], "arc": 28, "dur": 0.45, "ease": "in_out"},
+        {"op": "anim", "target": "fish_grp", "loop": "bob", "amp": 6.0, "speed": 2.8},
+        {"op": "show", "target": "bait_slot", "pop": true, "dur": 0.3, "delay": 0.15},
+        {"op": "rotate", "target": "claw_l", "to": [0, 0, 14], "dur": 0.28},
+        {"op": "burst", "target": "fish_grp", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 471,
+      "char": "捕",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "送小贝肉给小螃蟹",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "bait_grp", "to": "bait_slot", "snap_r": 100, "drop_offset": [12, 0, 4]}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "bait_grp", "to": [590, 464, 42], "arc": 36, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "bait_slot", "pop": true, "dur": 0.22},
+        {"op": "rotate", "target": "claw_l", "to": [0, 0, -18], "dur": 0.25, "ease": "bounce"},
+        {"op": "rotate", "target": "claw_r", "to": [0, 0, 18], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "crab_grp", "loop": "bob", "amp": 5.0, "speed": 3.4},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "crab_grp", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "boat_grp", "loop": "sway", "amp": 4.0, "speed": 1.8},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "bubble"}
+    ]
+  }
+}

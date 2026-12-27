@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 58,
+  "title": "送松果",
+  "letters": "轻重快慢",
+  "backdrop": "land06",
+  "mood": "sunny",
+  "cast": {
+    "left": "puff",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#d68442",
+    "secondary": "#5ec472",
+    "accent": "#ffcb47",
+    "ground": "#dfb985",
+    "sky": "#bfe6ff"
+  },
+  "summary": "森林天平拂轻羽、压重石启动赛道，快点助小兔奔跑、慢摇带小龟送松果。",
+  "stage": {
+    "nodes": [
+      {"id": "track_board", "shape": "box", "pos": [640, 476, -28], "size": [636, 112, 64], "bevel": 16, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "meadow_strip", "shape": "box", "pos": [640, 418, -14], "size": [626, 20, 48], "bevel": 8, "mat": "leaf", "color": "#6ec770"},
+      {"id": "scale_foot", "shape": "cyl", "pos": [640, 404, -20], "size": [44, 54, 24], "mat": "wood", "color": "#8f5129", "shadow": true},
+      {"id": "scale_stand", "shape": "cyl", "parent": "scale_foot", "pos": [0, -64, 4], "size": [15, 24, 110], "mat": "wood", "color": "#b06a38"},
+      {"id": "scale_beam", "shape": "group", "pos": [640, 290, 10], "rot": [0, 0, 0]},
+      {"id": "beam_bar", "shape": "box", "parent": "scale_beam", "pos": [0, 0, 0], "size": [340, 16, 20], "bevel": 6, "mat": "wood", "color": "$primary"},
+      {"id": "beam_pivot", "shape": "oval", "parent": "scale_beam", "pos": [0, 0, 14], "size": [15, 15, 14], "mat": "gold", "color": "$accent"},
+      {"id": "pan_left", "shape": "cyl", "parent": "scale_beam", "pos": [-160, 18, 4], "size": [48, 38, 14], "mat": "gold", "color": "#f2c25e"},
+      {"id": "pan_right", "shape": "cyl", "parent": "scale_beam", "pos": [160, 18, 4], "size": [48, 38, 14], "mat": "gold", "color": "#f2c25e"},
+      {"id": "feather_stand", "shape": "capsule", "pos": [358, 356, 10], "size": [8, 114], "rot": [0, 0, -8], "mat": "wood", "color": "#b87440", "shadow": true},
+      {"id": "feather", "shape": "group", "pos": [358, 286, 30]},
+      {"id": "feather_quill", "shape": "capsule", "parent": "feather", "pos": [-2, 4, 0], "size": [3.5, 50], "rot": [0, 0, 56], "mat": "biscuit", "color": "#f0e0c4"},
+      {"id": "feather_plume", "shape": "oval", "parent": "feather", "pos": [6, -4, 2], "size": [28, 13, 8], "rot": [0, 0, -34], "mat": "biscuit", "color": "#fff8eb"},
+      {"id": "breeze_1", "shape": "oval", "pos": [358, 288, 44], "size": [18, 12, 8], "mat": "frost", "color": "#dcf5ff"},
+      {"id": "breeze_2", "shape": "oval", "pos": [434, 256, 44], "size": [18, 12, 8], "mat": "frost", "color": "#dcf5ff"},
+      {"id": "breeze_3", "shape": "oval", "pos": [508, 288, 44], "size": [18, 12, 8], "mat": "frost", "color": "#dcf5ff"},
+      {"id": "stone_pedestal", "shape": "oval", "pos": [916, 404, 12], "size": [48, 20, 32], "mat": "leaf", "color": "#5eb868", "shadow": true},
+      {"id": "heavy_stone", "shape": "oval", "pos": [916, 370, 26], "size": [38, 28, 30], "mat": "biscuit", "color": "#7b8494", "shadow": true},
+      {"id": "start_bell", "shape": "star", "pos": [432, 396, 36], "size": [20, 20, 10], "mat": "glow", "color": "#8ef08b", "visible": false},
+      {"id": "pine_basket", "shape": "cyl", "pos": [912, 492, 26], "size": [36, 26, 34], "mat": "wood", "color": "#c47c3e", "shadow": true},
+      {"id": "basket_cone", "shape": "cone", "pos": [912, 464, 44], "size": [15, 28], "mat": "wood", "color": "#9e572a", "visible": false},
+      {"id": "goal_heart", "shape": "heart", "pos": [912, 424, 66], "size": [15], "mat": "gummy", "color": "#ff7a8a", "visible": false},
+      {"id": "rabbit", "shape": "group", "pos": [324, 444, 52], "shadow": true},
+      {"id": "rab_body", "shape": "oval", "parent": "rabbit", "pos": [-4, 10, 0], "size": [18, 14, 16], "mat": "biscuit", "color": "#fff8f0"},
+      {"id": "rab_tail", "shape": "oval", "parent": "rabbit", "pos": [-22, 12, 0], "size": [8, 8, 8], "mat": "biscuit", "color": "#fffcf7"},
+      {"id": "rab_head", "shape": "oval", "face": "muzzle", "parent": "rabbit", "pos": [12, -4, 6], "size": [15, 14, 15], "mat": "biscuit", "color": "#fffaf2"},
+      {"id": "rab_ear_l", "shape": "capsule", "parent": "rabbit", "pos": [6, -24, 4], "size": [4.5, 26], "rot": [0, 0, -14], "mat": "gummy", "color": "#ffb8c6"},
+      {"id": "rab_ear_r", "shape": "capsule", "parent": "rabbit", "pos": [16, -24, 6], "size": [4.5, 26], "rot": [0, 0, 12], "mat": "gummy", "color": "#ffccd6"},
+      {"id": "rab_cone", "shape": "cone", "parent": "rabbit", "pos": [-10, -8, 6], "size": [10, 20], "rot": [0, 0, -12], "mat": "wood", "color": "#9e572a"},
+      {"id": "fast_pad1", "shape": "star", "pos": [556, 444, 24], "size": [22, 22, 10], "mat": "glow", "color": "$accent"},
+      {"id": "fast_pad2", "shape": "star", "pos": [746, 444, 24], "size": [22, 22, 10], "mat": "glow", "color": "$accent"},
+      {"id": "slow_turtle", "shape": "group", "pos": [472, 502, 54], "shadow": true},
+      {"id": "st_shell", "shape": "oval", "parent": "slow_turtle", "pos": [0, 2, 0], "size": [24, 16, 18], "mat": "gummy", "color": "$secondary"},
+      {"id": "st_head", "shape": "oval", "face": "smile", "parent": "slow_turtle", "pos": [26, 2, 6], "size": [12, 11, 12], "mat": "leaf", "color": "#84d674"},
+      {"id": "st_leg_f", "shape": "oval", "parent": "slow_turtle", "pos": [12, 16, 8], "size": [8, 5, 7], "mat": "leaf", "color": "#6ec262"},
+      {"id": "st_leg_b", "shape": "oval", "parent": "slow_turtle", "pos": [-12, 16, 8], "size": [8, 5, 7], "mat": "leaf", "color": "#6ec262"},
+      {"id": "st_cone", "shape": "cone", "parent": "slow_turtle", "pos": [-2, -16, 4], "size": [11, 22], "mat": "wood", "color": "#9c5528"},
+      {"id": "slow_crank", "shape": "group", "pos": [358, 502, 48], "rot": [0, 0, 0], "shadow": true},
+      {"id": "crank_ring", "shape": "torus", "parent": "slow_crank", "pos": [0, 0, 0], "size": [22, 30], "rot": [0, 0, 0], "mat": "gold", "color": "#f5b841"},
+      {"id": "crank_bar", "shape": "capsule", "parent": "slow_crank", "pos": [0, -10, 6], "size": [6, 36], "mat": "wood", "color": "#c97b42"},
+      {"id": "crank_knob", "shape": "oval", "parent": "slow_crank", "pos": [0, -26, 10], "size": [9, 9, 9], "mat": "gummy", "color": "#f5785a"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 232,
+      "char": "轻",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "轻轻把羽毛划上盘子",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["breeze_1", "breeze_2", "breeze_3"],
+        "order": "seq",
+        "hit_r": 72,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "move", "target": "feather", "to": [480, 286, 32], "arc": 36, "dur": 0.45, "ease": "in_out"},
+        {"op": "rotate", "target": "scale_beam", "to": [0, 0, -3], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "feather", "loop": "sway", "amp": 6.0, "speed": 2.4},
+        {"op": "tint", "target": "heavy_stone", "color": "#95a0b3", "glow": 0.35, "dur": 0.35},
+        {"op": "burst", "target": "feather", "style": "spark"}
+      ]
+    },
+    {
+      "card": 233,
+      "char": "重",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "搬重重的石头压天平",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "heavy_stone", "to": "pan_right", "snap_r": 110, "drop_offset": [0, -14, 28]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "rotate", "target": "scale_beam", "to": [0, 0, 20], "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "heavy_stone", "to": [784, 332, 30], "dur": 0.4, "ease": "bounce"},
+        {"op": "move", "target": "feather", "to": [484, 232, 32], "arc": 36, "dur": 0.4, "ease": "out"},
+        {"op": "show", "target": "start_bell", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "heavy_stone", "style": "star"}
+      ]
+    },
+    {
+      "card": 234,
+      "char": "快",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "点点星星帮小兔快跑",
+      "verb": "tap",
+      "goal": {
+        "targets": ["fast_pad1", "fast_pad2"],
+        "order": "seq",
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "move", "target": "rabbit", "by": [262, 0, 0], "arc": 46, "dur": 0.25, "ease": "out"},
+        {"op": "burst", "target": "rabbit", "style": "spark"}
+      ],
+      "effects": [
+        {"op": "move", "target": "rabbit", "to": [856, 444, 52], "arc": 32, "dur": 0.25, "ease": "bounce"},
+        {"op": "show", "target": "basket_cone", "pop": true, "dur": 0.3},
+        {"op": "anim", "target": "rabbit", "loop": "bob", "amp": 5.0, "speed": 4.8},
+        {"op": "tint", "target": "crank_ring", "color": "#ffe675", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "pine_basket", "style": "star"}
+      ]
+    },
+    {
+      "card": 235,
+      "char": "慢",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "慢慢转旋钮带小龟走",
+      "verb": "dial",
+      "goal": {
+        "node": "slow_crank",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 160,
+        "steps": 3,
+        "hit_r": 86,
+        "follow": [{"target": "slow_turtle", "prop": "move", "to": [828, 502, 54]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "slow_crank", "to": [0, 0, 160], "dur": 0.4, "ease": "out"},
+        {"op": "move", "target": "slow_turtle", "to": [828, 502, 54], "dur": 0.5, "ease": "in_out"},
+        {"op": "anim", "target": "slow_turtle", "loop": "bob", "amp": 3.5, "speed": 1.6},
+        {"op": "show", "target": "goal_heart", "pop": true, "dur": 0.35},
+        {"op": "burst", "target": "pine_basket", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "goal_heart", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "goal_heart", "style": "flower"}
+    ]
+  }
+}

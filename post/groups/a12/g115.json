@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "area": 12,
+  "group": 115,
+  "title": "凉风吹来",
+  "letters": "扇闷透气",
+  "backdrop": "room",
+  "mood": "sunny",
+  "cast": {
+    "left": "flower",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#f27462",
+    "secondary": "#54c2aa",
+    "accent": "#ffd15c",
+    "ground": "#d8965c",
+    "sky": "#82d8f8"
+  },
+  "summary": "海边小屋展开奶奶大折扇、点散闷热小红云、拉开彩珠竹窗帘透海光并划过海风吹响风铃。",
+  "stage": {
+    "nodes": [
+      {"id": "win_cabinet", "shape": "box", "pos": [815, 456, -24], "size": [306, 98, 66], "bevel": 10, "mat": "wood", "color": "#e2aa72", "shadow": true},
+      {"id": "win_sill", "shape": "box", "pos": [815, 398, -10], "size": [332, 20, 74], "bevel": 7, "mat": "wood", "color": "$ground"},
+      {"id": "win_frame", "shape": "box", "pos": [815, 280, -28], "size": [298, 216, 20], "bevel": 8, "mat": "wood", "color": "#c88248"},
+      {"id": "win_sky", "shape": "box", "pos": [815, 250, -14], "size": [262, 134, 6], "bevel": 2, "mat": "glow", "color": "$sky"},
+      {"id": "win_sea", "shape": "box", "pos": [815, 344, -10], "size": [262, 56, 6], "bevel": 2, "mat": "frost", "color": "#44b8dc"},
+      {"id": "win_glass", "shape": "box", "pos": [815, 280, -3], "size": [260, 188, 6], "bevel": 2, "mat": "frost", "color": "#d4f4ff"},
+      {"id": "curtain_rod", "shape": "capsule", "pos": [815, 168, 20], "size": [7, 336], "rot": [0, 0, 90], "mat": "wood", "color": "#ba733c"},
+      {"id": "curt_valance", "shape": "box", "pos": [815, 184, 26], "size": [276, 28, 16], "bevel": 6, "mat": "gummy", "color": "$secondary"},
+      {"id": "curt_clasp", "shape": "heart", "parent": "curt_valance", "pos": [0, 0, 10], "size": [12], "mat": "gold", "color": "$accent"},
+      {"id": "curtain_grp", "shape": "group", "pos": [815, 286, 20]},
+      {"id": "curt_p1", "shape": "box", "parent": "curtain_grp", "pos": [-66, 2, 0], "size": [132, 188, 12], "bevel": 5, "mat": "gummy", "color": "#fff6e2"},
+      {"id": "curt_p2", "shape": "box", "parent": "curtain_grp", "pos": [66, 2, 2], "size": [132, 188, 14], "bevel": 5, "mat": "gummy", "color": "#dff5f2"},
+      {"id": "curt_bead_l", "shape": "oval", "parent": "curtain_grp", "pos": [-78, 94, 4], "size": [7, 9, 7], "mat": "gold", "color": "$accent"},
+      {"id": "curt_bead_r", "shape": "oval", "parent": "curtain_grp", "pos": [78, 94, 4], "size": [7, 9, 7], "mat": "gold", "color": "$accent"},
+      {"id": "table_top", "shape": "box", "pos": [448, 464, 14], "size": [228, 22, 86], "bevel": 8, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "table_leg_l", "shape": "capsule", "parent": "table_top", "pos": [-78, 22, 0], "size": [10, 44], "rot": [0, 0, 6], "mat": "wood", "color": "#b46e3c"},
+      {"id": "table_leg_r", "shape": "capsule", "parent": "table_top", "pos": [78, 22, 0], "size": [10, 44], "rot": [0, 0, -6], "mat": "wood", "color": "#b46e3c"},
+      {"id": "fan_stand", "shape": "cyl", "parent": "table_top", "pos": [0, -18, 12], "size": [28, 36, 20], "scale": [1.0, 1.0, 0.55], "mat": "wood", "color": "#a85f32"},
+      {"id": "fan_root", "shape": "group", "pos": [448, 424, 34]},
+      {"id": "fan_leaf_1", "shape": "group", "parent": "fan_root", "pos": [0, 0, -10], "rot": [0, 0, -10]},
+      {"id": "fan_p1", "shape": "cyl", "parent": "fan_leaf_1", "pos": [0, -76, 0], "size": [36, 12, 84], "scale": [1.0, 1.0, 0.08], "mat": "gummy", "color": "$primary"},
+      {"id": "fan_rib_l", "shape": "capsule", "parent": "fan_leaf_1", "pos": [-18, -59, 3], "size": [5, 126], "rot": [0, 0, -17], "mat": "wood", "color": "#9b552a"},
+      {"id": "fan_leaf_2", "shape": "group", "parent": "fan_root", "pos": [0, 0, -3], "rot": [0, 0, -3]},
+      {"id": "fan_p2", "shape": "cyl", "parent": "fan_leaf_2", "pos": [0, -76, 0], "size": [36, 12, 84], "scale": [1.0, 1.0, 0.08], "mat": "gummy", "color": "#fff3da"},
+      {"id": "fan_rib_2", "shape": "capsule", "parent": "fan_leaf_2", "pos": [0, -54, -1], "size": [3.5, 108], "mat": "wood", "color": "#d49354"},
+      {"id": "fan_leaf_3", "shape": "group", "parent": "fan_root", "pos": [0, 0, 4], "rot": [0, 0, 3]},
+      {"id": "fan_p3", "shape": "cyl", "parent": "fan_leaf_3", "pos": [0, -76, 0], "size": [36, 12, 84], "scale": [1.0, 1.0, 0.08], "mat": "gummy", "color": "#ffe0b5"},
+      {"id": "fan_rib_3", "shape": "capsule", "parent": "fan_leaf_3", "pos": [0, -54, -1], "size": [3.5, 108], "mat": "wood", "color": "#d49354"},
+      {"id": "fan_pivot", "shape": "group", "parent": "fan_root", "pos": [0, 0, 11], "rot": [0, 0, 10]},
+      {"id": "fan_p4", "shape": "cyl", "parent": "fan_pivot", "pos": [0, -76, 0], "size": [36, 12, 84], "scale": [1.0, 1.0, 0.08], "mat": "gummy", "color": "$primary"},
+      {"id": "fan_rib_r", "shape": "capsule", "parent": "fan_pivot", "pos": [18, -59, 3], "size": [5, 126], "rot": [0, 0, 17], "mat": "wood", "color": "#9b552a"},
+      {"id": "fan_emblem", "shape": "heart", "parent": "fan_root", "pos": [0, -82, 20], "size": [15], "mat": "gold", "color": "$accent"},
+      {"id": "fan_rivet", "shape": "cyl", "parent": "fan_root", "pos": [0, 0, 19], "size": [10, 10, 8], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cloud_heat1", "shape": "oval", "pos": [332, 224, 48], "size": [40, 26, 22], "mat": "biscuit", "color": "#ff8e7a", "visible": false},
+      {"id": "cloud_heat2", "shape": "oval", "pos": [456, 174, 48], "size": [44, 28, 22], "mat": "biscuit", "color": "#ff9678", "visible": false},
+      {"id": "cloud_heat3", "shape": "oval", "pos": [580, 224, 48], "size": [38, 25, 22], "mat": "biscuit", "color": "#ff8e7a", "visible": false},
+      {"id": "chime_grp", "shape": "cyl", "pos": [766, 232, 16], "size": [14, 22, 28], "mat": "frost", "color": "#9be6f8", "visible": false},
+      {"id": "chime_tag", "shape": "box", "parent": "chime_grp", "pos": [0, 38, 0], "size": [20, 36, 6], "bevel": 2, "mat": "gummy", "color": "$primary"},
+      {"id": "air_p1", "shape": "star", "pos": [780, 306, 44], "size": [22, 22, 10], "mat": "glow", "color": "#8ee8fa", "visible": false},
+      {"id": "air_cloud2", "shape": "oval", "pos": [662, 266, 44], "size": [28, 19, 14], "mat": "frost", "color": "#b4f2ff", "visible": false},
+      {"id": "air_p3", "shape": "star", "pos": [548, 298, 44], "size": [22, 22, 10], "mat": "glow", "color": "#7de5f8", "visible": false},
+      {"id": "story_card", "shape": "card", "pos": [448, 204, 24], "size": [120, 90], "tex": "illus", "card": 463, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 460,
+      "char": "扇",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "打开奶奶的大折扇",
+      "verb": "dial",
+      "goal": {
+        "node": "fan_pivot",
+        "axis": "z",
+        "from_deg": 10,
+        "to_deg": 48,
+        "steps": 2,
+        "hit_r": 114,
+        "follow": [
+          {"target": "fan_leaf_1", "prop": "rotate", "to": [0, 0, -48]},
+          {"target": "fan_leaf_2", "prop": "rotate", "to": [0, 0, -16]},
+          {"target": "fan_leaf_3", "prop": "rotate", "to": [0, 0, 16]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "fan_pivot", "to": [0, 0, 48], "dur": 0.25, "ease": "bounce"},
+        {"op": "rotate", "target": "fan_leaf_1", "to": [0, 0, -48], "dur": 0.25, "ease": "bounce"},
+        {"op": "rotate", "target": "fan_leaf_2", "to": [0, 0, -16], "dur": 0.25, "ease": "bounce"},
+        {"op": "rotate", "target": "fan_leaf_3", "to": [0, 0, 16], "dur": 0.25, "ease": "bounce"},
+        {"op": "anim", "target": "fan_root", "loop": "sway", "amp": 6.0, "speed": 2.6},
+        {"op": "show", "target": "cloud_heat1", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "cloud_heat2", "pop": true, "dur": 0.28, "delay": 0.2},
+        {"op": "show", "target": "cloud_heat3", "pop": true, "dur": 0.28, "delay": 0.28},
+        {"op": "burst", "target": "fan_root", "style": "spark"}
+      ]
+    },
+    {
+      "card": 461,
+      "char": "闷",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "点散闷热的小红云",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cloud_heat1", "cloud_heat2", "cloud_heat3"],
+        "order": "any",
+        "taps_each": 1,
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "burst", "target": "fan_root", "style": "bubble"}
+      ],
+      "effects": [
+        {"op": "hide", "target": "cloud_heat1", "pop": true, "dur": 0.28},
+        {"op": "hide", "target": "cloud_heat2", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "hide", "target": "cloud_heat3", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "tint", "target": "curt_clasp", "color": "#ffe275", "glow": 0.85, "dur": 0.4},
+        {"op": "actor", "target": "left", "pose": "nod"},
+        {"op": "burst", "at": [456, 214, 48], "style": "bubble"}
+      ]
+    },
+    {
+      "card": 462,
+      "char": "透",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "拉开彩珠竹窗帘",
+      "verb": "slide",
+      "goal": {
+        "node": "curtain_grp",
+        "axis": "right",
+        "dist": 105,
+        "threshold": 0.55,
+        "hit_r": 92,
+        "follow": [
+          {"target": "curtain_grp", "prop": "scale", "to": [0.26, 1.0, 1.0]},
+          {"target": "win_sky", "prop": "glow", "to": 0.72}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "curtain_grp", "to": [920, 286, 20], "dur": 0.3, "ease": "out"},
+        {"op": "scale", "target": "curtain_grp", "to": [0.26, 1.0, 1.0], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "chime_grp", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "air_p1", "pop": true, "dur": 0.28, "delay": 0.08},
+        {"op": "show", "target": "air_cloud2", "pop": true, "dur": 0.28, "delay": 0.16},
+        {"op": "show", "target": "air_p3", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "burst", "target": "chime_grp", "style": "spark"}
+      ]
+    },
+    {
+      "card": 463,
+      "char": "气",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "划过海风吹响风铃",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["air_p1", "air_cloud2", "air_p3"],
+        "order": "any",
+        "hit_r": 78,
+        "mark": "glow",
+        "mark_color": "#7be3f6"
+      },
+      "effects": [
+        {"op": "anim", "target": "chime_grp", "loop": "sway", "amp": 14.0, "speed": 3.6},
+        {"op": "anim", "target": "air_p1", "loop": "bob", "amp": 8.0, "speed": 2.8},
+        {"op": "anim", "target": "air_cloud2", "loop": "bob", "amp": 9.0, "speed": 3.1},
+        {"op": "tint", "target": "win_sky", "color": "#76dcf8", "glow": 0.65, "dur": 0.45},
+        {"op": "show", "target": "story_card", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "chime_grp", "style": "bubble"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "air_p3", "loop": "flutter", "amp": 10.0, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "story_card", "style": "flower"}
+    ]
+  }
+}

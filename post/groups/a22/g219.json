@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "area": 22,
+  "group": 219,
+  "title": "校服真好看",
+  "letters": "背领制服",
+  "backdrop": "room",
+  "mood": "warm",
+  "cast": {
+    "left": "flower",
+    "right": "puff"
+  },
+  "palette": {
+    "primary": "#3f63a8",
+    "secondary": "#f26f63",
+    "accent": "#ffcb47",
+    "ground": "#dca46c",
+    "sky": "#fffdf8"
+  },
+  "summary": "温馨试衣角把红书包背上校服肩位、拨正翻领、扣好制服金纽扣并擦亮穿衣镜赏新衣。",
+  "stage": {
+    "nodes": [
+      {"id": "entry_floor", "shape": "box", "pos": [640, 512, -22], "size": [640, 36, 110], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "stand_foot", "shape": "cyl", "pos": [565, 486, -12], "size": [44, 54, 18], "mat": "wood", "color": "#be7c45"},
+      {"id": "stand_pole", "shape": "capsule", "pos": [565, 366, -22], "size": [9, 250], "mat": "wood", "color": "#c98850"},
+      {"id": "hanger_bar", "shape": "capsule", "parent": "stand_pole", "pos": [0, -134, 8], "size": [8, 182], "rot": [0, 0, 90], "mat": "wood", "color": "#e5ae70"},
+      {"id": "stand_neck", "shape": "cyl", "parent": "stand_pole", "pos": [0, -142, 12], "size": [18, 22, 24], "mat": "wood", "color": "#e5ae70"},
+      {"id": "coat_body", "shape": "box", "pos": [565, 346, -6], "size": [168, 198, 42], "bevel": 16, "mat": "biscuit", "color": "$primary", "shadow": true},
+      {"id": "shirt_v", "shape": "box", "parent": "coat_body", "pos": [0, -86, 20], "size": [42, 46, 12], "bevel": 5, "mat": "biscuit", "color": "$sky"},
+      {"id": "sleeve_l", "shape": "capsule", "parent": "coat_body", "pos": [-99, -10, -2], "size": [23, 144], "rot": [0, 0, 14], "mat": "biscuit", "color": "$primary"},
+      {"id": "sleeve_r", "shape": "capsule", "parent": "coat_body", "pos": [99, -10, -2], "size": [23, 144], "rot": [0, 0, -14], "mat": "biscuit", "color": "$primary"},
+      {"id": "cuff_l", "shape": "cyl", "parent": "sleeve_l", "pos": [0, 56, 0], "size": [24, 24, 14], "mat": "biscuit", "color": "#fff9ee"},
+      {"id": "cuff_r", "shape": "cyl", "parent": "sleeve_r", "pos": [0, 56, 0], "size": [24, 24, 14], "mat": "biscuit", "color": "#fff9ee"},
+      {"id": "coat_hem", "shape": "box", "parent": "coat_body", "pos": [0, 92, 1], "size": [168, 14, 44], "bevel": 6, "mat": "biscuit", "color": "#fff9ee"},
+      {"id": "bag_stool", "shape": "box", "pos": [380, 482, 38], "size": [116, 24, 72], "bevel": 8, "mat": "wood", "color": "#d6955a", "shadow": true},
+      {"id": "bag_slot", "shape": "torus", "pos": [496, 326, 28], "size": [24, 34], "mat": "gold", "color": "$accent"},
+      {"id": "school_bag", "shape": "group", "pos": [380, 418, 44], "shadow": true},
+      {"id": "bag_main", "shape": "box", "parent": "school_bag", "pos": [0, 0, 0], "size": [92, 104, 46], "bevel": 18, "mat": "gummy", "color": "$secondary"},
+      {"id": "bag_flap", "shape": "box", "parent": "school_bag", "pos": [0, -34, 4], "size": [94, 34, 48], "bevel": 14, "mat": "gummy", "color": "#ff8274"},
+      {"id": "bag_pocket", "shape": "box", "parent": "school_bag", "pos": [0, 22, 26], "size": [66, 40, 16], "bevel": 7, "mat": "gummy", "color": "#ffa391"},
+      {"id": "bag_clasp", "shape": "box", "parent": "school_bag", "pos": [0, -14, 29], "size": [18, 14, 10], "bevel": 4, "mat": "gold", "color": "$accent"},
+      {"id": "bag_handle", "shape": "torus", "parent": "school_bag", "pos": [0, -56, 0], "size": [11, 18], "mat": "gold", "color": "$accent"},
+      {"id": "strap_l", "shape": "capsule", "pos": [502, 318, 22], "size": [9, 130], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "strap_r", "shape": "capsule", "pos": [628, 318, 22], "size": [9, 130], "mat": "gummy", "color": "$secondary", "visible": false},
+      {"id": "collar_set", "shape": "group", "parent": "coat_body", "pos": [0, -98, 32], "rot": [0, 0, 32]},
+      {"id": "collar_l", "shape": "box", "parent": "collar_set", "pos": [-22, 2, 0], "size": [36, 22, 10], "rot": [0, 0, 26], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "collar_r", "shape": "box", "parent": "collar_set", "pos": [22, 2, 0], "size": [36, 22, 10], "rot": [0, 0, -26], "bevel": 4, "mat": "biscuit", "color": "$sky"},
+      {"id": "bowtie_knot", "shape": "heart", "parent": "collar_set", "pos": [0, 12, 8], "size": [11], "mat": "gummy", "color": "$secondary"},
+      {"id": "btn_top", "shape": "cyl", "pos": [565, 306, 30], "size": [15, 15, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#e3d0a8", "visible": false},
+      {"id": "btn_bot", "shape": "cyl", "pos": [565, 414, 30], "size": [15, 15, 10], "rot": [90, 0, 0], "mat": "biscuit", "color": "#e3d0a8", "visible": false},
+      {"id": "crest_badge", "shape": "heart", "pos": [524, 324, 30], "size": [15], "mat": "gold", "color": "$accent", "visible": false},
+      {"id": "mirror_base", "shape": "box", "pos": [864, 483, -16], "size": [188, 22, 68], "bevel": 8, "mat": "wood", "color": "#c47f47", "shadow": true},
+      {"id": "mirror_frame", "shape": "box", "pos": [864, 326, -20], "size": [176, 294, 24], "bevel": 10, "mat": "wood", "color": "#dc985c", "shadow": true},
+      {"id": "mirror_arch", "shape": "oval", "parent": "mirror_frame", "pos": [0, -146, -2], "size": [80, 22, 12], "mat": "wood", "color": "#dc985c"},
+      {"id": "mirror_glass", "shape": "box", "parent": "mirror_frame", "pos": [0, 0, 14], "size": [144, 260, 18], "bevel": 6, "mat": "frost", "color": "#dff6ff"},
+      {"id": "mirror_spark_1", "shape": "star", "pos": [836, 232, 24], "size": [18, 18, 10], "mat": "glow", "color": "#fff4a3", "visible": false},
+      {"id": "mirror_spark_2", "shape": "star", "pos": [892, 326, 24], "size": [20, 20, 10], "mat": "glow", "color": "#fff4a3", "visible": false},
+      {"id": "mirror_spark_3", "shape": "star", "pos": [836, 420, 24], "size": [18, 18, 10], "mat": "glow", "color": "#fff4a3", "visible": false},
+      {"id": "mirror_pic", "shape": "card", "pos": [864, 326, 16], "size": [132, 99], "tex": "illus", "card": 879, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 876,
+      "char": "背",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "背上红色小书包",
+      "verb": "drag",
+      "goal": {
+        "items": [
+          {"node": "school_bag", "to": "bag_slot", "snap_r": 110}
+        ],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "school_bag", "to": [565, 290, -34], "arc": 54, "dur": 0.42, "ease": "bounce"},
+        {"op": "scale", "target": "school_bag", "to": [1.96, 1.12, 1.0], "dur": 0.35, "ease": "out"},
+        {"op": "hide", "target": "bag_slot", "pop": true, "dur": 0.22},
+        {"op": "show", "target": "strap_l", "pop": true, "dur": 0.3, "delay": 0.14},
+        {"op": "show", "target": "strap_r", "pop": true, "dur": 0.3, "delay": 0.18},
+        {"op": "burst", "target": "coat_body", "style": "spark"}
+      ]
+    },
+    {
+      "card": 877,
+      "char": "领",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "拨正歪了的小衣领",
+      "verb": "dial",
+      "goal": {
+        "node": "collar_set",
+        "axis": "z",
+        "from_deg": 32,
+        "to_deg": 0,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [
+          {"target": "collar_set", "prop": "scale", "to": [1.08, 1.08, 1.08]}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "collar_set", "to": [0, 0, 0], "dur": 0.28, "ease": "bounce"},
+        {"op": "scale", "target": "collar_set", "to": [1.1, 1.1, 1.1], "dur": 0.28, "ease": "out"},
+        {"op": "show", "target": "btn_top", "pop": true, "dur": 0.28, "delay": 0.14},
+        {"op": "show", "target": "btn_bot", "pop": true, "dur": 0.28, "delay": 0.22},
+        {"op": "burst", "target": "collar_set", "style": "star"}
+      ]
+    },
+    {
+      "card": 878,
+      "char": "制",
+      "voice": {"intro": "word_line", "hint": "line", "done": "pinned"},
+      "cue": "扣好制服上的金纽扣",
+      "verb": "tap",
+      "goal": {
+        "targets": ["btn_top", "btn_bot"],
+        "order": "seq",
+        "hit_r": 74
+      },
+      "effects": [
+        {"op": "tint", "target": "btn_top", "color": "$accent", "glow": 0.9, "dur": 0.3},
+        {"op": "tint", "target": "btn_bot", "color": "$accent", "glow": 0.9, "dur": 0.3},
+        {"op": "scale", "target": "coat_body", "to": [1.06, 1.05, 1.05], "dur": 0.32, "ease": "bounce"},
+        {"op": "show", "target": "crest_badge", "pop": true, "dur": 0.34, "delay": 0.12},
+        {"op": "show", "target": "mirror_spark_1", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "show", "target": "mirror_spark_2", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "show", "target": "mirror_spark_3", "pop": true, "dur": 0.28, "delay": 0.3},
+        {"op": "burst", "target": "coat_body", "style": "star"}
+      ]
+    },
+    {
+      "card": 879,
+      "char": "服",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "擦亮镜子照新衣服",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["mirror_spark_1", "mirror_spark_2", "mirror_spark_3"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "glow",
+        "mark_color": "#ffdf66"
+      },
+      "effects": [
+        {"op": "tint", "target": "mirror_glass", "color": "#eef9ff", "glow": 0.7, "dur": 0.45},
+        {"op": "show", "target": "mirror_pic", "pop": true, "dur": 0.4},
+        {"op": "anim", "target": "crest_badge", "loop": "pulse", "amp": 0.16, "speed": 3.0},
+        {"op": "anim", "target": "mirror_spark_2", "loop": "spin", "amp": 14.0, "speed": 2.2},
+        {"op": "burst", "target": "mirror_glass", "style": "heart"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "collar_set", "loop": "bob", "amp": 3.5, "speed": 2.2},
+      {"op": "anim", "target": "mirror_spark_1", "loop": "pulse", "amp": 0.18, "speed": 2.6},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "coat_body", "style": "flower"}
+    ]
+  }
+}

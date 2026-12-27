@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "area": 25,
+  "group": 247,
+  "title": "美丽家园",
+  "letters": "丽且更美",
+  "backdrop": "land25",
+  "mood": "sunset",
+  "cast": {
+    "left": "heart",
+    "right": "flower"
+  },
+  "palette": {
+    "primary": "#f07250",
+    "secondary": "#54b8a8",
+    "accent": "#ffd05b",
+    "ground": "#cf9057",
+    "sky": "#ffd9a0"
+  },
+  "summary": "转亮古风烤漆大灯照暖山水画卷、拉开凉亭暖竹帘、划开花苞并按相机拍美景。",
+  "stage": {
+    "nodes": [
+      {"id": "garden_terrace", "shape": "box", "pos": [640, 488, -10], "size": [636, 40, 122], "bevel": 12, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "lamp_stand", "shape": "cyl", "pos": [338, 364, 24], "size": [11, 16, 212], "mat": "wood", "color": "#a86234"},
+      {"id": "sun_dial", "shape": "group", "pos": [338, 254, 34], "rot": [0, 0, -42]},
+      {"id": "dial_hub", "shape": "cyl", "parent": "sun_dial", "pos": [0, 0, 2], "size": [20, 20, 22], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "dial_shade", "shape": "cyl", "parent": "sun_dial", "pos": [34, 0, 2], "size": [36, 18, 46], "rot": [0, 0, 90], "mat": "gummy", "color": "#f26444"},
+      {"id": "dial_bulb", "shape": "oval", "parent": "sun_dial", "pos": [58, 0, 4], "size": [22, 26, 22], "mat": "glow", "color": "#ffea78"},
+      {"id": "lamp_beam", "shape": "cone", "parent": "sun_dial", "pos": [146, 0, -14], "size": [74, 170], "rot": [0, 0, -90], "mat": "glow", "color": "#ffe985", "visible": false},
+      {"id": "scroll_leg_l", "shape": "cyl", "pos": [418, 333, -28], "size": [10, 11, 274], "mat": "wood", "color": "#9e532b"},
+      {"id": "scroll_leg_r", "shape": "cyl", "pos": [630, 333, -28], "size": [10, 11, 274], "mat": "wood", "color": "#9e532b"},
+      {"id": "scroll_rod_t", "shape": "cyl", "pos": [524, 202, -20], "size": [13, 13, 258], "rot": [0, 0, 90], "mat": "wood", "color": "#8f4a24"},
+      {"id": "scroll_mount", "shape": "box", "pos": [524, 302, -32], "size": [224, 196, 10], "bevel": 4, "mat": "biscuit", "color": "#e8c488"},
+      {"id": "scroll_paper", "shape": "box", "pos": [524, 302, -24], "size": [198, 168, 8], "bevel": 3, "mat": "biscuit", "color": "#f7ebd0"},
+      {"id": "scroll_mtn_l", "shape": "oval", "pos": [482, 342, -18], "size": [50, 38, 8], "mat": "leaf", "color": "#6ec288"},
+      {"id": "scroll_mtn_r", "shape": "oval", "pos": [556, 332, -16], "size": [56, 48, 8], "mat": "leaf", "color": "#4da374"},
+      {"id": "scroll_river", "shape": "oval", "pos": [524, 372, -12], "size": [86, 12, 6], "mat": "frost", "color": "#72d4eb"},
+      {"id": "scroll_sun", "shape": "oval", "pos": [576, 250, -16], "size": [20, 20, 8], "scale": [0.85, 0.85, 0.85], "mat": "glow", "color": "#ffd059"},
+      {"id": "pavilion_post_l", "shape": "cyl", "pos": [694, 396, -2], "size": [9, 11, 148], "mat": "wood", "color": "#b35f34"},
+      {"id": "pavilion_post_r", "shape": "cyl", "pos": [850, 396, -2], "size": [9, 11, 148], "mat": "wood", "color": "#b35f34"},
+      {"id": "pavilion_beam", "shape": "box", "pos": [772, 318, -2], "size": [204, 18, 42], "bevel": 5, "mat": "wood", "color": "#9c4e28"},
+      {"id": "pavilion_roof", "shape": "cone", "pos": [772, 282, -2], "size": [108, 54], "scale": [1.0, 1.0, 0.46], "mat": "gummy", "color": "$primary", "shadow": true},
+      {"id": "canopy_panel", "shape": "box", "pos": [708, 366, 8], "size": [144, 78, 8], "scale": [0.18, 1.0, 1.0], "bevel": 3, "mat": "wood", "color": "#d8be84"},
+      {"id": "shade_canopy", "shape": "group", "pos": [712, 366, 14]},
+      {"id": "canopy_bar", "shape": "cyl", "parent": "shade_canopy", "pos": [0, 0, 0], "size": [7, 7, 82], "mat": "wood", "color": "#9e6336"},
+      {"id": "canopy_handle", "shape": "oval", "parent": "shade_canopy", "pos": [0, 0, 8], "size": [14, 14, 10], "mat": "gold", "color": "$accent"},
+      {"id": "shade_tree_trunk", "shape": "cyl", "pos": [924, 412, -26], "size": [11, 17, 118], "mat": "wood", "color": "#9e5e32"},
+      {"id": "shade_tree_crown", "shape": "group", "pos": [924, 338, -24], "scale": [0.94, 0.94, 0.94]},
+      {"id": "tree_puff_l", "shape": "oval", "parent": "shade_tree_crown", "pos": [-22, 8, 2], "size": [32, 28, 24], "mat": "leaf", "color": "#4da862"},
+      {"id": "tree_puff_r", "shape": "oval", "parent": "shade_tree_crown", "pos": [22, 6, 0], "size": [30, 26, 24], "mat": "leaf", "color": "#5ec06e"},
+      {"id": "tree_puff_top", "shape": "oval", "parent": "shade_tree_crown", "pos": [0, -18, 4], "size": [36, 30, 26], "mat": "leaf", "color": "#7ad47b"},
+      {"id": "bud_1", "shape": "star", "pos": [448, 452, 36], "size": [22, 22, 12], "scale": [0.76, 0.76, 0.76], "mat": "gummy", "color": "#ff85a6", "visible": false},
+      {"id": "bud_2", "shape": "star", "pos": [538, 452, 36], "size": [22, 22, 12], "scale": [0.76, 0.76, 0.76], "mat": "gummy", "color": "#ffd059", "visible": false},
+      {"id": "bud_3", "shape": "star", "pos": [628, 452, 36], "size": [22, 22, 12], "scale": [0.76, 0.76, 0.76], "mat": "gummy", "color": "#ff9966", "visible": false},
+      {"id": "bud_4", "shape": "star", "pos": [718, 452, 36], "size": [22, 22, 12], "scale": [0.76, 0.76, 0.76], "mat": "gummy", "color": "#c78aff", "visible": false},
+      {"id": "cam_rig", "shape": "group", "pos": [896, 438, 38], "visible": false, "shadow": true},
+      {"id": "cam_body", "shape": "box", "parent": "cam_rig", "pos": [0, 0, 2], "size": [94, 62, 42], "bevel": 14, "mat": "gummy", "color": "$secondary"},
+      {"id": "cam_lens", "shape": "cyl", "parent": "cam_rig", "pos": [-8, 4, 28], "size": [21, 25, 18], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cam_glass", "shape": "oval", "parent": "cam_rig", "pos": [-8, 4, 36], "size": [16, 16, 6], "mat": "frost", "color": "#a8ecff"},
+      {"id": "cam_shutter", "shape": "cyl", "parent": "cam_rig", "pos": [26, -37, 4], "size": [15, 15, 14], "mat": "gummy", "color": "#ff6b5e"},
+      {"id": "cam_flash", "shape": "star", "pos": [888, 442, 86], "size": [44, 44, 12], "mat": "glow", "color": "#fff4a3", "visible": false},
+      {"id": "photo_pic", "shape": "card", "pos": [890, 272, 66], "size": [140, 105], "tex": "illus", "card": 991, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 988,
+      "char": "丽",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转一转，照亮温暖的画卷",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_dial",
+        "axis": "z",
+        "from_deg": -42,
+        "to_deg": 24,
+        "steps": 2,
+        "hit_r": 108,
+        "follow": [
+          {"target": "scroll_sun", "prop": "scale", "to": [1.26, 1.26, 1.26]},
+          {"target": "scroll_sun", "prop": "glow", "to": 1.3},
+          {"target": "scroll_paper", "prop": "glow", "to": 0.46}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_dial", "to": [0, 0, 24], "dur": 0.3, "ease": "out"},
+        {"op": "show", "target": "lamp_beam", "pop": true, "dur": 0.35},
+        {"op": "scale", "target": "scroll_sun", "to": [1.26, 1.26, 1.26], "dur": 0.35, "ease": "bounce"},
+        {"op": "tint", "target": "scroll_sun", "color": "#ffeb78", "glow": 1.3, "dur": 0.4},
+        {"op": "tint", "target": "scroll_paper", "color": "#fff8e0", "glow": 0.46, "dur": 0.45},
+        {"op": "tint", "target": "scroll_river", "color": "#7ee3f2", "glow": 0.52, "dur": 0.45},
+        {"op": "anim", "target": "scroll_sun", "loop": "pulse", "amp": 0.08, "speed": 2.0},
+        {"op": "burst", "target": "scroll_sun", "style": "spark"}
+      ]
+    },
+    {
+      "card": 989,
+      "char": "且",
+      "voice": {"intro": "word_line", "hint": "line", "done": "open"},
+      "cue": "拉开凉亭竹帘",
+      "verb": "slide",
+      "goal": {
+        "node": "shade_canopy",
+        "axis": "right",
+        "dist": 128,
+        "threshold": 0.55,
+        "hit_r": 88,
+        "follow": [
+          {"target": "canopy_panel", "prop": "scale", "to": [1.0, 1.0, 1.0]},
+          {"target": "canopy_panel", "prop": "move", "to": [772, 366, 8]},
+          {"target": "shade_tree_crown", "prop": "scale", "to": [1.06, 1.05, 1.06]}
+        ]
+      },
+      "effects": [
+        {"op": "move", "target": "shade_canopy", "to": [840, 366, 14], "dur": 0.28, "ease": "out"},
+        {"op": "move", "target": "canopy_panel", "to": [772, 366, 8], "dur": 0.28, "ease": "out"},
+        {"op": "scale", "target": "canopy_panel", "to": [1.0, 1.0, 1.0], "dur": 0.32, "ease": "bounce"},
+        {"op": "anim", "target": "shade_tree_crown", "loop": "sway", "amp": 4.5, "speed": 1.6},
+        {"op": "show", "target": "bud_1", "pop": true, "dur": 0.28, "delay": 0.06},
+        {"op": "show", "target": "bud_2", "pop": true, "dur": 0.28, "delay": 0.12},
+        {"op": "show", "target": "bud_3", "pop": true, "dur": 0.28, "delay": 0.18},
+        {"op": "show", "target": "bud_4", "pop": true, "dur": 0.28, "delay": 0.24},
+        {"op": "burst", "target": "canopy_panel", "style": "leaf"}
+      ]
+    },
+    {
+      "card": 990,
+      "char": "更",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "划开花架上的花苞",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["bud_1", "bud_2", "bud_3", "bud_4"],
+        "order": "any",
+        "hit_r": 74,
+        "mark": "pop",
+        "mark_color": "#ff7aa8"
+      },
+      "effects": [
+        {"op": "scale", "target": "bud_1", "to": [1.34, 1.34, 1.34], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "bud_2", "to": [1.34, 1.34, 1.34], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "bud_3", "to": [1.34, 1.34, 1.34], "dur": 0.35, "ease": "bounce"},
+        {"op": "scale", "target": "bud_4", "to": [1.34, 1.34, 1.34], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "bud_2", "loop": "flutter", "amp": 4.0, "speed": 2.4},
+        {"op": "show", "target": "cam_rig", "pop": true, "dur": 0.35, "delay": 0.16},
+        {"op": "tint", "target": "cam_shutter", "color": "#ff7a6b", "glow": 0.85, "dur": 0.35, "delay": 0.24},
+        {"op": "burst", "target": "bud_3", "style": "flower"}
+      ]
+    },
+    {
+      "card": 991,
+      "char": "美",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "按下相机拍美景",
+      "verb": "tap",
+      "goal": {
+        "targets": ["cam_shutter"],
+        "hit_r": 90
+      },
+      "effects": [
+        {"op": "move", "target": "cam_shutter", "by": [0, 7, 0], "dur": 0.16, "ease": "bounce"},
+        {"op": "show", "target": "cam_flash", "pop": true, "dur": 0.18},
+        {"op": "hide", "target": "cam_flash", "dur": 0.22, "delay": 0.24},
+        {"op": "show", "target": "photo_pic", "pop": true, "dur": 0.4, "delay": 0.2},
+        {"op": "move", "target": "photo_pic", "to": [890, 224, 68], "arc": 22, "dur": 0.45, "delay": 0.22, "ease": "bounce"},
+        {"op": "burst", "target": "photo_pic", "style": "star"},
+        {"op": "actor", "target": "both", "pose": "cheer", "fx": "snap"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "photo_pic", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "photo_pic", "style": "flower"}
+    ]
+  }
+}

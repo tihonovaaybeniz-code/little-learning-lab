@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "area": 6,
+  "group": 56,
+  "title": "池边比赛",
+  "letters": "蛙龟虾蟹",
+  "backdrop": "land06",
+  "mood": "cool",
+  "cast": {
+    "left": "puff",
+    "right": "heart"
+  },
+  "palette": {
+    "primary": "#52c46e",
+    "secondary": "#4ab8e6",
+    "accent": "#f77854",
+    "ground": "#ebd19e",
+    "sky": "#bfeaff"
+  },
+  "summary": "荷塘池边点荷叶助蛙跳、转水轮送龟游、拉小虾倒游并牵螃蟹横走到旗。",
+  "stage": {
+    "nodes": [
+      {"id": "sand_bank", "shape": "box", "pos": [640, 502, -10], "size": [636, 56, 68], "bevel": 14, "mat": "biscuit", "color": "$ground", "shadow": true},
+      {"id": "pond_bed", "shape": "box", "pos": [640, 412, -64], "size": [572, 134, 16], "bevel": 7, "mat": "gummy", "color": "#2b8ec2"},
+      {"id": "pond_water", "shape": "box", "pos": [640, 408, -42], "size": [580, 140, 26], "bevel": 11, "mat": "frost", "color": "$secondary"},
+      {"id": "pond_rim_back", "shape": "oval", "pos": [666, 336, -60], "size": [220, 40, 26], "mat": "leaf", "color": "#5ec472"},
+      {"id": "flag_pole", "shape": "capsule", "pos": [938, 424, 18], "size": [6, 118], "mat": "wood", "color": "#b87842"},
+      {"id": "finish_flag", "shape": "cone", "parent": "flag_pole", "pos": [22, -38, 2], "size": [20, 42], "rot": [0, 0, 90], "mat": "gummy", "color": "#ff5c72"},
+      {"id": "finish_pad", "shape": "torus", "pos": [886, 484, 34], "size": [26, 36], "rot": [76, 0, 0], "mat": "gold", "color": "#ffca4b", "visible": false},
+      {"id": "race_star", "shape": "star", "pos": [938, 344, 34], "size": [22, 22, 12], "mat": "glow", "color": "#ffe266", "visible": false},
+      {"id": "pad_1", "shape": "cyl", "pos": [358, 336, 18], "size": [48, 46, 10], "rot": [28, 0, 0], "mat": "leaf", "color": "#4db86a"},
+      {"id": "pad_2", "shape": "cyl", "pos": [564, 326, 18], "size": [50, 48, 10], "rot": [28, 0, 0], "mat": "leaf", "color": "$primary"},
+      {"id": "pad_3", "shape": "cyl", "pos": [774, 336, 18], "size": [50, 48, 10], "rot": [28, 0, 0], "mat": "leaf", "color": "#4db86a"},
+      {"id": "frog", "shape": "group", "pos": [358, 304, 44], "shadow": true},
+      {"id": "frog_body", "shape": "oval", "parent": "frog", "pos": [0, 12, 0], "size": [22, 16, 18], "mat": "gummy", "color": "#52c968"},
+      {"id": "frog_belly", "shape": "oval", "parent": "frog", "pos": [0, 14, 12], "size": [14, 10, 8], "mat": "biscuit", "color": "#eef8c8"},
+      {"id": "frog_head", "shape": "oval", "face": "smile", "parent": "frog", "pos": [0, -10, 6], "size": [20, 16, 17], "mat": "gummy", "color": "#66d975"},
+      {"id": "frog_leg_l", "shape": "oval", "parent": "frog", "pos": [-20, 18, 4], "size": [11, 8, 10], "rot": [0, 0, -18], "mat": "gummy", "color": "#45b55d"},
+      {"id": "frog_leg_r", "shape": "oval", "parent": "frog", "pos": [20, 18, 4], "size": [11, 8, 10], "rot": [0, 0, 18], "mat": "gummy", "color": "#45b55d"},
+      {"id": "water_wheel", "shape": "group", "pos": [356, 412, 26], "rot": [0, 0, 0], "shadow": true},
+      {"id": "wheel_rim", "shape": "torus", "parent": "water_wheel", "pos": [0, 0, 0], "size": [30, 38], "rot": [0, 0, 0], "mat": "wood", "color": "#c98042"},
+      {"id": "wheel_bar1", "shape": "box", "parent": "water_wheel", "pos": [0, 0, 0], "size": [72, 10, 12], "bevel": 3, "mat": "wood", "color": "#e6b070"},
+      {"id": "wheel_bar2", "shape": "box", "parent": "water_wheel", "pos": [0, 0, 0], "size": [10, 72, 12], "bevel": 3, "mat": "wood", "color": "#e6b070"},
+      {"id": "wheel_hub", "shape": "oval", "parent": "water_wheel", "pos": [0, 0, 8], "size": [12, 12, 12], "mat": "gold", "color": "#ffcb47"},
+      {"id": "turtle", "shape": "group", "pos": [492, 404, 38], "shadow": true},
+      {"id": "turtle_shell", "shape": "oval", "parent": "turtle", "pos": [0, -2, 0], "size": [28, 19, 22], "mat": "gummy", "color": "#3c9e6c"},
+      {"id": "turtle_rim", "shape": "cyl", "parent": "turtle", "pos": [0, 10, 0], "size": [29, 30, 7], "mat": "biscuit", "color": "#f2d89b"},
+      {"id": "turtle_head", "shape": "oval", "face": "smile", "parent": "turtle", "pos": [30, -2, 6], "size": [13, 12, 13], "mat": "leaf", "color": "#80d470"},
+      {"id": "turtle_leg_f", "shape": "oval", "parent": "turtle", "pos": [16, 15, 8], "size": [9, 6, 8], "rot": [0, 0, 14], "mat": "leaf", "color": "#6ec462"},
+      {"id": "turtle_leg_b", "shape": "oval", "parent": "turtle", "pos": [-16, 15, 8], "size": [9, 6, 8], "rot": [0, 0, -14], "mat": "leaf", "color": "#6ec462"},
+      {"id": "water_splash", "shape": "oval", "pos": [726, 412, 10], "size": [36, 12, 10], "mat": "frost", "color": "#dcf6ff", "visible": false},
+      {"id": "shrimp", "shape": "group", "pos": [818, 444, 46], "shadow": true},
+      {"id": "shrimp_head", "shape": "oval", "face": "smile", "parent": "shrimp", "pos": [22, -4, 6], "size": [14, 13, 14], "mat": "gummy", "color": "$accent"},
+      {"id": "shrimp_seg1", "shape": "oval", "parent": "shrimp", "pos": [4, -4, 2], "size": [16, 12, 13], "rot": [0, 0, -12], "mat": "gummy", "color": "#ff926b"},
+      {"id": "shrimp_seg2", "shape": "oval", "parent": "shrimp", "pos": [-14, 2, 0], "size": [14, 10, 11], "rot": [0, 0, 22], "mat": "gummy", "color": "#ff7c5c"},
+      {"id": "shrimp_tail", "shape": "cone", "parent": "shrimp", "pos": [-28, 12, 0], "size": [12, 20], "rot": [0, 0, 55], "mat": "gummy", "color": "#f25846"},
+      {"id": "shrimp_feel", "shape": "capsule", "parent": "shrimp", "pos": [38, -14, 6], "size": [3, 28], "rot": [0, 0, 48], "mat": "gummy", "color": "#ffab82"},
+      {"id": "crab", "shape": "group", "pos": [346, 482, 54], "shadow": true},
+      {"id": "crab_body", "shape": "oval", "face": "smile", "parent": "crab", "pos": [0, 4, 2], "size": [26, 17, 18], "mat": "gummy", "color": "#f25a52"},
+      {"id": "crab_claw_l", "shape": "oval", "parent": "crab", "pos": [-25, -11, 5], "size": [14, 10, 10], "rot": [0, 0, -34], "mat": "gummy", "color": "#ff7862"},
+      {"id": "crab_claw_r", "shape": "oval", "parent": "crab", "pos": [25, -11, 5], "size": [14, 10, 10], "rot": [0, 0, 34], "mat": "gummy", "color": "#ff7862"},
+      {"id": "crab_leg_l", "shape": "capsule", "parent": "crab", "pos": [-22, 15, 0], "size": [4, 22], "rot": [0, 0, 52], "mat": "gummy", "color": "#d94842"},
+      {"id": "crab_leg_r", "shape": "capsule", "parent": "crab", "pos": [22, 15, 0], "size": [4, 22], "rot": [0, 0, -52], "mat": "gummy", "color": "#d94842"}
+    ]
+  },
+  "steps": [
+    {
+      "card": 224,
+      "char": "蛙",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "点荷叶帮青蛙跳",
+      "verb": "tap",
+      "goal": {
+        "targets": ["pad_2", "pad_3"],
+        "order": "seq",
+        "hit_r": 78
+      },
+      "each_effects": [
+        {"op": "move", "target": "frog", "by": [208, 0, 0], "arc": 82, "dur": 0.35, "ease": "bounce"},
+        {"op": "burst", "target": "frog", "style": "bubble"}
+      ],
+      "effects": [
+        {"op": "move", "target": "frog", "to": [774, 304, 44], "arc": 20, "dur": 0.3, "ease": "bounce"},
+        {"op": "anim", "target": "frog", "loop": "bob", "amp": 5.0, "speed": 3.0},
+        {"op": "tint", "target": "wheel_hub", "color": "#ffe87a", "glow": 0.9, "dur": 0.35},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "pad_3", "style": "drop"}
+      ]
+    },
+    {
+      "card": 225,
+      "char": "龟",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "转水轮带乌龟游",
+      "verb": "dial",
+      "goal": {
+        "node": "water_wheel",
+        "axis": "z",
+        "from_deg": 0,
+        "to_deg": 150,
+        "steps": 2,
+        "hit_r": 86,
+        "follow": [{"target": "turtle", "prop": "move", "to": [726, 404, 38]}]
+      },
+      "effects": [
+        {"op": "rotate", "target": "water_wheel", "to": [0, 0, 150], "dur": 0.3, "ease": "out"},
+        {"op": "anim", "target": "water_wheel", "loop": "spin", "amp": 12.0, "speed": 1.6},
+        {"op": "move", "target": "turtle", "to": [726, 404, 38], "dur": 0.35, "ease": "in_out"},
+        {"op": "anim", "target": "turtle", "loop": "bob", "amp": 4.0, "speed": 2.2},
+        {"op": "show", "target": "water_splash", "pop": true, "dur": 0.3},
+        {"op": "burst", "target": "turtle", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 226,
+      "char": "虾",
+      "voice": {"intro": "word_line", "hint": "line", "done": "yes"},
+      "cue": "往左拉小虾倒着游",
+      "verb": "slide",
+      "goal": {
+        "node": "shrimp",
+        "axis": "left",
+        "dist": 270,
+        "threshold": 0.55,
+        "hit_r": 84,
+        "follow": [{"target": "shrimp_tail", "prop": "rotate", "to": [0, 0, 72]}]
+      },
+      "effects": [
+        {"op": "move", "target": "shrimp", "to": [548, 444, 46], "dur": 0.35, "ease": "out"},
+        {"op": "anim", "target": "shrimp", "loop": "sway", "amp": 5.0, "speed": 3.4},
+        {"op": "show", "target": "race_star", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "finish_pad", "pop": true, "dur": 0.3},
+        {"op": "tint", "target": "finish_pad", "color": "#ffe270", "glow": 0.85, "dur": 0.35},
+        {"op": "burst", "target": "shrimp", "style": "bubble"}
+      ]
+    },
+    {
+      "card": 227,
+      "char": "蟹",
+      "voice": {"intro": "word_line", "hint": "line", "done": "great"},
+      "cue": "带螃蟹横着走到小旗旁",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "crab", "to": "finish_pad", "snap_r": 110, "drop_offset": [0, -6, 20]}],
+        "hit_r": 86
+      },
+      "effects": [
+        {"op": "move", "target": "crab", "to": [886, 478, 54], "arc": 24, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "finish_pad", "pop": true, "dur": 0.25},
+        {"op": "anim", "target": "crab", "loop": "sway", "amp": 6.0, "speed": 4.2},
+        {"op": "scale", "target": "race_star", "to": [1.3, 1.3, 1.3], "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "finish_flag", "loop": "sway", "amp": 8.0, "speed": 3.5},
+        {"op": "burst", "target": "race_star", "style": "star"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "race_star", "loop": "pulse", "amp": 0.16, "speed": 3.2},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "crab", "style": "star"}
+    ]
+  }
+}

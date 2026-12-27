@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "area": 26,
+  "group": 250,
+  "title": "辞旧迎新",
+  "letters": "新岁旦除",
+  "backdrop": "desk",
+  "mood": "sunny",
+  "cast": {
+    "left": "heart",
+    "right": "sprout"
+  },
+  "palette": {
+    "primary": "#e85a4f",
+    "secondary": "#49a69b",
+    "accent": "#ffcb47",
+    "ground": "#d48d55",
+    "sky": "#fff3db"
+  },
+  "summary": "暖阳木质护墙柜换上新年日历、拉高长颈鹿身高尺、转出元旦朝阳并扫净灰尘。",
+  "stage": {
+    "nodes": [
+      {"id": "home_frame", "shape": "group", "pos": [640, 350, 0]},
+      {"id": "table_top", "shape": "box", "parent": "home_frame", "pos": [0, 134, -14], "size": [636, 44, 108], "bevel": 14, "mat": "wood", "color": "$ground", "shadow": true},
+      {"id": "room_wall", "shape": "box", "parent": "home_frame", "pos": [0, -34, -68], "size": [616, 304, 20], "bevel": 8, "mat": "biscuit", "color": "$sky"},
+      {"id": "wall_crown", "shape": "box", "parent": "home_frame", "pos": [0, -190, -56], "size": [634, 20, 36], "bevel": 7, "mat": "wood", "color": "#c97e49"},
+      {"id": "wall_post_l", "shape": "box", "parent": "home_frame", "pos": [-304, -34, -56], "size": [22, 304, 30], "bevel": 6, "mat": "wood", "color": "#c97e49"},
+      {"id": "wall_post_r", "shape": "box", "parent": "home_frame", "pos": [304, -34, -56], "size": [22, 304, 30], "bevel": 6, "mat": "wood", "color": "#c97e49"},
+      {"id": "cal_stand", "shape": "box", "parent": "home_frame", "pos": [-262, 98, 6], "size": [104, 32, 62], "bevel": 9, "mat": "wood", "color": "#b86b3a"},
+      {"id": "cal_board", "shape": "box", "parent": "home_frame", "pos": [-202, -102, -52], "size": [108, 114, 14], "bevel": 6, "mat": "wood", "color": "#c97e49"},
+      {"id": "cal_nail", "shape": "cyl", "parent": "home_frame", "pos": [-202, -152, -40], "size": [7, 7, 16], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "cal_slot", "shape": "box", "parent": "home_frame", "pos": [-202, -102, -42], "size": [86, 92, 8], "bevel": 3, "mat": "biscuit", "color": "#eadbc2"},
+      {"id": "ruler_base", "shape": "box", "parent": "home_frame", "pos": [2, 102, -24], "size": [82, 24, 42], "bevel": 8, "mat": "wood", "color": "#b86b3a"},
+      {"id": "ruler_post", "shape": "box", "parent": "home_frame", "pos": [2, -24, -36], "size": [48, 232, 18], "bevel": 7, "mat": "wood", "color": "#e8b87d"},
+      {"id": "giraffe_head", "shape": "oval", "parent": "home_frame", "pos": [2, -154, -28], "size": [22, 18, 16], "mat": "gummy", "color": "#ffca4b", "face": "muzzle"},
+      {"id": "ruler_tick_a", "shape": "box", "parent": "home_frame", "pos": [2, 18, -24], "size": [34, 8, 6], "bevel": 2, "mat": "gummy", "color": "$secondary"},
+      {"id": "ruler_tick_b", "shape": "box", "parent": "home_frame", "pos": [2, -48, -24], "size": [34, 8, 6], "bevel": 2, "mat": "gummy", "color": "$secondary"},
+      {"id": "ruler_tick_c", "shape": "box", "parent": "home_frame", "pos": [2, -112, -24], "size": [38, 10, 6], "bevel": 2, "mat": "gold", "color": "$accent"},
+      {"id": "win_frame", "shape": "box", "parent": "home_frame", "pos": [205, -84, -48], "size": [186, 152, 20], "bevel": 8, "mat": "wood", "color": "#b86e3c"},
+      {"id": "win_sill", "shape": "box", "parent": "home_frame", "pos": [205, -2, -32], "size": [204, 18, 36], "bevel": 6, "mat": "wood", "color": "#c97e49"},
+      {"id": "win_glass", "shape": "box", "parent": "home_frame", "pos": [205, -84, -34], "size": [152, 120, 8], "bevel": 3, "mat": "frost", "color": "#8ecae8"},
+      {"id": "dial_box", "shape": "box", "parent": "home_frame", "pos": [205, 84, -2], "size": [108, 62, 54], "bevel": 12, "mat": "wood", "color": "#d69558"},
+      {"id": "new_cal", "shape": "group", "pos": [378, 384, 20], "shadow": true},
+      {"id": "new_cal_body", "shape": "box", "parent": "new_cal", "pos": [0, 4, 0], "size": [88, 88, 16], "bevel": 6, "mat": "gummy", "color": "$primary"},
+      {"id": "new_cal_top", "shape": "box", "parent": "new_cal", "pos": [0, -38, 3], "size": [94, 18, 20], "bevel": 6, "mat": "gold", "color": "$accent"},
+      {"id": "new_cal_ring", "shape": "capsule", "parent": "new_cal", "pos": [0, -48, 3], "size": [5, 38], "rot": [0, 0, 90], "mat": "gold", "color": "#f7d872"},
+      {"id": "new_cal_pic", "shape": "card", "parent": "new_cal", "pos": [0, 10, 11], "size": [56, 56], "tex": "icon", "card": 1000},
+      {"id": "height_mark", "shape": "group", "pos": [642, 398, 24]},
+      {"id": "mark_bar", "shape": "capsule", "parent": "height_mark", "pos": [0, 0, 0], "size": [10, 74], "rot": [0, 0, 90], "mat": "gummy", "color": "$primary"},
+      {"id": "mark_heart", "shape": "heart", "parent": "height_mark", "pos": [34, 0, 8], "size": [16], "mat": "gold", "color": "$accent"},
+      {"id": "age_star", "shape": "star", "pos": [642, 158, 18], "size": [20, 20, 10], "mat": "glow", "color": "$accent", "visible": false},
+      {"id": "dawn_sun", "shape": "oval", "pos": [845, 298, -16], "size": [30, 30, 12], "mat": "glow", "color": "#ffaa44", "visible": false},
+      {"id": "sun_knob", "shape": "group", "pos": [845, 434, 34], "rot": [0, 0, -60]},
+      {"id": "knob_disc", "shape": "cyl", "parent": "sun_knob", "pos": [0, 0, 0], "size": [22, 24, 14], "rot": [90, 0, 0], "mat": "gold", "color": "$accent"},
+      {"id": "knob_hand", "shape": "capsule", "parent": "sun_knob", "pos": [0, -14, 10], "size": [6, 22], "mat": "gummy", "color": "$primary"},
+      {"id": "broom", "shape": "group", "pos": [926, 424, 42], "rot": [0, 0, -14], "shadow": true, "visible": false},
+      {"id": "broom_stick", "shape": "capsule", "parent": "broom", "pos": [0, -24, 0], "size": [6, 70], "mat": "wood", "color": "#e2a866"},
+      {"id": "broom_brush", "shape": "cone", "parent": "broom", "pos": [0, 22, 0], "size": [22, 38], "mat": "gummy", "color": "$accent"},
+      {"id": "dust_1", "shape": "oval", "pos": [485, 456, 44], "size": [20, 13, 13], "mat": "biscuit", "color": "#bdb5ab", "visible": false},
+      {"id": "dust_2", "shape": "oval", "pos": [630, 452, 44], "size": [19, 13, 13], "mat": "biscuit", "color": "#c7bfb5", "visible": false},
+      {"id": "dust_3", "shape": "oval", "pos": [775, 456, 44], "size": [21, 13, 13], "mat": "biscuit", "color": "#bdb5ab", "visible": false},
+      {"id": "story_pic", "shape": "card", "pos": [506, 396, 56], "size": [124, 93], "tex": "illus", "card": 1000, "visible": false}
+    ]
+  },
+  "steps": [
+    {
+      "card": 1000,
+      "char": "新",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "挂上新年日历",
+      "verb": "drag",
+      "goal": {
+        "items": [{"node": "new_cal", "to": "cal_slot", "snap_r": 105}],
+        "hit_r": 84
+      },
+      "effects": [
+        {"op": "move", "target": "new_cal", "to": [438, 250, -16], "arc": 46, "dur": 0.35, "ease": "bounce"},
+        {"op": "hide", "target": "cal_slot", "pop": true, "dur": 0.2},
+        {"op": "scale", "target": "ruler_tick_c", "to": [1.3, 1.3, 1.3], "dur": 0.3, "ease": "bounce"},
+        {"op": "burst", "target": "new_cal", "style": "star"}
+      ]
+    },
+    {
+      "card": 1001,
+      "char": "岁",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "往上拉，又长大一岁啦",
+      "verb": "slide",
+      "goal": {
+        "node": "height_mark",
+        "axis": "up",
+        "dist": 160,
+        "threshold": 0.55,
+        "hit_r": 82,
+        "follow": [{"target": "ruler_tick_c", "prop": "glow", "to": 1.0}]
+      },
+      "effects": [
+        {"op": "move", "target": "height_mark", "to": [642, 238, 24], "dur": 0.3, "ease": "bounce"},
+        {"op": "show", "target": "age_star", "pop": true, "dur": 0.35},
+        {"op": "show", "target": "dawn_sun", "pop": true, "dur": 0.35, "delay": 0.1},
+        {"op": "actor", "target": "left", "pose": "cheer"},
+        {"op": "burst", "target": "age_star", "style": "spark"}
+      ]
+    },
+    {
+      "card": 1002,
+      "char": "旦",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "转出元旦早上的太阳",
+      "verb": "dial",
+      "goal": {
+        "node": "sun_knob",
+        "axis": "z",
+        "from_deg": -60,
+        "to_deg": 60,
+        "steps": 2,
+        "hit_r": 84,
+        "follow": [
+          {"target": "dawn_sun", "prop": "move", "to": [845, 238, -16]},
+          {"target": "dawn_sun", "prop": "glow", "to": 1.2}
+        ]
+      },
+      "effects": [
+        {"op": "rotate", "target": "sun_knob", "to": [0, 0, 60], "dur": 0.3, "ease": "out"},
+        {"op": "move", "target": "dawn_sun", "to": [845, 238, -16], "dur": 0.3, "ease": "out"},
+        {"op": "tint", "target": "win_glass", "color": "#ffe296", "glow": 0.45, "dur": 0.4},
+        {"op": "show", "target": "broom", "pop": true, "dur": 0.3},
+        {"op": "show", "target": "dust_1", "pop": true, "dur": 0.25, "delay": 0.06},
+        {"op": "show", "target": "dust_2", "pop": true, "dur": 0.25, "delay": 0.12},
+        {"op": "show", "target": "dust_3", "pop": true, "dur": 0.25, "delay": 0.18},
+        {"op": "burst", "target": "dawn_sun", "style": "star"}
+      ]
+    },
+    {
+      "card": 1003,
+      "char": "除",
+      "voice": {"intro": "word_line", "hint": "line"},
+      "cue": "扫干净桌上的灰尘",
+      "verb": "sweep",
+      "goal": {
+        "targets": ["dust_1", "dust_2", "dust_3"],
+        "order": "any",
+        "hit_r": 76,
+        "mark": "hide"
+      },
+      "effects": [
+        {"op": "move", "target": "broom", "to": [736, 424, 42], "arc": 28, "dur": 0.35, "ease": "bounce"},
+        {"op": "anim", "target": "broom", "loop": "sway", "amp": 10.0, "speed": 2.6},
+        {"op": "tint", "target": "table_top", "color": "#e8aa6c", "glow": 0.25, "dur": 0.4},
+        {"op": "show", "target": "story_pic", "pop": true, "dur": 0.4},
+        {"op": "burst", "target": "story_pic", "style": "spark"}
+      ]
+    }
+  ],
+  "finale": {
+    "voice": "far_win",
+    "next_action": "learn_next",
+    "effects": [
+      {"op": "anim", "target": "age_star", "loop": "pulse", "amp": 0.14, "speed": 2.8},
+      {"op": "anim", "target": "dawn_sun", "loop": "bob", "amp": 5.0, "speed": 2.0},
+      {"op": "actor", "target": "both", "pose": "cheer"},
+      {"op": "burst", "target": "new_cal", "style": "flower"}
+    ]
+  }
+}
